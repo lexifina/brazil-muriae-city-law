@@ -1,0 +1,11 @@
+{
+ "folder": "brazil-muriae-city-law",
+ "host": "sapl.muriae.mg.leg.br",
+ "city": "Muriaé",
+ "uf": "MG",
+ "code": "BR-MG-MURIAE",
+ "slug": "brazil-muriae-city",
+ "tz": "America/Sao_Paulo",
+ "email_domain": "muriae.mg.leg.br",
+ "laws": true
+}

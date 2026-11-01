@@ -1,0 +1,1595 @@
+{
+ "country": {
+  "code": "BR-MG-MURIAE",
+  "name": "Muriaé",
+  "slug": "brazil-muriae-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Muriaé (SAPL)",
+   "email": "sapl@muriae.mg.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Muriaé, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.muriae.mg.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Muriaé, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.muriae.mg.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-01",
+   "licence": "Texts: Câmara Municipal de Muriaé, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.muriae.mg.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "26 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2026-07774": {
+   "label": "Lei nº 7.774, de 30 de setembro de 2026",
+   "title": "Dá denominação de \"Travessa em tubo de concreto\" localizada na comunidade da Gameleira, no Município de Muriaé, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-09-30",
+   "published": "2026-10-02",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8715",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07772": {
+   "label": "Lei nº 7.772, de 23 de setembro de 2026",
+   "title": "Altera a Lei nº 5.766, de 05 de dezembro de 2018, que institui o Programa Municipal de Incentivo ao Esporte no Município de Muriaé, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-09-23",
+   "published": "2026-09-24",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8713",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07769": {
+   "label": "Lei nº 7.769, de 23 de setembro de 2026",
+   "title": "Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Suplementar na Lei Orçamentária Anual nº 7.518, de 15 de dezembro de 2025.",
+   "kind": "law",
+   "enacted": "2026-09-23",
+   "published": "2026-09-24",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8710",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07767": {
+   "label": "Lei nº 7.767, de 23 de setembro de 2026",
+   "title": "Acrescenta dispositivo à Lei Municipal nº 7.294 de 11 de junho de 2025.",
+   "kind": "law",
+   "enacted": "2026-09-23",
+   "published": "2026-09-24",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8708",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07763": {
+   "label": "Lei nº 7.763, de 23 de setembro de 2026",
+   "title": "Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Suplementar na Lei Orçamentária nº 7.518, de 15 de dezembro de 2025.",
+   "kind": "law",
+   "enacted": "2026-09-23",
+   "published": "2026-09-24",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8705",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07773": {
+   "label": "Lei nº 7.773, de 22 de setembro de 2026",
+   "title": "Altera a Lei n.º 7.762, de 15 de setembro de 2026.",
+   "kind": "law",
+   "enacted": "2026-09-22",
+   "published": "2026-09-23",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8714",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07771": {
+   "label": "Lei nº 7.771, de 22 de setembro de 2026",
+   "title": "Dá denominação de Morro do Genarino Vieira da Cruz ao morro localizado no Distrito de Bom Jesus e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-09-22",
+   "published": "2026-09-23",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8712",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07770": {
+   "label": "Lei nº 7.770, de 22 de setembro de 2026",
+   "title": "Dá denominação de Estrada Corintho Lourenço à estrada localizada na BR-116, Km 719, Distrito de Bom Jesus, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-09-22",
+   "published": "2026-09-23",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8711",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07764": {
+   "label": "Lei nº 7.764, de 22 de setembro de 2026",
+   "title": "Dá denominação de Centro de Direitos Humanos e Cidadania Maria Lúcia de Castro Mayrink ao Centro de Direitos Humanos e Cidadania localizado no Distrito de Vermelho e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-09-22",
+   "published": "2026-09-23",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8706",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07757": {
+   "label": "Lei nº 7.757, de 17 de setembro de 2026",
+   "title": "Dá denominação de JOSÉ RÊA DOS SANTOS a Estrada de acesso a Patrimônio dos Carneiros, localizado inicio no entroncamento na estrada Principal, s/n.º, Comunidade Patrimônio dos Carneiros, Área Rural, Distrito de Itamuri, Muriaé, MG e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-09-17",
+   "published": "2026-09-21",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8703",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07756": {
+   "label": "Lei nº 7.756, de 17 de setembro de 2026",
+   "title": "Dá denominação de PAULO ANCHIETA GOULART a Estrada da acesso a Fazenda da Pedra até divisa de Vieiras, localizado inicio no KM 689 inicio da estrada, denominado hoje estrada Principal, s/n.º, Área Rural, Distrito de Itamuri, Muriaé, MG e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-09-17",
+   "published": "2026-09-21",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8702",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07762": {
+   "label": "Lei nº 7.762, de 15 de setembro de 2026",
+   "title": "Autoriza o Município de Muriaé a celebrar Termo de Fomento com a Associação Esportiva Cultural Arte e Recreação Marambaia - ACAREM.",
+   "kind": "law",
+   "enacted": "2026-09-15",
+   "published": "2026-09-16",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8701",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07761": {
+   "label": "Lei nº 7.761, de 15 de setembro de 2026",
+   "title": "Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Suplementar na Lei Orçamentária nº 7.518, de 15 de dezembro de 2025.",
+   "kind": "law",
+   "enacted": "2026-09-15",
+   "published": "2026-09-17",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8700",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07760": {
+   "label": "Lei nº 7.760, de 15 de setembro de 2026",
+   "title": "Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Suplementar na Lei Orçamentária nº 7.518, de 15 de dezembro de 2025.",
+   "kind": "law",
+   "enacted": "2026-09-15",
+   "published": "2026-09-16",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8699",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07758": {
+   "label": "Lei nº 7.758, de 15 de setembro de 2026",
+   "title": "Altera a Lei Municipal nº 5.355, de 15 de dezembro de 2016, reorganizando a atuação da Escola de Governo do Município de Muriaé, e dá outras providências",
+   "kind": "law",
+   "enacted": "2026-09-15",
+   "published": "2026-09-16",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8698",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07754": {
+   "label": "Lei nº 7.754, de 4 de setembro de 2026",
+   "title": "Reconhece de utilidade pública a Associação de Desenvolvimento do Caráter - ADC",
+   "kind": "law",
+   "enacted": "2026-09-04",
+   "published": null,
+   "url": "https://sapl.muriae.mg.leg.br/norma/8690",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07753": {
+   "label": "Lei nº 7.753, de 1 de setembro de 2026",
+   "title": "Dá denominação de Ponte Oriza Gonçalves Barbosa para a ponte localizada no Distrito de Belisário e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-09-01",
+   "published": "2026-09-02",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8689",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07752": {
+   "label": "Lei nº 7.752, de 25 de agosto de 2026",
+   "title": "Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Suplementar na Lei Orçamentária nº 7.518, de 15 de dezembro de 2025",
+   "kind": "law",
+   "enacted": "2026-08-25",
+   "published": "2026-08-27",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8688",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07751": {
+   "label": "Lei nº 7.751, de 25 de agosto de 2026",
+   "title": "Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Especial na Lei Orçamentária nº 7.518, de 15 de dezembro de 2025.",
+   "kind": "law",
+   "enacted": "2026-08-25",
+   "published": "2026-08-27",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8687",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07749": {
+   "label": "Lei nº 7.749, de 25 de agosto de 2026",
+   "title": "Declara de Utilidade Pública Municipal a Associação Amigos de Iracambi.",
+   "kind": "law",
+   "enacted": "2026-08-25",
+   "published": "2026-08-27",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8685",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07748": {
+   "label": "Lei nº 7.748, de 25 de agosto de 2026",
+   "title": "Denomina Portal de Entrada e do Calçadão do Distrito de Vermelho João Luiz Thurler Secunho e dá outras providências",
+   "kind": "law",
+   "enacted": "2026-08-25",
+   "published": "2026-08-27",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8684",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07746": {
+   "label": "Lei nº 7.746, de 25 de agosto de 2026",
+   "title": "Institui a Política Municipal de Recuperação e Destinação Social de Imóveis Habitacionais Ociosos, Abandonados ou Retomados, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-08-25",
+   "published": "2026-08-26",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8683",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07745": {
+   "label": "Lei nº 7.745, de 25 de agosto de 2026",
+   "title": "Dispõe sobre a obrigatoriedade de os estabelecimentos bancários e demais instituições financeiras disponibilizarem estrutura adequada de proteção, segurança, conforto e acessibilidade aos usuários que aguardam atendimento em filas externas no Município de Muriaé e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-08-25",
+   "published": "2026-08-26",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8682",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07740": {
+   "label": "Lei nº 7.740, de 25 de agosto de 2026",
+   "title": "Institui o Programa Municipal \"Vaga Verde\" no âmbito do Município de Muriaé, destinado à conversão de vagas de estacionamento em espaços públicos de convivência e infraestrutura verde, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-08-25",
+   "published": "2026-08-26",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8681",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07743": {
+   "label": "Lei nº 7.743, de 20 de agosto de 2026",
+   "title": "Institui a Política Municipal \" UBS Segura\" no âmbito do Município de Muriaé e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-08-20",
+   "published": "2026-08-24",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8679",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07741": {
+   "label": "Lei nº 7.741, de 20 de agosto de 2026",
+   "title": "Institui o Programa Municipal de Conscientização e Apoio às Pessoas com Doenças Neurodegenerativas no Município de Muriaé e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-08-20",
+   "published": "2026-08-24",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8678",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2026-07774",
+   "short": "Lei 7774/2026",
+   "title": "Lei nº 7.774, de 30 de setembro de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8715",
+   "first_law": "lei-2026-07774",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-10-02",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8715/lei_no_7.774_de_2026_-_denominacao_de_antonio_nicolino_vardiero_a_travessa_em_tubo_de_concreto.pdf",
+     "sha256": "7d653f0305e85ca0110c4a39897e18d31a490129c01b1a837fe27393fb605c35",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N.º 7.774 /2026 Dá denominação de Antônio Nicolino Vardiero a Travessa em tubo de concreto, localizada na comunidade da Gameleira, no Município de Muriaé e dá outras providências.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º- Fica denominada de Antônio Nicolino Vardiero a Travessa em tubo de concreto, localizada na comunidade da Gameleira, no Município de Muriaé, destinada a atender e facilitar o acesso e a mobilidade dos moradores e produtores rurais da localidade e de suas adjacências.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º- O Poder Executivo deverá comunicar aos órgãos e concessionárias de serviços públicos, bem como determinar a confecção e instalação de placa indicativa com a denominação da referida ponte.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 30 de setembro de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.774, de 30 de setembro de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07772",
+   "short": "Lei 7772/2026",
+   "title": "Lei nº 7.772, de 23 de setembro de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8713",
+   "first_law": "lei-2026-07772",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-09-24",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8713/lei_no_7.772_de_2026_-_alt._lei_n._5.766_-_bolsa_atleta.pdf",
+     "sha256": "8bcdc159c296ee0431de55ed336c757b76d49d19a684b1d8f68c8965d60e5757",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N.º 7.772 /2026 Altera a Lei nº 5.766, de 05 de dezembro de 2018, que institui o Programa Municipal de Incentivo ao Esporte no Município de Muriaé, e dá outras providências.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica alterado o Art. 10 da Lei Municipal n.º 5.766, de 05 de dezembro de 2018, que passa a vigorar com a seguinte redação:\n\"Art. 10. Os pedidos de incentivo destinados à participação em eventos, competições ou demais atividades esportivas deverão ser protocolizados junto ao órgão gestor do Programa Municipal de Incentivo ao Esporte com antecedência mínima de 30 (trinta) dias da data prevista para sua realização.\n§1º. O beneficiário deverá apresentar a prestação de contas dos recursos recebidos no prazo máximo de 30 (trinta) dias, contado da realização do evento, competição ou atividade esportiva objeto do incentivo.\n§2º. Nos casos de projetos de execução continuada, os prazos de execução, acompanhamento e prestação de contas serão definidos no respectivo instrumento de concessão do benefício, observado o disposto nesta Lei e no edital de seleção, quando houver.\n§3º. O descumprimento do disposto neste artigo sujeitará o beneficiário às medidas administrativas previstas nesta Lei e na legislação aplicável, assegurados o contraditório e a ampla defesa.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. Fica revogado o Art. 4-H da Lei Municipal n.º 5.766, de 05 de dezembro de 2018.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 23 de setembro de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.772, de 23 de setembro de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07769",
+   "short": "Lei 7769/2026",
+   "title": "Lei nº 7.769, de 23 de setembro de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8710",
+   "first_law": "lei-2026-07769",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-09-24",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8710/lei_no_7.769_de_2026_-_abertura_de_credito_suplementar_de_32.00000_para_aposentadoria_e_pensao_1.pdf",
+     "sha256": "c4062130138b3297e25937b63c14a4dee042fe9434800078951aebf953a89474",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei nº 7.769 /2026 \"Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Suplementar na Lei Orçamentária Anual nº 7.518, de 15 de dezembro de 2025\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal autorizado a proceder, por ato próprio, a abertura de Crédito Adicional Suplementar, conforme art. 41, inciso I, da Lei nº 4.320/64, na importância de R$32.000.000,00 (trinta e dois milhões de reais), conforme discriminado abaixo:\n05.01.00 - MURIAÉ-PREV 05.01. 09.272.0048.2.247 Manutenção do Setor de Benefícios 3190.01.00 - Aposentadorias R$30.000.000,00 3190.03.00 - Pensões R$2.000.000,00 Fonte: 2.800.00 Recursos Vinculados ao RPPS - Fundo em Capitalização (Plano Previdenciário) R$32.000.000,00 __________________________________________________________________ _ TOTAL R$32.000.000,00 __________________________________________________________________ _\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Para o atendimento do crédito transcrito no artigo anterior deste ato, utilizar-se-á como recurso proveniente de Superávit, no valor R$32.000.000,00 (trinta e dois milhões de reais), em acordo com o art. 43, § 1º, inciso I, da Lei 4.320/64.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Os créditos das dotações constantes desta lei poderão ser anulados ou suplementados, caso necessário, no decorrer do exercício financeiro de 2026.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 23 de setembro de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.769, de 23 de setembro de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07767",
+   "short": "Lei 7767/2026",
+   "title": "Lei nº 7.767, de 23 de setembro de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8708",
+   "first_law": "lei-2026-07767",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-09-24",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8708/lei_no_7.767_de_2026_-_ldo_-_r_3.002.46605.pdf",
+     "sha256": "7063b7fe716828c8d2ac9758ed490b7d0d6f03041da4e0798be9e50656c2db0b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei nº 7.767 /2026 \"Acrescenta dispositivo à Lei Municipal nº 7.294 de 11 de junho de 2025\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - O Anexo III da Lei nº 7.294/2025, fica acrescido da seguinte alteração:\nSAÚDE Projeto Atividade: 2.761 - CUSTEIO DE SERVIÇOS DA ATENÇÃO ESPECIALIZADA - PORT. 11.499/26 Projeto Atividade: 2.767 - CUSTEIO DOS SERVIÇOS DE ATENÇÃO ESPECIALIZADA À SAÚDE - PORT. 10.601/26 Projeto Atividade: 2.762 - AÇÕES DE MÉDIA E ALTA COMPLEXIDADE - PORT.\n11.6848/26 Projeto Atividade: 2.764 - CUSTEIO DA MÉDIA E ALTA COMPLEXIDADE - PORT.\n1.503/26 Projeto Atividade: 2.763 - POLÍTICA DE FORTALECIMENTO DA ATENÇÃO PRIMÁRIA APS - RES. 11.049/26 Projeto Atividade: 2.768 - APOIO E FORTALECIMENTO DA REDE DE ATENÇÃO À SAÚDE BUCAL - RES. 10.983/26 Projeto Atividade: 2.766 - REDE DE ATENÇÃO PSICOSSOCIAL - RES. 11.027/26 Projeto Atividade: 2.765 - FORTALECIMENTO DA APS PRESERVAÇÃO UBS - RES.\n11.229/26\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 23 de setembro de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.767, de 23 de setembro de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07763",
+   "short": "Lei 7763/2026",
+   "title": "Lei nº 7.763, de 23 de setembro de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8705",
+   "first_law": "lei-2026-07763",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-09-24",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8705/lei_no_7.763_de_2026_-_abertura_de_credito_suplementar_excesso_superavit_saude_e_educacao_-_r_2.187.64409.pdf",
+     "sha256": "93d8fd5340f6fc89adca1b4ae7aa3e7cd4c6d95a0c0911968f43bb20a131217a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei nº 7.763 /2026 \"Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Suplementar na Lei Orçamentária nº 7.518, de 15 de dezembro de 2025\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal autorizado a proceder, por ato próprio, a abertura de Crédito Adicional Suplementar, conforme art. 41, inciso I, da Lei nº 4.320/64, na importância de R$ 2.187.644,09 (dois milhões, cento e oitenta e sete mil, seiscentos e quarenta e quatro reais e nove centavos), conforme especificação abaixo.\n02 - EXECUTIVO 06 - SECRETARIA MUNICIPAL DE SAÚDE 06 - GESTÃO PLENA 0010.0302.0040.2521 - INCREMENTO TEMPORÁRIO PARA ENTIDADES FILANTRÓPICAS 2507 3339039000000000000 - Outros serviços de terceiros - pessoa jurídica 16000000086 R$ 650.700,00 __________________________________________________________________ TOTAL R$ 650.700,00 02 - EXECUTIVO 05 - SECRETARIA MUNICIPAL DE EDUCAÇÃO 04 - PROGRAMAS E CONVENIOS 0012.0306.0032.2096 - AMPLIAÇÃO E GESTÃO DA MERENDA ESCOLAR FNDE/PNAE 680 3339030000000000000 - Material de consumo 15520000099 R$ 326.106,00 __________________________________________________________________ TOTAL R$ 326.106,00 02.05.04.0012.0361.0028.1096 - CONVÊNIO DE SAÍDA - SEE 2502 3449052000000000000 - Equipamentos e material permanente 25710000099 R$ 1.210.838,09 __________________________________________________________________ TOTAL R$ 1.210.838,09 __________________________________________________________________ TOTAL GERAL R$ 2.187.644,09\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Para o atendimento do crédito transcrito no artigo anterior deste ato, fica igualmente a Chefia do Poder Executivo Municipal, autorizada a utilizar como recursos aqueles provenientes de Superávit Financeiro, no valor R$ 1.210.838,09 (um milhão, duzentos e dez mil, oitocentos e trinta e oito reais e nove centavos) na conta Banco do Brasil 001.0286-0.85448-4, conforme art. 43, § 1º, inciso I da Lei 4.320/64.\nParágrafo Único - Fica igualmente a Chefia do Poder Executivo Municipal, conforme art. 43, § 1º, inciso III, da Lei 4.320/64, autorizada a utilizar como recursos aqueles provenientes de Excesso de Arrecadação, R$ 650.700,00 (seiscentos e cinquenta mil e setecentos reais) conta Caixa Econômica Federal número 104.0133.568555783-0, códigos da receita 41713502121 e 4173502122; no valor de R$ 326.106,00 (trezentos e vinte e seis mil, cento e seis reais) na conta Banco do brasil 001.0286-0.37021-5, código da receita 417145201, conforme art. 43, § 1º, inciso II da Lei 4.320/64.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Os créditos das dotações constantes desta lei poderão ser anulados ou suplementados, caso necessário, no decorrer do exercício financeiro de 2026.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 23 de setembro de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.763, de 23 de setembro de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07773",
+   "short": "Lei 7773/2026",
+   "title": "Lei nº 7.773, de 22 de setembro de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8714",
+   "first_law": "lei-2026-07773",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-09-23",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8714/lei_no_7.773_de_2026_-_fomento_-_muriae_x_acarem_-_novo_97.37530.pdf",
+     "sha256": "43b3fac3a14be086d71479aeed7f7b3366d71f59f541a82b3d43104a64e5be0e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.773 /2026 Altera a Lei n.º 7.762, de 15 de setembro de 2026..\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. O Art. 1º da Lei n.º 7.762, de 15 de setembro de 2026, passa a vigorar com a seguinte redação:\n\"Art. 1º Fica o Chefe do Poder Executivo Municipal autorizado a celebrar Termo de Fomento, por intermédio da Fundação de Cultura e Artes de Muriaé (FUNDARTE), com a Associação Esportiva Cultural Arte e Recreação Marambaia (ACAREM), pessoa jurídica de direito privado sem fins lucrativos, inscrita no CNPJ sob o n.º 23.541.369/0001-07, com repasse financeiro de R$97.375,30 (noventa e sete mil, trezentos e setenta e cinco reais e trinta centavos), destinados ao custeio de despesas com passagens aéreas, transporte terrestre, alimentação e hospedagem da equipe de atletas de karatê de Muriaé e comissão técnica no Campeonato Sul-Americano de Karatê, a ser realizado no Município de Copiapó, Região de Atacama, no Chile, no período de 2 a 7 de dezembro de 2026\nParágrafo único. omissis.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 22 de setembro de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.773, de 22 de setembro de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07771",
+   "short": "Lei 7771/2026",
+   "title": "Lei nº 7.771, de 22 de setembro de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8712",
+   "first_law": "lei-2026-07771",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-09-23",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8712/lei_no_7.771_de_2026_-_da_denominacao_de_morro_genarino_vieira_da_cruz_ao_morro_localizado_em_bom_jesus..pdf",
+     "sha256": "9ca3299371386d4b951a117373304a55edaba9ab19bd295ed99ff7727917b764",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.771 /2026 Dá denominação de Morro do Genarino Vieira da Cruz ao morro localizado no Distrito de Bom Jesus e dá outras providências.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica oficializado e denominado, por força desta Lei, de Morro do Genarino Vieira da Cruz o morro localizado na BR-116, Km 719, Distrito de Bom Jesus, no Município de Muriaé/MG, nas coordenadas 21°14'02.2\"S 42°41'35.7\"W.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. O Poder Executivo deverá comunicar aos órgãos e concessionárias de serviços públicos, bem como determinar a confecção de placa indicativa, afixando-a no referido local.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 22 de setembro de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.771, de 22 de setembro de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07770",
+   "short": "Lei 7770/2026",
+   "title": "Lei nº 7.770, de 22 de setembro de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8711",
+   "first_law": "lei-2026-07770",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-09-23",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8711/lei_no_7.770_de_2026_-_da_denominacao_de_estrada_corintho_lourenco_a_estrada_localizada.pdf",
+     "sha256": "a58cde8b40e35e9b5ed373287d63fea29e6c99bae7d1b93c40d8429b93edd275",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.770 /2026 Dá denominação de Estrada Corintho Lourenço à estrada localizada na BR-116, Km 719, Distrito de Bom Jesus, e dá outras providências.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica oficializada e denominada, por força desta Lei, de Estrada Corintho Lourenço a estrada localizada na BR-116, Km 719, Distrito de Bom Jesus, no Município de Muriaé/MG, nas coordenadas 21°14'02.2\"S 42°41'35.7\"W.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. O Poder Executivo deverá comunicar aos órgãos e concessionárias de serviços públicos, bem como determinar a confecção de placa indicativa, afixando-a no referido local.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 22 de setembro de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.770, de 22 de setembro de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07764",
+   "short": "Lei 7764/2026",
+   "title": "Lei nº 7.764, de 22 de setembro de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8706",
+   "first_law": "lei-2026-07764",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-09-23",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8706/lei_no_7.764_de_2026-_centro_de_direitos_humanos_-_maria_lucia_de_castro_mayrink.pdf",
+     "sha256": "ca9459806d8626e8e8d69b54c8d5e9c46e2bfdd1ef737c43ac68a8f2b2480679",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N.º 7.764 /2026 Dá denominação de Centro de Direitos Humanos e Cidadania Maria Lúcia de Castro Mayrink ao Centro de Direitos Humanos e Cidadania localizado no Distrito de Vermelho e dá outras providências.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica oficializado e denominado, por força desta Lei, de \"Centro de Direitos Humanos e Cidadania Maria Lúcia de Castro Mayrink\", o Centro de Direitos Humanos e Cidadania localizado no Distrito de Vermelho, neste Município de Muriaé.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. O Poder Executivo deverá comunicar aos órgãos e concessionárias de serviços públicos, bem como determinar a confecção de placa indicativa, afixando-a no referido local.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 22 de setembro de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.764, de 22 de setembro de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07757",
+   "short": "Lei 7757/2026",
+   "title": "Lei nº 7.757, de 17 de setembro de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8703",
+   "first_law": "lei-2026-07757",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-09-21",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8703/lei_no_7.757_de_2026_-_da_denominacao_de_jose_rea_dos_santos_a_estrada_de_acesso_a_patrimonio_dos_carneiros.pdf",
+     "sha256": "dbed0e6df43344341d656e6611f15ac549b60005413895fbac5434f98dc2e5ac",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº. 7.757 / 2026 \"Dá denominação de JOSÉ RÊA DOS SANTOS a Estrada de acesso a Patrimônio dos Carneiros, localizado início no entroncamento na estrada Principal, s/n.º, Comunidade Patrimônio dos Carneiros, Área Rural, Distrito de Itamuri, Muriaé, MG e dá outras providências.\"\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica oficializado e denominado, por força desta Lei de José Rêa dos Santos a estrada que dá acesso no entroncamento a direita na estrada Principal, s/n.º, Comunidade Patrimônio dos Carneiros, Área Rural, Distrito de Itamuri, Muriaé, MG.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. O Poder Executivo deverá comunicar aos órgãos e concessionárias de serviços públicos, bem como determinar a confecção de placa indicativa, afixando-a no referido local.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 17 de setembro de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.757, de 17 de setembro de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07756",
+   "short": "Lei 7756/2026",
+   "title": "Lei nº 7.756, de 17 de setembro de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8702",
+   "first_law": "lei-2026-07756",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-09-21",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8702/lei_no_7.756_de_2026_-_da_denominacao_de_paulo_anchieta_goulart_a_estrada_da_acesso_a_fazenda_da_pedra.pdf",
+     "sha256": "6a7709c1925dd008c5b97e62caa72e9158a8554d18cfc326995cb49200efef3d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº. 7.756 / 2026 \"Dá denominação de PAULO ANCHIETA GOULART a Estrada da acesso a Fazenda da Pedra até divisa de Vieiras, localizado início no KM 689, início da estrada denominado hoje estrada Principal, s/n.º, Área Rural, Distrito de Itamuri, Muriaé, MG e dá outras providências.\"\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica oficializado e denominado, por força desta Lei de PAULO ANCHIETA GOULART, localizado início no km 689, início da estrada conhecida hoje por estrada Principal, s/n.º, Área Rural, Distrito de Itamuri, Muriaé, MG.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. O Poder Executivo deverá comunicar aos órgãos e concessionárias de serviços públicos, bem como determinar a confecção de placa indicativa, afixando-a no referido local.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 17 de setembro de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.756, de 17 de setembro de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07762",
+   "short": "Lei 7762/2026",
+   "title": "Lei nº 7.762, de 15 de setembro de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8701",
+   "first_law": "lei-2026-07762",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-09-16",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8701/lei_no_7.762_de_2026-_fomento_-_muriae_x_acarem.pdf",
+     "sha256": "8d72a68447b122213f41293801b16b09e0f963cd04efa5d2efc2ef1a660be2ef",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.762 /2026 Autoriza o Município de Muriaé a celebrar Termo de Fomento com a Associação Esportiva Cultural Arte e Recreação Marambaia - ACAREM.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica o Chefe do Poder Executivo Municipal autorizado a celebrar Termo de Fomento, por intermédio da Fundação de Cultura e Artes de Muriaé (FUNDARTE), com a Associação Esportiva Cultural Arte e Recreação Marambaia (ACAREM), pessoa jurídica de direito privado sem fins lucrativos, inscrita no CNPJ sob o nº 23.541.369/0001-07, com repasse financeiro de R$85.835,30 (oitenta e cinco mil, oitocentos e trinta e cinco reais e trinta centavos), destinados ao custeio de despesas com passagens aéreas, transporte terrestre, alimentação e hospedagem da equipe de atletas de karatê de Muriaé e comissão técnica no Campeonato Sul-Americano de Karatê, a ser realizado no Município de Copiapó, Região de Atacama, no Chile, no período de 2 a 7 de dezembro de 2026.\nParágrafo único. A parceria de que trata esta Lei observará as disposições da Lei Federal n.º 13.019, de 31 de julho de 2014, e demais normas aplicáveis.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. As despesas decorrentes da implementação deste convênio correrão por conta de dotação orçamentária consignada no orçamento vigente.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 15 de setembro de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.762, de 15 de setembro de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07761",
+   "short": "Lei 7761/2026",
+   "title": "Lei nº 7.761, de 15 de setembro de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8700",
+   "first_law": "lei-2026-07761",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-09-17",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8700/lei_no_7.761_de_2026_-_abertura_de_credito_suplementar_-_anulacao__demsur_5.530.91827.pdf",
+     "sha256": "8059077e1346e86951d7f0cfdc025e43fe6a21d6c6eeb9307307d99685312d8e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei nº 7.761 /2026 \"Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Suplementar na Lei Orçamentária nº 7.518, de 15 de dezembro de 2025\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal autorizado a proceder, por ato próprio, a abertura de Crédito Adicional Suplementar, conforme art. 41, inciso I, da Lei nº 4.320/64, na importância de R$ 5.530.918,27 (cinco milhões, quinhentos e trinta mil, novecentos e dezoito reais e vinte e sete centavos), conforme discriminado abaixo:\n0017.0122.0001 - GESTÃO INSTITUCIONAL 0017.0122.0001.2225 - PAGAMENTO PESSOAL, ADICIONAIS E ENCARGOS SOCIAIS - DEM ADMIN 3190110000 - Vencimentos e vantagens fixas - pessoal civil Valor: 1.345.757,38 0017.0452.0044 - SERVIÇOS URBANOS 0017.0452.0044.2278 - PAGAMENTO PESSOAL, ADICIONAL E ENCARGOS SOCIAIS - DEM LIMPEZ 0017.0452.0044.2605 - PAGAMENTO PESSOAL, ADICIONAL E ENCARGOS SOCIAIS - DEM MANEJO 3190110000 - Vencimentos e vantagens fixas - pessoal civil 0017.0512.0057 - SANEAMENTO BÁSICO URBANO ÁGUA POTÁVEL 0017.0512.0057.2279 - PAGAMENTO PESSOAL, ADICIONAIS E ENCARGOS SOCIAIS - DEM ÁGUA 3190110000 - Vencimentos e vantagens fixas - pessoal civil Valor: 1.775.058,77 0017.0512.0058 - SANEAMENTO BÁSICO URBANO ÁGUA PLUVIAL 0017.0512.0058.2281 - PAGAMENTO PESSOAL, ADICIONAIS E ENCARGOS SOCIAIS - DEM ÁGUA 3190110000 - Vencimentos e vantagens fixas - pessoal civil Valor: 1.000,00 0017.0512.0059 - SANEAMENTO BÁSICO URBANO ESGOTO 0017.0512.0059.2280 - PAGAMENTO PESSOAL, ADICIONAIS E ENCARGOS SOCIAIS - DEM ESGOT 3190110000 - Vencimentos e vantagens fixas - pessoal civil Adiciona: 5.530.918,27\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para o atendimento do crédito transcrito no artigo anterior deste ato, fica igualmente a Chefia do Poder Executivo Municipal, conforme art. 43, § 1º, inciso III, da Lei 4.320/64, autorizada a utilizar como recursos aqueles provenientes de anulação, parcial ou total, das seguintes dotações orçamentárias:\nREDUÇÃO ORÇAMENTÁRIA 0017.0122.0001 - GESTÃO INSTITUCIONAL 0017.0122.0001.2225 - PAGAMENTO PESSOAL, ADICIONAIS E ENCARGOS SOCIAIS - DEM ADMIN 3190160000 - Outras despesas variáveis - pessoal civil 0017.0122.0001.2227 - PAGAMENTO CARTÃO ALIMENTAÇÃO SERVIDOR MUNICIPAL - DEM ADMINI Valor: 5.000,00 0017.0122.0001.2702 - PAGAMENTO BENEFICIOS PREVIDENCIARIOS - DEM ADMINISTRATIVO 3190110000 - Vencimentos e vantagens fixas - pessoal civil 0017.0452.0044 - SERVIÇOS URBANOS 0017.0452.0044.2278 - PAGAMENTO PESSOAL, ADICIONAL E ENCARGOS SOCIAIS - DEM LIMPEZ 3190160000 - Outras despesas variáveis - pessoal civil 3190110000 - Vencimentos e vantagens fixas - pessoal civil 0017.0452.0044.2307 - PAGAMENTO CARTÃO ALIMENTAÇÃO SERVIDOR MUNICIPAL - DEM MANEJO 0017.0452.0044.2605 - PAGAMENTO PESSOAL, ADICIONAL E ENCARGOS SOCIAIS - DEM MANEJO 3190160000 - Outras despesas variáveis - pessoal civil 0017.0452.0044.2612 - AMPLIAÇÃO E REFORMA DO ATERRO SANITÁRIO - DEM MANEJO RESÍDUO 4490510000 - Obras e instalações 0017.0512.0044 - SERVIÇOS URBANOS 0017.0512.0044.2379 - PAGAMENTO CARTÃO ALIMENTAÇÃO SERVIDOR MUNICIPAL - DEM LIMPEZ 0017.0512.0057 - SANEAMENTO BÁSICO URBANO ÁGUA POTÁVEL 0017.0512.0057.2279 - PAGAMENTO PESSOAL, ADICIONAIS E ENCARGOS SOCIAIS - DEM ÁGUA 3190160000 - Outras despesas variáveis - pessoal civil Valor: 1.300,00 0017.0512.0057.2378 - PAGAMENTO CARTÃO ALIMENTAÇÃO SERVIDOR MUNICIPAL - DEM ÁGUA P 0017.0512.0058 - SANEAMENTO BÁSICO URBANO ÁGUA PLUVIAL 0017.0512.0058.2281 - PAGAMENTO PESSOAL, ADICIONAIS E ENCARGOS SOCIAIS - DEM ÁGUA 3190160000 - Outras despesas variáveis - pessoal civil Valor: 9.000,00 0017.0512.0058.2376 - PAGAMENTO CARTÃO ALIMENTAÇÃO SERVIDOR MUNICIPAL - DEM ÁGUA P Valor: 5.000,00 0017.0512.0059 - SANEAMENTO BÁSICO URBANO ESGOTO 0017.0512.0059.1145 - CONSTRUÇÃO, AMPLIAÇÃO E REFORMA - DEM ESGOTO 4490510000 - Obras e instalações 0017.0512.0059.2280 - PAGAMENTO PESSOAL, ADICIONAIS E ENCARGOS SOCIAIS - DEM ESGOT 3190160000 - Outras despesas variáveis - pessoal civil 0017.0512.0059.2377 - PAGAMENTO CARTÃO ALIMENTAÇÃO SERVIDOR MUNICIPAL - DEM ESGOTO Valor: 6.000,00 REDUZ: 5.530.918,27\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Os créditos das dotações constantes desta lei poderão ser anulados ou suplementados, caso necessário, no decorrer do exercício financeiro de 2026.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 15 de setembro de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.761, de 15 de setembro de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07760",
+   "short": "Lei 7760/2026",
+   "title": "Lei nº 7.760, de 15 de setembro de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8699",
+   "first_law": "lei-2026-07760",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-09-16",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8699/lei_no_7.760_de_2026_-_abertura_de_credito_suplementar_-_superavit__demsur_-_r_912.70684.pdf",
+     "sha256": "4e9533107672ae10ec1208a6e98001fb87caa9752aa457309dddcb4b8ccf535b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei nº 7.760 /2026 \"Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Suplementar na Lei Orçamentária nº 7.518, de 15 de dezembro de 2025\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal autorizado a proceder, por ato próprio, a abertura de Crédito Adicional Suplementar, conforme art. 41, inciso I, da Lei nº 4.320/64, na importância de R$ 912.706,84 (novecentos e doze mil, setecentos e seis reais e oitenta e quatro centavos), conforme especificação abaixo.\n0017.0452.0044 - SERVIÇOS URBANOS 0017.0452.0044.2606 - MANUTENÇÃO - DEM MANEJO RESÍDUOS SÓLIDOS 3390390000 - Outros serviços de terceiros - pessoa jurídica 27530000000 R$ 188.237,28 3390390000 - Outros serviços de terceiros - pessoa jurídica 25010000099 R$ 284.596,84 __________________________________________________________________ TOTAL R$ 472.834,12 0017.0452.0044.2611 - OPERAÇAO E CONCESSAO DO ATERRO SANITÁRIO - DEM MANEJO RESÍDUOS SÓLIDOS 3390390000 - Outros serviços de terceiros - pessoa jurídica 27530000000 R$ 203.908,20 __________________________________________________________________ TOTAL R$ 203.908,20 0017.0512.0057 - SANEAMENTO BÁSICO URBANO ÁGUA POTÁVEL 0017.0512.0057.2283 - MANUTENÇÃO - DEM ÁGUA POTÁVEL 3390370000 - Locação de mão-de-obra 27530000000 R$ 85.604,90 __________________________________________________________________ TOTAL R$ 85.604,90 0017.0512.0058 - SANEAMENTO BÁSICO URBANO ÁGUA PLUVIAL 0017.0512.0058.2285 - MANUTENÇÃO - DEM ÁGUA PLUVIAL 3390370000 - Locação de mão-de-obra 27530000000 R$ 66.942,57 __________________________________________________________________ TOTAL R$ 66.942,57 0017.0512.0059 - SANEAMENTO BÁSICO URBANO ESGOTO 0017.0512.0059.2284 - MANUTENÇÃO - DEM ESGOTO 3390370000 - Locação de mão-de-obra 27530000000 R$ 83.417,05 __________________________________________________________________ TOTAL R$ 83.417,05 __________________________________________________________________ TOTAL GERAL R$ 912.706,84\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Para o atendimento do crédito transcrito no artigo anterior deste ato, fica igualmente a Chefia do Poder Executivo Municipal, autorizada a utilizar como recursos aqueles provenientes de Superávit Financeiro, no valor de R$ 912.706,84 (novecentos e doze mil, setecentos e seis reais e oitenta e quatro centavos), conforme art. 43, § 1º, inciso I da Lei 4.320/64.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Os créditos das dotações constantes desta lei poderão ser anulados ou suplementados, caso necessário, no decorrer do exercício financeiro de 2026.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 15 de setembro de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.760, de 15 de setembro de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07758",
+   "short": "Lei 7758/2026",
+   "title": "Lei nº 7.758, de 15 de setembro de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8698",
+   "first_law": "lei-2026-07758",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-09-16",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8698/lei_no_7.758_de_2026-_egm_-_o_programa_municipal_de_residencia_pedagogica_e_multiprofissional_da_educacao_-_prpm_-_19_de_agosto.pdf",
+     "sha256": "9f8d8f7eb68b73675c953d0e01a935c7e940b344cea3ee4e3e090813420a7bd5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.758 /2026 Altera a Lei Municipal nº 5.355, de 15 de dezembro de 2016, reorganizando a atuação da Escola de Governo do Município de Muriaé, e dá outras providências.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. A ementa da Lei Municipal nº 5.355, de 15 de dezembro de 2016, passa a vigorar com a seguinte redação:\n\"Institui a Escola de Governo do Município de Muriaé, dispõe sobre sua atuação formativa, sua organização, e dá outras providências.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O art. 1º da Lei Municipal nº 5.355, de 15 de dezembro de 2016, passa a vigorar com a seguinte redação:\n\"Art. 1º. Fica instituída a Escola de Governo do Município de Muriaé - EGM.\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. O art. 2º da Lei Municipal nº 5.355, de 15 de dezembro de 2016, passa a vigorar com a seguinte redação:\n\"Art. 2º. A atuação da EGM dar-se-á por meio do desenvolvimento de ações de capacitação, qualificação, atualização, aperfeiçoamento profissional, formação inicial e continuada, treinamento em serviço, cursos livres, programas especiais, cooperação acadêmica e demais atividades compatíveis com as finalidades da Administração Pública Municipal.\"\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. O art. 3º da Lei Municipal nº 5.355, de 15 de dezembro de 2016, passa a vigorar com a seguinte redação:\n\"Art. 3º. A Escola de Governo do Município de Muriaé tem como objetivos:\nI - promover o treinamento e a capacitação de servidores municipais ativos, inclusive a educação previdenciária, nas mais diversas áreas de necessidade, na forma presencial, semipresencial ou a distância, autônoma ou conjuntamente, mediante convênio, com outras entidades ou instituições que tenham a mesma finalidade;\nII - assessorar e dar suporte técnico-científico à identificação da necessidade de treinamento no âmbito da administração direta e indireta do Município;\nIII - orientar e coordenar projetos de cursos de capacitação, programas de treinamento, formação inicial e continuada, cursos livres, cursos de atualização e cursos de aperfeiçoamento, a serem desenvolvidos pela própria EGM, por seus braços setoriais exclusivos ou por agentes externos, observada a consonância da área de atuação e a formação dos envolvidos;\nIV - disponibilizar a estrutura física apropriada à divulgação e à realização dos cursos, programas e ações formativas, bem como prover os recursos audiovisuais e materiais didático-pedagógicos necessários;\nV - promover a integração entre a Administração Municipal e as instituições de ensino e pesquisa, visando ao aperfeiçoamento técnico-científico do quadro de profissionais e à cooperação acadêmica;\nVI - certificar concluintes de cursos, programas e ações formativas, preferencialmente em meio digital, e informar ao órgão responsável pelo registro das informações funcionais dos servidores municipais para lançamento da respectiva carga horária na ficha funcional, quando cabível;\nVII - desenvolver atividades setoriais, exclusivamente, por meio de seus dois braços setoriais: o Núcleo da Escola Municipal de Governo da Educação de Muriaé e o Centro de Estudos Jurídicos da Procuradoria-Geral do Município - CEJ/PGM, observada a legislação específica deste último;\nVIII - apoiar e desenvolver programas específicos de residência pedagógica e multiprofissional da educação e, em articulação institucional com o Centro de Estudos Jurídicos da Procuradoria-Geral do Município, ações jurídicas setoriais e de residência jurídica.\n§ 1º. Fica a EGM autorizada a celebrar convênios ou instrumentos jurídicos equivalentes com instituições de ensino devidamente credenciadas, bem como com entidades públicas ou privadas para prestação de serviços educacionais e/ou outros, com a anuência expressa do Chefe do Poder Executivo.\n§ 2º. São considerados agentes externos, de que trata o inciso III deste artigo, além das instituições de ensino superior, as fundações, institutos, empresas e profissionais de notória especialização que desenvolvam ou promovam programas e projetos na área de capacitação, treinamento, formação e aperfeiçoamento de pessoal.\n§ 3º. A certificação própria municipal observará a natureza jurídica da ação formativa, vedada a utilização das expressões \"pós-graduação lato sensu\", \"especialização\", \"MBA\" ou equivalentes sem o prévio ato regulatório competente.\n§ 4º. A certificação conjunta com instituição de ensino superior dependerá de convênio ou instrumento congênere e observará o respectivo projeto pedagógico e a legislação aplicável.\"\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º. A Lei Municipal nº 5.355, de 15 de dezembro de 2016, passa a vigorar acrescida dos arts. 3º-A a 3º-H, com a seguinte redação:\n\"Art. 3º-A. Fica instituído, no âmbito da Escola de Governo do Município de Muriaé - EGM, o Núcleo da Escola Municipal de Governo da Educação de Muriaé, vinculado administrativamente à Secretaria Municipal de Educação, como estrutura setorial embrionária e de implantação inicial da EGM, sem prejuízo da futura instituição de órgão, unidade administrativa ou estrutura própria da Escola de Governo no âmbito da Educação.\nArt. 3º-B. Compete ao Núcleo da Escola Municipal de Governo da Educação de Muriaé:\nI - coordenar, supervisionar, executar, acompanhar e avaliar o Programa Municipal de Residência Pedagógica e Multiprofissional da Educação - PRPM;\nII - propor planos, programas e projetos de formação/aperfeiçoamento na área educacional;\nIII - ofertar cursos livres, cursos de atualização, cursos de aperfeiçoamento, oficinas, seminários, jornadas pedagógicas, ações de formação continuada e treinamento em serviço;\nIV - manter registros acadêmico-administrativos dos programas e ações sob sua responsabilidade;\nV - expedir certificados, declarações, históricos, relatórios e demais documentos pertinentes, isoladamente ou em conjunto com instituição parceira; e\nVI - propor convênios e instrumentos de cooperação com instituições de ensino superior para desenvolvimento de atividades formativas, extensionistas e de certificação acadêmica.\nArt. 3º-C. Fica instituído o Programa Municipal de Residência Pedagógica e Multiprofissional da Educação - PRPM, com natureza de programa municipal de aperfeiçoamento profissional supervisionado, de caráter educativo, formativo, prático-complementar e de treinamento em serviço, destinado a graduados e licenciados em áreas correlatas à política educacional municipal que estejam regularmente matriculados em programas de pós-graduação reconhecidos pelo Ministério da Educação ou, ainda, que tenham concluído o curso de nível superior há, no máximo, 5 (cinco) anos, condicionada esta última hipótese ao cumprimento de percurso formativo estruturado, com carga teórica mínima definida em regulamento.\n§ 1º. O Programa será executado exclusivamente no âmbito da Secretaria Municipal de Educação, de suas unidades administrativas e das unidades escolares da rede municipal de ensino.\n§ 2º. A duração máxima do Programa será de 36 (trinta e seis) meses.\n§ 3º. O ingresso no Programa dependerá de processo seletivo público, na forma do regulamento e do edital.\n§ 4º. A carga horária do residente não excederá 30 (trinta) horas semanais, distribuída na forma do regulamento, vedadas a exigência de atividades estranhas ao plano formativo.\nArt. 3º-D. Sem prejuízo de outras previstas em regulamento, constituem atividades formativas do PRPM:\nI - observação, coplanejamento, planejamento, elaboração de planos de aula e projetos pedagógicos, bem como intervenção pedagógica supervisionada;\nII - codocência e regência compartilhada, oficinas, formações, avaliações, projetos, tutoria em situações de apoio extraclasse e demais atividades de docência, sempre sob supervisão, vedada a atuação isolada do residente;\nIII - acompanhamento pedagógico de turmas, grupos, estudantes, espaços educativos e setores administrativo-pedagógicos;\nIV - acompanhamento pedagógico de estudantes que sejam o público da educação especial, ou que demandem apoio específico à participação e à aprendizagem, inclusive em classes comuns, com os apoios necessários e adequados;\nV - elaboração, adaptação e organização de materiais didáticos, recursos pedagógicos, recursos de acessibilidade e estratégias de ensino compatíveis com o projeto político-pedagógico da unidade;\nVI - participação em estudos de caso, Planos de Atendimento Educacional Especializado - PAEE, Planos Educacionais Individualizados - PEI, instrumentos pedagógicos análogos, projetos de intervenção, reuniões pedagógicas e processos de formação continuada em serviço; e\nVII - atuação em ações de educação inclusiva, acessibilidade educacional, mediação pedagógica, alfabetização, recomposição de aprendizagem, gestão pedagógica e formação docente, na forma do regulamento.\nArt. 3º-E. O PRPM:\nI - não gera vínculo empregatício, estatutário, previdenciário ou contratual com o Município;\nII - dependerá de supervisão efetiva, na forma do regulamento; e\nIII - não autoriza a atuação isolada do participante em regência titular de turma, avaliação final, lançamento definitivo de notas, coordenação pedagógica ou qualquer função privativa de cargo, função ou posto de trabalho permanente.\n§ 1º. O residente pedagógico poderá acompanhar, sob supervisão, estudantes com deficiência, transtorno do espectro autista, altas habilidades ou superdotação, bem como outros estudantes que demandem apoio pedagógico à participação e à aprendizagem.\n§ 2º. As atividades referidas no § 1º poderão compreender mediação pedagógica, adaptação de materiais, organização de estratégias de acessibilidade, colaboração em estudos de caso, articulação com o AEE e apoio ao planejamento inclusivo, sempre sob supervisão.\n§ 3º. O residente que comprove capacitação específica poderá, em caráter formativo e complementar, desenvolver, sob supervisão e conforme previsão no plano de atendimento educacional especializado do estudante, atividades de apoio à inclusão escolar, compreendendo o auxílio à alimentação, à higiene e à locomoção do estudante e o acompanhamento das demais atividades escolares em que se fizer necessário.\n§ 4º. Nas unidades de educação infantil, as atividades formativas dos programas de que trata esta Lei poderão compreender o apoio às rotinas de cuidado indissociáveis do processo educativo, nos termos do art. 29 da Lei Federal nº 9.394, de 20 de dezembro de 1996, inclusive alimentação, higiene e repouso, sempre em caráter complementar, precedido de orientação específica, sob supervisão presencial do profissional responsável e em conformidade com o projeto pedagógico da unidade e, quando for o caso, com o projeto pedagógico do curso, vedada a sua utilização para composição da relação mínima entre adultos e crianças exigida pelas normas aplicáveis.\nArt. 3º-F. Fica autorizada a concessão de bolsa, auxílio-transporte e outros benefícios previstos em regulamento, observada a disponibilidade orçamentária, a legislação aplicável, o convênio firmado com a instituição de ensino superior parceira e a modalidade específica do programa, assegurados o seguro contra acidentes pessoais, quando obrigatório pela legislação de regência, e recesso conforme disposto em regulamento.\nArt. 3º-G. A suspensão imediata da bolsa e a rescisão do termo de compromisso do residente pedagógico poderão ocorrer, na forma do regulamento:\nI - a pedido do residente;\nII - por falta de assiduidade acima do percentual admitido;\nIII - por verificação de falsidade ou omissão de informações relevantes;\nIV - por prática de ato incompatível com a boa conduta, com a ética profissional ou com os objetivos do programa;\nV - por desempenho pedagógico insatisfatório; e\nVI - por outras hipóteses em que a permanência do residente se torne incompatível com os objetivos do programa, mediante decisão motivada da coordenação competente, assegurados o contraditório e a ampla defesa.\nArt. 3º-H. A Escola de Governo do Município de Muriaé - EGM, inclusive por meio do Núcleo da Escola Municipal de Governo da Educação de Muriaé e, para as atividades jurídicas setoriais, em articulação institucional com o Centro de Estudos Jurídicos da Procuradoria Geral do Município - CEJ/PGM, fica autorizada a:\nI - expedir certificação própria municipal das ações formativas sob sua responsabilidade;\nII - firmar convênios, termos de cooperação e instrumentos congêneres com instituições de ensino superior devidamente credenciadas para certificação conjunta, extensão e cooperação acadêmica;\nIII - adotar providências administrativas e acadêmicas para futura oferta de cursos de pós-graduação lato sensu, próprios ou em cooperação, condicionada ao prévio atendimento das exigências regulatórias cabíveis; e\nIV - editar atos afetos a suas atividades.\"\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º. O art. 4º da Lei Municipal nº 5.355, de 15 de dezembro de 2016, passa a vigorar com a seguinte redação:\n\"Art. 4º. A EGM desenvolverá suas atividades setoriais exclusivamente por meio dos seguintes braços setoriais:\nI - o Núcleo da Escola Municipal de Governo da Educação de Muriaé, vinculado administrativamente à Secretaria Municipal de Educação, em caráter embrionário e de implantação inicial da EGM, sem prejuízo da futura instituição de órgão, unidade administrativa ou estrutura própria da Escola de Governo no âmbito da Educação; e\nII - o Centro de Estudos Jurídicos da Procuradoria-Geral do Município - CEJ/PGM, para o desenvolvimento das atividades setoriais jurídicas, na forma de sua legislação específica e sem prejuízo de sua subordinação direta ao Procurador Geral do Município.\nParágrafo único. Os braços setoriais de que trata este artigo atuarão na formulação, coordenação, execução, acompanhamento e avaliação das ações formativas sob sua responsabilidade, observadas as competências previstas nesta Lei, em regulamento e na legislação específica.\"\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º. O art. 5º da Lei Municipal nº 5.355, de 15 de dezembro de 2016, passa a vigorar com a seguinte redação:\n\"Art. 5º. Os servidores públicos municipais serão considerados, para as ações gerais da EGM, multiplicadores de treinamento ou alunos, sem prejuízo da participação de estudantes, residentes, profissionais externos e demais públicos definidos em lei, regulamento, convênio ou edital nos programas específicos e setoriais instituídos no âmbito da Escola.\n§ 1º. Considera-se multiplicador de treinamento o servidor designado para atuar em preceptoria, supervisão, coordenação, instrutoria, orientação, tutoria, mentoria, ministração de cursos, treinamentos, palestras, oficinas e atividades afins.\n§ 2º. Considera-se aluno o servidor participante de curso, treinamento, orientação, palestras, oficinas e atividades afins, bem como, nos programas específicos, o público definido em lei, regulamento, convênio ou edital.\n§ 3º. O servidor público municipal designado para atuar como multiplicador de treinamento poderá perceber bolsa de atividade formativa, em caráter eventual, transitório e não incorporável, observadas a disponibilidade orçamentária e financeira e as disposições desta Lei.\n§ 4º. A bolsa de atividade formativa de que trata o § 3º:\nI - não se incorpora à remuneração, aos vencimentos, aos proventos ou a qualquer vantagem pessoal;\nII - não integra a base de cálculo de adicionais, gratificações, férias, décimo terceiro ou verbas de natureza previdenciária;\nIII - somente será devida por atuação formativa efetivamente prestada e estranha às atribuições ordinárias do cargo, exercida preferencialmente fora da jornada de trabalho ou, quando dentro dela, mediante compensação de horário;\nIV - não poderá ser paga cumulativamente pelo desenvolvimento de mais de uma atividade formativa no âmbito da EGM; e\nV - observará o limite de 240 (duzentos e quarenta) horas anuais de atividade formativa por servidor, o valor-hora correspondente ao valor da hora-aula do Professor em padrão inicial da carreira do magistério público municipal com a mesma titulação do multiplicador e o limite mensal de pagamento equivalente ao vencimento básico mensal dessa mesma referência, sendo disciplinada por ato complementar do Secretário competente, que estabelecerá os critérios de designação, aferição, pagamento, requisitos, hipóteses de concessão, suspensão e demais condições operacionais de sua percepção.\"\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º. O art. 6º da Lei Municipal nº 5.355, de 15 de dezembro de 2016, passa a vigorar com a seguinte redação:\n\"Art. 6º. O Regimento Interno da Escola de Governo do Município de Muriaé - EGM, a política municipal de capacitação de servidores, o regulamento do Núcleo da Escola Municipal de Governo da Educação de Muriaé, o regulamento do PRPM, a forma de articulação institucional com o Centro de Estudos Jurídicos da Procuradoria Geral do Município - CEJ/PGM e os demais atos complementares serão disciplinados por atos normativos próprios expedidos pelas autoridades competentes.\nParágrafo único. Para atingir plenamente sua finalidade, as atividades da EGM poderão ser realizadas em regime especial de trabalho, com relação ao horário e aos dias de funcionamento, na forma do regulamento próprio.\"\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º. O art. 7º da Lei Municipal nº 5.355, de 15 de dezembro de 2016, passa a vigorar com a seguinte redação:\n\"Art. 7º. A EGM poderá utilizar, além do brasão oficial do município, outros símbolos de identificação oficial.\"\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. O Poder Executivo regulamentará esta Lei no prazo de 90 (noventa) dias, podendo a Secretaria Municipal de Educação e a Procuradoria Geral do Município expedir atos complementares nas respectivas áreas de atuação, inclusive quanto à seleção, supervisão, avaliação, certificação, desligamento, jornada e demais atos complementares.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. Esta Lei não altera, por si só, a disciplina geral dos estágios realizados na área da educação, os quais permanecerão submetidos à legislação de estágio, à regulamentação municipal aplicável e aos atos próprios das unidades concedentes.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. Fica o Poder Executivo autorizado a adotar as providências administrativas, acadêmicas e regulatórias necessárias ao credenciamento da Escola de Governo do Município de Muriaé - EGM, junto aos órgãos competentes do Sistema Estadual de Ensino de Minas Gerais, com vistas à futura oferta de cursos de pós-graduação lato sensu, próprios ou em cooperação com instituições de ensino superior devidamente credenciadas.\n§ 1º. A autorização prevista no caput compreende a elaboração de projetos pedagógicos, a instrução de processos administrativos, a realização de avaliações institucionais, a celebração de convênios e demais medidas preparatórias exigidas pela legislação educacional aplicável.\n§ 2º. A autorização desta Lei não dispensa o prévio credenciamento ou qualquer outro ato regulatório exigido pelos órgãos competentes, nem autoriza, por si só, o início da oferta de curso de pós-graduação lato sensu.\n§ 3º. As ações acadêmico-formativas setoriais na área jurídica poderão ser desenvolvidas pelo Centro de Estudos Jurídicos da Procuradoria-Geral do Município, em articulação com a EGM, sem prejuízo da centralidade institucional da Escola de Governo.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. As despesas decorrentes desta Lei correrão por conta de dotações orçamentárias próprias.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 15 de setembro de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.758, de 15 de setembro de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07754",
+   "short": "Lei 7754/2026",
+   "title": "Lei nº 7.754, de 4 de setembro de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8690",
+   "first_law": "lei-2026-07754",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-09-04",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8690/lei_no_7.754_de_2026_-_reconhece_de_utilidade_publica_a_associacao_de_desenvolvimento_do_carater_-_adc.pdf",
+     "sha256": "1667206ef5aa767fd5858aadcc7d5249856b24ca7e5957e80ed6973ce5b855bb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.754/ 2026 Reconhece de Utilidade Pública a Associação de Desenvolvimento do Caráter - ADC O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica reconhecida de utilidade pública a Associação de Desenvolvimento do Caráter - ADC, fundada em 08 de junho de 2025, inscrita no Cadastro Nacional da Pessoa Jurídica - CNPJ, sob o nº 61.433.875/0001-71, com sede e foro no Município de Muriaé, Estado de Minas Gerais.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A referida entidade tem por finalidade principal promover o desenvolvimento humano integral de crianças, jovens e adultos, utilizando a prática do Karatê como ferramenta pedagógica para o cultivo de valores como disciplina, respeito, perseverança, autocontrole e responsabilidade social, visando à formação de cidadãos conscientes e atuantes.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O reconhecimento de que trata esta Lei não gera qualquer tipo de ônus para o Poder Público Municipal.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação MANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 04 de setembro de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.754, de 4 de setembro de 2026; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07753",
+   "short": "Lei 7753/2026",
+   "title": "Lei nº 7.753, de 1 de setembro de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8689",
+   "first_law": "lei-2026-07753",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-09-02",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8689/lei_no_7.753_de_2026_-_da_denominacao_de_ponte_oriza_goncalves_barbosa_para_a_ponte_localizada_no_distrito_de_belisario.pdf",
+     "sha256": "8a004c72171a3305b3a248cf4aed0deade1b43ffebe9fe1c9ab7ea771a704662",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.753 /2026 \"Dá denominação de Ponte Oriza Gonçalves Barbosa para a ponte localizada no Distrito de Belisário e dá outras providências.\"\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica oficializada e denominada, por força desta Lei, de Ponte Oriza Gonçalves Barbosa, a ponte localizada no Distrito de Belisário, nas coordenadas 20°52'47.6\"S 42°28'57.2\"W.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. O Poder Executivo deverá comunicar aos órgãos e concessionárias de serviços públicos, bem como determinar a confecção de placa indicativa, afixando-a no referido local.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 01 de setembro de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.753, de 1 de setembro de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07752",
+   "short": "Lei 7752/2026",
+   "title": "Lei nº 7.752, de 25 de agosto de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8688",
+   "first_law": "lei-2026-07752",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-27",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8688/lei_no_7.752_de_2026-_abertura_de_credito_suplementar_-_superavit__r_399.43000.pdf",
+     "sha256": "84ec52f5639acc1001bcdd3d879b758182615c863765a628811483f90ad95050",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei nº 7.752/2026 \"Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Suplementar na Lei Orçamentária nº 7.518, de 15 de dezembro de 2025\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal autorizado a proceder, por ato próprio, a abertura de Crédito Adicional Suplementar, conforme art. 41, inciso I, da Lei nº 4.320/64, na importância de R$ 399.430,00 (trezentos e noventa e nove mil, quatrocentos e trinta reais), conforme especificação abaixo.\n02 - EXECUTIVO 06 - SECRETARIA MUNICIPAL DE SAÚDE 01 - FMS - FUNDO MUNICIPAL DE SAÚDE - VINCULADOS 0010.0301.0037.2531 - IMPLEMENTAÇÃO DE AÇÕES DE ATIVIDADE FÍSICA (IAF) 2484 3339030000000000000 - Material de consumo 26000000099 R$ 349.430,00 2485 3339039000000000000 - Outros serviços de terceiros - pessoa jurídica 26000000099 R$ 50.000,00 __________________________________________________________________ TOTAL R$ 399.430,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Para o atendimento do crédito transcrito no artigo anterior deste ato, fica igualmente a Chefia do Poder Executivo Municipal, autorizada a utilizar como recursos aqueles provenientes de Superávit Financeiro, no valor de R$ 399.430,00 (trezentos e noventa e nove mil, quatrocentos e trinta reais) na conta da Caixa Econômica Federal 104.0133.624071-5, conforme art. 43, § 1º, inciso I da Lei 4.320/64.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Os créditos das dotações constantes desta lei poderão ser anulados ou suplementados, caso necessário, no decorrer do exercício financeiro de 2026.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 25 de agosto de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.752, de 25 de agosto de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07751",
+   "short": "Lei 7751/2026",
+   "title": "Lei nº 7.751, de 25 de agosto de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8687",
+   "first_law": "lei-2026-07751",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-27",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8687/lei_no_7.751_de_2026_-_abertura_especial_anulacao_r_20.83330__-_corpo_bombeiro.pdf",
+     "sha256": "7eb48345631b354e1a59a64839b184cb304dca5f77defe77e2b639517c8ce905",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei nº 7.751 /2026 \"Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Especial na Lei Orçamentária nº 7.518, de 15 de dezembro de 2025\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal autorizado a proceder, por ato próprio, a abertura de Crédito Adicional Especial, conforme art. 41, inciso II, da Lei nº 4.320/64, na importância de R$ 20.833,30 (vinte mil, oitocentos e trinta e três mil e trinta centavos), conforme discriminado abaixo:\n02 - EXECUTIVO 03- SECRETARIA MUNICIPAL DE ADMINISTRAÇÃO 0004.0122.0010.0011 - GESTÃO DO CORPO DE BOMBEIROS 2482 3339039000000000000 - Outros serviços de terceiros - pessoa jurídica 15000000099 R$ 20.833,30 __________________________________________________________________ TOTAL R$ 20.833,30\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Para o atendimento do crédito transcrito no artigo anterior deste ato, fica igualmente a Chefia do Poder Executivo Municipal, conforme art. 43, § 1º, inciso III, da Lei 4.320/64, autorizada a utilizar como recursos aqueles provenientes de anulação, parcial ou total, das seguintes dotações orçamentárias:\n02 - EXECUTIVO 01 - GABINETE DO PREFEITO 01 - ADMINISTRATIVO 0004.0122.0001.2003 - GESTÃO DAS ATIVIDADES DO GABINETE 44 3339093000000000000 - Indenizações e restituições 15000000099 R$ 20.833,30 __________________________________________________________________ TOTAL R$ 20.833,30\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Os créditos das dotações constantes desta lei poderão ser anulados ou suplementados, caso necessário, no decorrer do exercício financeiro de 2026.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 25 de agosto de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.751, de 25 de agosto de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07749",
+   "short": "Lei 7749/2026",
+   "title": "Lei nº 7.749, de 25 de agosto de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8685",
+   "first_law": "lei-2026-07749",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-27",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8685/lei_no_7.749_de_2026_-_declara_de_utilidade_publica_municipal_a_associacao_amigos_de_iracambi.pdf",
+     "sha256": "492e35aaab930ce9a9fab3c33707a8962435627c82d66115d7e425d2b0a24432",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.749/ 2026 Declara de Utilidade Pública Municipal a Associação Amigos de Iracambi.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica declarada de Utilidade Pública Municipal a Associação Amigos de Iracambi, pessoa jurídica de direito privado, sem fins lucrativos, inscrita no Cadastro Nacional da Pessoa Jurídica sob o nº 03.412.130/0001-20.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação MANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 25 de agosto de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.749, de 25 de agosto de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07748",
+   "short": "Lei 7748/2026",
+   "title": "Lei nº 7.748, de 25 de agosto de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8684",
+   "first_law": "lei-2026-07748",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-27",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8684/lei_no_7.748_de_2026_-_declara_de_utilidade_publica_municipal_a_associacao_amigos_de_iracambi..pdf",
+     "sha256": "674bf2793ec49c59e0b3112364d28a210b26bc61a042864c23f4dc5ca53b7fe6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.748/ 2026 Denomina Portal de Entrada e do Calçadão do Distrito de Vermelho João Luiz Thurler Secunho, e dá outras providências O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado o Portal de Entrada e do Calçadão do Distrito de Vermelho Muriaé-MG João Luiz Thurler Secunho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo deverá realizar a comunicação aos órgãos e concessionárias de serviços públicos, bem como mandará confeccionar e afixar placas indicativas no referido local.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação MANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 25 de agosto de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.748, de 25 de agosto de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07746",
+   "short": "Lei 7746/2026",
+   "title": "Lei nº 7.746, de 25 de agosto de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8683",
+   "first_law": "lei-2026-07746",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-26",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8683/lei_no_7.746_de_2026_-_institui_a_politica_municipal_de_recuperacao_e_destinacao_social_de_imoveis_habitacionais_ociosos_abandonados_ou_retomados.pdf",
+     "sha256": "b17322f0be242b97f4688a0483d6ea67c569d058c2abd6b708b06cb4405aba9f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.746/ 2026 Institui a Política Municipal de Recuperação e Destinação Social de Imóveis Habitacionais Ociosos, Abandonados ou Retomados, e dá outras providências.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída, no Município de Muriaé, a Política Municipal de Recuperação e Destinação Social de Imóveis Habitacionais Ociosos, Abandonados ou Retomados, destinada a contribuir para a redução do déficit habitacional e para a promoção do direito à moradia digna de famílias em situação de vulnerabilidade socioeconômica.\nArt. 1A Os imóveis abrangidos por esta Lei também poderão, observados o interesse público, a disponibilidade do imóvel e a regulamentação pelo Poder Executivo, ser destinados ou cedidos para utilização como sede, espaço administrativo, de atendimento ou desenvolvimento de atividades de organizações da sociedade civil sem fins lucrativos, regularmente constituídas, que desenvolvam ações de relevante interesse social no Município.\n§ 1º A destinação prevista no caput deverá estar vinculada ao desenvolvimento de atividades de interesse público e social, sendo vedada a utilização do imóvel para fins particulares, comerciais ou para obtenção de lucro pelos beneficiários.\n§ 2º Terão prioridade, na forma do regulamento, as organizações que desenvolvam atividades nas áreas de assistência social, proteção e defesa dos animais, educação, saúde, cultura, esporte, meio ambiente, direitos humanos e demais ações de interesse coletivo.\n§ 3º A utilização do imóvel dependerá de instrumento jurídico próprio, no qual serão estabelecidas as condições de uso, conservação, manutenção, fiscalização e eventual restituição do bem ao Município.\n§ 4º A cessão ou autorização de uso do imóvel não implicará transferência de propriedade, permanecendo o bem sob titularidade do Município, quando for o caso.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Política de que trata esta Lei observará os princípios da dignidade da pessoa humana, da função social da propriedade, da função social da cidade, da impessoalidade, da isonomia, da transparência e do interesse social.\nParágrafo único. A Política instituída por esta Lei será implementada em consonância com o Plano Diretor Participativo de Muriaé, instituído pela Lei Complementar nº 5.915, de 27 de dezembro de 2019, especialmente com suas diretrizes relativas à função social da propriedade, à política habitacional e ao aproveitamento adequado dos imóveis urbanos, bem como com a legislação de parcelamento, uso e ocupação do solo e demais normas urbanísticas e habitacionais aplicáveis.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º São objetivos da Política Municipal:\nI - promover o aproveitamento socialmente adequado de imóveis habitacionais ociosos, abandonados ou retomados;\nII - contribuir para a redução do déficit habitacional no Município;\nIII - ampliar a oferta de moradia destinada a famílias em situação de vulnerabilidade socioeconômica;\nIV - estimular a recuperação e a utilização de imóveis habitacionais que se encontrem sem destinação social;\nV - promover a articulação entre o Município e os proprietários ou titulares de direitos sobre imóveis habitacionais passíveis de destinação social;\nVI - estimular a celebração de instrumentos de cooperação com órgãos e entidades públicas, instituições financeiras e demais titulares de imóveis habitacionais;\nVII - priorizar, sempre que juridicamente possível, a utilização de imóveis já existentes em detrimento da necessidade de construção de novas unidades habitacionais;\nVIII - Apoiar organizações da sociedade civil sem fins lucrativos, oferecendo espaço adequado para o desenvolvimento de suas atividades;\nIX - Fortalecer projetos sociais desenvolvidos no Município, especialmente aqueles que atendem diretamente a população em situação de vulnerabilidade;\nX - Incentivar a participação da sociedade civil nas políticas públicas, reconhecendo o papel das organizações que complementam as ações do Poder Público.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Para os fins desta Lei, consideram-se:\nI - imóvel habitacional ocioso: aquele destinado à moradia que permaneça desocupado ou sem utilização social efetiva, nas condições estabelecidas pela legislação aplicável;\nII - imóvel habitacional abandonado: aquele que, comprovadamente, permaneça sem utilização, conservação ou destinação regular por período que justifique sua avaliação para fins de política habitacional, observada a legislação aplicável;\nIII - imóvel habitacional retomado: aquele cuja posse ou propriedade tenha sido regularmente retomada pelo respectivo proprietário, agente financeiro, fundo, órgão ou entidade responsável, em razão de inadimplemento, descumprimento contratual ou outra hipótese juridicamente admitida;\nIV - destinação social: a utilização do imóvel para fins de moradia de famílias que atendam aos critérios estabelecidos nesta Lei e na legislação habitacional aplicável;\nV - destinação social: a utilização do imóvel para atividades de organizações da sociedade civil sem fins lucrativos.\nParágrafo único. As definições previstas neste artigo possuem finalidade exclusiva para aplicação da Política instituída por esta Lei e não alteram os conceitos, requisitos, procedimentos ou efeitos dos instrumentos de política urbana previstos no Plano Diretor Participativo de Muriaé, especialmente os destinados ao cumprimento da função social da propriedade, nem aqueles previstos na legislação federal aplicável.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Poderão ser objeto da Política instituída por esta Lei os imóveis habitacionais localizados no Município de Muriaé que:\nI - estejam comprovadamente ociosos, abandonados ou retomados;\nII - sejam passíveis de utilização para fins residenciais;\nIII - estejam regularmente disponíveis para utilização pelo Município, mediante instrumento jurídico válido; ou\nIV - possam ser disponibilizados ao Município por meio de doação, cessão de uso, comodato, transferência, cooperação, convênio ou outro instrumento juridicamente admitido.\n§1º. Na identificação e seleção dos imóveis abrangidos por esta Lei, o Município conferirá prioridade, sempre que juridicamente possível e observadas as condições de habitabilidade, infraestrutura e demais exigências urbanísticas aplicáveis, às unidades situadas nas Áreas de Especial Interesse para Regularização Fundiária e nas Áreas Especiais de Interesse Social delimitadas pelo Plano Diretor Participativo de Muriaé.\n§2º. A implementação da Política instituída por esta Lei não prejudicará nem substituirá a aplicação dos instrumentos de política urbana destinados ao cumprimento da função social da propriedade, especialmente o Parcelamento, Edificação ou Utilização Compulsória - PEUC, o Imposto Predial e Territorial Urbano - IPTU Progressivo no Tempo e a desapropriação com pagamento mediante títulos da dívida pública, observados os requisitos e procedimentos previstos no Plano Diretor Participativo de Muriaé e na legislação federal aplicável.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º A inclusão de imóvel na Política Municipal não implicará, por si só, transferência de propriedade, posse, domínio ou qualquer outro direito real ao Município.\n§ 1º A intervenção, reforma, recuperação, administração, ocupação ou destinação de imóvel pertencente a terceiro dependerá de prévia e regular disponibilização jurídica pelo respectivo proprietário ou titular de direitos, observada a legislação aplicável.\n§ 2º Nenhuma disposição desta Lei será interpretada como autorização para ocupação, intervenção ou utilização unilateral de imóvel pertencente à União, à Caixa Econômica Federal, a fundos públicos, instituições financeiras ou particulares.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º O Município poderá buscar, junto aos proprietários e titulares dos imóveis abrangidos por esta Lei, especialmente órgãos e entidades públicas, instituições financeiras e agentes responsáveis por programas habitacionais, a celebração de instrumentos jurídicos destinados a viabilizar sua utilização para fins de habitação de interesse social.\nParágrafo único. Entre os instrumentos previstos no caput poderão ser considerados, conforme a situação jurídica de cada imóvel:\nI - doação;\nII - cessão de uso;\nIII - comodato;\nIV - transferência;\nV - convênio;\nVI - termo de cooperação;\nVII - acordo ou outro instrumento juridicamente adequado.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Quando juridicamente disponibilizado ao Município, o imóvel poderá ser objeto de avaliação quanto às suas condições:\nI - jurídicas;\nII - estruturais;\nIII - sanitárias;\nIV - urbanísticas;\nV - de habitabilidade; e\nVI - de segurança.\n§ 1º Constatada a necessidade de recuperação ou adequação, poderão ser adotadas as providências legalmente cabíveis para sua reforma ou recuperação, observadas a disponibilidade orçamentária, as normas de contratação pública e a legislação aplicável.\n§ 2º A recuperação do imóvel deverá ser precedida das avaliações e autorizações necessárias à execução da intervenção.\n§3º As ações de recuperação, adequação e reforma dos imóveis disponibilizados poderão contar com recursos do Fundo Municipal de Desenvolvimento Urbano - FUNDES, observada a legislação aplicável e a disponibilidade orçamentária e financeira, devendo o Conselho Municipal de Planejamento Ambiental e Urbano ser previamente ouvido quanto ao planejamento das intervenções.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Os imóveis regularmente disponibilizados ao Município poderão ser destinados à moradia de famílias em situação de vulnerabilidade socioeconômica, observadas as condições jurídicas do imóvel e as regras do respectivo programa habitacional, quando houver.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10 Na seleção das famílias beneficiárias, poderão ser considerados, entre outros critérios objetivos:\nI - renda familiar;\nII - situação de vulnerabilidade socioeconômica;\nIII - inexistência de outro imóvel residencial próprio, ressalvadas as hipóteses previstas em legislação específica;\nIV - existência de crianças ou adolescentes no núcleo familiar;\nV - existência de pessoa idosa ou pessoa com deficiência no núcleo familiar;\nVI - situação de mulher responsável pelo núcleo familiar;\nVII - situação de risco ou precariedade habitacional;\nVIII - inscrição em cadastros ou programas habitacionais ou sociais, quando exigida pela legislação aplicável.\n§ 1º A seleção deverá observar critérios objetivos, públicos e impessoais.\n§ 2º É vedada a utilização da Política instituída por esta Lei para favorecimento pessoal, político, eleitoral ou partidário.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. A destinação dos imóveis às famílias beneficiárias será realizada mediante o instrumento jurídico adequado à situação de cada unidade, observadas:\nI - a legislação federal, estadual e municipal;\nII - as regras específicas do programa habitacional ao qual o imóvel esteja vinculado;\nIII - as condições estabelecidas pelo proprietário ou titular do imóvel;\nIV - as normas aplicáveis à transferência, cessão, concessão de uso ou alienação de bens públicos, quando cabíveis.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. Na hipótese de imóveis vinculados a programas habitacionais federais, a sua destinação deverá observar as normas específicas do respectivo programa, inclusive quanto à retomada, recuperação, reinserção em programas habitacionais e indicação dos beneficiários.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. A Política instituída por esta Lei poderá ser desenvolvida mediante cooperação com a União, o Estado de Minas Gerais, outros Municípios, órgãos e entidades públicas, instituições financeiras, fundos públicos, organizações da sociedade civil, proprietários e demais titulares de direitos sobre os imóveis.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. A implementação das medidas previstas nesta Lei observará a existência de disponibilidade orçamentária e financeira, bem como as disposições do Plano Plurianual, da Lei de Diretrizes Orçamentárias, da Lei Orçamentária Anual e da legislação de responsabilidade fiscal.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15. A execução desta Lei não implica:\nI - criação de cargos, empregos ou funções públicas;\nII - criação ou alteração da estrutura administrativa do Município;\nIII - criação ou alteração das atribuições de Secretarias, órgãos ou entidades da Administração Pública;\nIV - alteração do regime jurídico de servidores públicos;\nV - criação obrigatória de nova unidade administrativa, conselho ou fundo público.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16. A regulamentação desta Lei, se necessária, será realizada pelo Poder Executivo, observadas as disposições desta Lei e os limites de sua competência regulamentar.\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "Art. 17. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 25 de agosto de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.746, de 25 de agosto de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07745",
+   "short": "Lei 7745/2026",
+   "title": "Lei nº 7.745, de 25 de agosto de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8682",
+   "first_law": "lei-2026-07745",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-26",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8682/lei_no_7.745_de_2026_-_obrigatoriedade_de_os_estabelecimentos_bancarios_e_demais_instituicoes_financeiras_disponibilizarem_estrutura_adequada__filas_externas.pdf",
+     "sha256": "f510fd9516b23bbc6836a1177171405c33f03cf1f0ba6a141a400cc01c126586",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.745/ 2026 Dispõe sobre a obrigatoriedade de os estabelecimentos bancários e demais instituições financeiras disponibilizarem estrutura adequada de proteção, segurança, conforto e acessibilidade aos usuários que aguardam atendimento em filas externas no Município de Muriaé e dá outras providências.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam os estabelecimentos bancários e demais instituições financeiras que realizem atendimento ao público no Município de Muriaé obrigados a disponibilizar estrutura adequada de proteção aos clientes e usuários que aguardarem atendimento em filas externas, antes da abertura ou durante o horário regular de funcionamento, sempre que houver formação de fila fora de suas dependências.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A presente Lei tem por finalidade assegurar condições mínimas de dignidade, segurança, conforto e acessibilidade aos consumidores que aguardam atendimento, especialmente às pessoas idosas, às pessoas com deficiência, às gestantes, às lactantes, às pessoas com transtorno do espectro autista e às pessoas com crianças de colo, observada a legislação federal pertinente.\n§ 1º Os acompanhantes ou atendentes pessoais das pessoas com direito ao atendimento prioritário deverão ser acomodados juntamente com o respectivo titular do atendimento prioritário, sem prejuízo da capacidade total de assentos obrigatórios previstos nesta Lei.\n§ 2º Será assegurada prioridade especial às pessoas idosas com idade igual ou superior a 80 (oitenta) anos, observado o disposto na Lei Federal nº 13.466, de 12 de julho de 2017.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Considera-se estrutura adequada de proteção aquela destinada a resguardar os usuários contra sol, chuva e demais intempéries, compreendendo, no mínimo:\nI- cobertura temporária ou permanente, apta a proporcionar proteção efetiva aos usuários;\nII- assentos em quantidade compatível com a demanda, assegurada prioridade às pessoas com direito ao atendimento prioritário, na forma da legislação vigente;\nIII- condições de acessibilidade, observadas as normas técnicas e a legislação aplicável;\nIV- instalação que não obstrua ou dificulte a livre circulação de pedestres, especialmente a faixa livre e acessível do passeio público, nem prejudique a visibilidade de veículos, a arborização, a iluminação pública, a sinalização ou o funcionamento de outros equipamentos urbanos.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As estruturas, mobiliários e equipamentos previstos nesta Lei deverão ser disponibilizados em quantidade e dimensões suficientes para atender à demanda dos usuários que aguardarem atendimento na área externa do estabelecimento.\n§ 1º A instalação das estruturas e dos equipamentos deverá ocorrer, preferencialmente, dentro dos limites do imóvel ocupado pelo estabelecimento.\n§ 2º A instalação ou utilização de estrutura, equipamento, toldo, cobertura, assento ou mobiliário sobre passeio, via ou logradouro público dependerá de prévia autorização do órgão municipal competente e deverá observar o Código de Posturas do Município, as normas de acessibilidade, mobilidade urbana, segurança, uso e ocupação do solo e as demais disposições aplicáveis.\n§ 3º A autorização municipal mencionada no § 2º não será necessária quando a estrutura estiver integralmente situada em área particular e não avançar sobre passeio, via ou logradouro público, sem prejuízo das licenças edilícias ou de funcionamento eventualmente exigíveis.\n§ 4º A impossibilidade técnica ou jurídica de ocupação do passeio público não afasta a obrigação estabelecida nesta Lei, devendo o estabelecimento adotar solução alternativa compatível com as normas municipais, inclusive mediante utilização de área particular, cobertura fixada à edificação ou outra medida previamente aprovada pelo órgão competente.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º A instalação das estruturas previstas nesta Lei não poderá:\nI- causar danos ao passeio, ao pavimento ou aos demais bens públicos;\nII- comprometer o escoamento das águas pluviais;\nIII- impedir ou dificultar o acesso a imóveis, garagens, pontos de transporte coletivo, equipamentos públicos ou mobiliário urbano;\nIV- criar risco à segurança dos usuários, pedestres ou condutores de veículos;\nV- possuir elementos de sustentação, fixação ou amarração no passeio público em desacordo com o Código de Posturas e com a autorização municipal correspondente.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O descumprimento das disposições desta Lei constitui infração administrativa, sujeitando o infrator às sanções previstas na legislação municipal pertinente, observados o devido processo legal, o contraditório e a ampla defesa.\n§ 1º Aplicam-se, no que couber, os procedimentos administrativos previstos no Código de Posturas do Município e na Lei Municipal n.º 7.542/2026.\n§ 2º As sanções previstas neste artigo não afastam a obrigação de o estabelecimento promover a imediata adequação às disposições desta Lei.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º A fiscalização, a notificação, a autuação, a defesa e os recursos administrativos observarão, no que couber, os procedimentos estabelecidos no Código de Posturas do Município de Muriaé.\nParágrafo único. A fiscalização caberá aos órgãos municipais competentes, sem prejuízo da atuação dos órgãos de proteção e defesa do consumidor.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º A instalação de estrutura em passeio, via ou logradouro público, realizada sem a autorização exigida pela legislação municipal sujeitará o responsável, além das demais consequências administrativas previstas nesta Lei, às medidas de remoção, apreensão e demais cominações estabelecidas no Código de Posturas.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º O Poder Executivo poderá regulamentar esta Lei no que couber, especialmente quanto:\nI- ao procedimento simplificado para análise das estruturas;\nII- aos órgãos responsáveis pela autorização e fiscalização;\nIII- aos documentos técnicos necessários;\nIV- às soluções alternativas aplicáveis quando não for possível a ocupação do passeio público;\nV- à forma de comprovação do atendimento das normas de acessibilidade e segurança.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. Os estabelecimentos abrangidos por esta Lei terão o prazo de 90 (noventa) dias, contados de sua publicação, para promover as adequações necessárias e, quando cabível, requerer as autorizações municipais pertinentes.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 25 de agosto de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.745, de 25 de agosto de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07740",
+   "short": "Lei 7740/2026",
+   "title": "Lei nº 7.740, de 25 de agosto de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8681",
+   "first_law": "lei-2026-07740",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-26",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8681/lei_no_7.740_de_2026_-_vaga_verde_no_ambito_do_municipio_de_muriae_destinado_a_conversao_de_vagas_de_estacionamento_em_espacos_publicos.pdf",
+     "sha256": "14948b898e7574bef00f4f2e11e4b0282c7103981e36bbb182228ba1b745b6a3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.740 / 2026 Institui o Programa Municipal \"Vaga Verde\" no âmbito do Município de Muriaé, destinado à conversão de vagas de estacionamento em espaços públicos de convivência e infraestrutura verde, e dá outras providências.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído, no âmbito do Município de Muriaé, o Programa Municipal Vaga Verde, com a finalidade de promover a requalificação dos espaços urbanos mediante a transformação de vagas de estacionamento em áreas verdes, de convivência e de permanência, contribuindo para a melhoria da qualidade ambiental, da acessibilidade, da mobilidade urbana e do bem-estar da população.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Programa tem por objetivos:\nI - ampliar as áreas verdes em vias e espaços públicos;\nII - incentivar a arborização urbana;\nIII - reduzir os impactos das ilhas de calor;\nIV - favorecer a infiltração das águas pluviais por meio da utilização de pisos permeáveis;\nV - criar espaços públicos de descanso, convivência e permanência;\nVI - promover a mobilidade urbana sustentável e a humanização dos espaços públicos;\nVII - contribuir para a adaptação do Município às mudanças climáticas.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As Vagas Verdes poderão ser implantadas mediante a conversão total ou parcial de vagas de estacionamento existentes em vias públicas, desde que observados os critérios técnicos definidos pelo órgão municipal competente.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Cada unidade do Programa deverá contemplar, sempre que tecnicamente possível:\nI - plantio de, no mínimo, uma árvore de espécie adequada ao ambiente urbano;\nII - implantação de jardins, canteiros ou vegetação ornamental;\nIII - instalação de banco ou outro mobiliário urbano destinado ao descanso e convivência;\nIV - utilização de piso drenante, permeável ou outra solução que favoreça a infiltração das águas pluviais;\nV - instalação de elementos de proteção, sinalização e acessibilidade;\nVI - adoção de soluções sustentáveis para conforto térmico e paisagismo.\nParágrafo único. As espécies vegetais deverão ser preferencialmente nativas da Mata Atlântica ou adaptadas ao clima local, observadas as orientações dos órgãos ambientais competentes.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º A implantação das Vagas Verdes deverá observar:\nI - as normas de acessibilidade;\nII - a segurança viária;\nIII - a circulação de pedestres;\nIV - os estudos técnicos de engenharia de tráfego;\nV - a preservação da fluidez do trânsito.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O Poder Executivo poderá implantar o Programa:\nI - diretamente;\nII - mediante parcerias com empresas, instituições, entidades da sociedade civil e associações;\nIII - por meio de programas de adoção de praças, jardins e espaços públicos;\nIV - mediante compensações ambientais previstas na legislação.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º As empresas, pessoas físicas ou instituições parceiras poderão ser autorizadas a realizar a manutenção dos espaços implantados, observadas as normas estabelecidas pelo Município.\nParágrafo único. Poderá ser permitida a instalação de placa institucional de pequeno porte contendo apenas a identificação do adotante ou parceiro, vedada qualquer forma de publicidade comercial ostensiva.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º As Vagas Verdes integrarão o patrimônio paisagístico do Município, devendo receber manutenção periódica para preservação da vegetação, mobiliário urbano, limpeza, acessibilidade e condições de uso.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º A escolha dos locais para implantação observará, preferencialmente:\nI - regiões com reduzida cobertura vegetal;\nII - áreas de grande circulação de pedestres;\nIII - proximidade de escolas, hospitais, unidades de saúde, equipamentos públicos e centros comerciais;\nIV - locais com elevada incidência de ilhas de calor;\nV - áreas indicadas em estudos de planejamento urbano e ambiental.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10 O Poder Executivo poderá promover campanhas educativas sobre arborização urbana, sustentabilidade, mudanças climáticas e uso consciente dos espaços públicos, incentivando a participação da comunidade na implantação e conservação das Vagas Verdes.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11 As despesas decorrentes da execução desta Lei, observará a disponibilidade de dotação orçamentária própria e suplementar.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12 O Poder Executivo regulamentará esta Lei no prazo de até 180 (cento e oitenta) dias, estabelecendo os critérios técnicos para implantação, manutenção, padronização, seleção dos locais e celebração de parcerias.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13 Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 25 de agosto de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.740, de 25 de agosto de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07743",
+   "short": "Lei 7743/2026",
+   "title": "Lei nº 7.743, de 20 de agosto de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8679",
+   "first_law": "lei-2026-07743",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-24",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8679/lei_no_7.743_de_2026_-_institui_a_politica_municipal_ubs_segura_no_ambito_do_municipio_de_muriae.pdf",
+     "sha256": "05accf2f8700b1748015923e35463ef48bf2672a75ef01e26ed88f8ab915c2a6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.743 / 2026 Institui a Política Municipal \"UBS Segura\" no âmbito do Município de Muriaé e dá outras providências.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída, no âmbito do Município de Muriaé, a Política Municipal \"UBS Segura\", destinada à promoção da segurança física, emocional e patrimonial dos profissionais da saúde, usuários e do patrimônio público das Unidades Básicas de Saúde (UBSs) e das Unidades de Pronto Atendimento (UPAs).\nParágrafo único. A Política Municipal \"UBS Segura\" constitui instrumento de integração entre as políticas públicas de saúde, segurança pública e cidadania, visando fortalecer a proteção dos profissionais da saúde, dos usuários e das unidades de atendimento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º São diretrizes da Política Municipal \"UBS Segura\":\nI - incentivar a adoção de medidas destinadas à prevenção de atos de violência, vandalismo, ameaças e agressões contra profissionais da saúde, usuários e patrimônio público;\nII - estimular ações voltadas ao fortalecimento da segurança nas unidades de saúde que realizam atendimento em horário estendido ou noturno;\nIII - promover campanhas educativas sobre cultura da paz, respeito aos profissionais da saúde e mediação de conflitos;\nIV - incentivar a elaboração de protocolos de prevenção e resposta a situações de emergência nas unidades de saúde;\nV - promover ações de conscientização sobre saúde mental e qualidade de vida dos profissionais da saúde;\nVI - incentivar a participação da comunidade na preservação dos equipamentos públicos de saúde;\nVII - estimular a integração entre os órgãos municipais e as forças de segurança para o desenvolvimento de ações preventivas.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Para a consecução dos objetivos desta Lei, o Poder Executivo poderá, observadas a conveniência administrativa, a disponibilidade orçamentária e a legislação vigente, adotar, entre outras, as seguintes medidas:\nI - implantação de sistemas de videomonitoramento nas unidades de saúde, observada a legislação aplicável;\nII - melhoria da iluminação das áreas internas e externas das unidades;\nIII - elaboração de protocolos de abertura e fechamento seguro das unidades;\nIV - instalação de sistemas de alarme ou outros equipamentos destinados à proteção patrimonial;\nV - capacitação periódica dos profissionais da saúde em prevenção da violência, mediação de conflitos e procedimentos de segurança;\nVI - realização de campanhas permanentes de conscientização sobre o respeito aos profissionais da saúde e à preservação do patrimônio público;\nVII - desenvolvimento de ações integradas entre a Secretaria Municipal de Saúde e os órgãos de segurança pública para prevenção e atendimento de ocorrências.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Poder Executivo poderá regulamentar esta Lei, no que couber, para sua fiel execução.\nParágrafo único. Para a implementação da Política Municipal \"UBS Segura\", poderão ser celebrados convênios, acordos de cooperação e parcerias com órgãos públicos, instituições privadas e entidades da sociedade civil, observada a legislação vigente.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º As despesas decorrentes da execução desta Lei correrão por conta das dotações orçamentárias próprias, suplementadas, se necessário.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 20 de agosto de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.743, de 20 de agosto de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07741",
+   "short": "Lei 7741/2026",
+   "title": "Lei nº 7.741, de 20 de agosto de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8678",
+   "first_law": "lei-2026-07741",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-24",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8678/lei_no_7.741_de_2026_-_institui_o_programa_municipal_de_conscientizacao_e_apoio_as_pessoas_com_doencas_neurodegenerativas_no_municipio_de_muriae_e_da_outras_providencias..pdf",
+     "sha256": "3bfeebab74c9c411cf82ed9335cc8f91cc589cbf175d8dd96d738bf2e93e5824",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.741 / 2026 Institui o Programa Municipal de Conscientização e Apoio às Pessoas com Doenças Neurodegenerativas no Município de Muriaé e dá outras providências.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica instituído, no âmbito do Município de Muriaé, o Programa Municipal de Conscientização e Apoio às Pessoas com Doenças Neurodegenerativas, destinado à promoção da informação, prevenção, diagnóstico precoce, acolhimento e apoio às pessoas acometidas por doenças neurodegenerativas, bem como aos seus familiares e cuidadores. Parágrafo único. Para os fins desta Lei, consideram-se doenças neurodegenerativas, entre outras:\nI - Doença de Alzheimer;\nII - Doença de Parkinson;\nIII - Esclerose Lateral Amiotrófica - ELA;\nIV - Doença de Huntington;\nV - outras doenças neurodegenerativas reconhecidas pela comunidade científica.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. O Programa tem como objetivos:\nI - promover campanhas permanentes de conscientização e orientação à população;\nII - incentivar o diagnóstico precoce e o acompanhamento adequado dos pacientes;\nIII - capacitar familiares, cuidadores e profissionais da rede municipal de saúde para o manejo das doenças neurodegenerativas;\nIV - oferecer orientação social, psicológica e encaminhamento aos serviços públicos disponíveis;\nV - estimular ações que promovam a autonomia, a qualidade de vida e a inclusão social das pessoas acometidas por doenças neurodegenerativas;\nVI - fomentar a divulgação de informações sobre prevenção, tratamento, reabilitação e direitos das pessoas diagnosticadas.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Para a execução do Programa, o Município poderá desenvolver as seguintes ações:\nI - campanhas educativas nos meios de comunicação e nas unidades de saúde;\nII - palestras, seminários, cursos, oficinas e eventos de conscientização;\nIII - distribuição de materiais educativos;\nIV - criação de grupos de orientação e apoio para familiares e cuidadores;\nV - encaminhamento para serviços especializados quando necessário;\nVI - incentivo à realização de ações integradas entre saúde, assistência social, educação e demais áreas correlatas.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. O Poder Executivo poderá promover parcerias com universidades, hospitais, instituições de pesquisa, organizações da sociedade civil, associações de pacientes e demais entidades públicas ou privadas para a implementação das ações previstas nesta Lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º.As ações do Programa observarão os princípios da humanização do atendimento, da inclusão social, da dignidade da pessoa humana e da atenção integral à saúde.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º. A implementação desta Lei ocorrerá conforme a disponibilidade orçamentária e financeira do Município, podendo ser realizada mediante convênios, termos de cooperação, acordos ou outras formas de parceria previstas na legislação vigente.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º. O Poder Executivo poderá regulamentar esta Lei no que couber.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 20 de agosto de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.741, de 20 de agosto de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
