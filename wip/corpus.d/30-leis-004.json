@@ -22,7 +22,7 @@
    "url": "https://sapl.muriae.mg.leg.br/norma/pesquisar",
    "retrieved": "2026-11-02",
    "licence": "Texts: Câmara Municipal de Muriaé, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.muriae.mg.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
-   "notes": "45 acts in this part."
+   "notes": "41 acts in this part."
   }
  ],
  "laws": {
@@ -55,39 +55,6 @@
    "enacted": "2026-05-19",
    "published": "2026-05-19",
    "url": "https://sapl.muriae.mg.leg.br/norma/8552",
-   "temporary_until": null,
-   "restores": null,
-   "note": null
-  },
-  "lei-2026-07638": {
-   "label": "Lei nº 7.638, de 19 de maio de 2026",
-   "title": "\"Acrescenta ação às Metas Físicas da Lei nº 7.478 de 28 de outubro de 2025, Plano Plurianual do Município de Muriaé\"",
-   "kind": "law",
-   "enacted": "2026-05-19",
-   "published": "2026-05-21",
-   "url": "https://sapl.muriae.mg.leg.br/norma/8551",
-   "temporary_until": null,
-   "restores": null,
-   "note": null
-  },
-  "lei-2026-07637": {
-   "label": "Lei nº 7.637, de 19 de maio de 2026",
-   "title": "\"Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Especial na Lei Orçamentária nº 7.518, de 15 de dezembro de 2025\"",
-   "kind": "law",
-   "enacted": "2026-05-19",
-   "published": "2026-05-21",
-   "url": "https://sapl.muriae.mg.leg.br/norma/8550",
-   "temporary_until": null,
-   "restores": null,
-   "note": null
-  },
-  "lei-2026-07636": {
-   "label": "Lei nº 7.636, de 19 de maio de 2026",
-   "title": "Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Suplementar na Lei Orçamentária nº 7.518, de 15 de dezembro de 2025.",
-   "kind": "law",
-   "enacted": "2026-05-19",
-   "published": "2026-05-21",
-   "url": "https://sapl.muriae.mg.leg.br/norma/8549",
    "temporary_until": null,
    "restores": null,
    "note": null
@@ -165,17 +132,6 @@
    "enacted": "2026-05-04",
    "published": "2026-05-05",
    "url": "https://sapl.muriae.mg.leg.br/norma/8541",
-   "temporary_until": null,
-   "restores": null,
-   "note": null
-  },
-  "lei-2026-07625": {
-   "label": "Lei nº 7.625, de 4 de maio de 2026",
-   "title": "Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Suplementar na Lei Orçamentária nº 7.518, de 15 de dezembro de 2025.",
-   "kind": "law",
-   "enacted": "2026-05-04",
-   "published": "2026-05-05",
-   "url": "https://sapl.muriae.mg.leg.br/norma/8540",
    "temporary_until": null,
    "restores": null,
    "note": null
@@ -633,125 +589,6 @@
    ]
   },
   {
-   "slug": "lei-2026-07638",
-   "short": "Lei 7638/2026",
-   "title": "Lei nº 7.638, de 19 de maio de 2026",
-   "url": "https://sapl.muriae.mg.leg.br/norma/8551",
-   "first_law": "lei-2026-07638",
-   "earlier_laws": [],
-   "versions": [
-    {
-     "from": "2026-05-21",
-     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8551/lei_no_7.638_de_2026_-_ppa_-__r_526.02178.pdf",
-     "sha256": "fd8fe2d160365608603f57faaca5c6c762fe0ab60c061cd2d400c086761f29a4",
-     "units": {
-      "000-titulo": {
-       "label": "Título",
-       "kind": "title",
-       "text": "# Lei nº 7.638 /2026 \"Acrescenta ação às Metas Físicas da Lei nº 7.478 de 28 de outubro de 2025, Plano Plurianual do Município de Muriaé\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
-      },
-      "art-0001": {
-       "label": "Art. 1º",
-       "kind": "article",
-       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal, autorizado a acrescentar às Metas Físicas da Lei 7.478/25 os seguintes projetos:\nPROGRAMA: 0040 - MÉDIA E ALTA COMPLEXIDADE HOSPITALAR E AMBULATORIAL PROGRAMA: 0041 - GESTÃO E VIGILÂNCIA EM SAÚDE AÇÃO TAREFA ÓRGÃO PRODUTO UNIDADE DE MEDIDA METAS FÍSICAS Projeto Atividade:\n2748 - PROGRAMA REDE ALYNE Serviços Administrativos Prestados Saúde Manutenção Percentual AÇÃO TAREFA ÓRGÃO PRODUTO UNIDADE DE MEDIDA METAS FÍSICAS Projeto Atividade:\n2749 - PREVENÇÃO DE ENDEMIAS COM ÊNFASE EM ARBOVIROSES - PORT. 2298/23 Serviços Administrativos Prestados Saúde Manutenção Percentual AÇÃO TAREFA ÓRGÃO PRODUTO UNIDADE DE MEDIDA METAS FÍSICAS Projeto Atividade:\n2750 - PROGRAMA DE QUALIFICAÇÃO DAS AÇÕES DE VIGILÂNCIA EM SAÚDE (PQA-VS) Serviços Administrativos Prestados Saúde Manutenção Percentual\n"
-      },
-      "art-0002": {
-       "label": "Art. 2º",
-       "kind": "article",
-       "text": "Art. 2º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 19 de maio de 2026\n"
-      }
-     },
-     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.638, de 19 de maio de 2026; dated by its publication date in SAPL."
-    }
-   ]
-  },
-  {
-   "slug": "lei-2026-07637",
-   "short": "Lei 7637/2026",
-   "title": "Lei nº 7.637, de 19 de maio de 2026",
-   "url": "https://sapl.muriae.mg.leg.br/norma/8550",
-   "first_law": "lei-2026-07637",
-   "earlier_laws": [],
-   "versions": [
-    {
-     "from": "2026-05-21",
-     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8550/lei_no_7.637_de_2026-_especial_-_superavit_anulacao_-_r_526.02178.pdf",
-     "sha256": "587e0ed163d2082d841844f03293b37eafbcd86ecb7266e7c95787a94b3fb9ad",
-     "units": {
-      "000-titulo": {
-       "label": "Título",
-       "kind": "title",
-       "text": "# Lei nº 7.637 /2026 \"Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Especial na Lei Orçamentária nº 7.518, de 15 de dezembro de 2025\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
-      },
-      "art-0001": {
-       "label": "Art. 1º",
-       "kind": "article",
-       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal autorizado a proceder, por ato próprio, a abertura de Crédito Adicional Especial, conforme art. 41, inciso II, da Lei nº 4.320/64, na importância de R$ 526.021,78 (quinhentos e vinte e seis mil, vinte e um reais e setenta e oito centavos), conforme especificação abaixo.\n02 - EXECUTIVO 06 - SECRETARIA MUNICIPAL DE SAÚDE 01 - FMS - FUNDO MUNICIPAL DE SAÚDE - VINCULADOS 0010.0305.0041.2739 - AÇÕES DE METAS ESTRATÉGICAS DE VIGILÂNCIA EM SAÚDE - RES. 7153/20 2390 3339039000000000000 - Outros serviços de terceiros - pessoa jurídica 26210000099 R$ 61.000,00 __________________________________________________________________ TOTAL R$ 61.000,00 02.06.01.0010.0301.0040.2748 - PROGRAMA REDE ALYNE 2391 3339030000000000000 - Material de consumo 26000000099 R$ 2.992,00 2392 3339039000000000000 - Outros serviços de terceiros - pessoa jurídica 26000000099 R$ 20.930,75 __________________________________________________________________ TOTAL R$ 23.922,75 02.06.01.0010.0305.0041.2749 - PREVENÇÃO DE ENDEMIAS COM ÊNFASE EM ARBOVIROSES - PORT. 2298/23 2393 3339030000000000000 - Material de consumo 26000000099 R$ 50,02 2394 3339339000000000000 - Outros serviços de terceiros - pessoa jurídica 26000000099 R$ 20.158,29 __________________________________________________________________ TOTAL R$ 20.208,31 02.06.01.0010.0305.0041.2750 - PROGRAMA DE QUALIFICAÇÃO DAS AÇÕES DE VIGILÂNCIA EM SAÚDE (PQA-VS) 2395 3339030000000000000 - Material de consumo 26000000099 R$ 63.621,66 __________________________________________________________________ TOTAL R$ 63.621,66 02.06.01.0010.0305.0041.2751 - ENFRENTAMENTO DE ARBOVIROSES E DOENÇAS TRANSMISSÍVEIS - RES. 10600/25 2396 3339030000000000000 - Material de consumo 26210000099 2397 3339039000000000000 - Outros serviços de terceiros - pessoa jurídica 26210000099 __________________________________________________________________ TOTAL 02.06.01.0010.0305.0041.2752 - ESTRATÉGIA DE VACINAÇÃO NAS ESCOLAS - PORT. 10205/26 2398 3339030000000000000 - Material de consumo 16000000099 R$ 10.000,00 2399 3339039000000000000 - Outros serviços de terceiros - pessoa jurídica 16000000099 R$ 34.945,06 __________________________________________________________________ TOTAL R$ 44.945,06 __________________________________________________________________ TOTAL GERAL\n"
-      },
-      "art-0002": {
-       "label": "Art. 2º",
-       "kind": "article",
-       "text": "Art. 2º - Para o atendimento do crédito transcrito no artigo anterior deste ato, fica igualmente a Chefia do Poder Executivo Municipal, autorizada a utilizar como recursos aqueles provenientes de Superávit Financeiro, R$ 61.000,00 (sessenta e um mil reais) conta Banco do Brasil 001.0286-0.73.116-1; no valor de R$ 107.752,72 (cento e sete mil, setecentos e cinquenta e dois reais e setenta e dois centavos) na conta Caixa Econômica Federal 104.0133.624071-5, no valor de R$ 312.324,00 (trezentos e doze mil, trezentos e vinte e quatro reais) na conta Banco do Brasil 001.0286-0.84610-4, conforme art. 43, § 1º, inciso I da Lei 4.320/64.\nParágrafo Único - Fica igualmente a Chefia do Poder Executivo Municipal, conforme art. 43, § 1º, inciso III, da Lei 4.320/64, autorizada a utilizar como recursos aqueles provenientes de anulação, parcial ou total, das seguintes dotações orçamentárias:\n02 - EXECUTIVO 06 - SECRETARIA MUNICIPAL DE SAÚDE 06 - GESTÃO PLENA 0010.0302.0040.2520 - GESTAO DAS ATIVIDADES DO CONTROLE AVALIAÇÃO E REGULAÇÃO 1005 3339039000000000000 - Outros serviços de terceiros - pessoa jurídica 16000000099 R$ 44.945,06 __________________________________________________________________ TOTAL R$ 44.945,06\n"
-      },
-      "art-0003": {
-       "label": "Art. 3º",
-       "kind": "article",
-       "text": "Art. 3º - Os créditos das dotações constantes desta lei poderão ser anulados ou suplementados, caso necessário, no decorrer do exercício financeiro de 2026.\n"
-      },
-      "art-0004": {
-       "label": "Art. 4º",
-       "kind": "article",
-       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 19 de maio de 2026.\n"
-      }
-     },
-     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.637, de 19 de maio de 2026; dated by its publication date in SAPL."
-    }
-   ]
-  },
-  {
-   "slug": "lei-2026-07636",
-   "short": "Lei 7636/2026",
-   "title": "Lei nº 7.636, de 19 de maio de 2026",
-   "url": "https://sapl.muriae.mg.leg.br/norma/8549",
-   "first_law": "lei-2026-07636",
-   "earlier_laws": [],
-   "versions": [
-    {
-     "from": "2026-05-21",
-     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8549/lei_no_7.636_de_2026-_suplementar_-_superavit_-_r_1.472.61323.pdf",
-     "sha256": "6349069940702b4caec0c153579448a416d183f86d5fefe89f86241bcbf250db",
-     "units": {
-      "000-titulo": {
-       "label": "Título",
-       "kind": "title",
-       "text": "# Lei nº 7.636 /2026 \"Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Suplementar na Lei Orçamentária nº 7.518, de 15 de dezembro de 2025\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
-      },
-      "art-0001": {
-       "label": "Art. 1º",
-       "kind": "article",
-       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal autorizado a proceder, por ato próprio, a abertura de Crédito Adicional Suplementar, conforme art. 41, inciso I, da Lei nº 4.320/64, na importância de R$ 1.472.613,23 (um milhão, quatrocentos e setenta e dois mil, seiscentos e treze reais e vinte e três centavos), conforme especificação abaixo.\n02 - EXECUTIVO 06 - SECRETARIA MUNICIPAL DE SAÚDE 01 - FMS - FUNDO MUNICIPAL DE SAÚDE - VINCULADOS 0010.0301.0037.2411 - GESTÃO DO CENTRO DE ESPECIALIDADES ODONTOLÓGICAS (CEO) 2389 3449052000000000000 - Equipamentos e material permanente 26000000099 __________________________________________________________________ TOTAL 02.06.01.0010.0303.0039.2665 - GESTÃO DO PROGRAMA DE QUALIFICAÇÃO DA ASSITÊNCIA FARMACÊUTICA 2387 3339030000000000000 - Material de consumo 26000000099 R$ 12.000,00 2388 3339039000000000000 - Outros serviços de terceiros - pessoa jurídica 26000000099 R$ 6.000,00 __________________________________________________________________ TOTAL R$ 18.000,00 02.06.01.0010.0301.0037.2717 - GESTÃO DAS AÇÕES DA SAÚDE PRISIONAL 2372 3339030000000000000 - Material de consumo 26210000099 R$ 80.774,82 2384 3339036000000000000 - Outros serviços de terceiros - pessoa física 26210000099 R$ 3.499,58 2385 3339048000000000000 - Outros auxílios financeiros a pessoas físicas 26210000099 R$ 7.040,00 2386 3339339000000000000 - Outros serviços de terceiros - pessoa jurídica 26210000099 __________________________________________________________________ TOTAL 02.06.01.0010.0305.0041.2739 - AÇÕES DE METAS ESTRATÉGICAS DE VIGILÂNCIA EM SAÚDE - RES. 7153/20 2257 3339030000000000000 - Material de consumo 26210000099 R$ 73.000,00 2259 3319004000000000000 - Contratação por tempo determinado 26210000099 R$ 30.000,00 2260 3339339000000000000 - Outros serviços de terceiros - pessoa jurídica 26210000099 __________________________________________________________________ TOTAL 02.06.01.010.0303.0039.2438 - POLÍTICA DE DESCENTRALIZAÇÃO DO COMPONENTE ESPECIALIZADO DA ASSISTÊNCIA FARMACÊUTICA 2229 3339030000000000000 - Material de consumo 26210000099 R$ 5.000,00 2230 3339039000000000000 - Outros serviços de terceiros - pessoa jurídica 26210000099 R$ 5.000,00 2231 3319011000000000000 - Vencimentos e vantagens fixas - pessoal civil 26210000099 R$ 47.000,00 2232 3339037000000000000 - Locação de mão-de-obra 26210000099 R$ 38.644,22 __________________________________________________________________ TOTAL R$ 95.644,22 __________________________________________________________________ TOTAL GERAL R$ 1.472.613,23\n"
-      },
-      "art-0002": {
-       "label": "Art. 2º",
-       "kind": "article",
-       "text": "Art. 2º - Para o atendimento do crédito transcrito no artigo anterior deste ato, fica igualmente a Chefia do Poder Executivo Municipal, autorizada a utilizar como recursos aqueles provenientes de Superávit Financeiro, no valor de 271.837,68 (duzentos e setenta e um mil, oitocentos e trinta e sete reais e sessenta e oito centavos) na conta Caixa Econômica Federal 101.0133.624071-5; no valor de R$ 662.131,33 (seiscentos e sessenta e dois mil, cento e trinta e um reais e trinta e três centavos) na conta do Banco do Brasil 001.0286-0.72977-9; no valor de R$ 443.000,00 (quatrocentos e quarenta e três mil reais) na conta Banco do Brasil 001.0286-0.73116-1; no valor de R$ 95.644,22 (noventa e cinco mil, seiscentos e quarenta e quatro reais e vinte e dois centavos) na conta Banco do Brasil 001.0286-0.74508-1, conforme art. 43, § 1º, inciso I da Lei 4.320/64.\n"
-      },
-      "art-0003": {
-       "label": "Art. 3º",
-       "kind": "article",
-       "text": "Art. 3º - Os créditos das dotações constantes desta lei poderão ser anulados ou suplementados, caso necessário, no decorrer do exercício financeiro de 2026.\n"
-      },
-      "art-0004": {
-       "label": "Art. 4º",
-       "kind": "article",
-       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 19 de maio de 2026.\n"
-      }
-     },
-     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.636, de 19 de maio de 2026; dated by its publication date in SAPL."
-    }
-   ]
-  },
-  {
    "slug": "lei-2026-07631",
    "short": "Lei 7631/2026",
    "title": "Lei nº 7.631, de 18 de maio de 2026",
@@ -1049,49 +886,6 @@
       }
      },
      "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.626, de 4 de maio de 2026; dated by its publication date in SAPL."
-    }
-   ]
-  },
-  {
-   "slug": "lei-2026-07625",
-   "short": "Lei 7625/2026",
-   "title": "Lei nº 7.625, de 4 de maio de 2026",
-   "url": "https://sapl.muriae.mg.leg.br/norma/8540",
-   "first_law": "lei-2026-07625",
-   "earlier_laws": [],
-   "versions": [
-    {
-     "from": "2026-05-05",
-     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8540/lei_no_7.625_de_2026_-_abertura_de_credito_suplementar_-_superavit_-_r_2.974.51006.pdf",
-     "sha256": "512ea20f952f854c0e418889a46f04f13e68333795e72dff479026b0567c61fe",
-     "units": {
-      "000-titulo": {
-       "label": "Título",
-       "kind": "title",
-       "text": "# LEI Nº 7.625 /2026 \"Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Suplementar na Lei Orçamentária nº 7.518, de 15 de dezembro de 2025\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
-      },
-      "art-0001": {
-       "label": "Art. 1º",
-       "kind": "article",
-       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal autorizado a proceder, por ato próprio, a abertura de Crédito Adicional Suplementar, conforme art. 41, inciso I, da Lei nº 4.320/64, na importância de R$ 2.974.510,06 (dois milhões, novecentos e setenta e quatro mil, quinhentos e dez mil reais e seis centavos), conforme especificação abaixo.\n02 - EXECUTIVO 06 - SECRETARIA MUNICIPAL DE SAÚDE 01 - FMS - FUNDO MUNICIPAL DE SAÚDE - VINCULADOS 0010.0301.0037.2703 - GESTÃO DAS ATIVIDADES DA POLITICA ESTADUAL DE PROMOÇAO DA SAÚDE - POEPS 2365 3339030000000000000 - Material de consumo 2366 3339039000000000000 - Outros serviços de terceiros - pessoa jurídica __________________________________________________________________ TOTAL 02.06.01.0010.0302.0040.2718 - SERVIÇO DE ATENÇÃO DOMICILIAR - SAD/EMAP 2367 3339030000000000000 - Material de consumo 2213 3339030000000000000 - Material de consumo 2214 3339039000000000000 - Outros serviços de terceiros - pessoa jurídica 2368 3339039000000000000 - Outros serviços de terceiros - pessoa jurídica R$ 50.000,00 2319 3339339000000000000 - Outros serviços de terceiros - pessoa jurídica R$ 78.000,00 __________________________________________________________________ TOTAL 02.06.01.0010.0305.0041.2152 - GESTÃO DAS ATIVIDADES DO PROGRAMA CONTROLE E VIGILÂNCIA EPIDEMIOLÓGICA 2373 3319004000000000000 - Contratação por tempo determinado 2374 3319013000000000000 - Obrigações patronais __________________________________________________________________ TOTAL 02.06.01.0010.0301.0037.2507 - ESTRATÉGIA SAÚDE DA FAMÍLIA - ACS 2375 3319004000000000000 - Contratação por tempo determinado 2376 3319013000000000000 - Obrigações patronais __________________________________________________________________ TOTAL 02.06.01.0010.0301.0037.2122 - POLÍTICA ESTADUAL DE FINANCIAMENTO DA ATENÇÃO PRIMÁRIA 2371 3339039000000000000 - Outros serviços de terceiros - pessoa jurídica __________________________________________________________________ TOTAL 02.06.01.0010.0301.0037.2717 - GESTÃO DAS AÇÕES DA SAÚDE PRISIONAL 2372 3339030000000000000 - Material de consumo R$ 77.116,99 __________________________________________________________________ TOTAL R$ 77.116,99 02.06.01.0010.0302.0040.2138 - GESTÃO DAS ATIVIDADES DO CENTRO ESPECIALIZADO ODONTOLÓGICO 2220 3339030000000000000 - Material de consumo __________________________________________________________________ TOTAL __________________________________________________________________ TOTAL GERAL R$ 2.974.510,06\n"
-      },
-      "art-0002": {
-       "label": "Art. 2º",
-       "kind": "article",
-       "text": "Art. 2º - Para o atendimento do crédito transcrito no artigo anterior deste ato, fica igualmente a Chefia do Poder Executivo Municipal, autorizada a utilizar como recursos aqueles provenientes de Superávit Financeiro, no valor de R$ 293.017,74 (duzentos e noventa e três mil, dezessete reais e setenta e quatro centavos) na conta Banco do Brasil 001.0286-0.61594-3; no valor de R$ 1.656.185,94 (um milhão, seiscentos e cinquenta e seis mil, cento e oitenta e cinco reais e noventa e quatro centavos) na conta Caixa Econômica Federal 104.0133.624071-5; no valor de R$ 240.345,36 (duzentos e quarenta mil, trezentos e quarenta e cinco reais e trinta e seis centavos) na conta Banco do Brasil 001.0286-0.47126-7; no valor de R$ 77.116,99 (setenta e sete mil, cento de dezesseis reais e noventa e nove centavos) na conta Banco do Brasil 001.0286-0.72977-9; no valor de R$ 316.365,26 (trezentos e dezesseis mil, trezentos e sessenta e cinco reais e vinte e seis centavos); no valor de R$ 391.478,77 (trezentos e noventa e um mil, quatrocentos e setenta e oito reais e setenta e sete centavos, conforme art. 43, § 1º, inciso I da Lei 4.320/64.\n"
-      },
-      "art-0003": {
-       "label": "Art. 3º",
-       "kind": "article",
-       "text": "Art. 3º - Os créditos das dotações constantes desta lei poderão ser anulados ou suplementados, caso necessário, no decorrer do exercício financeiro de 2026.\n"
-      },
-      "art-0004": {
-       "label": "Art. 4º",
-       "kind": "article",
-       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 04 de maio de 2026.\n"
-      }
-     },
-     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.625, de 4 de maio de 2026; dated by its publication date in SAPL."
     }
    ]
   },
