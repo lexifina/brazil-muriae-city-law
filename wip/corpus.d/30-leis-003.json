@@ -1,0 +1,2541 @@
+{
+ "country": {
+  "code": "BR-MG-MURIAE",
+  "name": "Muriaé",
+  "slug": "brazil-muriae-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Muriaé (SAPL)",
+   "email": "sapl@muriae.mg.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Muriaé, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.muriae.mg.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Muriaé, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.muriae.mg.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-02",
+   "licence": "Texts: Câmara Municipal de Muriaé, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.muriae.mg.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "45 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2026-07692": {
+   "label": "Lei nº 7.692, de 31 de julho de 2026",
+   "title": "Dispõe sobre outorga do Título de Honra ao Mérito Marcos Rogério de Souza",
+   "kind": "law",
+   "enacted": "2026-07-31",
+   "published": "2026-08-05",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8626",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07691": {
+   "label": "Lei nº 7.691, de 31 de julho de 2026",
+   "title": "Dispõe sobre outorga do Título de Honra ao Mérito Edna Milani Oliveira de Assis",
+   "kind": "law",
+   "enacted": "2026-07-31",
+   "published": "2026-08-05",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8625",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07690": {
+   "label": "Lei nº 7.690, de 31 de julho de 2026",
+   "title": "Dispõe sobre outorga do Título de Honra ao Mérito Adenilson Teles Peixoto",
+   "kind": "law",
+   "enacted": "2026-07-31",
+   "published": "2026-08-05",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8624",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07689": {
+   "label": "Lei nº 7.689, de 31 de julho de 2026",
+   "title": "Dispõe sobre outorga do Título de Honra ao Mérito Maria Aparecida Roque da Silva",
+   "kind": "law",
+   "enacted": "2026-07-31",
+   "published": "2026-08-05",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8623",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07688": {
+   "label": "Lei nº 7.688, de 31 de julho de 2026",
+   "title": "Dispõe sobre outorga do Título de Honra ao Mérito Francisca Lucia Santana",
+   "kind": "law",
+   "enacted": "2026-07-31",
+   "published": "2026-08-05",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8622",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07687": {
+   "label": "Lei nº 7.687, de 31 de julho de 2026",
+   "title": "Dispõe sobre outorga do Título de Honra ao Mérito Wander César Simon Júnior",
+   "kind": "law",
+   "enacted": "2026-07-31",
+   "published": "2026-08-05",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8621",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07686": {
+   "label": "Lei nº 7.686, de 31 de julho de 2026",
+   "title": "Dispõe sobre outorga do Título de Honra ao Mérito Romário de Almeida",
+   "kind": "law",
+   "enacted": "2026-07-31",
+   "published": "2026-08-04",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8620",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07685": {
+   "label": "Lei nº 7.685, de 31 de julho de 2026",
+   "title": "Dispõe sobre outorga do Título de Honra ao Mérito Zelitéia Lúcia Montezano Pacheco de Oliveira.",
+   "kind": "law",
+   "enacted": "2026-07-31",
+   "published": "2026-08-04",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8619",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07684": {
+   "label": "Lei nº 7.684, de 31 de julho de 2026",
+   "title": "Dispõe sobre outorga do Título de Honra ao Mérito Carlos Antônio Baldanza",
+   "kind": "law",
+   "enacted": "2026-07-31",
+   "published": "2026-08-04",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8618",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07683": {
+   "label": "Lei nº 7.683, de 31 de julho de 2026",
+   "title": "Dispõe sobre outorga do Título de Cidadania Honorária Manoel Augusto de Araújo Neto.",
+   "kind": "law",
+   "enacted": "2026-07-31",
+   "published": "2026-08-04",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8617",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07682": {
+   "label": "Lei nº 7.682, de 31 de julho de 2026",
+   "title": "Dispõe sobre outorga do Título de Honra ao Mérito Antônio Garcia de Bem",
+   "kind": "law",
+   "enacted": "2026-07-31",
+   "published": "2026-08-04",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8616",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07681": {
+   "label": "Lei nº 7.681, de 31 de julho de 2026",
+   "title": "Dispõe sobre outorga do Título de Cidadania Honorária Vítor Dias Vasconcelos de Almeida",
+   "kind": "law",
+   "enacted": "2026-07-31",
+   "published": "2026-08-04",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8615",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07680": {
+   "label": "Lei nº 7.680, de 31 de julho de 2026",
+   "title": "Dispõe sobre outorga do Título de Cidadania Honorária Enes Cândido Damacena Júnior",
+   "kind": "law",
+   "enacted": "2026-07-31",
+   "published": "2026-08-04",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8614",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07679": {
+   "label": "Lei nº 7.679, de 31 de julho de 2026",
+   "title": "Dispõe sobre outorga do Título de Cidadania Honorária Rodrigo Domingos Rizzo",
+   "kind": "law",
+   "enacted": "2026-07-31",
+   "published": "2026-08-04",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8613",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07678": {
+   "label": "Lei nº 7.678, de 31 de julho de 2026",
+   "title": "Dispõe sobre outorga do Título de Cidadania Honorária Felipe Nonato de Oliveira.",
+   "kind": "law",
+   "enacted": "2026-07-31",
+   "published": "2026-08-04",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8612",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07677": {
+   "label": "Lei nº 7.677, de 31 de julho de 2026",
+   "title": "Dispõe sobre outorga do Título de Cidadania Honorária Newton Cardoso Júnior.",
+   "kind": "law",
+   "enacted": "2026-07-31",
+   "published": "2026-08-04",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8611",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07676": {
+   "label": "Lei nº 7.676, de 31 de julho de 2026",
+   "title": "Dispõe sobre outorga do Título de Honra ao Mérito Nelson Luiz Carvalho Schachnik",
+   "kind": "law",
+   "enacted": "2026-07-31",
+   "published": "2026-08-04",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8610",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07675": {
+   "label": "Lei nº 7.675, de 31 de julho de 2026",
+   "title": "Dispõe sobre outorga do Título de Honra Myriam Aparecida de Paula",
+   "kind": "law",
+   "enacted": "2026-07-31",
+   "published": "2026-08-04",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8609",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07674": {
+   "label": "Lei nº 7.674, de 31 de julho de 2026",
+   "title": "Dispõe sobre outorga do Título de Honra ao Mérito Magno Soares Machado.",
+   "kind": "law",
+   "enacted": "2026-07-31",
+   "published": "2026-08-04",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8608",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07673": {
+   "label": "Lei nº 7.673, de 31 de julho de 2026",
+   "title": "Dispõe sobre outorga do Título de Honra ao Mérito Romero Marques Zanco",
+   "kind": "law",
+   "enacted": "2026-07-31",
+   "published": "2026-08-04",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8607",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07672": {
+   "label": "Lei nº 7.672, de 31 de julho de 2026",
+   "title": "Dispõe sobre outorga do Título de Honra ao Mérito Ólmaro Cardoso de Melo.",
+   "kind": "law",
+   "enacted": "2026-07-31",
+   "published": "2026-08-04",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8606",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07671": {
+   "label": "Lei nº 7.671, de 29 de julho de 2026",
+   "title": "Dispõe sobre a Secretaria Municipal de Assistência Social, Segurança Alimentar e Habitação de Interesse Social, altera as leis complementares que especifica, dentre outras providências.",
+   "kind": "law",
+   "enacted": "2026-07-29",
+   "published": "2026-07-30",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8604",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07670": {
+   "label": "Lei nº 7.670, de 23 de junho de 2026",
+   "title": "Autoriza o Município de Muriaé a firmar Convênio com a Associação Moralar Brasil - ASMOLAR Brasil.",
+   "kind": "law",
+   "enacted": "2026-06-23",
+   "published": "2026-06-24",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8599",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07669": {
+   "label": "Lei nº 7.669, de 23 de junho de 2026",
+   "title": "\"Autoriza o Poder Executivo Municipal a celebrar convênio com o Tribunal de Justiça do Estado de Minas Gerais para a realização de perícias biopsicossociais por equipe multiprofissional nas ações de curatela, e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2026-06-23",
+   "published": "2026-06-24",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8598",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07668": {
+   "label": "Lei nº 7.668, de 23 de junho de 2026",
+   "title": "Acrescenta ação às Metas Físicas da Lei nº 7.478 de 28 de outubro de 2025, Plano Plurianual do Município de Muriaé.",
+   "kind": "law",
+   "enacted": "2026-06-23",
+   "published": "2026-06-24",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8597",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07667": {
+   "label": "Lei nº 7.667, de 23 de junho de 2026",
+   "title": "Acrescenta dispositivo à Lei Municipal nº 7.294 de 11 de junho de 2025.",
+   "kind": "law",
+   "enacted": "2026-06-23",
+   "published": "2026-06-24",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8596",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07666": {
+   "label": "Lei nº 7.666, de 23 de junho de 2026",
+   "title": "Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Especial na Lei Orçamentária nº 7.518, de 15 de dezembro de 2025.",
+   "kind": "law",
+   "enacted": "2026-06-23",
+   "published": "2026-06-24",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8595",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07665": {
+   "label": "Lei nº 7.665, de 23 de junho de 2026",
+   "title": "Acrescenta dispositivo à Lei Municipal nº 7.294 de 11 de junho de 2025.",
+   "kind": "law",
+   "enacted": "2026-06-23",
+   "published": "2026-06-24",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8594",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07660": {
+   "label": "Lei nº 7.660, de 22 de junho de 2026",
+   "title": "Altera a Lei n° 5.108 de 14 de dezembro de 2015, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-06-22",
+   "published": "2026-06-23",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8591",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07659": {
+   "label": "Lei nº 7.659, de 17 de junho de 2026",
+   "title": "\"Altera a Lei Municipal nº 5.934, de 06 de dezembro de 2019, para incluir o Dia Municipal do Orgulho Autista no Calendário Oficial do Município de Muriaé.''",
+   "kind": "law",
+   "enacted": "2026-06-17",
+   "published": "2026-06-18",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8589",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07658": {
+   "label": "Lei nº 7.658, de 16 de junho de 2026",
+   "title": "Autoriza o Município de Muriaé a celebrar Termo de Fomento com a Câmara de Dirigentes Lojistas de Muriaé - CDL/ACE Mais.",
+   "kind": "law",
+   "enacted": "2026-06-16",
+   "published": "2026-06-17",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8585",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07657": {
+   "label": "Lei nº 7.657, de 16 de junho de 2026",
+   "title": "Autoriza o Município de Muriaé, por intermédio da FUNDARTE, a celebrar Termo de Fomento com a Associação dos Franciscanos de Santa Maria dos Anjos - FSMA.",
+   "kind": "law",
+   "enacted": "2026-06-16",
+   "published": "2026-06-17",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8584",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07651": {
+   "label": "Lei nº 7.651, de 11 de junho de 2026",
+   "title": "INSTITUI A POLÍTICA MUNICIPAL DE AQUISIÇÃO DE ALIMENTOS DA AGRICULTURA FAMILIAR - PAA FAMILIAR, NO MUNICÍPIO DE MURIAÉ E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2026-06-11",
+   "published": "2026-06-12",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8574",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07645": {
+   "label": "Lei nº 7.645, de 11 de junho de 2026",
+   "title": "Dispõe sobre a organização e o disciplinamento de áreas públicas destinadas ao embarque e desembarque de passageiros por veículos de transporte individual privado remunerado, inclusive por meio de plataformas digitais, bem como sobre a instituição de áreas específicas para essa finalidade no âmbito do Município de Muriaé, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-06-11",
+   "published": "2026-06-12",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8573",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07654": {
+   "label": "Lei nº 7.654, de 9 de junho de 2026",
+   "title": "Dá denominação de Maria Helena Navarro de Aquino a unidade de ensino público municipal a ser edificada neste Município e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-06-09",
+   "published": "2026-06-10",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8577",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07653": {
+   "label": "Lei nº 7.653, de 9 de junho de 2026",
+   "title": "Institui o Sistema Municipal de Avaliação e Monitoramento da Aprendizagem da Rede Municipal de Ensino de Muriaé - SIMAM e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-06-09",
+   "published": "2026-06-10",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8576",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07652": {
+   "label": "Lei nº 7.652, de 9 de junho de 2026",
+   "title": "Institui a Política Pública Municipal de Alfabetização do Município de Muriaé/MG, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-06-09",
+   "published": "2026-06-10",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8575",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07649": {
+   "label": "Lei nº 7.649, de 3 de junho de 2026",
+   "title": "Altera dispositivos da Lei Municipal nº 1.242, de 28 de dezembro de 1987, para flexibilizar as cores permitidas aos veículos utilizados no serviço de táxi no Município de Muriaé e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-06-03",
+   "published": "2026-06-04",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8571",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07647": {
+   "label": "Lei nº 7.647, de 3 de junho de 2026",
+   "title": "Institui o Mês do Turismo Verde e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-06-03",
+   "published": "2026-06-04",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8569",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07646": {
+   "label": "Lei nº 7.646, de 3 de junho de 2026",
+   "title": "Institui o Programa \"Guardiões Mirins dos Animais\" no âmbito do Município de Muriaé e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-06-03",
+   "published": "2026-06-04",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8568",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07650": {
+   "label": "Lei nº 7.650, de 2 de junho de 2026",
+   "title": "Autoriza o Município de Muriaé a celebrar Termo de Fomento com a Associação Colhendo Esperança.",
+   "kind": "law",
+   "enacted": "2026-06-02",
+   "published": "2026-06-03",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8566",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07642": {
+   "label": "Lei nº 7.642, de 27 de maio de 2026",
+   "title": "Dispõe sobre a permanência de animal comunitário em espaço livre de uso público e em áreas de uso comum de equipamentos urbanos e comunitários do Município de Muriaé.",
+   "kind": "law",
+   "enacted": "2026-05-27",
+   "published": "2026-05-29",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8563",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07643": {
+   "label": "Lei nº 7.643, de 26 de maio de 2026",
+   "title": "Dá denominação de Ponte Antônio José Monteiro de Castro Júnior para a ponte localizada nas proximidades do Distrito de Vermelho e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-05-26",
+   "published": "2026-05-27",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8560",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07641": {
+   "label": "Lei nº 7.641, de 21 de maio de 2026",
+   "title": "Autoriza o Município de Muriaé a firmar Convênio com o Instituto Raphael Barreto.",
+   "kind": "law",
+   "enacted": "2026-05-21",
+   "published": "2026-05-22",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8557",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07635": {
+   "label": "Lei nº 7.635, de 21 de maio de 2026",
+   "title": "Autoriza o Município de Muriaé a firmar Convênio com o Movimento Pró-Cultura.",
+   "kind": "law",
+   "enacted": "2026-05-21",
+   "published": "2026-05-22",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8555",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2026-07692",
+   "short": "Lei 7692/2026",
+   "title": "Lei nº 7.692, de 31 de julho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8626",
+   "first_law": "lei-2026-07692",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-05",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8626/lei_no_7.692-2026_-marcos_rogerio_de_souza.pdf",
+     "sha256": "135b7a80b9bee0499c917291d81bec8dc4eca11f81cf1a469ca715ae3f6fd648",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.692 /2026 \"Dispõe sobre outorga do Título de Honra ao Mérito\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica outorgado o Título de Honra ao Mérito a MARCOS ROGÉRIO DE SOUZA.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 03 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 31 de julho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.692, de 31 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07691",
+   "short": "Lei 7691/2026",
+   "title": "Lei nº 7.691, de 31 de julho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8625",
+   "first_law": "lei-2026-07691",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-05",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8625/lei_no_7.691-2026_-edna_milani_oliveira_de_assis.pdf",
+     "sha256": "c61d266995ab1e58e983062932ca04542daf3981880608667dceac786d9c9de2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.691 /2026 \"Dispõe sobre outorga do Título de Honra ao Mérito\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica outorgado o Título de Honra ao Mérito a EDNA MILANI OLIVEIRA DE ASSIS.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 03 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 31 de julho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.691, de 31 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07690",
+   "short": "Lei 7690/2026",
+   "title": "Lei nº 7.690, de 31 de julho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8624",
+   "first_law": "lei-2026-07690",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-05",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8624/lei_no_7.690-2026_-_adenilson_teles_peixoto.pdf",
+     "sha256": "0dd098f903afe1b0b75bceb9070733cd22fa855c31ee3a50dd2d9c5b230377c7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.690 /2026 \"Dispõe sobre outorga do Título de Honra ao Mérito\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica outorgado o Título de Honra ao Mérito a ADENILSON TELES PEIXOTO.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 03 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 31 de julho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.690, de 31 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07689",
+   "short": "Lei 7689/2026",
+   "title": "Lei nº 7.689, de 31 de julho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8623",
+   "first_law": "lei-2026-07689",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-05",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8623/lei_no_7.689-2026_-_maria_aparecida_roque_da_silva.pdf",
+     "sha256": "f0df204180cb563f42513b781f0f24385af78dcb36f4274bace68633ea98dbc6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.689 /2026 \"Dispõe sobre outorga do Título de Honra ao Mérito\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica outorgado o Título de Honra ao Mérito a MARIA APARECIDA ROQUE DA SILVA.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 03 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 31 de julho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.689, de 31 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07688",
+   "short": "Lei 7688/2026",
+   "title": "Lei nº 7.688, de 31 de julho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8622",
+   "first_law": "lei-2026-07688",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-05",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8622/lei_no_7.688-2026_-_francisca_lucia_santana.pdf",
+     "sha256": "a25b15906aaed536a7bc93aa2047d936cb679f2cd2ab7f61eb31e08999b882cc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.688 /2026 \"Dispõe sobre outorga do Título de Honra ao Mérito\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica outorgado o Título de Honra ao Mérito a FRANCISCA LUCIA SANTANA.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 03 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 31 de julho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.688, de 31 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07687",
+   "short": "Lei 7687/2026",
+   "title": "Lei nº 7.687, de 31 de julho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8621",
+   "first_law": "lei-2026-07687",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-05",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8621/lei_no_7.687-2026_-_wander_cesar_simon_junior.pdf",
+     "sha256": "36d069a286142cb36bf8d5aa0df0879c08eecdfa8d898b51dabb917809a6203a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.687 /2026 \"Dispõe sobre outorga do Título de Honra ao Mérito\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica outorgado o Título de Honra ao Mérito a WANDER CÉSAR SIMON JÚNIOR.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 03 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 31 de julho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.687, de 31 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07686",
+   "short": "Lei 7686/2026",
+   "title": "Lei nº 7.686, de 31 de julho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8620",
+   "first_law": "lei-2026-07686",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-04",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8620/lei_no_7.686-2026_-_romario_de_almeida.pdf",
+     "sha256": "511396deb75d34c4e028e0178e7b6cbebaf32bd34fc5b885f9f0012fdf1943cf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.686 /2026 \"Dispõe sobre outorga do Título de Honra ao Mérito\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica outorgado o Título de Honra ao Mérito a ROMÁRIO DE ALMEIDA.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 03 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 31 de julho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.686, de 31 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07685",
+   "short": "Lei 7685/2026",
+   "title": "Lei nº 7.685, de 31 de julho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8619",
+   "first_law": "lei-2026-07685",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-04",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8619/lei_no_7.685-2026_-_zeliteia_lucia_montezano_pacheco_de_oliveira.pdf",
+     "sha256": "893a5c85c37b1e24cb1f653cc9fb66ecadc8bbdf9be6280c9dad13d349dc1eee",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.685 /2026 \"Dispõe sobre outorga do Título de Honra ao Mérito\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica outorgado o Título de Honra ao Mérito a ZELITÉIA LÚCIA MONTEZANO PACHECO DE OLIVEIRA.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 03 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 31 de julho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.685, de 31 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07684",
+   "short": "Lei 7684/2026",
+   "title": "Lei nº 7.684, de 31 de julho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8618",
+   "first_law": "lei-2026-07684",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-04",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8618/lei_no_7.684-2026_-_carlos_antonio_baldanza.pdf",
+     "sha256": "86fc3a1329d50638ec3c25b68532640e0ac95b4fa7d5232baf52bfd59bc7ecd9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.684 /2026 \"Dispõe sobre outorga do Título de Honra ao Mérito\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica outorgado o Título de Honra ao Mérito a CARLOS ANTÔNIO BALDANZA.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 03 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 31 de julho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.684, de 31 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07683",
+   "short": "Lei 7683/2026",
+   "title": "Lei nº 7.683, de 31 de julho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8617",
+   "first_law": "lei-2026-07683",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-04",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8617/lei_no_7.683-2026_-_manoel_augusto_de_araujo_neto.pdf",
+     "sha256": "b1e9874ff253ab8a4a8385846c89d7b6056656f324dc723a078ad32b02bdeee9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.683 /2026 \"Dispõe sobre outorga do Título de Cidadania Honorária\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica outorgado o Título de Cidadão Honorário Muriaeense a MANOEL AUGUSTO DE ARAÚJO NETO.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 03 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 31 de julho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.683, de 31 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07682",
+   "short": "Lei 7682/2026",
+   "title": "Lei nº 7.682, de 31 de julho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8616",
+   "first_law": "lei-2026-07682",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-04",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8616/lei_no_7.682-2026_-_antonio_garcia_de_bem.pdf",
+     "sha256": "8b9e96db5559d6be01daec58332e50f94aa86047dcd142ea3f46aeb4688fb481",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.682 /2026 \"Dispõe sobre outorga do Título de Honra ao Mérito\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica outorgado o Título de Honra ao Mérito a ANTÔNIO GARCIA DE BEM.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 03 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 31 de julho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.682, de 31 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07681",
+   "short": "Lei 7681/2026",
+   "title": "Lei nº 7.681, de 31 de julho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8615",
+   "first_law": "lei-2026-07681",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-04",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8615/lei_no_7.681-2026_-_vitor_dias_vasconcelos_de_almeida.pdf",
+     "sha256": "02196e9a199d992b61c19345f28525025eaddb3d26bfe9a06a0f640e9b8951e9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.681 /2026 \"Dispõe sobre outorga do Título de Cidadania Honorária\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica outorgado o Título de Cidadão Honorário Muriaeense a VITOR DIAS VASCONCELOS DE ALMEIDA.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 03 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 31 de julho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.681, de 31 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07680",
+   "short": "Lei 7680/2026",
+   "title": "Lei nº 7.680, de 31 de julho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8614",
+   "first_law": "lei-2026-07680",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-04",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8614/lei_no_7.680-2026_-_enes_candido_damacena_junior.pdf",
+     "sha256": "8d251e23795ce48e4a39993b9e310610d063c0bbdfc51bc5d5db90939bccbe7c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.680 /2026 \"Dispõe sobre outorga do Título de Cidadania Honorária\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica outorgado o Título de Cidadão Honorário Muriaeense a ENES CÂNDIDO DAMACENA JÚNIOR.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 03 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 31 de julho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.680, de 31 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07679",
+   "short": "Lei 7679/2026",
+   "title": "Lei nº 7.679, de 31 de julho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8613",
+   "first_law": "lei-2026-07679",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-04",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8613/lei_no_7.679-2026_-_rodrigo_domingos_rizzo.pdf",
+     "sha256": "b72e6468e6c70c1f2f687db60ebc5fbe946c764e64920e39261e5564740c639c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.679 /2026 \"Dispõe sobre outorga do Título de Cidadania Honorária\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica outorgado o Título de Cidadão Honorário Muriaeense a RODRIGO DOMINGOS RIZZO.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 03 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 31 de julho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.679, de 31 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07678",
+   "short": "Lei 7678/2026",
+   "title": "Lei nº 7.678, de 31 de julho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8612",
+   "first_law": "lei-2026-07678",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-04",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8612/lei_no_7.678-2026_-_felipe_nonato_de_oliveira.pdf",
+     "sha256": "d4f3c5b79e6dcfd9af18b6d63b827bcdd8551333e85bcee06fe11aab032601d7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.678 /2026 \"Dispõe sobre outorga do Título de Cidadania Honorária\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica outorgado o Título de Cidadão Honorário Muriaeense a FELIPE NONATO DE OLIVEIRA.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 03 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 31 de julho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.678, de 31 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07677",
+   "short": "Lei 7677/2026",
+   "title": "Lei nº 7.677, de 31 de julho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8611",
+   "first_law": "lei-2026-07677",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-04",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8611/lei_no_7.677-2026_-_newton_cardoso_junior.pdf",
+     "sha256": "09844f376a1ed6e36221477925e8e9dca37f73775c6197651c3163b614fb826a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.677 /2026 \"Dispõe sobre outorga do Título de Cidadania Honorária\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica outorgado o Título de Cidadão Honorário Muriaeense a NEWTON CARDOSO JÚNIOR.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 03 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 31 de julho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.677, de 31 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07676",
+   "short": "Lei 7676/2026",
+   "title": "Lei nº 7.676, de 31 de julho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8610",
+   "first_law": "lei-2026-07676",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-04",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8610/lei_no_7.676-2026_-_nelson_luiz_carvalho_schachnik.pdf",
+     "sha256": "0349c55119a6feecd78d46d2e6c14532701765fb225471a56acd310693b094a8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.676 /2026 \"Dispõe sobre outorga do Título de Honra ao Mérito\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica outorgado o Título de Honra ao Mérito a NELSON LUIZ CARVALHO SCHACHNIK.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 03 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 31 de julho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.676, de 31 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07675",
+   "short": "Lei 7675/2026",
+   "title": "Lei nº 7.675, de 31 de julho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8609",
+   "first_law": "lei-2026-07675",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-04",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8609/lei_no_7.675-2026_-_myriam_aparecida_de_paula.pdf",
+     "sha256": "a57f22b0b492833db805200c5bf9c882addff159dc3d0e96a91736af02271ef4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.675 /2026 \"Dispõe sobre outorga do Título de Honra ao Mérito\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica outorgado o Título de Honra ao Mérito a MYRIAM APARECIDA DE PAULA.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 03 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 31 de julho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.675, de 31 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07674",
+   "short": "Lei 7674/2026",
+   "title": "Lei nº 7.674, de 31 de julho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8608",
+   "first_law": "lei-2026-07674",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-04",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8608/lei_no_7.674-2026_-_magno_soares_machado.pdf",
+     "sha256": "fa4d86811f9f5f3c047f7a26988b5cc1736b87051b2cf631f28d3a98875cfde9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.674 /2026 \"Dispõe sobre outorga do Título de Honra ao Mérito\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica outorgado o Título de Honra ao Mérito a MAGNO SOARES MACHADO.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 03 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 31 de julho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.674, de 31 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07673",
+   "short": "Lei 7673/2026",
+   "title": "Lei nº 7.673, de 31 de julho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8607",
+   "first_law": "lei-2026-07673",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-04",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8607/lei_no_7.673-2026_-_romero_marques_zanco.pdf",
+     "sha256": "e4e87b596537cbd9c10e2f31cc36d9e3a92b3e144532086a1c6db89fd4fb88f2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.673 /2026 \"Dispõe sobre outorga do Título de Honra ao Mérito\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica outorgado o Título de Honra ao Mérito a ROMERO MARQUES ZANCO.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 03 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 31 de julho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.673, de 31 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07672",
+   "short": "Lei 7672/2026",
+   "title": "Lei nº 7.672, de 31 de julho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8606",
+   "first_law": "lei-2026-07672",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-04",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8606/lei_no_7.672-2026_-_olmaro_cardoso_de_melo.pdf",
+     "sha256": "a9db1212725ff74dffccdda938015144bd4bcf2d3fd227997f9505ee630efb8b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.672 /2026 \"Dispõe sobre outorga do Título de Honra ao Mérito\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica outorgado o Título de Honra ao Mérito a ÓLMARO CARDOSO DE MELO.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 03 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 31 de julho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.672, de 31 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07671",
+   "short": "Lei 7671/2026",
+   "title": "Lei nº 7.671, de 29 de julho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8604",
+   "first_law": "lei-2026-07671",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-07-30",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8604/lei_no_7.671_de_2026-_alteracoes_smds_-_altera_nome_da_secretaria_de_desenvolvimento_social_1.pdf",
+     "sha256": "4deb65d8b64254b0d788e1564ebd3ee88e7ec805e5ea330f17653889568f41c7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N. 7.671 /2026 Dispõe sobre a Secretaria Municipal de Assistência Social, Segurança Alimentar e Habitação de Interesse Social, altera as leis complementares que especifica, dentre outras providências.\nO Prefeito de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## CAPÍTULO I DISPOSIÇÕES GERAIS\nArt. 1º Fica alterado o inciso V do Art. 6º, da Lei Complementar nº 5.373, de 05 de janeiro de 2017, que passa a ter a seguinte redação:\n\"Art. 6º (...)\nV - Secretaria Municipal de Assistência Social, Segurança Alimentar e Habitação de Interesse Social;\n(...)\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica alterado o título da Seção VII, do Capítulo II, e o Art. 17, da Lei Complementar nº 5.373, de 05 de janeiro de 2017, que passa a vigorar com a seguinte redação:\n\"Seção VII Da Secretaria Municipal de Assistência Social, Segurança Alimentar e Habitação de Interesse Social\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "Art. 17. A Secretaria Municipal de Assistência Social, Segurança Alimentar e Habitação de Interesse Social compete, dentre outras atribuições regimentais:\n(...)\nXIV - planejar, formular, coordenar, executar e avaliar a Política Municipal de Segurança Alimentar e Nutricional (SAN), de forma integrada com as demais políticas sociais municipais;\nXV - promover o direito humano à alimentação adequada (DHAA), com foco na garantia do acesso regular e permanente a alimentos de qualidade e em quantidade suficiente, priorizando as famílias e indivíduos em situação de vulnerabilidade e risco social;\nXVI - gerir, implementar e acompanhar os equipamentos públicos de alimentação e nutrição do Município;\nXVII - coordenar a formulação e a execução do Plano Municipal de Segurança Alimentar e Nutricional, assegurando sua consonância com as diretrizes aprovadas pelas conferências municipais e pelo Conselho Municipal de Segurança Alimentar e Nutricional (COMSEA);\nXVIII - promover e articular ações de educação alimentar e nutricional para a população, visando ao incentivo de práticas alimentares saudáveis e ao aproveitamento integral dos alimentos;\nXIX - prestar apoio técnico e administrativo ao funcionamento do Conselho Municipal de Segurança Alimentar e Nutricional (COMSEA) e da Câmara Intersetorial de Segurança Alimentar e Nutricional (CAISAN), garantindo a participação popular e a intersetorialidade do sistema;\nXX - articular e manter atualizado o diagnóstico da situação da insegurança alimentar e nutricional no Município, visando fundamentar o planejamento e o direcionamento das ações governamentais;\nXXI - planejar, promover, coordenar, executar e avaliar a Política Municipal de Habitação de Interesse Social (PMHIS), articulando-a com as políticas municipais de desenvolvimento urbano, assistência social e meio ambiente;\nXXII - formular e atualizar o Plano Local de Habitação de Interesse Social, garantindo sua consonância com o Plano Diretor Municipal, com o Estatuto da Cidade e com as diretrizes do Conselho Municipal de Habitação;\nXXIII - acompanhar a gestão do Fundo Municipal de Habitação de Interesse Social (FMHIS) realizada pelo conselho gestor respectivo;\nXXIV - coordenar e implementar procedimentos de Regularização Fundiária Urbana de Interesse Social (Reurb-S), visando à titulação e à integração sociourbanística de núcleos urbanos informais ocupados por população de baixa renda;\nXXV - planejar e gerir a produção, aquisição, melhoria ou ampliação de unidades habitacionais de interesse social, em articulação com programas habitacionais das esferas estadual e federal;\nXXVI - realizar o cadastramento, a seleção e a hierarquização das famílias beneficiárias de programas habitacionais de interesse social, observando os critérios legais e de vulnerabilidade socioeconômica;\nXXVII - executar o trabalho técnico social pré e pós-ocupação junto às famílias beneficiadas por empreendimentos habitacionais de interesse social, promovendo o fortalecimento comunitário e o acesso aos serviços públicos essenciais;\nXXVIII - articular a identificação e a destinação de terras públicas ou vazios urbanos municipais para a implantação de empreendimentos voltados à habitação social, em consonância com a função social da propriedade;\nXXIX - prestar suporte técnico e operacional ao funcionamento do Conselho Municipal de Habitação de Interesse Social, garantindo a gestão democrática e o controle social da política pública habitacional.\"\nArt. 3º Fica alterado o Anexo I, da Lei Municipal nº 4.182, de 28 de dezembro de 2011, que passa a vigorar com a seguinte redação:\nANEXO I ADMINISTRAÇÃO DIRETA MUNICIPAL Quadro dos Cargos Comissionados Executivos de Direção Superior (DS) DENOMINAÇÃO DOS CARGOS CÓDIGO QTD.\nRECRUTAMENTO (...) Secretário Municipal de Assistência Social, Segurança Alimentar e Habitação de Interesse Social omissis omissis omissis (...) TOTAL omissis\nArt. 4º Fica alterado o Anexo V, da Lei Municipal n.º 7.158, de 03 de dezembro de 2024, que passa a vigorar com a seguinte redação:\nANEXO V TABELA DE COTAS DE CARGOS COMISSIONADOS EXECUTIVOS (CCE) E DE FUNÇÕES COMISSIONADAS EXECUTIVAS (FCE) POR ÓRGÃO ÓRGÃOS COTAS (CCE) COTAS (FCE) (...) ASSISTÊNCIA SOCIAL, SEGURANÇA ALIMENTAR E HABITAÇÃO DE INTERESSE SOCIAL omissis omissis (...) TOTAL omissis omissis\nArt. 5º As despesas decorrentes da execução desta Lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.\nArt. 6º Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nMANDO, PORTANTO, a todas as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 29 de julho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.671, de 29 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07670",
+   "short": "Lei 7670/2026",
+   "title": "Lei nº 7.670, de 23 de junho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8599",
+   "first_law": "lei-2026-07670",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-06-24",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8599/lei_no_7.670_de_2026_-_convenio_-_municipio_x_asmolar_brasil.pdf",
+     "sha256": "334b3e0508b138a3ac60d74bce77dcb3339e4b165b8a548c96589539593f2b3e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.670 /2026 Autoriza o Município de Muriaé a firmar Convênio com a Associação Moralar Brasil - ASMOLAR Brasil.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica o Chefe do Poder Executivo Municipal autorizado a firmar convênio com a ASSOCIAÇÃO MORALAR BRASIL - ASMOLAR BRASIL, pessoa jurídica de direito privado sem fins lucrativos, declarada de utilidade pública municipal pela Lei Municipal nº 7.144/2024, inscrita no CNPJ sob o nº 22.659.564/0001-73, com sede no Município de Muriaé/MG, para transferência de recursos financeiros no valor de até R$ 250.000,00 (duzentos e cinquenta mil reais), destinados ao fortalecimento e à ampliação da capacidade operacional da entidade na execução de ações, atividades e projetos de interesse público e social.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. Os bens permanentes eventualmente adquiridos, produzidos ou transformados com recursos da parceria deverão ser relacionados, identificados e utilizados na consecução do objeto.\nParágrafo único. A entidade parceira não poderá alienar, ceder, gravar, locar ou emprestar os bens permanentes adquiridos com recursos públicos, salvo autorização expressa e motivada da Administração Pública Municipal, nos limites da legislação aplicável.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. As despesas decorrentes da implementação deste convênio correrão por conta de dotação orçamentária consignada no orçamento vigente.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 23 de junho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.670, de 23 de junho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07669",
+   "short": "Lei 7669/2026",
+   "title": "Lei nº 7.669, de 23 de junho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8598",
+   "first_law": "lei-2026-07669",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-06-24",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8598/lei_no_7.669_de_2026_-_autoriza_convenio_com_o_tjmg.pdf",
+     "sha256": "1c1a45f4f7e6752474c1e5675ff5b9d86f30fff51b686d49fc815a3d65054761",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.669 /2026 \"Autoriza o Poder Executivo Municipal a celebrar convênio com o Tribunal de Justiça do Estado de Minas Gerais para a realização de perícias biopsicossociais por equipe multiprofissional nas ações de curatela, e dá outras providências.\"\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo Municipal autorizado a celebrar convênio com o Tribunal de Justiça do Estado de Minas Gerais (TJMG) para a implantação de projeto-piloto de realização de perícias biopsicossociais por equipe multiprofissional nas ações de curatela em trâmite na referida unidade jurisdicional.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O convênio de que trata esta Lei terá por objeto a cooperação técnica e operacional entre os partícipes para a realização de avaliações biopsicossociais interdisciplinares, em conformidade com a Lei Federal nº 13.146, de 6 de julho de 2015 (Estatuto da Pessoa com Deficiência), com a Convenção sobre os Direitos das Pessoas com Deficiência, internalizada pelo Decreto Federal nº 6.949, de 25 de agosto de 2009, e com o Código de Processo Civil.\nParágrafo único. A equipe multiprofissional será composta, no mínimo, por profissionais das áreas de psicologia, serviço social, medicina e enfermagem, podendo ser complementada por outros especialistas conforme a necessidade e a disponibilidade técnica.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Para a execução do convênio, o Poder Executivo Municipal fica autorizado a contratar os serviços especializados por meio do Consórcio Intermunicipal de Saúde da Região Leste do Sul de Minas (CISLESTE), ou por outro instrumento de contratação compatível com a legislação vigente, observada a prévia disponibilidade orçamentária e financeira.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As despesas decorrentes da execução desta Lei correrão à conta de dotações orçamentárias próprias, podendo ser suplementadas se necessário, observados os limites estabelecidos na Lei de Diretrizes Orçamentárias e na legislação fiscal vigente.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 23 de junho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.669, de 23 de junho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07668",
+   "short": "Lei 7668/2026",
+   "title": "Lei nº 7.668, de 23 de junho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8597",
+   "first_law": "lei-2026-07668",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-06-24",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8597/lei_no_7.668_de_2026_-_ppa_-r_699.92300.pdf",
+     "sha256": "866102bb19ab2ec32dff4f8b997a49a5a4bfa5520e455870e59f83b3b2c65d5b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei nº 7.668 /2026 \"Acrescenta ação às Metas Físicas da Lei nº 7.478 de 28 de outubro de 2025, Plano Plurianual do Município de Muriaé\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal, autorizado a acrescentar às Metas Físicas da Lei 7.478/25 os seguintes projetos:\nPROGRAMA: 0040 - MÉDIA E ALTA COMPLEXIDADE HOSPITALAR E AMBULATORIAL\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 23 de junho de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.668, de 23 de junho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07667",
+   "short": "Lei 7667/2026",
+   "title": "Lei nº 7.667, de 23 de junho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8596",
+   "first_law": "lei-2026-07667",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-06-24",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8596/lei_no_7.667_de_2026-_ldo_-_r_699.92300.pdf",
+     "sha256": "2b30185b6badfdd5771d8a8df24d6a1b5ef66418ce8e974ab32eb96603d962a9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei nº 7.667 /2026 \"Acrescenta dispositivo à Lei Municipal nº 7.294 de 11 de junho de 2025\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - O Anexo III da Lei nº 7.294/2025, fica acrescido da seguinte alteração:\nSAÚDE Projeto Atividade: 1.735 - POLÍTICA DE ACESSO ELETIVO - AQUISIÇÃO DE VEÍCULOS - RES. 11032/26\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 23 de junho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.667, de 23 de junho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07666",
+   "short": "Lei 7666/2026",
+   "title": "Lei nº 7.666, de 23 de junho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8595",
+   "first_law": "lei-2026-07666",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-06-24",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8595/lei_no_7.666_de_2026_-_abertura_de_credito_especial_-_excesso_-_r_699.92300.pdf",
+     "sha256": "889f2843e975a3afd4482c61de1ba541244f4efaa9eca191ffc33e10fa8ec887",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei nº 7.666 /2026 \"Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Especial na Lei Orçamentária nº 7.518, de 15 de dezembro de 2025\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal autorizado a proceder, por ato próprio, a abertura de Crédito Adicional Especial, conforme art. 41, inciso II, da Lei nº 4.320/64, na importância de R$ 699.923,00 (seiscentos e noventa e nove mil, novecentos e vinte e três reais), conforme especificação abaixo.\n02 - EXECUTIVO 06 - SECRETARIA MUNICIPAL DE SAÚDE 01 - FMS - FUNDO MUNICIPAL DE SAÚDE - VINCULADOS 0010.0302.0040.1735 - POLÍTICA DE ACESSO ELETIVO - AQUISIÇÃO DE VEÍCULOS - RES. 11032/26 2430 3449052000000000000 - Equipamentos e material permanente 16210000099 R$ 699.923,00 __________________________________________________________________ TOTAL R$ 699.923,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Para o atendimento do crédito transcrito no artigo anterior deste ato, fica igualmente a Chefia do Poder Executivo Municipal, autorizada a utilizar como recursos aqueles provenientes de Excesso de Arrecadação, R$ 699.923,00 (seiscentos e noventa e nove mil, novecentos e vinte e três reais) conta Banco do Brasil 001.0286-0.86659-8, conforme art. 43, § 1º, inciso II da Lei 4.320/64.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Os créditos das dotações constantes desta lei poderão ser anulados ou suplementados, caso necessário, no decorrer do exercício financeiro de 2026.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 23 de junho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.666, de 23 de junho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07665",
+   "short": "Lei 7665/2026",
+   "title": "Lei nº 7.665, de 23 de junho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8594",
+   "first_law": "lei-2026-07665",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-06-24",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8594/lei_no_7.665_de_2026-_ldo_-_r_892.52994.pdf",
+     "sha256": "e424c50703d765b948bf24c5ee01086c85cada47ecb48a07982cb252a69e570c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei nº 7.665 /2026 \"Acrescenta dispositivo à Lei Municipal nº 7.294 de 11 de junho de 2025\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - O Anexo III da Lei nº 7.294/2025, fica acrescido da seguinte alteração:\nSAÚDE Projeto Atividade: 2.753 - CUSTEIO DE MEDICAMENTOS DO ELENCO COMPLEMENTAR - RES. 11.005/26 Projeto Atividade: 2.754 - ATENÇÃO PRIMÁRIA DESPESAS DIVERSAS Projeto Atividade: 2.755 - FIM DA TUBERCULOSE COMO PROBLEMA DE SAÚDE PÚBLICA - RES. 8.161/22 Projeto Atividade: 2.756 - PROGRAMAS VIGIDESASTRES Projeto Atividade: 2.757 - PROGRAMA VIGILÂNCIA EM SAÚDE AMBIENTAL - RES.\n10.598/25\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 23 de junho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.665, de 23 de junho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07660",
+   "short": "Lei 7660/2026",
+   "title": "Lei nº 7.660, de 22 de junho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8591",
+   "first_law": "lei-2026-07660",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-06-23",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8591/lei_no_7.660_de_2026_-altera_a_lei_no_5.108_de_14_de_dezembro_de_2015_e_da_outras_providencias_-_captura_e_recolhimento_de_animais_pelo_ccz_1.pdf",
+     "sha256": "0e7dea95ead40bb0613cc79749d25b55a947a9acc2c4f1450b711f7525e0754a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.660 / 2026 \"Altera a Lei nº 5.108, de 14 de dezembro de 2015, e dá outras providencias.'' O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Altera o parágrafo 2º \"caput\" do Artigo 25 da Lei nº 5.108/2015, que passa a vigorar com a seguinte redação:\n\"Art. 25. (...)\nI - (...)\nII - (...)\nIII- (...)\nIV - (...)\nV - (...)\nVI - (...)\n§1º - (...)\n§2º- A captura e o recolhimento dos animais para o Centro de Controle de Zoonoses quando verificada a incidência dos incisos III e VI será efetivado pelo centro de Controle de Zoonoses da Secretaria Municipal de Saúde.\n§3º - (...)\n§4º - (...)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Permanecem inalteradas as demais disposições.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 22 de junho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.660, de 22 de junho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07659",
+   "short": "Lei 7659/2026",
+   "title": "Lei nº 7.659, de 17 de junho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8589",
+   "first_law": "lei-2026-07659",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-06-18",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8589/lei_no_7.659_de_2026_-_incluir_o_dia_municipal_do_orgulho_autista_no_calendario_oficial_do_municipio.pdf",
+     "sha256": "c912f7f52da449afd573fbcf071185c3b728a04686e5e23a808059200b9655c2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.659 /2026 \"Altera a Lei Municipal nº 5.934, de 06 de dezembro de 2019, para incluir o Dia Municipal do Orgulho Autista no Calendário Oficial do Município de Muriaé.'' O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Altera o artigo 32 da Lei Municipal nº 5.934, de 06 de dezembro de 2019, com a seguinte redação:\n\"Art. 32. Fica instituído no Calendário Oficial do Município de Muriaé a Semana Municipal de Conscientização sobre o Autismo (SEMAUTI), a ser celebrada na semana do \"Dia Mundial do Autismo\", comemorado em 02 de abril de cada ano, bem como, o Dia Municipal do Orgulho Autista, a ser celebrado em 18 de junho de cada ano, em consonância com a Lei Federal nº 13.652, de 13 de abril de 2018, alterada pela Lei Federal nº 15.365, de 2026.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 17 de junho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.659, de 17 de junho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07658",
+   "short": "Lei 7658/2026",
+   "title": "Lei nº 7.658, de 16 de junho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8585",
+   "first_law": "lei-2026-07658",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-06-17",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8585/lei_no_7.658_de_2026_-_fomento_-_muriae_x_cdl.pdf",
+     "sha256": "7d52d15590f7f18e85ba3f86fece6e8bdb44410a6b951dd71ff721164b8f65a8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.658 /2026 Autoriza o Município de Muriaé a celebrar Termo de Fomento com a Câmara de Dirigentes Lojistas de Muriaé - CDL/ACE Mais.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica o Chefe do Poder Executivo Municipal autorizado, por intermédio da Secretaria Municipal de Desenvolvimento Econômico e Inovação Social, a celebrar termo de fomento com a CÂMARA DE DIRIGENTES LOJISTAS DE MURIAÉ - CDL/ACE MAIS, associação privada sem fins lucrativos, inscrita no CNPJ sob o n.º 20.302.311/0001-12, para a transferência de recursos financeiros no valor de R$71.315,00 (setenta e um mil trezentos e quinze reais), destinados à execução do projeto \"Minha Vez no Comércio\", voltado à oferta de cursos gratuitos de capacitação profissional para fortalecimento do comércio local.\nParágrafo único. A parceria de que trata esta Lei observará as disposições da Lei Federal n.º 13.019, de 31 de julho de 2014, e demais normas aplicáveis\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. As despesas decorrentes da implementação deste convênio correrão por conta de dotação orçamentária consignada no orçamento vigente.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 16 de junho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.658, de 16 de junho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07657",
+   "short": "Lei 7657/2026",
+   "title": "Lei nº 7.657, de 16 de junho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8584",
+   "first_law": "lei-2026-07657",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-06-17",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8584/lei_no_7.657_de_2026_-_fomento_-_fundarte_x_fsma.pdf",
+     "sha256": "2a9382a4d22eab8e936fef1a055ee99460cefe585395d140081261ed87aef497",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.657 / 2026 Autoriza o Município de Muriaé, por intermédio da FUNDARTE, a celebrar Termo de Fomento com a Associação dos Franciscanos de Santa Maria dos Anjos - FSMA.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica o Chefe do Poder Executivo Municipal autorizado, por intermédio da Fundação de Cultura e Artes de Muriaé - FUNDARTE, a celebrar termo de fomento com a ASSOCIAÇÃO DOS FRANCISCANOS DE SANTA MARIA DOS ANJOS - FSMA, associação privada sem fins lucrativos, inscrita no CNPJ sob o n.º 11.659.400/0001-20, para a transferência de recursos financeiros no valor de R$65.000,00 (sessenta e cinco mil reais), destinados à execução do projeto \"Implantação do Espaço Cultural Vila Franciscana\", como centro comunitário voltado à promoção da cultura, leitura, educação e valorização dos saberes populares.\nParágrafo único. A parceria de que trata esta Lei observará as disposições da Lei Federal n.º 13.019, de 31 de julho de 2014, e demais normas aplicáveis.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. As despesas decorrentes da implementação deste convênio correrão por conta de dotação orçamentária consignada no orçamento vigente.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 16 de junho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.657, de 16 de junho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07651",
+   "short": "Lei 7651/2026",
+   "title": "Lei nº 7.651, de 11 de junho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8574",
+   "first_law": "lei-2026-07651",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-06-12",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8574/lei_no_7.651_de_2026_-_aquisicao_de_alimentos_da_agricultura_familiar_-_paa.pdf",
+     "sha256": "b44ed8ea395537ed3b68e239815bd3a8fef61032ec94acc2d1ec313583e6986e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº. 7.651 /2026 INSTITUI A POLÍTICA MUNICIPAL DE AQUISIÇÃO DE ALIMENTOS DA AGRICULTURA FAMILIAR - PAA FAMILIAR, NO MUNICÍPIO DE MURIAÉ E DÁ OUTRAS PROVIDÊNCIAS. O PREFEITO MUNICIPAL DE MURIAÉ:\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica instituída a Política Municipal de Aquisição de Alimentos da Agricultura Familiar - PAA Familiar, voltada aos agricultores familiares e às organizações de agricultores familiares no Município de Muriaé.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. São objetivos da Política Municipal de Aquisição de Alimentos da Agricultura Familiar - PAA Familiar:\nI - Fomentar a agricultura familiar por meio da organização, modernização e estímulo à produção sustentável, promovendo a inclusão econômica e social dos agricultores, o desenvolvimento rural sustentável e a redução das desigualdades no campo;\nII - Facilitar o escoamento da produção da agricultura familiar e ampliar o acesso a mercados, contribuindo para a prática de preços justos e sustentáveis, mediante o fortalecimento dos circuitos curtos de comercialização e a valorização do produtor local;\nIII - Promover o acesso à alimentação adequada e saudável em quantidade, qualidade e regularidade, especialmente às populações em situação de insegurança alimentar e nutricional, com base no direito humano à alimentação e na promoção da soberania alimentar;\nIV - Favorecer a aquisição de produtos da agricultura familiar nas compras públicas, especialmente por órgãos municipais, como estratégia de abastecimento alimentar, fortalecimento das economias locais e incentivo à permanência do produtor no meio rural;\nV - Estimular o consumo de alimentos saudáveis, sustentáveis e culturalmente adequados, valorizando os hábitos alimentares locais e regionais, bem como incentivando a comercialização direta entre produtores e consumidores;\nVI - Promover e valorizar a biodiversidade, a produção orgânica e agroecológica, incentivando práticas sustentáveis de uso e conservação dos recursos naturais, com vistas ao desenvolvimento rural sustentável e à preservação ambiental;\nVII - Valorizar os produtos da sociobiodiversidade e incentivar experiências locais de manejo e conservação de variedades tradicionais e locais, promovendo a identidade cultural, a sustentabilidade e o fortalecimento das comunidades rurais;\nVIII - Incentivar a sucessão rural, promovendo políticas e ações voltadas à permanência das novas gerações no campo, mediante apoio técnico, capacitação, acesso à renda e fortalecimento da atividade agrícola familiar.\nParágrafo único. Na implementação do PAA, o Município de Muriaé prezará pela equidade no tratamento ao agricultor familiar, respeitando os aspectos de gênero, geração e etnia.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Para os fins desta Lei, consideram-se agricultores familiares:\nI - o residente no meio rural que atenda aos requisitos previstos no art. 3º da Lei Federal nº 11.326, de 24 de julho de 2006;\nII - o residente em área urbana e periurbana.\n§ 1º São também considerados agricultores familiares os silvicultores, aquicultores, extrativistas, pescadores artesanais, indígenas e integrantes de comunidades tradicionais a que se refere o § 2º do art. 3º da Lei Federal nº 11.326, de 2006.\n§ 2º A condição de agricultor familiar deverá ser comprovada mediante uma das seguintes opções:\nI - documento de aptidão a políticas públicas federais direcionadas à agricultura familiar;\nII - declaração expedida pelo órgão estadual competente ou entidade por ele credenciada.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. A coordenação e execução do PAA Familiar observarão a estrutura administrativa definida pelo Poder Executivo.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º. O Poder Executivo poderá estabelecer, em regulamento, instâncias e procedimentos de controle social para acompanhamento da execução do PAA Familiar.\nParágrafo único. O Conselho Municipal de Segurança Alimentar e Nutricional Sustentável de Muriaé - COMSAM-MURIAÉ poderá participar das instâncias de controle social relacionadas ao programa.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º. Dos recursos destinados à compra institucional de gêneros alimentícios in natura ou manufaturados e de sementes, o Município buscará observar o percentual mínimo 30% (trinta por cento) na aquisição direta de produtos de agricultores familiares ou de suas organizações, para os seguintes fins:\nI - ações de promoção de segurança alimentar e nutricional;\nII - abastecimento da rede socioassistencial do Município, inclusive dos Centros de Referência de Assistência Social (CRAS), Centros de Referência Especializados de Assistência Social (CREAS), Centros de Atenção Psicossocial (CAPS), restaurantes populares e demais equipamentos públicos destinados à promoção da assistência social, da segurança alimentar e nutricional e da proteção social;\nIII - abastecimento de estabelecimentos de alimentação e nutrição;\nIV - abastecimento da rede pública de educação básica, bem como da rede filantrópica, comunitária e confessional de ensino que recebam recursos públicos;\nV - abastecimento das demais instituições públicas com fornecimento regular de refeições, tais como unidades do sistema de saúde e demais equipamentos públicos;\nVI - atendimento de demandas de consumo de alimentos por parte dos órgãos e entidades da administração pública municipal;\nVII - aquisição e distribuição de sementes de cultivar local, tradicional ou crioula, entre os agricultores familiares.\n§ 1º A aquisição será realizada com dispensa de licitação, mediante chamada pública, desde que:\nI - os preços sejam compatíveis com os vigentes no mercado local ou regional;\nII - os alimentos e sementes adquiridos sejam de produção do agricultor familiar.\n§ 2º A observância do percentual mínimo poderá ser dispensada nas seguintes hipóteses:\nI - ausência de propostas de agricultores familiares ou suas organizações;\nII - impossibilidade de emissão de documento fiscal correspondente;\nIII - inviabilidade de fornecimento regular e constante;\nIV - perdas de produção por pragas ou desastres naturais;\nV - ausência de condições higiênico-sanitárias adequadas.\n§ 3º Produtos agroecológicos ou orgânicos poderão ter acréscimo de até 30% (trinta por cento) no preço em relação a produtos convencionais, conforme art. 17 da Lei Federal nº 12.512/2011.\n§ 4º São sementes de cultivar local, tradicional ou crioula aquelas reconhecidas por:\nI - inscrição no Cadastro Nacional de Cultivares Tradicionais, Locais ou Crioulas - CNC;\nII - certificado do Programa Certifica Minas, emitido pelo Instituto Mineiro de Agropecuária - IMA;\nIII - declaração de origem e qualidade emitida por órgão estadual competente.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º. Nos contratos de fornecimento de alimentação firmados pelo Município, o contratado observará, se possível, a aplicação de 30% (trinta por cento) dos recursos para aquisição direta de produtos de agricultores familiares.\nParágrafo único. Essa obrigação se aplica a contratos firmados a partir da publicação desta Lei, sempre que houver viabilidade operacional e disponibilidade de produção local.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º .O valor anual máximo a ser pago por agricultor familiar será definido em Decreto Municipal.\nParágrafo único. Para organizações, o valor será o previsto no caput multiplicado pelo número de filiados.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º. A análise e classificação das propostas nas chamadas públicas poderá levar em consideração critérios de priorização relacionados a:\nI - agricultores familiares de Muriaé;\nII - comunidades tradicionais, quilombolas e indígenas;\nIII - assentamentos da reforma agrária;\nIV - grupos de mulheres;\nV - produção agroecológica ou orgânica;\nVI - jovens agricultores familiares.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. O acesso às informações relativas à execução do PAA Familiar observará a legislação aplicável à transparência e ao acesso à informação.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. O órgão competente do Executivo poderá instituir cadastro municipal de agricultores familiares e suas organizações, ou adotará banco de dados contendo informações sobre eles, bem como sobre oferta e demanda de produtos.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. O Poder Executivo poderá promover, observada a disponibilidade orçamentária e financeira, ações de assistência técnica, capacitação e apoio logístico aos agricultores familiares participantes do programa.\n"
+      },
+      "art-0013": {
+       "label": "Art 13",
+       "kind": "article",
+       "text": "Art 13. O Poder Executivo regulamentará esta Lei no prazo de até 120 (cento e vinte) dias.\n"
+      },
+      "art-0014": {
+       "label": "Art 14",
+       "kind": "article",
+       "text": "Art 14. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 11 de junho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.651, de 11 de junho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07645",
+   "short": "Lei 7645/2026",
+   "title": "Lei nº 7.645, de 11 de junho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8573",
+   "first_law": "lei-2026-07645",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-06-12",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8573/lei_no_7.645_de_2026_-dispoe_sobre_a_organizacao_e_o_disciplinamento_de_areas_publicas_destinadas_ao_embarque_e_desembarque_de_passageiros_app.pdf",
+     "sha256": "d964091717bc5ad7d797430863158fb88475a35349369816d07552c34ec84458",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.645 /2026 Dispõe sobre a organização e o disciplinamento de áreas públicas destinadas ao embarque e desembarque de passageiros por veículos de transporte individual privado remunerado, inclusive por meio de plataformas digitais, bem como sobre a instituição de áreas específicas para essa finalidade no âmbito do Município de Muriaé, e dá outras providências.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º. Fica instituído, no âmbito do Município de Muriaé, a organização e disciplinamento de áreas públicas destinadas ao embarque e desembarque de passageiros por veículos de transporte individual privado remunerado, inclusive por meio de plataformas digitais, bem como a criação de áreas específicas para tal finalidade, nos termos desta Lei.\n"
+      },
+      "art-0002": {
+       "label": "Art.2º",
+       "kind": "article",
+       "text": "Art.2º. A utilização das áreas referidas no art. 1º observará os seguintes requisitos:\nI - o condutor deverá permanecer obrigatoriamente no interior do veículo durante todo o período de permanência na vaga;\nII - a parada será exclusivamente para embarque e desembarque de passageiros, sendo vedada a utilização para estacionamento prolongado;\nIII - o veículo deverá respeitar o tempo máximo de permanência definido em regulamentação;\nIV - a utilização da vaga não poderá obstruir ou prejudicar a fluidez do trânsito, a acessibilidade, a segurança de pedestres ou o uso regular da via por outros veículos.\n"
+      },
+      "art-0003": {
+       "label": "Art.3º",
+       "kind": "article",
+       "text": "Art.3º. O disposto nesta Lei aplica-se às áreas públicas destinadas ao embarque e desembarque e às áreas específicas criadas pelo Poder Público para essa finalidade, não implicando alteração da destinação das vagas de carga e descarga previstas na legislação de trânsito.\n"
+      },
+      "art-0004": {
+       "label": "Art.4º",
+       "kind": "article",
+       "text": "Art.4º. A autoridade municipal de trânsito poderá, mediante regulamentação própria:\nI - delimitar horários em que a permissão será válida, especialmente em períodos de menor demanda de operações de carga e descarga;\nII - restringir a utilização da parada por veículos de aplicativo em áreas de especial interesse logístico ou onde haja comprovada demanda contínua por operações de carga;\nIII - instituir áreas de uso compartilhado, em horários específicos, entre operações de carga e descarga e embarque e desembarque de passageiros, observada a regulamentação técnica e a sinalização adequada.\nIV - definir locais prioritários de implantação, especialmente em regiões de grande circulação, como os bairros do Centro, Barra e Dornelas\nV - O Poder Executivo poderá instituir e sinalizar áreas específicas destinadas: à carga e descarga de mercadorias; ao embarque e desembarque de passageiros; ao uso compartilhado, conforme critérios técnicos de mobilidade urbana.\n"
+      },
+      "art-0005": {
+       "label": "Art.5º",
+       "kind": "article",
+       "text": "Art.5º. O descumprimento do disposto nesta Lei sujeitará o condutor às sanções administrativas previstas no Código de Trânsito Brasileiro, sem prejuízo das penalidades previstas em outras normas aplicáveis.\n"
+      },
+      "art-0006": {
+       "label": "Art.6º",
+       "kind": "article",
+       "text": "Art.6º. Esta Lei tem caráter permanente e não altera a destinação primária das vagas de carga e descarga, que continuam prioritariamente destinadas aos veículos de transporte de carga.\n"
+      },
+      "art-0007": {
+       "label": "Art.7º",
+       "kind": "article",
+       "text": "Art.7º. Esta Lei entra em vigor na data de sua publicação, revogando a Lei nº 7.259/2025.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 11 de junho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.645, de 11 de junho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07654",
+   "short": "Lei 7654/2026",
+   "title": "Lei nº 7.654, de 9 de junho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8577",
+   "first_law": "lei-2026-07654",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-06-10",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8577/lei_no_7.654_de_2026-_da_denominacao_de_escola_maria_helena_navarro_de_aquino_a_unidade_de_ensino_publico_municipal.pdf",
+     "sha256": "df11e2fcdb16f4a6231ff0ab615dead29796230d14b2e11c04abf62a4eb4c06f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.654 /2026 Dá denominação de Maria Helena Navarro de Aquino a unidade de ensino público municipal a ser edificada neste Município e dá outras providências.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica oficializado e denominado, por força desta Lei, de \"Escola Municipal Maria Helena Navarro de Aquino\", a unidade de ensino público municipal a ser edificada nos lotes 08 e 09, quadra A, Bairro Villa Real, neste Município.\nParágrafo único: A denominação prevista no caput deste artigo produzirá efeitos a partir da data de inauguração da referida unidade escolar.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. O Poder Executivo deverá comunicar aos órgãos e concessionárias de serviços públicos, bem como determinar a confecção de placa indicativa, afixando-a no referido local.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 09 de junho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.654, de 9 de junho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07653",
+   "short": "Lei 7653/2026",
+   "title": "Lei nº 7.653, de 9 de junho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8576",
+   "first_law": "lei-2026-07653",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-06-10",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8576/lei_no_7.653_de_2026_-_simam.pdf",
+     "sha256": "48a01d7895cef1be09e9d6bda920831e49fcf1e7aa7477f15f0fc81851804d6d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº. 7.653 /2026 Institui o Sistema Municipal de Avaliação e Monitoramento da Aprendizagem da Rede Municipal de Ensino de Muriaé - SIMAM e dá outras providências.\nO PREFEITO MUNICIPAL DE MURIAÉ, Estado de Minas Gerais, no uso de suas atribuições legais, faz saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica instituído o Sistema Municipal de Avaliação e Monitoramento da Aprendizagem - SIMAM, no âmbito da Rede Municipal de Ensino de Muriaé, com a finalidade de avaliar, monitorar e promover a melhoria da qualidade da educação, assegurando a equidade, a eficiência e a aprendizagem dos estudantes da Educação Básica, compreendendo a Educação Infantil e o Ensino Fundamental, em todas as suas etapas e modalidades.\nParágrafo único. O SIMAM integra o Sistema Municipal de Ensino de Muriaé, constituindo-se como instrumento permanente de gestão, monitoramento e melhoria da qualidade da educação.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. O SIMAM produzirá dados, indicadores e evidências educacionais que subsidiarão a formulação, o monitoramento e a avaliação das políticas públicas educacionais do município, com vistas a:\nI - Garantir a qualidade da oferta educacional;\nII - Promover a equidade na aprendizagem dos estudantes;\nIII - Estabelecer e acompanhar metas educacionais;\nIV - Orientar a tomada de decisão no âmbito da gestão pedagógica;\nV - Fortalecer a cultura de uso de dados nas unidades escolares e na Secretaria Municipal de Educação.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. A aplicação do SIMAM será de caráter obrigatório e abrangerá todas as unidades escolares da Rede Municipal de Ensino de Muriaé, considerando as diferentes etapas e modalidades da Educação Básica.\n§1º. As avaliações do SIMAM serão realizadas ao longo do ano letivo, conforme calendário definido pela Secretaria Municipal de Educação, assegurando, no mínimo:\nI - Duas aplicações anuais para os estudantes do Ensino Fundamental;\nII - Instrumentos avaliativos específicos para a Educação Infantil, respeitando suas características e finalidades pedagógicas.\n§2º. Os objetivos de conhecimento e as habilidades contemplados nas avaliações do SIMAM serão definidos pela equipe pedagógica da Secretaria Municipal de Educação e deverão, obrigatoriamente:\nI - Estar alinhados ao Referencial Curricular do Município de Muriaé;\nII - Considerar os direitos de aprendizagem e desenvolvimento dos estudantes;\nIII - observar as diretrizes da Base Nacional Comum Curricular - BNCC.\n§3º. O SIMAM será constituído pelos seguintes instrumentos de avaliação:\nI - Avaliação da Educação Infantil, com foco em manifestações de escrita espontânea que evidenciem o desenvolvimento das crianças;\nII - Avaliação Municipal do Ensino Fundamental (1º aos 9º anos) - Avalia Muriaé, contemplando, prioritariamente, os componentes curriculares de Língua Portuguesa e Matemática;\nIII - Avaliações de fluência em leitura, destinadas aos estudantes do 2º ao 9º ano do Ensino Fundamental;\nIV - Ditado conceitual, aplicado aos estudantes do 1º ao 3º ano do Ensino Fundamental, como instrumento de acompanhamento do processo de alfabetização;\nV - Produção de texto, destinada aos estudantes do 4º e 5º anos do Ensino Fundamental, visando avaliar competências de escrita;\nVI - Avaliações externas oficiais, instituídas pela Secretaria de Estado de Educação de Minas Gerais e pelo Ministério da Educação.\n§4º. Após a realização de cada etapa do SIMAM, as unidades escolares, em articulação com a equipe técnica da Secretaria Municipal de Educação, deverão analisar os resultados obtidos, com o objetivo de:\nI - Identificar avanços e dificuldades no processo de ensino e aprendizagem;\nII - Mapear as habilidades não consolidadas pelos estudantes;\nIII - subsidiar a tomada de decisões pedagógicas.\n§5º. Com base na análise dos resultados, as unidades escolares deverão elaborar e executar Plano de Intervenção Pedagógica, contendo estratégias, metas e ações voltadas à superação das dificuldades de aprendizagem identificadas, com acompanhamento sistemático da Secretaria Municipal de Educação\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. O SIMAM constitui-se como um sistema de avaliação em larga escala, de caráter diagnóstico e formativo, com a finalidade de analisar a qualidade da oferta educacional e o desenvolvimento da aprendizagem dos estudantes da Rede Municipal de Ensino de Muriaé.\nParágrafo único. Na Educação Infantil, a avaliação deverá respeitar as especificidades dessa etapa, com caráter formativo, qualitativo e contínuo, sem finalidade classificatória, considerando os registros pedagógicos e os direitos de aprendizagem e desenvolvimento das crianças.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º. A Secretaria Municipal de Educação publicará, anualmente, por meio de ato normativo próprio, o cronograma de aplicação das avaliações do SIMAM, contendo:\nI - O período de realização das avaliações;\nII - As etapas e modalidades de ensino contempladas;\nIII - Os instrumentos e componentes curriculares a serem avaliados;\nIV - O público-alvo;\nV - Os procedimentos de aplicação, correção e divulgação dos resultados.\nParágrafo único. O cronograma deverá ser divulgado com antecedência mínima que possibilite o adequado planejamento das unidades escolares.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º. Compete à Secretaria Municipal de Educação:\nI - Coordenar, orientar e supervisionar a implementação do SIMAM;\nII - Elaborar, aplicar e sistematizar os instrumentos de avaliação;\nIII - Garantir a devolutiva dos resultados às unidades escolares;\nIV - Promover formação continuada para análise e uso pedagógico dos dados;\nV - Acompanhar e monitorar a execução dos planos de intervenção pedagógica;\nVI - Assegurar a articulação do SIMAM com as avaliações externas estaduais e nacionais.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º. Compete ao Conselho Municipal de Educação de Muriaé, no âmbito de suas atribuições:\nI - Acompanhar a implementação do SIMAM;\nII - Emitir orientações e pareceres, quando necessário;\nIII - apreciar questões relacionadas à aplicação desta Lei.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º. A Secretaria Municipal de Educação realizará o monitoramento contínuo do SIMAM, com vistas à avaliação de sua efetividade e à promoção de melhorias nas ações pedagógicas da Rede Municipal de Ensino.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º. As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 09 de junho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.653, de 9 de junho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07652",
+   "short": "Lei 7652/2026",
+   "title": "Lei nº 7.652, de 9 de junho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8575",
+   "first_law": "lei-2026-07652",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-06-10",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8575/lei_no_7.652_de_2026_-_politica_municipal_de_educacao_1.pdf",
+     "sha256": "6d2098c7e0982c7cf7193abb810e92ae1e3c9bca02b1be9d5ad65ee894300c20",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº. 7.652 /2026 Institui a Política Pública Municipal de Alfabetização do Município de Muriaé/MG, e dá outras providências.\nO Prefeito de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## CAPÍTULO I DISPOSIÇÕES GERAIS\nArt. 1º. Fica instituída, no âmbito do Poder Executivo Municipal, a Política Municipal pela Alfabetização de Muriaé, em regime de colaboração com o Governo do Estado de Minas Gerais, por meio da Secretaria de Estado de Educação - SEE/MG, e a União Nacional dos Dirigentes Municipais de Educação de Minas Gerais - Undime-MG.\n§1º. A Política Municipal tem como finalidade:\nI - assegurar a alfabetização das crianças até o final do 2º (segundo) ano do ensino fundamental;\nII - promover a recomposição das aprendizagens e a superação das defasagens de aprendizagem dos estudantes do 3º (terceiro) ao 5º (quinto) ano do ensino fundamental; e\nIII - ampliar oportunidades de alfabetização e escolarização para jovens, adultos e idosos, por meio da Educação de Jovens e Adultos - EJA.\n§2º. A execução da política de que trata esta Lei observará a Constituição Federal, a Lei Federal n.º 9.394, de 20 de dezembro de 1996, o Plano Nacional de Educação, o Plano Municipal de Educação, as diretrizes curriculares aplicáveis e os programas de cooperação federativa vigentes.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. São objetivos da Política Municipal de Alfabetização:\nI - garantir o direito à alfabetização, com equidade, inclusão e qualidade social;\nII - garantir a implementação e monitoramento de projetos e ações de alfabetização até o final do 2º ano do ensino fundamental;\nIII - fortalecer a articulação pedagógica entre a educação infantil e os anos iniciais do ensino fundamental, respeitadas as finalidades próprias de cada etapa;\nIV - promover intervenções pedagógicas e ações de recomposição das aprendizagens, com foco em leitura, escrita, alfabetização e letramento até o 5º ano do Ensino Fundamental;\nV - reduzir desigualdades educacionais e contribuir para a melhoria dos indicadores de aprendizagem da rede municipal;\nVI - elevar os índices de desempenho da educação básica (IDEB) das escolas municipais;\nVII - estruturar os processos de alfabetização articulados com a educação infantil, assegurando a continuidade pedagógica entre as etapas de ensino, a qualificação dos professores alfabetizadores, bem como o apoio pedagógico específico, a fim de garantir a alfabetização das crianças;\nVIII - ampliar a oferta e o acesso à Educação de Jovens e Adultos, com estratégias adequadas às especificidades desse público;\nIX - assegurar a alfabetização na idade adequada, observadas as diretrizes nacionais e municipais de educação.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Compete à Secretaria Municipal de Educação de Muriaé o planejamento, coordenação, monitoramento e avaliação das políticas, programas e ações decorrentes da Política Municipal de Alfabetização, em consonância com as diretrizes estaduais e federais.\nParágrafo único. As ações implementadas devem reorganizar o atendimento aos estudantes, assegurando o pleno desenvolvimento das aprendizagens, com foco na garantia da alfabetização.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. A Política Municipal de Alfabetização compreenderá ações articuladas de alfabetização, letramento e recomposição das aprendizagens, desde a educação infantil até os anos iniciais do ensino fundamental, assegurada a continuidade pedagógica entre as etapas e respeitadas as finalidades próprias da educação infantil e do ensino fundamental.\nParágrafo único. A Secretaria Municipal de Educação deverá priorizar o acompanhamento contínuo da aprendizagem, por meio de avaliações diagnósticas, formativas e somativas, inclusive com a utilização do AVALIA/Muriaé e de outros instrumentos de monitoramento e avaliação educacional.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º. Esta política alinha-se às diretrizes do Plano Nacional de Educação (PNE), do Compromisso Nacional Criança Alfabetizada (CNCA), do Currículo Referência de Minas Gerais, do Plano Municipal de Educação e do Plano de Trabalho Anual (PTA) da Secretaria Municipal de Educação.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "## CAPÍTULO II DOS PRINCÍPIOS E DAS DIRETRIZES\nArt. 6º. São princípios e diretrizes da Política Municipal de Alfabetização:\nI - o regime de colaboração entre os entes federativos, com o apoio da Undime-MG;\nII - o fortalecimento da gestão democrática da Rede Municipal de Ensino de Muriaé e da cooperação entre as unidades escolares e a Secretaria Municipal de Educação;\nIII - o protagonismo do Município na oferta da educação infantil e da primeira etapa do ensino fundamental;\nIV - a garantia do direito à alfabetização como base para trajetórias escolares bem-sucedidas;\nV - a promoção da equidade educacional;\nVI - a valorização dos profissionais da educação por meio de formação continuada;\nVII - o acompanhamento do progresso dos estudantes e das práticas pedagógicas por meio de avaliação contínua;\nVIII - a alfabetização de crianças com deficiência e transtornos do desenvolvimento, considerando suas especificidades.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "## CAPÍTULO III DOS INSTRUMENTOS DE ACOMPANHAMENTO\nArt. 7º. São instrumentos de acompanhamento da Política Municipal de Alfabetização, entre outros:\nI - avaliações diagnósticas, formativas e somativas de testes de leitura e escrita aplicadas periodicamente pela Secretaria Municipal de Educação para identificar o nível de alfabetização dos estudantes;\nII - observação sistemática do desempenho dos estudantes em sala de aula;\nIII - utilização de indicadores, relatórios, gráficos e plataformas de monitoramento da aprendizagem;\nIV - elaboração de planos de ação e intervenções pedagógicas para estudantes com dificuldades específicas;\nV - realização de reuniões pedagógicas e momentos formativos destinados à análise de resultados e ao compartilhamento de práticas pedagógicas.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "## CAPÍTULO IV DAS ESTRATÉGIAS DE IMPLEMENTAÇÃO\nArt. 8º. As estratégias serão operacionalizadas nos seguintes eixos estruturantes:\nI - governança e gestão da política de alfabetização;\nII - suporte pedagógico;\nIII - formação continuada dos profissionais da educação;\nIV - melhoria da infraestrutura e insumos pedagógicos;\nV - avaliação contínua e monitoramento dos resultados;\nVI - reconhecimento e compartilhamento de práticas exitosas;\nVII - promoção da equidade educacional e redução das desigualdades de aprendizagem.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "## CAPÍTULO V DOS EIXOS ESTRUTURANTES\n## Seção I Da Governança e Gestão\nArt. 9º. A Secretaria Municipal de Educação poderá instituir Comissão de Monitoramento da Política Municipal de Alfabetização, ou utilizar estrutura administrativa já existente, para colaborar na formulação e pactuação de esforços e acompanhar a implementação dos programas, projetos e ações previstos nesta Lei.\nParágrafo único. A composição, o funcionamento e as competências específicas da Comissão de Monitoramento da Política Municipal de Alfabetização de que trata o caput serão definidos em regulamento.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "## Seção II Do Suporte Pedagógico\nArt. 10. O eixo de suporte pedagógico compreenderá:\nI - a garantia do direito de acesso, permanência, aprendizagem e desenvolvimento dos estudantes da educação infantil e ensino fundamental, instituídos no Currículo Referência de Muriaé;\nII - a realização de projetos, ações e propostas que fomentem o desenvolvimento das habilidades e competências de leitura e escrita e a superação das defasagens das aprendizagens, no âmbito dos seus territórios;\nIII - a disponibilização de materiais de apoio pedagógico virtual a serem utilizados e compartilhados entre o Estado de Minas Gerais e seus municípios;\nIV - a oferta de suporte teórico e prático aos docentes para análise dos resultados das avaliações, capacitando-os a atuar como facilitadores no processo de aprendizagem dos estudantes, com vistas à priorização curricular e à realização de intervenções pedagógicas, de forma a aprimorar a condução das atividades em sala de aula.\nParágrafo único. As instituições municipais de ensino que ofertam educação infantil e ensino fundamental, no exercício de sua autonomia, deverão utilizar os Planos de Curso, contendo as competências e as habilidades estabelecidas no Currículo Referência de Muriaé a serem desenvolvidas ao longo do ano letivo, estruturado por ano de escolaridade, área de conhecimento e componente curricular.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "## Seção III Da Formação dos Profissionais da Educação e Melhoria das Práticas Pedagógicas e de Gestão Escolar\nArt. 11. O eixo de Formação dos Profissionais da Educação e Melhoria das Práticas Pedagógicas e de Gestão Escolar envolverá a implementação de ações de formação continuada voltadas para o aprimoramento das práticas pedagógicas, análise dos resultados das avaliações e gestão escolar, com foco específico nos profissionais que atuam na educação infantil e nos anos iniciais do ensino fundamental.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "## Seção IV Da Melhoria e Qualificação da Infraestrutura Física e Insumos Pedagógicos\nArt. 12. O eixo da melhoria e qualificação da infraestrutura física e insumos pedagógicos compreenderá, observada a disponibilidade orçamentária e financeira:\nI - a garantia de espaços adequados, acessíveis e inclusivos para o desenvolvimento das práticas de alfabetização, assegurando condições físicas que favoreçam o processo de ensino e aprendizagem;\nII - a disponibilização e manutenção de mobiliários, equipamentos e materiais pedagógicos diversificados, adequados às diferentes etapas da educação infantil e do ensino fundamental;\nIII - o acesso progressivo a recursos tecnológicos que potencializem o processo de alfabetização e a promoção da cultura digital entre estudantes e professores;\nIV - a implantação progressiva dos Cantinhos de Leitura nas salas de Educação Infantil e nos 1º e 2º anos do Ensino Fundamental;\nV - a ampliação e qualificação de ambientes educativos, com acervo atualizado e adequado à faixa etária dos estudantes;\nVI - a promoção da acessibilidade pedagógica por meio de materiais adaptados e tecnologias assistivas, assegurando a inclusão de crianças com deficiência ou transtornos do desenvolvimento;\nVII - a realização de investimentos periódicos na melhoria e manutenção preventiva e corretiva da infraestrutura física das unidades escolares, de forma a assegurar ambientes seguros, acolhedores e propícios ao desenvolvimento integral dos estudantes.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "## Seção V Dos Sistemas de Avaliação\nArt. 13. Para fins de monitoramento desta política, poderão ser utilizadas informações provenientes dos seguintes instrumentos de avaliação:\nI - avaliações periódicas de leitura realizadas pelas escolas e monitoradas pela Secretaria Municipal de Educação;\nII - avaliações diagnósticas periódicas de Língua Portuguesa e Matemática realizadas pelas escolas e monitoradas pela Secretaria Municipal de Educação, inclusive por meio do AVALIA/Muriaé;\nIII - avaliações realizadas pelo Sistema Mineiro de Avaliação e Equidade da Educação Pública - Simave, para aferir habilidades e competências nas etapas da alfabetização;\nIV - o Sistema de Avaliação da Educação Básica - Saeb, realizado pelo Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira - Inep; e\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "## Seção VI Do Reconhecimento e Compartilhamento de Práticas Exitosas\nArt. 14. No eixo de reconhecimento e compartilhamento de práticas exitosas, objetivando identificar, reconhecer e disseminar práticas pedagógicas e de gestão exitosas no campo da garantia do direito à alfabetização, serão implementadas as seguintes estratégias:\nI - participação no Prêmio Nacional Criança Alfabetizada (Selo Nacional Compromisso Criança Alfabetizada);\nII - realização, na forma do regulamento e observada a disponibilidade orçamentária e financeira, do Prêmio Municipal de Boas Práticas em Alfabetização, gestão pedagógica e gestão escolar;\nIII - registro e disseminação de experiências exitosas.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "## Seção VII Da Alfabetização de Jovens, Adultos e Idosos\nArt. 15. No eixo da Alfabetização de Jovens, Adultos e Idosos, serão implementadas as seguintes estratégias:\nI - universalização do acesso e garantia de permanência desse público no sistema de ensino municipal através de campanhas de conscientização e oferta de inscrições gratuitas;\nII - utilização de abordagens que inserem o aluno na cultura escrita de forma contextualizada, indo além da simples decodificação de letras;\nIII - estabelecimento de parcerias com programas, institutos e universidades para apoio técnico e formativo.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "## CAPÍTULO VI DO MONITORAMENTO E AVALIAÇÃO\nArt. 16. A implementação desta Lei será acompanhada por Comissão de Monitoramento da Política Municipal de Alfabetização, a ser definida pelo Poder Executivo, com participação de representantes da Secretaria Municipal de Educação e, quando couber, de gestores escolares, professores e especialistas.\nParágrafo único. A Comissão de Monitoramento da Política Municipal de Alfabetização de que trata o caput será instituída por Decreto Municipal.\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "Art. 17. Compete à Comissão de Monitoramento da Política Municipal de Alfabetização:\nI - acompanhar a execução das ações previstas nesta Lei;\nII - monitorar o cumprimento das metas e dos indicadores definidos pela Secretaria Municipal de Educação;\nIII - propor ajustes e aperfeiçoamentos necessários ao longo do processo de implementação;\nIV - subsidiar a elaboração de relatórios periódicos de acompanhamento; e\nV - sugerir estratégias e medidas voltadas ao aperfeiçoamento das ações de alfabetização.\n"
+      },
+      "art-0018": {
+       "label": "Art. 18",
+       "kind": "article",
+       "text": "Art. 18. A Secretaria Municipal de Educação elaborará relatórios periódicos de monitoramento, contendo análise dos resultados obtidos e recomendações para o aprimoramento contínuo das estratégias de alfabetização.\n"
+      },
+      "art-0019": {
+       "label": "Art. 19",
+       "kind": "article",
+       "text": "## CAPÍTULO VII DISPOSIÇÕES FINAIS\nArt. 19. O Município poderá firmar convênios, termos de cooperação, acordos ou instrumentos congêneres com a União, o Estado de Minas Gerais, instituições públicas ou privadas e organismos educacionais, visando à implementação das ações previstas nesta Lei.\n"
+      },
+      "art-0020": {
+       "label": "Art. 20",
+       "kind": "article",
+       "text": "Art. 20. As despesas decorrentes da execução desta Lei correrão à conta das dotações orçamentárias próprias, consignadas à manutenção e ao desenvolvimento do ensino, suplementadas, se necessário, e de recursos oriundos de transferências, convênios, termos de cooperação e demais instrumentos congêneres.\n"
+      },
+      "art-0021": {
+       "label": "Art. 21",
+       "kind": "article",
+       "text": "Art. 21. Os planos de ação, as metas, os instrumentos de monitoramento e as estratégias de implementação desta Política poderão ser revistos periodicamente pela Secretaria Municipal de Educação, observados os dados coletados, os diagnósticos realizados e a legislação aplicável.\n"
+      },
+      "art-0022": {
+       "label": "Art. 22",
+       "kind": "article",
+       "text": "Art. 22. O Poder Executivo regulamentará esta Lei no que couber.\n"
+      },
+      "art-0023": {
+       "label": "Art. 23",
+       "kind": "article",
+       "text": "Art. 23. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 09 de junho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.652, de 9 de junho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07649",
+   "short": "Lei 7649/2026",
+   "title": "Lei nº 7.649, de 3 de junho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8571",
+   "first_law": "lei-2026-07649",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-06-04",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8571/lei_no_7.649_de_2026.-altera_dispositivos_da_lei_municipal_no_1.242_de_28_de_dezembro_de_1987_para_flexibilizar_as_cores_permitidas_aos_veiculos_utilizados_no_servico_de_taxi.pdf",
+     "sha256": "ed61f3d2b8d9066b721eeb003b5a542ae6f660b9c9055d5ce4a44ccce95db5eb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.649 / 2026 Altera dispositivos da Lei Municipal nº 1.242, de 28 de dezembro de 1987, para flexibilizar as cores permitidas aos veículos utilizados no serviço de táxi no Município de Muriaé e dá outras providências.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O art. 30 da Lei Municipal nº 1.242, de 28 de dezembro de 1987, passa a vigorar com a seguinte redação:\n"
+      },
+      "art-0030": {
+       "label": "Art. 30",
+       "kind": "article",
+       "text": "Art. 30. O programa de comunicação visual do serviço de táxi observará os padrões de identificação definidos pelo Município, sendo permitida a utilização das cores branca, prata e cinza nos veículos empregados na atividade.\n§ 1º A regulamentação municipal deverá observar as cores autorizadas nesta Lei, sendo vedada a exigência de exclusividade de cor ou de padronização estética que restrinja ou impeça sua utilização.\n§ 2º Permanecem obrigatórios os elementos mínimos de identificação visual previstos na legislação municipal, especialmente:\nI - letreiro luminoso no teto do veículo;\nII - brasão do Município de Muriaé;\nIII - número de identificação do táxi;\nIV - identificação contendo o nome do Município e a palavra \"TÁXI\".\nArt. 2º Fica revogado o art. 31 da Lei Municipal nº 1.242, de 28 de dezembro de 1987.\nArt. 3º O art. 33 da Lei Municipal nº 1.242, de 28 de dezembro de 1987, passa a vigorar com a seguinte redação:\n"
+      },
+      "art-0033": {
+       "label": "Art. 33",
+       "kind": "article",
+       "text": "Art. 33. A substituição de veículo utilizado no serviço de táxi dependerá do atendimento às exigências legais e regulamentares aplicáveis, sendo vedada a imposição de padronização estética ou exclusividade de cor diversa das autorizadas nesta Lei.\nArt. 4º Ficam revogados todos os atos normativos, regulamentares e administrativos incompatíveis com esta Lei, especialmente aqueles que imponham padronização obrigatória de cor, pintura integral padronizada ou qualquer restrição à utilização das cores autorizadas nesta Lei.\nArt. 5º Esta Lei entra em vigor na data de sua publicação MANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 03 de junho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.649, de 3 de junho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07647",
+   "short": "Lei 7647/2026",
+   "title": "Lei nº 7.647, de 3 de junho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8569",
+   "first_law": "lei-2026-07647",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-06-04",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8569/lei_no_7.647_de_2026.-_institui_o_mes_do_turismo_verde_e_da_outras_providencias..pdf",
+     "sha256": "f18f592bd61df0e30251e4ed632448d5628696a06d547b915580368945a28f1e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.647 / 2026 INSTITUI O MÊS DO TURISMO VERDE E DÁ OUTRAS PROVIDÊNCIAS.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído, no âmbito do Município de Muriaé, o Mês do Turismo Verde, a ser realizado anualmente durante o mês de outubro, com o objetivo de promover uma mobilização intersetorial e territorial, por meio de atividades distribuídas entre a sede do município e seus seis distritos, destacando seus potenciais turísticos, ambientais e socioculturais.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Mês do Turismo Verde tem por finalidade fomentar o turismo sustentável e responsável, descentralizado e integrador em Muriaé, com ênfase na valorização prática do ecoturismo, do turismo de base comunitária e da agricultura familiar, promovendo a preservação ambiental, a geração de renda local e o fortalecimento da identidade cultural das comunidades envolvidas.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Mês do Turismo Verde passa a integrar o Calendário Oficial de Eventos do Município de Muriaé.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º São objetivos do Mês do Turismo Verde:\nI - Realizar trilhas guiadas, promovendo o contato com a natureza e a valorização do ecossistema local;\nII - Oferecer oficinas de educação ambiental e vivências agroecológicas, visando à conscientização e ao fortalecimento de práticas sustentáveis;\nIII - Promover feiras de produtos locais, com destaque para alimentos agroecológicos e orgânicos, artesanatos e demais produtos da economia criativa regional;\nIV - Realizar rodas de conversa com agricultores, mestres da cultura e lideranças locais, incentivando a troca de saberes e a valorização dos conhecimentos tradicionais;\nV - Organizar mutirões de limpeza e ações de reflorestamento, em articulação com o Departamento Municipal de Saneamento Urbano - DEMSUR, a Secretaria Municipal de Meio Ambiente e Sustentabilidade, a Secretaria Municipal de Agricultura e demais órgãos e entidades competentes, visando à promoção da preservação ambiental e da sustentabilidade no Município;\nVI - Incentivar e apoiar apresentações culturais, como rodas de capoeira, violeiros, folias de Reis e outras manifestações da cultura popular local;\nVII - Lançar e divulgar um Roteiro Verde contendo pontos turísticos estratégicos do município e de seus distritos, com a implantação de QR Codes, mapas digitais, plataformas interativas e conteúdos audiovisuais para visitação autoguiada e divulgação turística.\nVIII - Incentivar a criação de circuitos turísticos integrados entre a sede e os distritos do Município, valorizando as identidades culturais, históricas e ambientais de cada território.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º As atividades desenvolvidas no âmbito do Mês do Turismo Verde têm como resultados esperados:\nI - A valorização do potencial ecológico e turístico dos distritos do Município de Muriaé;\nII - A geração de renda para as comunidades e produtores locais, por meio do incentivo ao turismo sustentável e à comercialização de produtos regionais;\nIII - O engajamento da população na conservação do território, promovendo o senso de pertencimento e responsabilidade socioambiental;\nIV - A realização de mapeamento participativo e o aumento da visibilidade para roteiros turísticos sustentáveis, envolvendo moradores da comunidade e visitantes;\nV - O fomento ao empreendedorismo verde e criativo, com apoio à inovação em práticas sustentáveis, culturais e econômicas no meio rural e urbano.\nVI - O estímulo à geração de emprego, renda e oportunidades econômicas sustentáveis ligadas ao turismo ecológico, cultural e rural.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O Mês do Turismo Verde será desenvolvido com base nos seguintes eixos temáticos:\nI - Ecoturismo e Trilhas: incentivo à valorização e preservação dos ambientes naturais, por meio de atividades como caminhadas ecológicas, visitas guiadas e experiências de imersão em áreas verdes;\nII - Agroturismo e Agricultura Familiar: promoção de vivências no meio rural, com destaque para a produção agroecológica, a gastronomia local e o fortalecimento da agricultura familiar como vetor de desenvolvimento sustentável;\nIII - Turismo de Base Comunitária: estímulo à participação ativa das comunidades locais na oferta de experiências turísticas, respeitando seus modos de vida, saberes tradicionais e protagonismo social;\nIV - Educação Ambiental e Patrimônio Natural: realização de ações educativas voltadas à sensibilização ambiental e à valorização do patrimônio natural do município, promovendo práticas de conservação e sustentabilidade;\nV - Cultura, Identidade e Produção Artesanal: valorização das expressões culturais, das tradições populares e da produção artesanal como elementos fundamentais da identidade local e do turismo sustentável e responsável.\nVI - Memória, Patrimônio e História Local: incentivo à preservação das memórias, tradições, patrimônios históricos e narrativas das comunidades rurais e urbanas, fortalecendo o pertencimento e a valorização cultural do município.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º O Poder Executivo poderá firmar parcerias com entidades governamentais, instituições privadas, organizações da sociedade civil, instituições acadêmicas e demais atores sociais, com vistas ao desenvolvimento de estudos e pesquisas voltados à avaliação dos impactos das atividades previstas nesta Lei no Município de Muriaé, visando ao monitoramento, aprimoramento e consolidação de políticas públicas de turismo sustentável, com foco na valorização dos territórios da sede municipal e de seus distritos.\n§1º As parcerias referidas no caput poderão contemplar, entre outros objetivos:\nI - ações de extensão, formação técnica e qualificação profissional;\nII - intercâmbio de boas práticas e experiências exitosas;\nIII - realização de mapeamentos colaborativos e diagnósticos participativos;\nIV - desenvolvimento de programas educativos e atividades de sensibilização ambiental e cultural;\nV - produção, sistematização e divulgação de dados, indicadores e informações sobre os aspectos ambientais, sociais, culturais e econômicos do turismo local.\n§2º As ações previstas nesta Lei poderão ser realizadas em colaboração com agentes e instituições situados nos distritos do Município, com o objetivo de fomentar a cultura, o turismo sustentável e responsável e o desenvolvimento local.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º O Poder Executivo poderá, por meio de suas secretarias e órgãos competentes, prestar suporte técnico, logístico e estrutural necessário à realização das atividades previstas no Mês do Turismo Verde, observadas a conveniência administrativa e a disponibilidade orçamentária:\nI - Disponibilização de transporte municipal e distrital, com o objetivo de assegurar o deslocamento de participantes, oficineiros, educadores e visitantes entre a sede e os distritos;\nII - Montagem da infraestrutura para feiras e eventos, incluindo tendas, sistemas de som, iluminação, acessibilidade, serviços de segurança e demais itens correlatos;\nIII - Desenvolvimento e execução das ações de comunicação visual e institucional, incluindo identidade visual, materiais gráficos, conteúdos para redes sociais, sinalização ecológica e educativa;\nIV - Fornecimento de materiais de apoio para trilhas, oficinas, vivências e demais atividades educativas ou formativas;\nV - Apoio à alimentação e hospedagem de voluntários, oficineiros e demais colaboradores que participarem da programação da Semana Municipal do Turismo Verde.\nVI - Garantia de acessibilidade às pessoas com deficiência, mobilidade reduzida e idosos nas atividades e espaços vinculados ao Mês do Turismo Verde, sempre que tecnicamente possível.\nParágrafo único. As atividades previstas neste artigo poderão ser realizadas em articulação com a Secretaria Municipal do Meio Ambiente e Sustentabilidade, Secretaria Municipal de Agricultura, Secretaria de Desenvolvimento Econômico, Secretaria de Educação, Secretaria de Desenvolvimento Social, Secretaria de Direitos Humanos, Secretaria de Saúde, Fundação de Cultura e Artes de Muriaé - FUNDARTE, e o Departamento Municipal de Saneamento Urbano - DEMSUR, podendo contar com o apoio logístico, operacional e institucional dos órgãos e entidades da administração pública municipal. Também poderão participar outras instituições públicas, privadas, organizações da sociedade civil, associações comunitárias, universidades, coletivos culturais e demais entidades interessadas.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º O Poder Executivo poderá organizar programações temáticas específicas nos distritos do Município durante o Mês do Turismo Verde, respeitando as características culturais, ambientais e econômicas de cada localidade.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10 As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, podendo ser suplementadas, se necessário.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11 Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 03 de junho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.647, de 3 de junho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07646",
+   "short": "Lei 7646/2026",
+   "title": "Lei nº 7.646, de 3 de junho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8568",
+   "first_law": "lei-2026-07646",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-06-04",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8568/lei_no_7.646_de_2026.-_guardioes_mirins_dos_animais.pdf",
+     "sha256": "f122189188fca9e89f60d1506689610c7ebb2233cc4f3d6cdecfe8b4db508fd2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.646 / 2026 Institui o Programa \"Guardiões Mirins dos Animais\" no âmbito do Município de Muriaé e dá outras providências.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído, no âmbito do Município de Muriaé, o Programa \"Guardiões Mirins dos Animais\", com o objetivo de promover, entre crianças e adolescentes, a educação sobre proteção, saúde e bem-estar animal, incentivando o respeito e a responsabilidade no cuidado com os animais.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º As ações do Programa poderão ser desenvolvidas pelo Poder Executivo, por meio de seus órgãos competentes, ou mediante parcerias com:\nI - instituições de ensino;\nII - organizações da sociedade civil;\nIII - clínicas e hospitais veterinários;\nIV - universidades e cursos na área de medicina veterinária;\nV - protetores independentes, ONGS e grupos de proteção animal, bem como demais entidades afins.\nVI- Qualquer pessoa física ou jurídica em colaboração com o poder público.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º São objetivos do Programa:\nI - promover conhecimentos básicos sobre saúde animal, incluindo vacinação, castração, vermifugação e prevenção de doenças;\nII - incentivar práticas de cuidado e bem-estar animal, como alimentação adequada, abrigo, higiene e não submissão a maus-tratos;\nIII - conscientizar crianças e adolescentes sobre a importância da proteção e do respeito aos animais;\nIV - promover visitas orientadas a abrigos e instituições de acolhimento de animais;\nV - desenvolver atividades educativas, como palestras, oficinas e campanhas sobre guarda responsável;\nVI - estimular o protagonismo infanto-juvenil na defesa dos direitos dos animais;\nVII - oferecer noções básicas de manejo seguro e responsável de animais;\nVIII - proporcionar conhecimentos introdutórios sobre primeiros socorros voltados a animais, respeitadas as limitações etárias;\nIX - incentivar a participação em campanhas solidárias de arrecadação de ração e insumos;\nX - promover atividades lúdicas, culturais e educativas relacionadas à causa animal;\nXI - fomentar parcerias institucionais para fortalecimento das ações do Programa.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Poderão participar do Programa estudantes da rede pública e privada de ensino, com idade entre 4 (quatro) e 14 (quatorze) anos, mediante autorização dos pais ou responsáveis legais.\n"
+      },
+      "art-0005": {
+       "label": "Art.5º",
+       "kind": "article",
+       "text": "Art.5º Ao final das atividades educativas desenvolvidas no âmbito do Programa poderá ser fornecido aos participantes uma carteirinha como certificado de \"Guardião Mirim dos Animais\", destinada ao registro da participação das crianças e adolescentes nas ações de educação ambiental, proteção e bem-estar animal promovidas.\nParágrafo único. A carteirinha poderá conter espaços para preenchimento com carimbos ou selos referentes à participação do aluno nas atividades, campanhas, oficinas, palestras e demais ações educativas vinculadas ao Programa, como forma de incentivo à conscientização ambiental e ao engajamento infantojuvenil.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O Poder Executivo poderá regulamentar esta Lei, definindo as diretrizes, critérios de participação e forma de execução do Programa.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º As despesas decorrentes da execução desta Lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 03 de junho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.646, de 3 de junho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07650",
+   "short": "Lei 7650/2026",
+   "title": "Lei nº 7.650, de 2 de junho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8566",
+   "first_law": "lei-2026-07650",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-06-03",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8566/lei_no_7.650_de_2026-_fomento_-_muriae_x_associcao_colhendo_esperanca_1.pdf",
+     "sha256": "480d09f28d0fc3d91cf4e9627f14e75585d247a196311691d2847cc3401b3b80",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.650 /2026 Autoriza o Município de Muriaé a celebrar Termo de Fomento com a Associação Colhendo Esperança.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica o Chefe do Poder Executivo Municipal autorizado, por intermédio da Fundação de Cultura e Artes - FUNDARTE, a celebrar termo de fomento com a ASSOCIAÇÃO COLHENDO ESPERANÇA, inscrita no CNPJ sob o n.º 20.350.336/0001-91, com sede na Rua Padre Roberto Landell de Moura, n.º 13, Bairro Planalto, Muriaé/MG, CEP 36.883-140, para a transferência de recursos financeiros no valor de até R$45.000,00 (quarenta e cinco mil reais), destinados ao custeio das atividades esportivas, culturais, educacionais e socioassistenciais desenvolvidas pela entidade.\nParágrafo único. A parceria de que trata esta Lei observará as disposições da Lei Federal n.º 13.019, de 31 de julho de 2014, e demais normas aplicáveis.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. As despesas decorrentes da implementação deste convênio correrão por conta de dotação orçamentária consignada no orçamento vigente.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 02 de junho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.650, de 2 de junho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07642",
+   "short": "Lei 7642/2026",
+   "title": "Lei nº 7.642, de 27 de maio de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8563",
+   "first_law": "lei-2026-07642",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-29",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8563/lei_no_7.642_de_2026_-dispoe_sobre_a_permanecia_de_animal_comunitario_em_espaco_livre_de_uso_publico_e_em_areas_de_uso_comum_de_equipamentos_urbanos.pdf",
+     "sha256": "e93d52ec5dc8eb01806cf947fa7c4e002e3a174792314cb8acdd0cf924757089",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.642 / 2026 \"Dispõe sobre a permanecia de animal comunitário em espaço livre de uso público e em áreas de uso comum de equipamentos urbanos e comunitários do Município de Muriaé.\"\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica garantida, no âmbito do Município de Muriaé, a permanência de animal comunitário em Espaço Livre de Uso Público - Elup - e em áreas de uso comum de equipamentos urbanos e comunitários, desde que observadas a segurança, a integridade do animal e as demais disposições desta lei.\nParágrafo Único: Para os fins desta lei, considera-se animal comunitário aquele que mesmo sem tutor individual definido, estabelece vínculo afetivo ou relação de dependência com um grupo de pessoas, moradores ou frequentadores do local onde habita.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O animal comunitário poderá permanecer nos locais a que se refere o caput do art. 1º desta lei, desde que:\nI - não apresente histórico de agressividade ou risco à saúde pública;\nII - esteja devidamente identificado, por meio de coleira, placa, microchip ou outro método reconhecido pelo poder público;\nIII - seja castrado, vacinado e acompanhado por protetor de animais, por grupo local ou por programa municipal de proteção animal;\nIV - não comprometa a segurança, a higiene e o bem-estar coletivo.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - É vedado:\nI - retirar á força, remover, abandonar, maltratar ou praticar qualquer outra forma de violência contra animal comunitário;\nII - proibir, sem motivo justificável, a manutenção de pontos de abrigo, alimentação e hidratação, desde que respeitadas as normas sanitárias e de conveniência.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - O local que abrigar animal comunitário assegurará:\nI - a existência de um grupo de apoio local responsável pelos cuidados básicos do animal;\nII - a organização de pontos de alimentação e de abrigo de forma discreta, limpa e que não obstrua áreas de circulação;\nIII - a comunicação ao Poder Público sobre riscos à saúde pública e à saúde do animal, bem como sobre abandono, agressão ou necessidade de atendimento veterinário.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - O Executivo poderá:\nI - regulamentar a identificação oficial do animal comunitário;\nII - cadastrar cuidadores e protetores;\nIII - realizar ações de castração, vacinação, vermifugação, atendimento e monitoramento;\nIV - promover campanhas educativas de convivência harmoniosa entre moradores, comerciantes e animais comunitários.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - O descumprimento desta lei sujeitará o infrator ás penalidades previstas na legislação municipal de proteção animal, sem prejuízo das sanções civis e penais cabíveis.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 27 de maio de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.642, de 27 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07643",
+   "short": "Lei 7643/2026",
+   "title": "Lei nº 7.643, de 26 de maio de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8560",
+   "first_law": "lei-2026-07643",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-27",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8560/lei_no_7.643_de_2026_-_ponte_antonio_jose_monteiro_de_castro_1.pdf",
+     "sha256": "64990ee6551755ba9cc95833a93d9828f3b0aaa5f2e58c99ab014b1133c28883",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.643 /2026 \"Dá denominação de Ponte Antônio José Monteiro de Castro Júnior para a ponte localizada nas proximidades do Distrito de Vermelho e dá outras providências.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica oficializado e denominado, por força desta Lei, de Ponte Antônio José Monteiro de Castro Júnior a ponte localizada nas proximidades do Distrito de Vermelho, às coordenadas 21°05'20.1\"S 42°25'29.6\"W.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. O Poder Executivo deverá comunicar aos órgãos e concessionárias de serviços públicos, bem como determinar a confecção de placa indicativa, afixando-a no referido local.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 26 de maio de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.643, de 26 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07641",
+   "short": "Lei 7641/2026",
+   "title": "Lei nº 7.641, de 21 de maio de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8557",
+   "first_law": "lei-2026-07641",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-22",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8557/lei_no_7.641_de_2026.-_convenio_-_muriae_x_instituto_raphael_barreto.pdf",
+     "sha256": "3e417e601fb55ce0f43e6ea371f6236afd28f40ed1d72c4e5198784980a236b1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N.º 7.641 /2026 Autoriza o Município de Muriaé a firmar Convênio com o Instituto Raphael Barreto.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica o Chefe do Poder Executivo Municipal autorizado, por intermédio da Fundação de Cultura e Artes - FUNDARTE, a firmar convênio com o INSTITUTO RAPHAEL BARRETO, inscrito no CNPJ sob o n.º 20.349.759/0002-72, com sede à Praça Coronel Pacheco de Medeiros, n.º 74, Centro, Muriaé/MG, CEP: 36.880-015, para a transferência de recursos financeiros no valor de até R$ 26.020,00 (vinte e seis mil e vinte reais), destinados ao custeio de despesas para publicação da obra literária intitulada \"Que caroço é esse?\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. As despesas decorrentes da implementação deste convênio correrão por conta de dotação orçamentária consignada no orçamento vigente.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 21 de maio de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.641, de 21 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07635",
+   "short": "Lei 7635/2026",
+   "title": "Lei nº 7.635, de 21 de maio de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8555",
+   "first_law": "lei-2026-07635",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-22",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8555/lei_no_7.635_de_2026_-_convenio_-_movimento_pro-cultura.pdf",
+     "sha256": "c24c9fa70089266dfc857432d2289f407de2cb517443849302f3d05055f0c43b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N.º 7.635 /2026 Autoriza o Município de Muriaé a firmar Convênio com o Movimento Pró-Cultura.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica o Chefe do Poder Executivo Municipal, através da Fundação de Cultura e Arte de Muriaé - FUNDARTE, autorizado a firmar convênio com o MOVIMENTO PRÓ-CULTURA, inscrito no CNPJ n.º 04.551.881/0001-90, para a transferência de recursos financeiros no valor de até R$ 40.000,00 (quarenta mil reais), destinados ao custeio de despesas para participação no Festival Internacional de Dança, a ser realizado em Assunção, no Paraguai.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. As despesas decorrentes da implementação deste convênio correrão por conta de dotação orçamentária consignada no orçamento vigente.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 21 de maio de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.635, de 21 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}

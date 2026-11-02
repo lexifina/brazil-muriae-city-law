@@ -1,0 +1,2366 @@
+{
+ "country": {
+  "code": "BR-MG-MURIAE",
+  "name": "Muriaé",
+  "slug": "brazil-muriae-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Muriaé (SAPL)",
+   "email": "sapl@muriae.mg.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Muriaé, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.muriae.mg.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Muriaé, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.muriae.mg.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-02",
+   "licence": "Texts: Câmara Municipal de Muriaé, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.muriae.mg.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "45 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2026-07737": {
+   "label": "Lei nº 7.737, de 20 de agosto de 2026",
+   "title": "''Dispõe sobre diretrizes para o atendimento prioritário e humanizado às mulheres em situação de violência nas unidades de saúde do Munícipio de Muriaé.",
+   "kind": "law",
+   "enacted": "2026-08-20",
+   "published": "2026-08-24",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8677",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07747": {
+   "label": "Lei nº 7.747, de 18 de agosto de 2026",
+   "title": "Dá denominação de Centro de Atendimento Educacional Especializado Guilherme José Rocha de Freitas ao Centro de Atendimento Educacional Especializado localizado no Bairro Dornelas, no Município de Muriaé, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-08-18",
+   "published": "2026-08-19",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8675",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07742": {
+   "label": "Lei nº 7.742, de 13 de agosto de 2026",
+   "title": "Institui, no âmbito da Câmara Municipal de Muriaé, a Medalha Legislativa Voz da Inclusão \"Carlos Augusto de Oliveira (Cacá da Cadeira)\"",
+   "kind": "law",
+   "enacted": "2026-08-13",
+   "published": "2026-08-17",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8673",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07739": {
+   "label": "Lei nº 7.739, de 13 de agosto de 2026",
+   "title": "Denomina Estrada Municipal João Baptista Gravina a via pública municipal localizada na região da Pedra Santa Maria, na Zona Rural do Município de Muriaé/MG, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-08-13",
+   "published": "2026-08-17",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8672",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07736": {
+   "label": "Lei nº 7.736, de 13 de agosto de 2026",
+   "title": "Dispõe sobre a manutenção de ao menos um cardápio físico impresso pelos estabelecimentos comerciais que optarem pela utilização de cardápio digital no Município de Muriaé e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-08-13",
+   "published": "2026-08-17",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8671",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07735": {
+   "label": "Lei nº 7.735, de 13 de agosto de 2026",
+   "title": "Altera a Lei Municipal nº 5.577, de 29 de novembro de 2017, que institui a Semana Municipal de Prevenção e Combate ao Diabetes no âmbito do Município de Muriaé, para adequá-la às diretrizes da Lei Federal nº 15.439, de 26 de junho de 2026, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-08-13",
+   "published": "2026-08-17",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8670",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07722": {
+   "label": "Lei nº 7.722, de 13 de agosto de 2026",
+   "title": "Institui a Política Municipal de Prevenção, Orientação e Enfrentamento dos Acidentes com Animais Peçonhentos no Município de Muriaé e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-08-13",
+   "published": "2026-08-17",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8667",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07734": {
+   "label": "Lei nº 7.734, de 12 de agosto de 2026",
+   "title": "Dá denominação de Quadra de Areia Francisco Soares Sobrinho à quadra de areia localizada no Distrito de Bom Jesus e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-08-12",
+   "published": "2026-08-17",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8669",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07738": {
+   "label": "Lei nº 7.738, de 11 de agosto de 2026",
+   "title": "Dispõe sobre restrições à veiculação de publicidade de apostas de quota fixa e de operações de crédito consignado em bens, espaços, equipamentos e meios submetidos à administração do Município de Muriaé e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-08-11",
+   "published": "2026-08-12",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8665",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07733": {
+   "label": "Lei nº 7.733, de 11 de agosto de 2026",
+   "title": "Altera a Lei Municipal nº 6.626/2023 para instituir o procedimento de escolha suplementar indireta de membros do Conselho Tutelar em situações de vacância ou recomposição de suplência, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-08-11",
+   "published": "2026-08-17",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8668",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07723": {
+   "label": "Lei nº 7.723, de 11 de agosto de 2026",
+   "title": "Altera a Lei Municipal n.º 4.496, de 11 de junho de 2013, que dispõe sobre a retirada de veículos abandonados nas vias públicas do Município de Muriaé.",
+   "kind": "law",
+   "enacted": "2026-08-11",
+   "published": "2026-08-12",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8676",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07732": {
+   "label": "Lei nº 7.732, de 4 de agosto de 2026",
+   "title": "Dá denominação de Hélio Sygilião Ribeiro ao Ponto de Apoio do Patrimônio dos Carneiros, localizado na Rua Principal, s/n.º, Comunidade Patrimônio dos Carneiros, Área Rural, Distrito de Itamuri, Muriaé, MG e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-08-04",
+   "published": "2026-08-06",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8663",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07731": {
+   "label": "Lei nº 7.731, de 4 de agosto de 2026",
+   "title": "Dá denominação de Farmácia Municipal - Pedro Fernandes da Silva, localizada no Mercado Municipal na Rua Sinval Florêncio da Silva, Chácara Dr. º Brum, Muriaé - MG e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-08-04",
+   "published": "2026-08-06",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8662",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07730": {
+   "label": "Lei nº 7.730, de 4 de agosto de 2026",
+   "title": "Dá denominação de Magna Lenis da Silva ao Ponto de Apoio do Dornelas II, localizado na Avenida Maria Rita de Freitas, no bairro Dornelas II, Muriaé, MG e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-08-04",
+   "published": "2026-08-06",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8661",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07729": {
+   "label": "Lei nº 7.729, de 4 de agosto de 2026",
+   "title": "Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Especial na Lei Orçamentária nº 7.518, de 15 de dezembro de 2025.",
+   "kind": "law",
+   "enacted": "2026-08-04",
+   "published": "2026-08-06",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8660",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07728": {
+   "label": "Lei nº 7.728, de 4 de agosto de 2026",
+   "title": "Autoriza o Município de Muriaé, por intermédio da Fundação de Cultura e Artes de Muriaé - FUNDARTE, a celebrar Termo de Fomento com a Academia Muriaeense de Letras - AMLE.",
+   "kind": "law",
+   "enacted": "2026-08-04",
+   "published": "2026-08-06",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8659",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07725": {
+   "label": "Lei nº 7.725, de 4 de agosto de 2026",
+   "title": "Acrescenta dispositivo à Lei Municipal nº 7.294 de 11 de junho de 2025.",
+   "kind": "law",
+   "enacted": "2026-08-04",
+   "published": "2026-08-06",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8656",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07724": {
+   "label": "Lei nº 7.724, de 4 de agosto de 2026",
+   "title": "Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Especial na Lei Orçamentária nº 7.518, de 15 de dezembro de 2025.",
+   "kind": "law",
+   "enacted": "2026-08-04",
+   "published": "2026-08-06",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8655",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07720": {
+   "label": "Lei nº 7.720, de 31 de julho de 2026",
+   "title": "Dispõe sobre outorga do Título de Comenda Martins da Costa Valtenir de Lima e Silva",
+   "kind": "law",
+   "enacted": "2026-07-31",
+   "published": "2026-08-05",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8654",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07719": {
+   "label": "Lei nº 7.719, de 31 de julho de 2026",
+   "title": "Dispõe sobre outorga do Título de Comenda Martins da Costa Simone de Castro Azevedo Peixoto",
+   "kind": "law",
+   "enacted": "2026-07-31",
+   "published": "2026-08-05",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8653",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07718": {
+   "label": "Lei nº 7.718, de 31 de julho de 2026",
+   "title": "Dispõe sobre outorga do Título de Comenda Martins da Costa Raphael Reis Ligeiro",
+   "kind": "law",
+   "enacted": "2026-07-31",
+   "published": "2026-08-05",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8652",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07717": {
+   "label": "Lei nº 7.717, de 31 de julho de 2026",
+   "title": "Dispõe sobre outorga do Título de Comenda Martins da Costa Maurício José Machado Pirozi",
+   "kind": "law",
+   "enacted": "2026-07-31",
+   "published": "2026-08-05",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8651",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07716": {
+   "label": "Lei nº 7.716, de 31 de julho de 2026",
+   "title": "Dispõe sobre outorga do Título de Comenda Martins da Costa João Carlos dos Santos",
+   "kind": "law",
+   "enacted": "2026-07-31",
+   "published": "2026-08-05",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8650",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07715": {
+   "label": "Lei nº 7.715, de 31 de julho de 2026",
+   "title": "Dispõe sobre outorga do Título de Comenda Martins da Costa Iris Maria da Costa Amâncio",
+   "kind": "law",
+   "enacted": "2026-07-31",
+   "published": "2026-08-05",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8649",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07714": {
+   "label": "Lei nº 7.714, de 31 de julho de 2026",
+   "title": "Dispõe sobre outorga do Título de Comenda Martins da Costa Henrique Lourenço Pena",
+   "kind": "law",
+   "enacted": "2026-07-31",
+   "published": "2026-08-05",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8648",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07713": {
+   "label": "Lei nº 7.713, de 31 de julho de 2026",
+   "title": "Dispõe sobre outorga do Título de Comenda Martins da Costa Graziela Machado Porcaro e Almeida",
+   "kind": "law",
+   "enacted": "2026-07-31",
+   "published": "2026-08-05",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8647",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07712": {
+   "label": "Lei nº 7.712, de 31 de julho de 2026",
+   "title": "Dispõe sobre outorga do Título de Comenda Martins da Costa Fábio Rodrigues Pereira",
+   "kind": "law",
+   "enacted": "2026-07-31",
+   "published": "2026-08-05",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8646",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07710": {
+   "label": "Lei nº 7.710, de 31 de julho de 2026",
+   "title": "Dispõe sobre outorga do Título de Comenda Martins da Costa Amanda Caroline Teixeira Dias",
+   "kind": "law",
+   "enacted": "2026-07-31",
+   "published": "2026-08-05",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8644",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07709": {
+   "label": "Lei nº 7.709, de 31 de julho de 2026",
+   "title": "Dispõe sobre outorga do Título de Cidadania Honorária Silvia Cristina de Castro Almeida",
+   "kind": "law",
+   "enacted": "2026-07-31",
+   "published": "2026-08-05",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8643",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07708": {
+   "label": "Lei nº 7.708, de 31 de julho de 2026",
+   "title": "Dispõe sobre outorga do Título de Honra ao Mérito Paulo Alexandre de Oliveira Carvalho",
+   "kind": "law",
+   "enacted": "2026-07-31",
+   "published": "2026-08-05",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8642",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07707": {
+   "label": "Lei nº 7.707, de 31 de julho de 2026",
+   "title": "Dispõe sobre outorga do Título de Cidadania Honorária Miriam da Consolação Carvalho Ferraz",
+   "kind": "law",
+   "enacted": "2026-07-31",
+   "published": "2026-08-05",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8641",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07706": {
+   "label": "Lei nº 7.706, de 31 de julho de 2026",
+   "title": "Dispõe sobre outorga do Título de Cidadania Honorária Flávio Hugo Venturini",
+   "kind": "law",
+   "enacted": "2026-07-31",
+   "published": "2026-08-05",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8640",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07705": {
+   "label": "Lei nº 7.705, de 31 de julho de 2026",
+   "title": "Dispõe sobre outorga do Título de Cidadania Honorária Dr. Fernando Gomes Schettini",
+   "kind": "law",
+   "enacted": "2026-07-31",
+   "published": "2026-08-05",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8639",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07704": {
+   "label": "Lei nº 7.704, de 31 de julho de 2026",
+   "title": "Dispõe sobre outorga do Título de Cidadania Honorária Débora Gonçalves Chaves Dagnoni",
+   "kind": "law",
+   "enacted": "2026-07-31",
+   "published": "2026-08-06",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8638",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07703": {
+   "label": "Lei nº 7.703, de 31 de julho de 2026",
+   "title": "Dispõe sobre outorga do Título de Cidadania Honorária Cristiano Tadeu da Silveira",
+   "kind": "law",
+   "enacted": "2026-07-31",
+   "published": "2026-08-05",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8637",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07702": {
+   "label": "Lei nº 7.702, de 31 de julho de 2026",
+   "title": "Dispõe sobre outorga do Título de Honra ao Mérito Aguida Valéria do Amaral",
+   "kind": "law",
+   "enacted": "2026-07-31",
+   "published": "2026-08-05",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8636",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07701": {
+   "label": "Lei nº 7.701, de 31 de julho de 2026",
+   "title": "Dispõe sobre outorga do Título de Honra ao Mérito Luiza Caetano Castro Simon",
+   "kind": "law",
+   "enacted": "2026-07-31",
+   "published": "2026-08-05",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8635",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07700": {
+   "label": "Lei nº 7.700, de 31 de julho de 2026",
+   "title": "Dispõe sobre outorga do Título de Honra ao Mérito Luiz Fernando Silveira Firmino",
+   "kind": "law",
+   "enacted": "2026-07-31",
+   "published": "2026-08-05",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8634",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07699": {
+   "label": "Lei nº 7.699, de 31 de julho de 2026",
+   "title": "Dispõe sobre outorga do Título de Cidadania Honorária Pedro Doshikazu Pianchão Aihara",
+   "kind": "law",
+   "enacted": "2026-07-31",
+   "published": "2026-08-05",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8633",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07698": {
+   "label": "Lei nº 7.698, de 31 de julho de 2026",
+   "title": "Dispõe sobre outorga do Título de Cidadania Honorária Doorgal Gustavo Sad Lafayette de Andrada",
+   "kind": "law",
+   "enacted": "2026-07-31",
+   "published": "2026-08-05",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8632",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07697": {
+   "label": "Lei nº 7.697, de 31 de julho de 2026",
+   "title": "Dispõe sobre outorga do Título de Honra ao Mérito Simone Ferreira Moreira",
+   "kind": "law",
+   "enacted": "2026-07-31",
+   "published": "2026-08-05",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8631",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07696": {
+   "label": "Lei nº 7.696, de 31 de julho de 2026",
+   "title": "Dispõe sobre outorga do Título de Cidadania Honorária Keila de Paula Costa Farage",
+   "kind": "law",
+   "enacted": "2026-07-31",
+   "published": "2026-08-05",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8630",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07695": {
+   "label": "Lei nº 7.695, de 31 de julho de 2026",
+   "title": "Dispõe sobre outorga do Título de Cidadania Honorária Luiz Augusto Caldas",
+   "kind": "law",
+   "enacted": "2026-07-31",
+   "published": "2026-08-05",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8629",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07694": {
+   "label": "Lei nº 7.694, de 31 de julho de 2026",
+   "title": "Dispõe sobre outorga do Título de Honra ao Mérito Cristovão José de Almeida Rabelo",
+   "kind": "law",
+   "enacted": "2026-07-31",
+   "published": "2026-08-05",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8628",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07693": {
+   "label": "Lei nº 7.693, de 31 de julho de 2026",
+   "title": "Dispõe sobre outorga do Título de Cidadania Honorária Nely Aquino",
+   "kind": "law",
+   "enacted": "2026-07-31",
+   "published": "2026-08-05",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8627",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2026-07737",
+   "short": "Lei 7737/2026",
+   "title": "Lei nº 7.737, de 20 de agosto de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8677",
+   "first_law": "lei-2026-07737",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-24",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8677/lei_no_7.737_de_2026_-_diretrizes_para_o_atendimento_prioritario_e_humanizado_as_mulheres_em_situacao_de_violencia_nas_unidades_de_saude_do_municipio.pdf",
+     "sha256": "d457c7530df16efd8baea9982a50772603d32e9f7452d977136c21a409659df0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.737 / 2026 \"Dispõe sobre diretrizes para o atendimento prioritário e humanizado às mulheres em situação de violência nas unidades de saúde do Município de Muriaé\".\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º: Fica assegurado às mulheres em situação de violência o direito ao atendimento prioritário nas unidades de saúde públicas e privadas conveniadas ao Sistema Único de Saúde (SUS) no Município de Muriaé.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º: Para os fins desta Lei, considera-se mulher em situação de violência aquela que relata ou apresenta indícios de violência doméstica e familiar, sexual, psicológica ou física, nos termos da Lei nº 11.340/06 (\"Lei Maria da Penha\").\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º: A prioridade de que trata esta Lei observará as seguintes diretrizes:\nI - primazia do atendimento médico e psicossocial, sem prejuízo da classificação de risco clínico estabelecida pelos protocolos de urgência e emergência do SUS;\nII - garantia de ambiente que preserve a privacidade da vítima, evitando a sua exposição a terceiros e garantindo o sigilo das informações;\nIII - orientação sobre os direitos legais e os canais de denúncia e proteção disponíveis na rede municipal.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º: O atendimento deverá ser pautado pelo acolhimento humanizado, visando a não revitimização, compreendendo:\nI - escuta qualificada e registro da situação de violência nos prontuários, conforme normas técnicas de saúde;\nII - notificação compulsória às autoridades competentes, nos casos previstos em lei;\nIII - articulação do encaminhamento da paciente para a rede de assistência social e segurança pública, conforme a necessidade.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º: Ficam as unidades de saúde autorizadas a afixar cartazes informativos em locais de fácil visualização, contendo informações sobre o direito à prioridade estabelecido nesta Lei e os contatos da Rede de Enfrentamento à Violência contra a Mulher.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º: O Poder Executivo poderá promover ações de sensibilização e capacitação para os profissionais da rede de saúde, visando ao aperfeiçoamento do acolhimento às vítimas.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º: As despesas decorrentes da execução desta Lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º: Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 20 de agosto de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.737, de 20 de agosto de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07747",
+   "short": "Lei 7747/2026",
+   "title": "Lei nº 7.747, de 18 de agosto de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8675",
+   "first_law": "lei-2026-07747",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-19",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8675/lei_no_7.747_de_2026_-_caee_-_guilherme_jose_rocha_de_freitas_-_caee_dornelas.pdf",
+     "sha256": "63fab308b6b08700ffa87739505ac588c1480f5679d0d0dc51dbfa47b12656a4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N.º 7.747 /2026 Dá denominação de Centro de Atendimento Educacional Especializado Guilherme José Rocha de Freitas ao Centro de Atendimento Educacional Especializado localizado no Bairro Dornelas, no Município de Muriaé, e dá outras providências.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica oficializado e denominado, por força desta Lei, de \"Centro de Atendimento Educacional Especializado Guilherme José Rocha de Freitas\", o Centro de Atendimento Educacional Especializado localizado na Rua Wilson Amaral, n.º 170, Bairro Dornelas, no Município de Muriaé.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. O Poder Executivo deverá comunicar aos órgãos e concessionárias de serviços públicos, bem como determinar a confecção de placa indicativa, afixando-a no referido local.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 18 de agosto de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.747, de 18 de agosto de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07742",
+   "short": "Lei 7742/2026",
+   "title": "Lei nº 7.742, de 13 de agosto de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8673",
+   "first_law": "lei-2026-07742",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-17",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8673/lei_no_7.742_de_2026_-_medalha_legislativa_voz_da_inclusao_carlos_augusto_de_oliveira_caca_da_cadeira.pdf",
+     "sha256": "d457b579ef74f7525722c19c295319e625fa4012782e53eb801e022b3c53b244",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.742 / 2026 \"Institui, no âmbito da Câmara Municipal de Muriaé, a Medalha Legislativa Voz da Inclusão \"Carlos Augusto de Oliveira (Cacá da Cadeira)\", destinada ao reconhecimento de pessoas físicas, pessoas com deficiência, entidades, instituições, empresas e organizações que contribuam para a promoção da dignidade, cidadania, participação social e defesa dos direitos da pessoa com deficiência, e dá outras providências.\"\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica instituída, no âmbito da Câmara Municipal de Muriaé, a Medalha Legislativa Voz da Inclusão \"Carlos Augusto de Oliveira (Cacá da Cadeira)\", destinada a homenagear pessoas físicas, pessoas com deficiência, entidades, instituições, empresas e organizações que tenham prestado relevantes serviços à promoção da dignidade, cidadania, inclusão, acessibilidade, participação social, autonomia e defesa dos direitos da pessoa com deficiência.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. A Medalha Legislativa Voz da Inclusão \"Carlos Augusto de Oliveira (Cacá da Cadeira)\" tem por finalidade reconhecer, valorizar e dar visibilidade a iniciativas, trajetórias e contribuições que promovam:\nI - a defesa dos direitos da pessoa com deficiência;\nII - a dignidade, autonomia, cidadania e igualdade de oportunidades;\nIII - a inclusão social, educacional, profissional, cultural, esportiva, política e comunitária;\nIV - a acessibilidade em suas diversas dimensões, incluindo a acessibilidade arquitetônica, comunicacional, digital, social e atitudinal;\nV - o protagonismo e a participação ativa da pessoa com deficiência na sociedade;\nVI - o fortalecimento das políticas públicas voltadas à pessoa com deficiência;\nVII - o combate ao preconceito, à discriminação, à exclusão e às barreiras sociais;\nVIII - a atuação de pessoas, entidades, empresas e instituições comprometidas com uma sociedade mais justa, humana, acessível e inclusiva.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Poderão ser agraciados com a honraria:\nI - pessoas com deficiência que se destacam em sua atuação social, profissional, comunitária, política, cultural, esportiva, educacional ou em outras áreas de relevância pública;\nII - pessoas que atuam na defesa, proteção, promoção ou garantia dos direitos da pessoa com deficiência;\nIII - familiares, cuidadores, profissionais, voluntários, lideranças comunitárias e ativistas com atuação relevante na causa da pessoa com deficiência;\nIV - entidades, associações, organizações da sociedade civil, conselhos, movimentos sociais e instituições que desenvolvam trabalhos voltados à promoção da dignidade, inclusão e cidadania da pessoa com deficiência;\nV - empresas e instituições públicas ou privadas que adotem práticas inclusivas, acessíveis e comprometidas com a valorização da pessoa com deficiência;\nVI - pessoas físicas ou jurídicas que, por meio de ações concretas, contribuam para a construção de uma Muriaé mais inclusiva, acessível, participativa e respeitosa.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. A concessão da Medalha ocorrerá bianualmente, preferencialmente durante as atividades oficiais da Semana Municipal da Pessoa com Deficiência, especialmente em alusão ao dia 21 de setembro, data em que se celebra o Dia Municipal da Pessoa com Deficiência.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º. Serão concedidas, a cada edição, até 05 (cinco) Medalhas Legislativas Voz da Inclusão \"Carlos Augusto de Oliveira (Cacá da Cadeira)\".\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º. As indicações dos homenageados ocorrerão da seguinte forma:\nI - 01 (uma) indicação da Presidência da Câmara Municipal de Muriaé;\nII - 01 (uma) indicação do Chefe do Poder Executivo Municipal;\nIII - 03 (três) indicações dos vereadores integrantes da Comissão dos Direitos das Pessoas com Deficiência da Câmara Municipal de Muriaé.\nParágrafo único. As indicações deverão ser acompanhadas de justificativa escrita, contendo breve histórico do indicado e a demonstração de sua contribuição para a promoção da dignidade, cidadania, inclusão, acessibilidade, participação social ou defesa dos direitos da pessoa com deficiência.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º. A escolha dos agraciados deverá observar critérios de relevância social, atuação comprovada, contribuição para a coletividade, compromisso com a causa da pessoa com deficiência e impacto positivo no Município de Muriaé.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º. A entrega da Medalha será realizada em sessão solene da Câmara Municipal de Muriaé, podendo integrar a programação oficial da Semana Municipal da Pessoa com Deficiência.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º. A honraria consistirá na entrega de medalha, diploma ou certificado de reconhecimento, nos quais deverão constar o nome do homenageado, a identificação da honraria, a data de sua concessão e a assinatura da autoridade competente.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. A concessão da Medalha Legislativa Voz da Inclusão \"Carlos Augusto de Oliveira (Cacá da Cadeira)\" não gerará qualquer direito de natureza pecuniária, funcional, administrativa ou vantagem de qualquer espécie aos agraciados.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. Os nomes dos agraciados serão registrados nos anais da Câmara Municipal de Muriaé, como forma de preservação da memória institucional e valorização pública das ações em defesa da pessoa com deficiência.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias do Poder Legislativo Municipal, suplementadas se necessário.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 13 de agosto de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.742, de 13 de agosto de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07739",
+   "short": "Lei 7739/2026",
+   "title": "Lei nº 7.739, de 13 de agosto de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8672",
+   "first_law": "lei-2026-07739",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-17",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8672/lei_no_7.739_de_2026_-_denomina_estrada_municipal_joao_baptista_gravina_a_via_publica_municipal_localizada_na_regiao_da_pedra_santa_maria_._certo.pdf",
+     "sha256": "808aa449f0887b8567ed217f89dfd0df9c8007721fc42a2b20def496d0adae3f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.739 / 2026 Denomina \"Estrada Municipal João Baptista Gravina\" a via pública municipal localizada na região da Pedra Santa Maria, na Zona Rural do Município de Muriaé/MG, e dá outras providências.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada \"Estrada Municipal João Baptista Gravina\" a via pública municipal localizada na região conhecida como Pedra Santa Maria, na Zona Rural do Município de Muriaé, Estado de Minas Gerais, cuja extensão se encontra em fase final de execução de obra de concretagem e melhoria da infraestrutura viária, conforme localização geográfica indicada no Anexo I desta Lei.\nParágrafo único. A denominação de que trata o caput aplica-se à estrada municipal que atende à região onde se encontram, entre outras propriedades e estabelecimentos, o Clube de Tiro, o Ki Beleza Bar, a Marcenaria do Fabiano e demais propriedades rurais, constituindo importante via de acesso e circulação para moradores, proprietários, trabalhadores e usuários da localidade.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo Municipal providenciará a instalação de placa indicativa com a denominação oficial da via, bem como promoverá as comunicações e alterações necessárias nos cadastros, mapas e registros oficiais do Município.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As despesas decorrentes da execução desta Lei correrão à conta de dotações orçamentárias próprias, consignadas no orçamento vigente, suplementadas, se necessário.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 13 de agosto de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.739, de 13 de agosto de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07736",
+   "short": "Lei 7736/2026",
+   "title": "Lei nº 7.736, de 13 de agosto de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8671",
+   "first_law": "lei-2026-07736",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-17",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8671/lei_no_7.736_de_2026_-_manutencao_de_ao_menos_um_cardapio_fisico_impresso_pelos_estabelecimentos_comerciais.pdf",
+     "sha256": "34c0c9b53d56f88b9605cce9a95c4e989f1f7dce9a7d2d660cee7b9566160d48",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.736 / 2026 \"Dispõe sobre a manutenção de ao menos um cardápio físico impresso pelos estabelecimentos comerciais que optarem pela utilização de cardápio digital no Município de Muriaé e dá outras providências\".\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º: Os bares, lanchonetes, restaurantes, casas noturnas, hotéis e estabelecimentos congêneres que optarem por disponibilizar cardápios digitais por meio de QR Code ou tecnologia similar, deverão manter à disposição dos consumidores, em sua sede, ao menos uma via de cardápio físico, no formato impresso.\nParágrafo único: Para os fins desta Lei, considera-se cardápio o material que contenha a relação de produtos e serviços ofertados pelo estabelecimento, com a respectiva descrição e valores, usualmente disponibilizado aos consumidores.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º: O cardápio físico impresso deverá conter informações claras, precisas e atualizadas, em observância ao direito à informação previsto na Lei Federal nº 8.078/90 (Código de Defesa do Consumidor).\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º: Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 13 de agosto de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.736, de 13 de agosto de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07735",
+   "short": "Lei 7735/2026",
+   "title": "Lei nº 7.735, de 13 de agosto de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8670",
+   "first_law": "lei-2026-07735",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-17",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8670/lei_no_7.735_de_2026_-_semana_municipal_de_prevencao_e_combate_ao_diabetes_no_ambito_do_municipio_de_muriae.pdf",
+     "sha256": "564c4d98c36c5d8604b802208a0a948d0b77052a7d3af9b8a30e097c918a64ec",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.735 / 2026 Altera a Lei Municipal nº 5.577, de 29 de novembro de 2017, que institui a Semana Municipal de Prevenção e Combate ao Diabetes no âmbito do Município de Muriaé, para adequá-la às diretrizes da Lei Federal nº 15.439, de 26 de junho de 2026, e dá outras providências.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. O art. 1º da Lei Municipal nº 5.577, de 29 de novembro de 2017, passa a vigorar acrescido dos §§ 3º, 4º e 5º:\n\"Art. 1º (...)\n§ 3º As ações da Semana Municipal de Prevenção e Combate ao Diabetes observarão as diretrizes da Lei Federal nº 15.439, de 26 de junho de 2026, especialmente quanto à conscientização sobre o diabetes mellitus tipo 1, suas particularidades, complicações e os direitos assegurados às pessoas com a doença.\n§ 4º Durante a Semana Municipal poderão ser promovidas atividades educativas, informativas e de orientação voltadas à comunidade escolar, aos profissionais de saúde, às famílias e à população em geral, em articulação com os órgãos municipais competentes e entidades parceiras.\n§ 5º As ações previstas nesta Lei terão caráter de promoção da saúde, prevenção, conscientização e inclusão social, sem prejuízo da aplicação das normas federais e estaduais relativas aos direitos das pessoas com diabetes mellitus tipo 1.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O art. 2º da Lei Municipal nº 5.577/2017 passa a vigorar acrescido de parágrafo único:\n\"Art. 2º (...)\nParágrafo único. A programação anual da Semana Municipal deverá contemplar, sempre que possível, ações de divulgação dos direitos previstos na legislação federal aplicável às pessoas com diabetes mellitus tipo 1.\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 13 de agosto de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.735, de 13 de agosto de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07722",
+   "short": "Lei 7722/2026",
+   "title": "Lei nº 7.722, de 13 de agosto de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8667",
+   "first_law": "lei-2026-07722",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-17",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8667/lei_no_7.722_de_2026_-institui_a_politica_municipal_de_prevencao_orientacao_e_enfrentamento_dos_acidentes_com_animais_peconhentos.pdf",
+     "sha256": "7323889c40009385aa239528a012ee6af64ef1131b6e28c9a83fb26414f713a0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.722 / 2026 Institui a Política Municipal de Prevenção, Orientação e Enfrentamento dos Acidentes com Animais Peçonhentos no Município de Muriaé e dá outras providências.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica instituída a Política Municipal de Prevenção, Orientação e Enfrentamento dos Acidentes com Animais Peçonhentos no Município de Muriaé.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - São objetivos da Política Municipal:\nI - promover ações educativas sobre prevenção de acidentes envolvendo animais peçonhentos;\nII - divulgar orientações à população acerca dos procedimentos adequados em caso de acidentes;\nIII - estimular a capacitação continuada dos profissionais da rede municipal de saúde para identificação e encaminhamento dos casos;\nIV - fomentar ações de vigilância ambiental voltadas à redução dos fatores que favoreçam a proliferação de animais peçonhentos;\nV - promover campanhas de conscientização junto à comunidade escolar, associações comunitárias e demais segmentos da sociedade.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º- Para fins de proteção da saúde pública e redução dos agravos decorrentes de acidentes com animais peçonhentos, o Poder Executivo poderá, observadas as diretrizes do Sistema Único de Saúde - SUS, os protocolos do Ministério da Saúde e a disponibilidade orçamentária e financeira do Município:\nI - promover a articulação com os órgãos estaduais e federais competentes para assegurar o acesso da população aos soros antivenenos, inclusive antiescorpiônico, antibotrópico, anticrotálico e demais soros indicados para o tratamento de acidentes com animais peçonhentos;\nII - definir, em conjunto com a rede regional de saúde, unidades de referência para atendimento e aplicação de soroterapia, observadas as normas técnicas vigentes;\nIII - adotar medidas de apoio logístico, cooperação institucional e monitoramento destinadas a ampliar a efetividade do atendimento aos pacientes vítimas de acidentes por animais peçonhentos;\nIV - divulgar à população informações sobre os locais de referência para atendimento e tratamento dos casos de envenenamento por animais peçonhentos.\nV- promover campanhas educativas em meios físicos e digitais;\nVI - celebrar convênios, parcerias ou termos de cooperação com órgãos públicos, universidades e instituições de pesquisa;\nVII - desenvolver materiais informativos sobre prevenção e primeiros socorros; criar mecanismo de informações dos locais em disponibilidade dos respectivos soros do inciso I deste artigo.\nVIII - incentivar programas de capacitação e atualização dos profissionais da área da saúde.\nParágrafo único. As ações previstas neste artigo terão caráter complementar às políticas e protocolos estabelecidos pelo Sistema Único de Saúde - SUS e pelos órgãos de vigilância em saúde competentes.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - As ações decorrentes desta Lei observarão as competências do Sistema Único de Saúde - SUS, os protocolos do Ministério da Saúde e a disponibilidade orçamentária e financeira do Município.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - As despesas decorrentes da execução desta Lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º- Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 13 de agosto de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.722, de 13 de agosto de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07734",
+   "short": "Lei 7734/2026",
+   "title": "Lei nº 7.734, de 12 de agosto de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8669",
+   "first_law": "lei-2026-07734",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-17",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8669/lei_no_7.734_de_2026_-_quadra_de_areia_francisco_soares_sobrinho.pdf",
+     "sha256": "64038f49f4b1fed0e6f9aa7e0acba6756c3d7714ac87dbd4d7d1f729456ff214",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº. 7.734 /2026 Dá denominação de Quadra de Areia Francisco Soares Sobrinho à quadra de areia localizada no Distrito de Bom Jesus e dá outras providências.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica oficializada e denominada, por força desta Lei, de Quadra de Areia Francisco Soares Sobrinho a quadra de areia localizada no Distrito de Bom Jesus, às coordenadas 21°15'37.3\"S 42°24'12.7\"W.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. O Poder Executivo deverá comunicar aos órgãos e concessionárias de serviços públicos, bem como determinar a confecção de placa indicativa, afixando-a no referido local.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 12 de agosto de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.734, de 12 de agosto de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07738",
+   "short": "Lei 7738/2026",
+   "title": "Lei nº 7.738, de 11 de agosto de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8665",
+   "first_law": "lei-2026-07738",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-12",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8665/lei_no_7.738_de_2026_-_bets_e_consignados.pdf",
+     "sha256": "8fa4cc7e1c14fe9b1cba536037e6769dd5323017cc5340ce7c037cf2e009cbcc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N.º 7.738 /2026 Dispõe sobre restrições à veiculação de publicidade de apostas de quota fixa e de operações de crédito consignado em bens, espaços, equipamentos e meios submetidos à administração do Município de Muriaé e dá outras providências.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica proibida a veiculação de publicidade:\nI - de apostas de quota fixa, inclusive plataformas e aplicativos de apostas realizadas por meio virtual; e\nII - de empréstimos, cartões e demais operações de crédito com pagamento mediante consignação em folha de pagamento, remuneração, provento, pensão ou benefício previdenciário.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. A vedação prevista no Art. 1º aplica-se à publicidade veiculada:\nI - em bens, imóveis, repartições, equipamentos e instalações da Administração Pública Municipal direta e indireta;\nII - em veículos da frota municipal;\nIII - em mobiliário urbano, logradouros públicos e demais bens ou espaços públicos municipais destinados à exploração publicitária, inclusive quando explorados por terceiros mediante concessão, permissão, autorização ou outro instrumento administrativo;\nIV - em eventos promovidos, realizados, contratados ou patrocinados pela Administração Pública Municipal direta e indireta; e\nV - em materiais, canais institucionais e demais meios de comunicação custeados ou administrados pelo Município.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. A vedação prevista nesta Lei abrange a divulgação direta ou indireta de marcas, plataformas, produtos, serviços, promoções ou outros elementos de natureza publicitária destinados à promoção das atividades previstas no Art. 1º.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. Não se incluem nas vedações desta Lei:\nI - as informações de caráter estritamente educativo, preventivo ou de orientação, sem finalidade de promoção comercial; e\nII - as campanhas promovidas pelo Poder Público destinadas à educação financeira, à prevenção do superendividamento ou à conscientização sobre os riscos decorrentes das apostas.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º. Os órgãos e entidades da Administração Pública Municipal direta e indireta deverão observar as disposições desta Lei na celebração de novos contratos, concessões, permissões, autorizações e demais instrumentos que envolvam exploração publicitária.\nParágrafo único. As disposições desta Lei serão aplicadas aos instrumentos vigentes por ocasião de sua renovação ou prorrogação, observadas as condições contratuais e a legislação aplicável.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º. O descumprimento desta Lei sujeitará o responsável à retirada da publicidade irregular e às demais medidas e sanções previstas na legislação municipal aplicável.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º. Compete aos órgãos e agentes municipais responsáveis pela fiscalização de atividades urbanas e de defesa do consumidor fiscalizar o cumprimento desta Lei, no âmbito de suas respectivas atribuições legais.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 11 de agosto de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.738, de 11 de agosto de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07733",
+   "short": "Lei 7733/2026",
+   "title": "Lei nº 7.733, de 11 de agosto de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8668",
+   "first_law": "lei-2026-07733",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-17",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8668/lei_no_7.733_de_2023-_alterado_autoriza_a_eleicao_suplementar_indireta_conselho_tutelar_1.pdf",
+     "sha256": "1c34465f6bc6628480c3b51225c652b02a862cf9cfee801b2c9f90320b31669f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.733 /2026.\nAltera a Lei Municipal nº 6.626/2023 para instituir o procedimento de escolha suplementar indireta de membros do Conselho Tutelar em situações de vacância ou recomposição de suplência, e dá outras providências.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica incluído o art. 27-A na Lei nº 6.626/2023, que passa a vigorar com a seguinte redação:\n\"Art. 27-A. Fica instituída a escolha suplementar de Conselheiros Tutelares por meio de eleição indireta promovida pelo Conselho Municipal dos Direitos da Criança e do Adolescente (CMDCA) e com a fiscalização pelo Ministério Público em todas as fases relevantes, na forma do presente artigo.\n§ 1° - Havendo necessidade de processo de escolha suplementar nos dois últimos anos de mandato, seja para o preenchimento de vagas de titulares ou para a recomposição do quadro de suplentes, o Conselho Municipal dos Direitos da Criança e do Adolescente o realizará de forma indireta, tendo os Conselheiros de Direitos como colégio eleitoral, facultada a redução de prazos e observadas as demais disposições referentes ao processo de escolha, nos termos do artigo 16, §3º da Resolução 231/2022 do CONANDA.\n§ 2º - O processo do caput visa atender excepcionalmente a necessidade de suplementar composição do Conselho Tutelar, devendo respeitar obrigatoriamente os princípios constitucionais e não se aplicando, em nenhuma hipótese, ao processo ordinário de escolha dos membros do Conselho Tutelar realizado em data unificada, o qual permanece regido pela legislação específica vigente.\n§3º Permanecem integralmente aplicáveis ao processo de escolha suplementar previsto nesta Lei as disposições constantes da legislação municipal vigente, da Lei Federal nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), das Resoluções do Conselho Nacional dos Direitos da Criança e do Adolescente - CONANDA e das demais normas federais, estaduais e municipais pertinentes, naquilo que não conflitarem com as regras específicas estabelecidas nesta Lei.\n§ 4º - O processo de escolha suplementar destinado à recomposição do quadro de suplentes será realizado quando houver 3 (três) ou menos Conselheiros Tutelares suplentes disponíveis para convocação.\n§5º - Poderá se candidatar ao processo de escolha suplementar indireta qualquer cidadão que comprove atender todos os requisitos de elegibilidade exigidos para o processo de escolha regular, previstos no artigo 133 da Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente) e artigo 17 desta Lei.\n§6º - O CMDCA, por meio de Comissão Organizadora designada para esse fim por meio de Resolução, dará ampla publicidade a todas as etapas do processo.\n§7º O procedimento de escolha será regulamentado por Edital específico, que disponha de forma detalhada as etapas do processo, o cronograma, e a documentação exigida.\n§8º Os interessados deverão se inscrever no prazo de 07 (sete) dias úteis, na forma do edital.\nI- Terminado o período de inscrição, o Conselho Municipal dos Direitos da Criança e do Adolescente (CMDCA), no prazo de 03 (três) dias úteis publicará a relação dos candidatos inscritos, deferidos e indeferidos, cabendo recurso ao candidato inabilitado, dirigido à Comissão Organizadora no prazo de 02 (dois) dias úteis a contar da publicação.\nII- Passado o prazo previsto no inciso I, a Comissão Organizadora publicará Resolução informando o nome dos candidatos habilitados, no prazo de 03 (três) dias úteis.\nIII- Será garantida a possibilidade de impugnação de candidatos por qualquer cidadão, mediante requerimento fundamentado dirigido à Comissão Organizadora, no prazo de 05 (cinco) dias, contados da publicação da resolução prevista inciso II, devendo a Comissão Organizadora publicar, no prazo de até 02 (dois) dias úteis após o encerramento do referido prazo, a relação dos candidatos que tiveram impugnação apresentada, assegurados o contraditório e a ampla defesa.\nIV- Havendo impugnação a qualquer candidato, após encerrado o período, será facultado ao candidato impugnado o direito de recurso dirigido à Comissão Organizadora, no prazo de 02 (dois) dias úteis, contados da publicação que trata o inciso III deste artigo.\nV- Sem prejuízo da análise da Comissão Organizadora, é facultado ao Ministério Público o acesso aos requerimentos de inscrição para eventual impugnação administrativa.\nVII- Vencido o prazo recursal, a Comissão Organizadora publicará em 02 (dois) dias úteis a lista dos candidatos aptos a participar da entrevista, sob sua condução.\nVIII- Das decisões da Comissão Organizadora, relativas aos recursos dos candidatos em razão da impugnação, caberá recurso à Plenária do Conselho Municipal dos Direitos da Criança e do Adolescente, no prazo de 5 (cinco) dias úteis, a contar da publicação a que se refere o inciso VII.\n§9º A entrevista mencionada no inciso VII do parágrafo 8º deste artigo terá como objetivo aferir o conhecimento do candidato sobre o Estatuto da Criança e do Adolescente (ECA) e a Rede de Proteção Local, mediante perguntas padronizadas sobre:\nI - Atribuições legais do Conselho Tutelar;\nII - Medidas de proteção e procedimentos administrativos;\nIII - Capacidade de articulação com os órgãos do Sistema de Garantia de Direitos;\nIV - Demais assuntos pertinentes às funções do cargo e situações-problema que se fizerem necessários.\n§10º Os membros titulares do CMDCA realizarão votação direta, nominal e secreta dos candidatos entrevistados que forem considerados aptos, exigindo-se um quórum de maioria absoluta para instalação da sessão de escolha, sendo o candidato escolhido aquele que obtiver a anuência da maioria absoluta do colegiado.\nI- O membro suplente do CMDCA somente poderá participar da votação quando estiver formalmente substituindo membro titular ausente ou impedido.\nII- Fica impedido de participar da condução dos trabalhos, da análise de documentos, da realização de entrevistas, das deliberações e da votação referentes a determinado candidato o membro do CMDCA que:\na) seja o próprio candidato;\nb) possua vínculo de parentesco com o candidato, por consanguinidade ou afinidade, em linha reta ou colateral, até o terceiro grau;\nc) mantenha ou tenha mantido relação conjugal, união estável ou vínculo análogo com o candidato;\nd) possua relação de subordinação hierárquica direta com o candidato ou dele seja subordinado;\ne) tenha interesse pessoal, direto ou indireto, no resultado do processo de escolha suplementar indireta.\nIII- O impedimento que trata inciso II deverá ser declarado pelo próprio membro tão logo identificada a situação que o enseje, sendo consignado em ata, podendo também ser suscitado por qualquer candidato ou membro do CMDCA mediante manifestação fundamentada, cabendo ao colegiado deliberar sobre a questão sem a participação do membro cuja imparcialidade esteja sendo questionada, ficando este, uma vez reconhecido o impedimento, vedado de participar de qualquer ato relacionado ao candidato em questão, inclusive discussões, deliberações e votação.\n§ 11º O resultado da entrevista será publicado no prazo de até 02 (dois) dias úteis contados do encerramento da etapa de avaliação.\nI- caberá recurso contra o resultado da entrevista, dirigido à Comissão Recursal designada para este fim por meio de Resolução, no prazo de 02 (dois) dias úteis a contar da publicação, que publicará resultado no prazo de 05 (cinco) dias úteis.\nII - Decorrido o prazo do inciso I, o CMDCA homologará a lista de candidatos aprovados na entrevista, sendo escolhido aquele que obtiver a maior classificação.\nIII- Havendo empate na classificação, será considerado escolhido aquele com mais idade.\n§12º A nomeação e posse seguirá o rito do §5º do Artigo 27 desta Lei.\nI- A posse dos membros do Conselho Tutelar escolhidos por meio deste procedimento ocorrerá no primeiro dia útil ao mês subsequente à divulgação final dos resultados.\nII- O mandato dos membros escolhidos por meio deste procedimento terá caráter complementar, extinguindo-se concomitantemente ao mandato dos Conselheiros Tutelares em exercício.\n§13º A realização do processo de escolha suplementar previsto nesta Lei não afasta nem prejudica a convocação imediata dos Conselheiros Tutelares suplentes já existentes, a qual deverá observar rigorosamente a ordem de classificação obtida no processo ordinário de escolha vigente.\n§14º Os candidatos escolhidos por meio do processo de escolha suplementar indireta serão inseridos ao final da lista de suplentes em vigor, observada a ordem de classificação resultante do respectivo processo suplementar.\n15º Aos Conselheiros Tutelares escolhidos por meio do procedimento que trata o caput deste artigo é permitida recondução, mediante novo processo eleitoral.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. Esta lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nREGISTRE-SE. PUBLIQUE-SE. CUMPRA-SE.\nMuriaé, 11 de agosto de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.733, de 11 de agosto de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07723",
+   "short": "Lei 7723/2026",
+   "title": "Lei nº 7.723, de 11 de agosto de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8676",
+   "first_law": "lei-2026-07723",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-12",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8676/lei_no_7.723_de_2026_-retirada_de_veiculos_abandonados_nas_vias_publicas_do_municipio_de_muriae.pdf",
+     "sha256": "0e9bcb583ad70e61738e5f66c80f4181780f71e5b6d059a5d115835912174388",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei nº 7.723 /2026 Altera a Lei Municipal n.º 4.496, de 11 de junho de 2013, que dispõe sobre a retirada de veículos abandonados nas vias públicas do Município de Muriaé.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica alterado o Art. 1º, da Lei Municipal n.º 4.496, de 11 de junho de 2013, que passa a vigorar com a seguinte redação.\n\"Art. 1º. Os veículos abandonados nas vias públicas do Município de Muriaé poderão ser retirados nos termos desta Lei e da legislação federal aplicável.\n§1º. Para os fins desta Lei, considera-se veículo abandonado nas vias públicas aquele que, após transcorrido o prazo de 30 (trinta) dias da notificação prevista no § 2º deste artigo, apresente uma ou mais das seguintes características:\nI - impossibilidade de identificação obrigatória do veículo;\nII - evidente estado de decomposição, deterioração ou má conservação da carroceria ou de suas partes removíveis;\nIII - sinais visíveis de deterioração decorrente de exposição prolongada, ferrugem avançada, vandalismo ou depredação;\nIV - pneus sem condições de uso;\nV - vidros quebrados ou ausentes;\nVI - acúmulo de sujeira, resíduos ou vegetação que evidencie desuso prolongado.\n§2º. A retirada do veículo abandonado será precedida de notificação, observados os procedimentos previstos na legislação federal aplicável.\n§3º. A notificação prevista no §2º poderá ser realizada mediante afixação de adesivo de notificação no próprio veículo, contendo a data de sua realização, sem prejuízo de outras formas admitidas pela legislação aplicável.\n§4º. A notificação, remoção, recolhimento, guarda, custódia, restituição ao proprietário, alienação, leilão e demais procedimentos relativos aos veículos de que trata esta Lei observarão as disposições da Lei Federal n.º 9.503, de 23 de setembro de 1997 - Código de Trânsito Brasileiro - CTB, especialmente dos Arts.\n271, 271-A e 328, das Resoluções do Conselho Nacional de Trânsito - CONTRAN e demais normas federais aplicáveis.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. Fica alterado o Art. 2º, da Lei Municipal n.º 4.496, de 11 de junho de 2013, que passa a vigorar com a seguinte redação:\n\"Art. 2º. Os procedimentos administrativos decorrentes da aplicação desta Lei serão executados em conformidade com a Lei Federal n.º 9.503, de 23 de setembro de 1997 - Código de Trânsito Brasileiro - CTB, as Resoluções do Conselho Nacional de Trânsito - CONTRAN e demais normas federais aplicáveis.\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 11 de agosto de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.723, de 11 de agosto de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07732",
+   "short": "Lei 7732/2026",
+   "title": "Lei nº 7.732, de 4 de agosto de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8663",
+   "first_law": "lei-2026-07732",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-06",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8663/lei_no_7.732_de_2026_-_da_denominacao_de_helio_sygiliao_ribeiro_ao_ponto_de_apoio_patrimonio_dos_carneiros.pdf",
+     "sha256": "5d9684c0f628ba732411c7fb142744a0ccf2a5322f1c9ca0fa5ef9bc23c38bda",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.732 /2026 \"Dá denominação de Hélio Sygilião Ribeiro ao Ponto de Apoio do Patrimônio dos Carneiros, localizado na Rua Principal, s/n.º, Comunidade Patrimônio dos Carneiros, Área Rural, Distrito de Itamuri, Muriaé, MG e dá outras providências.\"\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica oficializado e denominado, por força desta Lei de Hélio Sygilião Ribeiro ao Ponto de Apoio do Patrimônio dos Carneiros da Unidade Básica de Saúde do Distrito de Itamuri, localizado na Rua Principal, s/n.º, Comunidade Patrimônio dos Carneiros, Área Rural, Distrito de Itamuri, Muriaé, MG\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. O Poder Executivo deverá comunicar aos órgãos e concessionárias de serviços públicos, bem como determinar a confecção de placa indicativa, afixando-a no referido local.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 04 de agosto de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.732, de 4 de agosto de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07731",
+   "short": "Lei 7731/2026",
+   "title": "Lei nº 7.731, de 4 de agosto de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8662",
+   "first_law": "lei-2026-07731",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-06",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8662/lei_no_7.731_de_2026_-_da_denominacao_de_pedro_fernandes_da_silva_a_farmacia_municipal_-_polo_mercado_municipal.pdf",
+     "sha256": "440a4cea7f83363c9e74d13456360a7f2b5730eb576ae982eecfee6ccd17e835",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.731 /2026 \"Dá denominação de Farmácia Municipal - Pedro Fernandes da Silva, localizada no Mercado Municipal na Rua Sinval Florêncio da Silva, Chácara Dr. º Brum, Muriaé - MG e dá outras providências.\"\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica oficializado e denominado, por força desta Lei de Farmácia Municipal - Pedro Fernandes da Silva, localizada no Mercado Municipal - Box 14, 15, 16, 17 e 18, na Rua Sinval Florêncio da Silva, Chácara Dr.º Brum, Muriaé - MG.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. O Poder Executivo deverá comunicar aos órgãos e concessionárias de serviços públicos, bem como determinar a confecção de placa indicativa, afixando-a no referido local.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Esta Lei entra em vigor na data de sua publicação., MANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 04 de agosto de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.731, de 4 de agosto de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07730",
+   "short": "Lei 7730/2026",
+   "title": "Lei nº 7.730, de 4 de agosto de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8661",
+   "first_law": "lei-2026-07730",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-06",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8661/lei_no_7.730_de_2026_-_da_denominacao_de_magna_lenis_da_silva_ao_ponto_de_apoio_dornelas_ii.pdf",
+     "sha256": "11d1b3627a7e61a80e648dcbb0e363adc38cbc27cf4e349551de2566a249f4d3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.730 /2026 \"Dá denominação de Magna Lenis da Silva ao Ponto de Apoio do Dornelas II, localizado na Avenida Maria Rita de Freitas, no bairro Dornelas II, Muriaé, MG e dá outras providências.\"\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica oficializado e denominado, por força desta Lei de Magna Lenis da Silva ao Ponto de Apoio da Unidade Básica de Saúde do Dornelas II, localizado na Avenida Maria Rita de Freitas, no bairro Dornelas II, Muriaé, MG.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. O Poder Executivo deverá comunicar aos órgãos e concessionárias de serviços públicos, bem como determinar a confecção de placa indicativa, afixando-a no referido local.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 04 de agosto de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.730, de 4 de agosto de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07729",
+   "short": "Lei 7729/2026",
+   "title": "Lei nº 7.729, de 4 de agosto de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8660",
+   "first_law": "lei-2026-07729",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-06",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8660/lei_no_7.729_de_2026_-_abertura_de_credito_especial_saude_educacao_-_excesso_anulacao_-_r_691.41928.pdf",
+     "sha256": "906879770f960a5c66dc9872ba4ffa2b481daa239c361492670c94c99ca9a197",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei nº 7.729 /2026 \"Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Especial na Lei Orçamentária nº 7.518, de 15 de dezembro de 2025\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal autorizado a proceder, por ato próprio, a abertura de Crédito Adicional Especial, conforme art. 41, inciso II, da Lei nº 4.320/64, na importância de R$ 691.419,28 (seiscentos e noventa e um mil, quatrocentos e dezenove reais e vinte e oito centavos), conforme especificação abaixo.\n02 - EXECUTIVO 06 - SECRETARIA MUNICIPAL DE SAÚDE 01 - FMS - FUNDO MUNICIPAL DE SAÚDE - VINCULADOS 0010.0301.0037.2754 - ATENÇÃO PRIMÁRIA DESPESAS DIVERSAS 2439 3339037000000000000 - Locação de mão-de-obra 16000000099 R$ 480.000,00 __________________________________________________________________ TOTAL R$ 480.000,00 02 - EXECUTIVO 05 - SECRETARIA MUNICIPAL DE EDUCAÇÃO 03 - FUNDEB 0012.0361.0035.2103 - PAGAMENTO PESSOAL E ENCARGOS SOCIAIS - 70% 2468 3319011000000000000 - Vencimentos e vantagens fixas - pessoal civil 15460000000 R$ 211.419,28 __________________________________________________________________ TOTAL R$ 211.419,28 __________________________________________________________________ TOTAL GERAL R$ 691.419,28\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Para o atendimento do crédito transcrito no artigo anterior deste ato, fica igualmente a Chefia do Poder Executivo Municipal, autorizada a utilizar como recursos aqueles provenientes de Excesso de Arrecadação, R$ 211.419,28 (duzentos e onze mil, quatrocentos e dezenove reais e vinte e oito centavos) conta Banco do Brasil 001.0286-0.65273-3; conforme art. 43, § 1º, inciso II da Lei 4.320/64.\nParágrafo Único - Fica igualmente a Chefia do Poder Executivo Municipal, conforme art. 43, § 1º, inciso III, da Lei 4.320/64, autorizada a utilizar como recursos aqueles provenientes de anulação, parcial ou total, das seguintes dotações orçamentárias:\n02 - EXECUTIVO 06 - SECRETARIA MUNICIPAL DE SAÚDE 01 - FMS - FUNDO MUNICIPAL DE SAÚDE - VINCULADOS 0010.0301.0037.2754 - ATENÇÃO PRIMÁRIA DESPESAS DIVERSAS 2418 3339030000000000000 - Material de consumo 16000000099 R$ 410.000,00 2419 3339039000000000000 - Outros serviços de terceiros - pessoa jurídica 16000000099 R$ 70.000,00 __________________________________________________________________ TOTAL R$ 480.000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Os créditos das dotações constantes desta lei poderão ser anulados ou suplementados, caso necessário, no decorrer do exercício financeiro de 2026.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 04 de agosto de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.729, de 4 de agosto de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07728",
+   "short": "Lei 7728/2026",
+   "title": "Lei nº 7.728, de 4 de agosto de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8659",
+   "first_law": "lei-2026-07728",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-06",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8659/lei_no_7.728_de_2026_-_fomento_-_fundarte_x_aml_1.pdf",
+     "sha256": "7a79888afe9a7221805fb31ee8cc70399302b89e36366676b0329408a2d30675",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.728 /2026 Autoriza o Município de Muriaé, por intermédio da Fundação de Cultura e Artes de Muriaé - FUNDARTE, a celebrar Termo de Fomento com a Academia Muriaeense de Letras - AMLE.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica o Chefe do Poder Executivo Municipal autorizado, por intermédio da FUNDAÇÃO DE CULTURA E ARTES DE MURIAÉ - FUNDARTE, a celebrar Termo de Fomento com a ACADEMIA MURIAEENSE DE LETRAS - AMLE, associação privada sem fins lucrativos, inscrita no CNPJ sob o n.º 18.252.887/0001-70, para a transferência de recursos financeiros no valor de R$49.470,00 (quarenta e nove mil quatrocentos e setenta reais), destinados ao custeio da realização do Encontro das Academias de Letras de Minas Gerais - ASALEMG e do III Festival Literário de Muriaé - FLIMUR, a serem realizados nos dias 21 e 22 de agosto de 2026.\nParágrafo único. A parceria de que trata esta Lei observará as disposições da Lei Federal n.º 13.019, de 31 de julho de 2014, e demais normas aplicáveis.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. As despesas decorrentes da execução da parceria autorizada por esta Lei correrão por conta das dotações orçamentárias próprias consignadas no orçamento vigente.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 04 de agosto de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.728, de 4 de agosto de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07725",
+   "short": "Lei 7725/2026",
+   "title": "Lei nº 7.725, de 4 de agosto de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8656",
+   "first_law": "lei-2026-07725",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-06",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8656/lei_no_7.725_de_2026_-_ldo_-_r_4.177.66282.pdf",
+     "sha256": "2bb7b7a203e85409bfe1be2443ffc98e444c4be98b63fbb61b68adde0f9a9190",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei nº 7.725 /2026 \"Acrescenta dispositivo à Lei Municipal nº 7.294 de 11 de junho de 2025\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - O Anexo III da Lei nº 7.294/2025, fica acrescido da seguinte alteração:\nSAÚDE Projeto Atividade: 1.736 - POLÍTICA DE ASSESSORAMENTO - AQUISIÇÃO DE VEÍCULOS - RES. 11.231/26 Projeto Atividade: 1.737 - POLÍTICA DE ASSESSORAMENTO - AQUISIÇÃO DE VEÍCULOS - RES. 11.042/26 Projeto Atividade: 1.738 - POLÍTICA DE ASSESSORAMENTO - AQUISIÇÃO DE VEÍCULOS - RES. 11.028/26 Projeto Atividade: 1.739 - POLÍTICA DE ACESSO ELETIVO - RES. 11.058/26 Projeto Atividade: 1.740 - ESTRUTURAÇÃO DA ATENÇÃO PRIMÁRIA - RES. 11.237/26 Projeto Atividade: 1.741 - COMPONENTE ESPECIALIZADO DE ASSISTÊNCIA FARMACÊUTICA - RES. 10.679/25 Projeto Atividade: 2.758 - CUSTEIO DOS SERVIÇOS DE ATENÇÃO PRIMÁRIA À SAÚDE - PORT. 10.913/26 Projeto Atividade: 2.759 - CUSTEIO DOS SERVIÇOS DE ATENÇÃO PRIMÁRIA À SAÚDE - PORT. 10.892/26 Projeto Atividade: 2.760 - PROGRAMA VIGIMINAS\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 04 de agosto de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.725, de 4 de agosto de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07724",
+   "short": "Lei 7724/2026",
+   "title": "Lei nº 7.724, de 4 de agosto de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8655",
+   "first_law": "lei-2026-07724",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-06",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8655/lei_no_7.724_de_2026_-_abertura_de_credito_especial_-_excesso_e_superavit_r_4.177.66282.pdf",
+     "sha256": "11e2d7f33c843b2e22b725ac7a162bfdd1384deb310973e0ad99f437534d07fd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei nº 7.724 /2026 \"Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Especial na Lei Orçamentária nº 7.518, de 15 de dezembro de 2025\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal autorizado a proceder, por ato próprio, a abertura de Crédito Adicional Especial, conforme art. 41, inciso II, da Lei nº 4.320/64, na importância de R$ 4.177.662,82 (quatro milhões, cento e setenta e sete mil, seiscentos e sessenta e dois reais e oitenta e dois centavos), conforme especificação abaixo.\n02 - EXECUTIVO 06 - SECRETARIA MUNICIPAL DE SAÚDE 01 - FMS - FUNDO MUNICIPAL DE SAÚDE - VINCULADOS 0010.0122.0040.1736 - POLÍTICA DE ASSESSORAMENTO - AQUISIÇÃO DE VEÍCULOS - RES. 11.231/26 2440 3449052000000000000 - Equipamentos e material permanente 16210000099 R$ 185.162,00 __________________________________________________________________ TOTAL R$ 185.162,00 02.06.01.0010.0122.0040.1737 - POLÍTICA DE ASSESSORAMENTO - AQUISIÇÃO DE VEÍCULOS - RES. 11.042/26 2441 3449052000000000000 - Equipamentos e material permanente 16210000083 R$ 252.581,00 __________________________________________________________________ TOTAL R$ 252.581,00 02.06.01.0010.0122.0040.1738 - POLÍTICA DE ASSESSORAMENTO - AQUISIÇÃO DE VEÍCULOS - RES. 11.028/26 2442 3449052000000000000 - Equipamentos e material permanente 16210000099 R$ 160.000,00 __________________________________________________________________ TOTAL R$ 160.000,00 02.06.01.0010.0302.0040.1739 - POLÍTICA DE ACESSO ELETIVO - RES.\n11.058/26 2443 3449052000000000000 - Equipamentos e material permanente 16210000083 R$ 314.200,00 __________________________________________________________________ TOTAL R$ 314.200,00 02.06.01.0010.0301.0037.1740 - ESTRUTURAÇÃO DA ATENÇÃO PRIMÁRIA - RES. 11.237/26 2444 3449052000000000000 - Equipamentos e material permanente 16210000099 R$ 180.000,00 __________________________________________________________________ TOTAL R$ 180.000,00 02.06.01.0010.0303.0039.1741 - COMPONENTE ESPECIALIZADO DE ASSISTÊNCIA FARMACÊUTICA - RES. 10.679/25 2449 3449052000000000000 - Equipamentos e material permanente 26210000099 R$ 244.005,82 __________________________________________________________________ TOTAL R$ 244.005,82 02.06.01.0010.0301.0037.2758 - CUSTEIO DOS SERVIÇOS DE ATENÇÃO PRIMÁRIA À SAÚDE - PORT. 10.913/26 2445 3339030000000000000 - Material de consumo 16000000081 R$ 460.714,00 2446 3339037000000000000 - Locação de mão-de-obra 16000000081 R$ 500.000,00 2447 3339039000000000000 - Outros serviços de terceiros - pessoa jurídica 16000000081 R$ 825.000,00 _________________________________________________________________ TOTAL R$ 1.785.714,00 02.06.01.0010.0301.0037.2759 - CUSTEIO DOS SERVIÇOS DE ATENÇÃO PRIMÁRIA À SAÚDE - PORT. 10.892/26 2448 3339037000000000000 - Locação de mão-de-obra 16000000080 R$ 500.000,00 _________________________________________________________________ TOTAL R$ 500.000,00 02.06.01.0010.0305.0041.2760 - PROGRAMA VIGIMINAS 2450 3339014000000000000 - Diárias - pessoal civil 26210000099 R$ 10.000,00 2451 3339040000000000000 - Serviços de tecnologia da informação e comunicação - pessoa jurídica 26210000099 R$ 30.000,00 2452 3339030000000000000 - Material de consumo 26210000099 R$ 80.000,00 2453 3339339000000000000 - Outros serviços de terceiros - pessoa jurídica 26210000099 R$ 300.000,00 2454 3339039000000000000 - Outros serviços de terceiros - pessoa jurídica 26210000099 R$ 36.000,00 2455 3335041000000000000 - Contribuições 26210000099 R$ 100.000,00 _________________________________________________________________ TOTAL R$ 556.000,00 _________________________________________________________________ TOTAL GERAL R$ 4.177.662,82\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Para o atendimento do crédito transcrito no artigo anterior deste ato, fica igualmente a Chefia do Poder Executivo Municipal, autorizada a utilizar como recursos aqueles provenientes de Excesso de Arrecadação, R$ 185.162,00 (centro e oitenta e cinco mil, cento e sessenta e dois reais) conta Banco do Brasil 001.0286-0.86979-1; no valor de R$ 252.581,00 (duzentos e cinquenta e dois mil, quinhentos e oitenta e um reais) nas contas Banco do Brasil 001.0286-0.86669-5 e 001.0286-0.86670-9; no valor de R$ 160.000,00 (cento e sessenta mil reais) na conta Banco do Brasil 001.0286-0.86645-8; no valor de R$ 314.200,00 (trezentos e quatorze mil, duzentos reais) na conta Banco do Brasil 001.0286-0.86727-6; no valor de R$ 180.000,00 (cento e oitenta mil reais) na conta Banco do Brasil 001.0286-0.86977-5; no valor de R$ 1.785.714,00 (um milhão, setecentos e oitenta e cinco mil, setecentos e quatorze reais) na conta Caixa Econômica Federal 104.0133.569004572-8; no valor de R$ 500.000,00 (quinhentos mil reais) na conta Caixa Econômica Federal 104.0133.569641431-8, conforme art. 43, § 1º, inciso II da Lei 4.320/64.\nParágrafo Único - Fica igualmente a Chefia do Poder Executivo Municipal, autorizada a utilizar como recursos aqueles provenientes de Superávit Financeiro, R$ 244.005,82 (duzentos e quarenta e quatro mil, cinco reais e oitenta e dois centavos) na conta Banco do Brasil 001.0286-0.84616-3; no valor de R$ 556.000,00 (quinhentos e cinquenta e seis mil reais) na conta Banco do Brasil 001.0286-0.84634-1, conforme art. 43,\n§ 1º, inciso I da Lei 4.320/64.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Os créditos das dotações constantes desta lei poderão ser anulados ou suplementados, caso necessário, no decorrer do exercício financeiro de 2026.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 04 de agosto de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.724, de 4 de agosto de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07720",
+   "short": "Lei 7720/2026",
+   "title": "Lei nº 7.720, de 31 de julho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8654",
+   "first_law": "lei-2026-07720",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-05",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8654/lei_no_7.720-2026_-_valtenir_de_lima_e_silva.pdf",
+     "sha256": "fb0511c725fc6788866462f3d4dc8ca124b975cf3638d2caa73b0c04edcb6243",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.720 /2026 \"Dispõe sobre outorga da Comenda Martins da Costa\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica outorgada a Comenda Martins da Costa a VALTENIR DE LIMA E SILVA.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 03 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 31 de julho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.720, de 31 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07719",
+   "short": "Lei 7719/2026",
+   "title": "Lei nº 7.719, de 31 de julho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8653",
+   "first_law": "lei-2026-07719",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-05",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8653/lei_no_7.719-2026_-_simone_de_castro_azevedo_peixoto.pdf",
+     "sha256": "2f48af14ba0a618111c4ddb99f842becb2904dd842473b162836de55ed862bad",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.719 /2026 \"Dispõe sobre outorga da Comenda Martins da Costa\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica outorgada a Comenda Martins da Costa a SIMONE DE CASTRO AZEVEDO PEIXOTO.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 03 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 31 de julho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.719, de 31 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07718",
+   "short": "Lei 7718/2026",
+   "title": "Lei nº 7.718, de 31 de julho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8652",
+   "first_law": "lei-2026-07718",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-05",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8652/lei_no_7.718-2026_-_raphael_reis_ligeiro.pdf",
+     "sha256": "499dde18be6d61a217eb900373f634bb210dab7f4a2ab975cbeb4b43f1b31c8a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.718 /2026 \"Dispõe sobre outorga da Comenda Martins da Costa\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica outorgada a Comenda Martins da Costa a RAPHAEL REIS LIGEIRO.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 03 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 31 de julho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.718, de 31 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07717",
+   "short": "Lei 7717/2026",
+   "title": "Lei nº 7.717, de 31 de julho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8651",
+   "first_law": "lei-2026-07717",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-05",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8651/lei_no_7.717-2026_-_mauricio_jose_machado_pirozi.pdf",
+     "sha256": "14f39b23c3ca57f5143765851521e0a8cdd25ce3a208641dd5d67d59aefc4706",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.717 /2026 \"Dispõe sobre outorga da Comenda Martins da Costa\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica outorgada a Comenda Martins da Costa a MAURÍCIO JOSÉ MACHADO PIROZI.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 03 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 31 de julho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.717, de 31 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07716",
+   "short": "Lei 7716/2026",
+   "title": "Lei nº 7.716, de 31 de julho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8650",
+   "first_law": "lei-2026-07716",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-05",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8650/lei_no_7.716-2026_-_joao_carlos_dos_santos.pdf",
+     "sha256": "25cb91d12ee0bf68a00298e32f7550343ac101fe1e90ce4fee8f033130ac313a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.716 /2026 \"Dispõe sobre outorga da Comenda Martins da Costa\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica outorgada a Comenda Martins da Costa a JOÃO CARLOS DOS SANTOS.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 03 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 31 de julho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.716, de 31 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07715",
+   "short": "Lei 7715/2026",
+   "title": "Lei nº 7.715, de 31 de julho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8649",
+   "first_law": "lei-2026-07715",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-05",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8649/lei_no_7.715-2026_-_iris_maria_da_costa_amancio.pdf",
+     "sha256": "5ce6b2478aed0171a64dd9627a9db751d5e229c51250482dd4f5e3726262766e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.715 /2026 \"Dispõe sobre outorga da Comenda Martins da Costa\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica outorgada a Comenda Martins da Costa a IRIS MARIA DA COSTA AMÂNCIO.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 03 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 31 de julho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.715, de 31 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07714",
+   "short": "Lei 7714/2026",
+   "title": "Lei nº 7.714, de 31 de julho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8648",
+   "first_law": "lei-2026-07714",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-05",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8648/lei_no_7.714-2026_-_henrique_lourenco_pena.pdf",
+     "sha256": "98f0a98347baa852e7a32d80b8707ece0ae2320fe64c9d4f0e5fa41fe9ff789e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.714 /2026 \"Dispõe sobre outorga da Comenda Martins da Costa\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica outorgada a Comenda Martins da Costa a HENRIQUE LOURENÇO PENA.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 03 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 31 de julho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.714, de 31 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07713",
+   "short": "Lei 7713/2026",
+   "title": "Lei nº 7.713, de 31 de julho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8647",
+   "first_law": "lei-2026-07713",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-05",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8647/lei_no_7.713-2026_-_graziela_machado_porcaro_e_almeida.pdf",
+     "sha256": "7b906b2db0fc260d9cd6e3bc96f19844502ea0c95a31f0348ce1a83e2fc164f5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.713 /2026 \"Dispõe sobre outorga da Comenda Martins da Costa\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica outorgada a Comenda Martins da Costa a GRAZIELA MACHADO PORCARO E ALMEIDA.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 03 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 31 de julho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.713, de 31 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07712",
+   "short": "Lei 7712/2026",
+   "title": "Lei nº 7.712, de 31 de julho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8646",
+   "first_law": "lei-2026-07712",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-05",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8646/lei_no_7.712-2026_-_fabio_rodrigues_pereira.pdf",
+     "sha256": "a39096030aa5d81a5f666e9319f73bce6b9b6c7af9bbb5f99ecea3fde0d1b972",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.712 /2026 \"Dispõe sobre outorga da Comenda Martins da Costa\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica outorgada a Comenda Martins da Costa a FÁBIO RODRIGUES PEREIRA.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 03 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 31 de julho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.712, de 31 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07710",
+   "short": "Lei 7710/2026",
+   "title": "Lei nº 7.710, de 31 de julho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8644",
+   "first_law": "lei-2026-07710",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-05",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8644/lei_no_7.710-2026_-_amanda_caroline_teixeira_dias.pdf",
+     "sha256": "d1156d745ac0eae8c4a51d0a54fd59251a13f183768c9e26fa08af65ae6e85bf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.710 /2026 \"Dispõe sobre outorga da Comenda Martins da Costa\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica outorgada a Comenda Martins da Costa a AMANDA CAROLINE TEIXEIRA DIAS.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 03 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 31 de julho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.710, de 31 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07709",
+   "short": "Lei 7709/2026",
+   "title": "Lei nº 7.709, de 31 de julho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8643",
+   "first_law": "lei-2026-07709",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-05",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8643/lei_no_7.709-2026_-_silvia_cristina_de_castro_almeida.pdf",
+     "sha256": "c9011f76d3767eefd8991cef42d21c1fa1bf0ff962ccb069481ad7aaaf803b18",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.709 /2026 \"Dispõe sobre outorga do Título de Cidadania Honorária\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica outorgado o Título de Cidadão Honorário Muriaeense a SILVIA CRISTINA DE CASTRO ALMEIDA.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 03 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 31 de julho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.709, de 31 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07708",
+   "short": "Lei 7708/2026",
+   "title": "Lei nº 7.708, de 31 de julho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8642",
+   "first_law": "lei-2026-07708",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-05",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8642/lei_no_7.708-2026_-_paulo_alexandre_de_oliveira_carvalho.pdf",
+     "sha256": "cdfcb83a18f19670eda87b59b03f37ff5ef32029511f70c500f408ee6c10c275",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.708 /2026 \"Dispõe sobre outorga do Título de Honra ao Mérito\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica outorgado o Título de Honra ao Mérito a PAULO ALEXANDRE DE OLIVEIRA CARVALHO.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 03 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 31 de julho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.708, de 31 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07707",
+   "short": "Lei 7707/2026",
+   "title": "Lei nº 7.707, de 31 de julho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8641",
+   "first_law": "lei-2026-07707",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-05",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8641/lei_no_7.707-2026_-_miriam_da_consolacao_carvalho_ferraz.pdf",
+     "sha256": "1f8337ec2eac1652261cd893f72fd761306aecf0d4567dc3b4382ff69a5a1a41",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.707 /2026 \"Dispõe sobre outorga do Título de Cidadania Honorária\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica outorgado o Título de Cidadão Honorário Muriaeense a MIRIAM DA CONSOLAÇÃO CARVALHO FERRAZ.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 03 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 31 de julho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.707, de 31 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07706",
+   "short": "Lei 7706/2026",
+   "title": "Lei nº 7.706, de 31 de julho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8640",
+   "first_law": "lei-2026-07706",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-05",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8640/lei_no_7.706-2026_-_flavio_hugo_venturini.pdf",
+     "sha256": "54611ffbfa35836b241e903543b308571f53beb59564004e4ed5593618ac6026",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.706 /2026 \"Dispõe sobre outorga do Título de Cidadania Honorária\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica outorgado o Título de Cidadão Honorário Muriaeense a FLÁVIO HUGO VENTURINI.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 03 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 31 de julho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.706, de 31 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07705",
+   "short": "Lei 7705/2026",
+   "title": "Lei nº 7.705, de 31 de julho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8639",
+   "first_law": "lei-2026-07705",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-05",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8639/lei_no_7.705-2026_-_dr_fernando_gomes_schettini.pdf",
+     "sha256": "679b0610ae6b7af33ae768fa625571e229c36bafc5fc3691aabe82e634aba1f1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.705 /2026 \"Dispõe sobre outorga do Título de Cidadania Honorária\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica outorgado o Título de Cidadão Honorário Muriaeense a DR. FERNANDO GOMES SCHETTINI.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 03 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 31 de julho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.705, de 31 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07704",
+   "short": "Lei 7704/2026",
+   "title": "Lei nº 7.704, de 31 de julho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8638",
+   "first_law": "lei-2026-07704",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-06",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8638/lei_no_7.704-2026_-_debora_goncalves_chaves_dagnoni.pdf",
+     "sha256": "f1bfbabb4d9bb57f17600dfef138c298ab39881d1cedc449a9d378079b134698",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.704 /2026 \"Dispõe sobre outorga do Título de Cidadania Honorária\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica outorgado o Título de Cidadão Honorário Muriaeense a DÉBORA GONÇALVES CHAVES DAGNONI.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 03 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 31 de julho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.704, de 31 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07703",
+   "short": "Lei 7703/2026",
+   "title": "Lei nº 7.703, de 31 de julho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8637",
+   "first_law": "lei-2026-07703",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-05",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8637/lei_no_7.703-2026_-_cristiano_tadeu_da_silveira.pdf",
+     "sha256": "ff9fcab9df9ffec91782111b7c8c272e013c8e358a25f87a2f8a1c85c2e1baa4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.703 /2026 \"Dispõe sobre outorga do Título de Cidadania Honorária\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica outorgado o Título de Cidadão Honorário Muriaeense a CRISTIANO TADEU DA SILVEIRA.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 03 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 31 de julho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.703, de 31 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07702",
+   "short": "Lei 7702/2026",
+   "title": "Lei nº 7.702, de 31 de julho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8636",
+   "first_law": "lei-2026-07702",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-05",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8636/lei_no_7.702-2026_-_aguida_valeria_do_amaral.pdf",
+     "sha256": "a60e6d61a15a540eecee0a33cfce11a00add840d9c67ed5c1b526a526e8da893",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.702 /2026 \"Dispõe sobre outorga do Título de Honra ao Mérito\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica outorgado o Título de Honra ao Mérito a AGUIDA VALÉRIA DO AMARAL.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 03 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 31 de julho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.702, de 31 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07701",
+   "short": "Lei 7701/2026",
+   "title": "Lei nº 7.701, de 31 de julho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8635",
+   "first_law": "lei-2026-07701",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-05",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8635/lei_no_7.701-2026_-_luiza_caetano_castro_simon.pdf",
+     "sha256": "c6a084cb76a86c925dfed5059b97e054eab11d7f5c6fc6a7508fb220bd080882",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.701 /2026 \"Dispõe sobre outorga do Título de Honra ao Mérito\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica outorgado o Título de Honra ao Mérito a LUIZA CAETANO CASTRO SIMON.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 03 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 31 de julho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.701, de 31 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07700",
+   "short": "Lei 7700/2026",
+   "title": "Lei nº 7.700, de 31 de julho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8634",
+   "first_law": "lei-2026-07700",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-05",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8634/lei_no_7.700-2026_-_luiz_fernando_silveira_firmino.pdf",
+     "sha256": "6cfecb41f79785f4cda8032811511338909a22191202d9fad588b40541dc414f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.700 /2026 \"Dispõe sobre outorga do Título de Honra ao Mérito\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica outorgado o Título de Honra ao Mérito a LUIZ FERNANDO SILVEIRA FIRMINO.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 03 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 31 de julho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.700, de 31 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07699",
+   "short": "Lei 7699/2026",
+   "title": "Lei nº 7.699, de 31 de julho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8633",
+   "first_law": "lei-2026-07699",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-05",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8633/lei_no_7.699-2026_-_pedro_doshikazu_pianchao_aihara.pdf",
+     "sha256": "56e4b73736c29ae3cd553bec33995abeac8a7ebfee8942066c8e435a19cc9c39",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.699 /2026 \"Dispõe sobre outorga do Título de Cidadania Honorária\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica outorgado o Título de Cidadão Honorário Muriaeense a PEDRO DOSHIKAZU PIANCHÃO AIHARA.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 03 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 31 de julho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.699, de 31 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07698",
+   "short": "Lei 7698/2026",
+   "title": "Lei nº 7.698, de 31 de julho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8632",
+   "first_law": "lei-2026-07698",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-05",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8632/lei_no_7.698-2026_-_doorgal_gustavo_sad_lafayette_de_andrada.pdf",
+     "sha256": "f356056db16c910dab147df72eb151ab5b7164e553bcc4c1d2bf0f809cbe1b64",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.698 /2026 \"Dispõe sobre outorga do Título de Cidadania Honorária\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica outorgado o Título de Cidadão Honorário Muriaeense a DOORGAL GUSTAVO SAD LAFAYETTE DE ANDRADA.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 03 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 31 de julho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.698, de 31 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07697",
+   "short": "Lei 7697/2026",
+   "title": "Lei nº 7.697, de 31 de julho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8631",
+   "first_law": "lei-2026-07697",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-05",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8631/lei_no_7.697-2026_-_simone_ferreira_moreira.pdf",
+     "sha256": "e6d79045c3a78360973f58eab922bd4a5288b5cee3c0a645a9784187b355fb19",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.697 /2026 \"Dispõe sobre outorga do Título de Honra ao Mérito\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica outorgado o Título de Honra ao Mérito a SIMONE FERREIRA MOREIRA.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 03 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 31 de julho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.697, de 31 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07696",
+   "short": "Lei 7696/2026",
+   "title": "Lei nº 7.696, de 31 de julho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8630",
+   "first_law": "lei-2026-07696",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-05",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8630/lei_no_7.696-2026_-_keila_de_paula_costa_farage.pdf",
+     "sha256": "7ef038530b803ec604c9fcbe40c59b980a464ea81df93e839f4c00ace15478c8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.696 /2026 \"Dispõe sobre outorga do Título de Cidadania Honorária\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica outorgado o Título de Cidadão Honorário Muriaeense a KEILA DE PAULA COSTA FARAGE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 03 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 31 de julho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.696, de 31 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07695",
+   "short": "Lei 7695/2026",
+   "title": "Lei nº 7.695, de 31 de julho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8629",
+   "first_law": "lei-2026-07695",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-05",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8629/lei_no_7.695-2026_-_luiz_augusto_caldas.pdf",
+     "sha256": "d1d268ba3b064d111b3430f6eeade2163629700fe082d69d9cc10dc94b0d4259",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.695 /2026 \"Dispõe sobre outorga do Título de Cidadania Honorária\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica outorgado o Título de Cidadão Honorário Muriaeense a LUIZ AUGUSTO CALDAS.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 03 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 31 de julho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.695, de 31 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07694",
+   "short": "Lei 7694/2026",
+   "title": "Lei nº 7.694, de 31 de julho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8628",
+   "first_law": "lei-2026-07694",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-05",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8628/lei_no_7.694-2026_-_cristovao_jose_de_almeida_rabelo.pdf",
+     "sha256": "776f706eca50fb19f15b61231051706516573479cb644a6e784a5b34521545bd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.694 /2026 \"Dispõe sobre outorga do Título de Honra ao Mérito\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica outorgado o Título de Honra ao Mérito a CRISTÓVÃO JOSÉ DE ALMEIDA RABELO.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 03 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 31 de julho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.694, de 31 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07693",
+   "short": "Lei 7693/2026",
+   "title": "Lei nº 7.693, de 31 de julho de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8627",
+   "first_law": "lei-2026-07693",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-08-05",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8627/lei_no_7.693-2026_-_nely_aquino.pdf",
+     "sha256": "ebfcde6b27d8c76dacbff5a107ae8cd5bc7879c0d1ab702b49c084aca83df7aa",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.693 /2026 \"Dispõe sobre outorga do Título de Cidadania Honorária\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica outorgado o Título de Cidadão Honorário Muriaeense a NELY AQUINO.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 03 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 31 de julho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.693, de 31 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
