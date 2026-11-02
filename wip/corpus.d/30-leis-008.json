@@ -1,0 +1,2504 @@
+{
+ "country": {
+  "code": "BR-MG-MURIAE",
+  "name": "Muriaé",
+  "slug": "brazil-muriae-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Muriaé (SAPL)",
+   "email": "sapl@muriae.mg.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Muriaé, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.muriae.mg.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Muriaé, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.muriae.mg.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-02",
+   "licence": "Texts: Câmara Municipal de Muriaé, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.muriae.mg.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "47 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2025-07437": {
+   "label": "Lei nº 7.437, de 9 de setembro de 2025",
+   "title": "Autoriza o Município de Muriaé a firmar Convênio com a Câmara de Dirigentes Lojistas de Muriaé - CDL.",
+   "kind": "law",
+   "enacted": "2025-09-09",
+   "published": "2025-09-10",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8282",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07427": {
+   "label": "Lei nº 7.427, de 5 de setembro de 2025",
+   "title": "Dispõe sobre a proteção, os direitos, a acessibilidade e a inclusão das pessoas com nanismo no Município de Muriaé, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-09-05",
+   "published": "2025-09-08",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8280",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07426": {
+   "label": "Lei nº 7.426, de 5 de setembro de 2025",
+   "title": "Institui no Município de Muriaé o \"Outubro Verde\" - Mês de Conscientização sobre o Nanismo - e o Dia Municipal de Combate ao Preconceito contra Pessoas com Nanismo, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-09-05",
+   "published": "2025-09-08",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8279",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07425": {
+   "label": "Lei nº 7.425, de 5 de setembro de 2025",
+   "title": "Dispõe sobre a validade indeterminada de laudos médicos que atestem deficiência de natureza permanente, no âmbito do Município de Muriaé, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-09-05",
+   "published": "2025-09-08",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8278",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07424": {
+   "label": "Lei nº 7.424, de 5 de setembro de 2025",
+   "title": "Declara a Exposição Agropecuária, Industrial e Comercial de Muriaé como Patrimônio Cultural e Imaterial do Município de Muriaé e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-09-05",
+   "published": "2025-09-08",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8277",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07423": {
+   "label": "Lei nº 7.423, de 5 de setembro de 2025",
+   "title": "Altera a Lei Municipal n.º 6.608/2023, que obriga bares, restaurantes, casas noturnas e de eventos a adotar medidas de auxílio à mulher que se sinta em situação de risco, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-09-05",
+   "published": "2025-09-08",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8276",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07422": {
+   "label": "Lei nº 7.422, de 4 de setembro de 2025",
+   "title": "Declara de utilidade pública o São Cristóvão Futebol Clube e dá outras providências",
+   "kind": "law",
+   "enacted": "2025-09-04",
+   "published": "2025-09-05",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8275",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07421": {
+   "label": "Lei nº 7.421, de 3 de setembro de 2025",
+   "title": "Dá denominação de Capela Ediberto Antônio Ferreira para a Capela localizada no Distrito de Macuco e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-09-03",
+   "published": "2025-09-04",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8269",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07418": {
+   "label": "Lei nº 7.418, de 3 de setembro de 2025",
+   "title": "Dispõe sobre a proibição de exposição de crianças e adolescentes, no Município de Muriaé, a atividades escolares, danças, manifestações culturais, exposição de arte e eventos, de qualquer natureza, que contribuam para a sexualização precoce; dispõe também sobre a inclusão de medidas de conscientização, prevenção e combate à erotização infantil no âmbito supracitado.",
+   "kind": "law",
+   "enacted": "2025-09-03",
+   "published": "2025-09-04",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8274",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07430": {
+   "label": "Lei nº 7.430, de 2 de setembro de 2025",
+   "title": "Acrescenta dispositivo à Lei Municipal nº 7.007 de 26 de junho de 2024.",
+   "kind": "law",
+   "enacted": "2025-09-02",
+   "published": "2025-09-04",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8281",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07428": {
+   "label": "Lei nº 7.428, de 2 de setembro de 2025",
+   "title": "Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Suplementar na Lei Orçamentária nº 7.151, de 06 de dezembro de 2024.",
+   "kind": "law",
+   "enacted": "2025-09-02",
+   "published": "2025-09-03",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8270",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07420": {
+   "label": "Lei nº 7.420, de 2 de setembro de 2025",
+   "title": "Dá denominação de Capela José Alencar para a Capela localizada no Distrito de Itamuri e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-09-02",
+   "published": "2025-09-03",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8268",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07417": {
+   "label": "Lei nº 7.417, de 1 de setembro de 2025",
+   "title": "Reconhece o \"Cachorrão do Paulinho\" como Patrimônio Cultural Imaterial do Município de Muriaé/MG e da outras providências.",
+   "kind": "law",
+   "enacted": "2025-09-01",
+   "published": "2025-09-02",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8231",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07413": {
+   "label": "Lei nº 7.413, de 1 de setembro de 2025",
+   "title": "Dispõe sobre o desembarque de mulheres e idosos, usuários do Sistema de Transporte Coletivo Urbano de Muriaé, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-09-01",
+   "published": "2025-09-02",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8230",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07363": {
+   "label": "Lei nº 7.363, de 1 de setembro de 2025",
+   "title": "Institui o Programa Municipal de Proteção dos Direitos da Pessoa Acometida por Síndrome de Fibromialgia, Fadiga Crônica, Síndrome Complexa de Dor Regional e outras doenças correlatas, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-09-01",
+   "published": "2025-09-02",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8229",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07362": {
+   "label": "Lei nº 7.362, de 1 de setembro de 2025",
+   "title": "Dispõe sobre a disponibilização voluntária de cadeiras de rodas infantis nas escolas da Rede Municipal de Ensino de Muriaé e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-09-01",
+   "published": "2025-09-02",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8228",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07419": {
+   "label": "Lei nº 7.419, de 29 de agosto de 2025",
+   "title": "Altera dispositivo na 7.330, de 02 de julho de 2025.",
+   "kind": "law",
+   "enacted": "2025-08-29",
+   "published": "2025-09-01",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8219",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07416": {
+   "label": "Lei nº 7.416, de 29 de agosto de 2025",
+   "title": "Dá denominação de Ponte Antônio Mescolin para a ponte localizada na comunidade de São João do Glória e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-08-29",
+   "published": "2025-09-01",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8218",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07404": {
+   "label": "Lei nº 7.404, de 28 de agosto de 2025",
+   "title": "Dispõe sobre outorga do Título de Cidadania Honorária Muriaeense Marcio Augusto Gomes",
+   "kind": "law",
+   "enacted": "2025-08-28",
+   "published": "2025-08-29",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8259",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07403": {
+   "label": "Lei nº 7.403, de 28 de agosto de 2025",
+   "title": "Dispõe sobre outorga do Título de Honra ao Mérito Ednei José Vardiero",
+   "kind": "law",
+   "enacted": "2025-08-28",
+   "published": "2025-08-29",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8258",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07402": {
+   "label": "Lei nº 7.402, de 28 de agosto de 2025",
+   "title": "Dispõe sobre outorga do Título de Honra ao Mérito a José Vieira Coelho",
+   "kind": "law",
+   "enacted": "2025-08-28",
+   "published": "2025-08-29",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8257",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07401": {
+   "label": "Lei nº 7.401, de 28 de agosto de 2025",
+   "title": "Dispõe sobre outorga do Título de Honra ao Mérito a Fernanda Cristina Gonçalves Costa",
+   "kind": "law",
+   "enacted": "2025-08-28",
+   "published": "2025-08-28",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8256",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07400": {
+   "label": "Lei nº 7.400, de 28 de agosto de 2025",
+   "title": "Dispõe sobre outorga do Título de Honra ao Mérito a Lucas Luciano Furtado de Miranda",
+   "kind": "law",
+   "enacted": "2025-08-28",
+   "published": "2025-08-29",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8255",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07399": {
+   "label": "Lei nº 7.399, de 28 de agosto de 2025",
+   "title": "Dispõe sobre outorga do Título de Honra ao Mérito a Marcel Vinícius de Queiroz",
+   "kind": "law",
+   "enacted": "2025-08-28",
+   "published": "2025-08-29",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8254",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07398": {
+   "label": "Lei nº 7.398, de 28 de agosto de 2025",
+   "title": "Outorga o Título de Honra ao Mérito a DANIEL MARTINS DE PAIVA.",
+   "kind": "law",
+   "enacted": "2025-08-28",
+   "published": "2025-08-29",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8253",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07397": {
+   "label": "Lei nº 7.397, de 28 de agosto de 2025",
+   "title": "Outorga o Título de Honra ao Mérito a LUIZ CLAUDIO LACERDA.",
+   "kind": "law",
+   "enacted": "2025-08-28",
+   "published": "2025-08-29",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8252",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07396": {
+   "label": "Lei nº 7.396, de 28 de agosto de 2025",
+   "title": "Outorga o Título de Honra ao Mérito a MAYCON PAULO DA SILVA.",
+   "kind": "law",
+   "enacted": "2025-08-28",
+   "published": "2025-08-29",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8251",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07395": {
+   "label": "Lei nº 7.395, de 28 de agosto de 2025",
+   "title": "Outorga o Título de Cidadão Honorário Muriaeense a ANA PAULA GOMES TEODORO OLIVEIRA",
+   "kind": "law",
+   "enacted": "2025-08-28",
+   "published": "2025-08-29",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8250",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07394": {
+   "label": "Lei nº 7.394, de 28 de agosto de 2025",
+   "title": "Outorga o Título de Honra ao Mérito a LUCIANO RODRIGUES COURI.",
+   "kind": "law",
+   "enacted": "2025-08-28",
+   "published": "2025-08-29",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8249",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07393": {
+   "label": "Lei nº 7.393, de 28 de agosto de 2025",
+   "title": "Outorga o Título de Cidadão Honorário Muriaeense a ALBINO PINTO DA ROCHA",
+   "kind": "law",
+   "enacted": "2025-08-28",
+   "published": "2025-08-29",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8248",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07392": {
+   "label": "Lei nº 7.392, de 28 de agosto de 2025",
+   "title": "Outorga o Título de Honra ao Mérito a PAULA CRISTINA DO ESPÍRITO SANTO.",
+   "kind": "law",
+   "enacted": "2025-08-28",
+   "published": "2025-08-29",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8247",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07391": {
+   "label": "Lei nº 7.391, de 28 de agosto de 2025",
+   "title": "Outorga o Título de Honra ao Mérito a LUIZ GUSTAVO DE OLIVEIRA.",
+   "kind": "law",
+   "enacted": "2025-08-28",
+   "published": "2025-08-29",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8246",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07390": {
+   "label": "Lei nº 7.390, de 28 de agosto de 2025",
+   "title": "Outorga o Título de Honra ao Mérito a GUILHERME JANDRE DALA PAULA.",
+   "kind": "law",
+   "enacted": "2025-08-28",
+   "published": "2025-08-29",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8245",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07389": {
+   "label": "Lei nº 7.389, de 28 de agosto de 2025",
+   "title": "Outorga o Título de Cidadão Honorário Muriaeense a ÁQUILA SERRA CABRAL",
+   "kind": "law",
+   "enacted": "2025-08-28",
+   "published": "2025-08-29",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8244",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07388": {
+   "label": "Lei nº 7.388, de 28 de agosto de 2025",
+   "title": "Outorga o Título de Honra ao Mérito a FRANCIEL NOGUEIRA MARTINS DE SOUZA",
+   "kind": "law",
+   "enacted": "2025-08-28",
+   "published": "2025-08-29",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8243",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07387": {
+   "label": "Lei nº 7.387, de 28 de agosto de 2025",
+   "title": "Outorga o Título de Cidadão Honorário Muriaeense a EDILAINE APARECIDA MARTINS LUZ",
+   "kind": "law",
+   "enacted": "2025-08-28",
+   "published": "2025-08-29",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8242",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07386": {
+   "label": "Lei nº 7.386, de 28 de agosto de 2025",
+   "title": "Outorga o Título de Honra ao Mérito a AMARAL MOISES RODRIGUES.",
+   "kind": "law",
+   "enacted": "2025-08-28",
+   "published": "2025-08-29",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8241",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07385": {
+   "label": "Lei nº 7.385, de 28 de agosto de 2025",
+   "title": "Outorga o Título de Honra ao Mérito a MARISA PEREIRA PEDROSA.",
+   "kind": "law",
+   "enacted": "2025-08-28",
+   "published": "2025-08-29",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8240",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07384": {
+   "label": "Lei nº 7.384, de 28 de agosto de 2025",
+   "title": "Outorga o Título de Cidadão Honorário Muriaeense a RUI VALE DE MATOS JUNIOR.",
+   "kind": "law",
+   "enacted": "2025-08-28",
+   "published": "2025-08-29",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8239",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07383": {
+   "label": "Lei nº 7.383, de 28 de agosto de 2025",
+   "title": "outorga o Título de Honra ao Mérito a EDUARDO LIMA MALAFAIA.",
+   "kind": "law",
+   "enacted": "2025-08-28",
+   "published": "2025-08-29",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8238",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07382": {
+   "label": "Lei nº 7.382, de 28 de agosto de 2025",
+   "title": "Outorga o Título de Cidadão Honorário Muriaeense a MARCELO DE LIMA MAGALHÃES.",
+   "kind": "law",
+   "enacted": "2025-08-28",
+   "published": "2025-08-29",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8237",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07381": {
+   "label": "Lei nº 7.381, de 28 de agosto de 2025",
+   "title": "Outorga o Título de Honra ao Mérito a DANIEL MARCOS DE PAULA OLIVEIRA.",
+   "kind": "law",
+   "enacted": "2025-08-28",
+   "published": "2025-08-29",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8236",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07380": {
+   "label": "Lei nº 7.380, de 28 de agosto de 2025",
+   "title": "Outorga o Título de Cidadão Honorário Muriaeense a MARIA BEATRIZ PINHEIRO",
+   "kind": "law",
+   "enacted": "2025-08-28",
+   "published": "2025-08-29",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8235",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07379": {
+   "label": "Lei nº 7.379, de 28 de agosto de 2025",
+   "title": "Outorga o Título de Honra ao Mérito a MARIA JOSÉ CARVALHO NAHA.",
+   "kind": "law",
+   "enacted": "2025-08-28",
+   "published": "2025-08-29",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8234",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07375": {
+   "label": "Lei nº 7.375, de 28 de agosto de 2025",
+   "title": "Outorga Título de Honra ao Mérito a JOSÉ GERALDO DE FREITAS.",
+   "kind": "law",
+   "enacted": "2025-08-28",
+   "published": "2025-08-29",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8226",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07378": {
+   "label": "Lei nº 7.378, de 27 de agosto de 2025",
+   "title": "Outorga o Título de Cidadão Honorário Muriaeense a WENDEL CRISTIANO SOARES DE MESQUITA.",
+   "kind": "law",
+   "enacted": "2025-08-27",
+   "published": "2025-08-28",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8233",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07377": {
+   "label": "Lei nº 7.377, de 27 de agosto de 2025",
+   "title": "Outorga o Título de Cidadão Honorário Muriaeense a JADER AUGUSTO DE OLIVEIRA SILVA.",
+   "kind": "law",
+   "enacted": "2025-08-27",
+   "published": "2025-08-28",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8232",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2025-07437",
+   "short": "Lei 7437/2025",
+   "title": "Lei nº 7.437, de 9 de setembro de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8282",
+   "first_law": "lei-2025-07437",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-10",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8282/lei_no_7.437_de_2025-_convenio_cdl.pdf",
+     "sha256": "1b1a66b9e06f847b46f1b4ab44231a6be6d174294319af1aea8a1dc0f2059f71",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº. 7.437/2025 Autoriza o Município de Muriaé a firmar Convênio com a Câmara de Dirigentes Lojistas de Muriaé - CDL.\nO Prefeito de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica o Chefe do Poder Executivo Municipal, através da Fundação de Cultura e Arte de Muriaé - FUNDARTE, autorizado a firmar convênio com a Câmara de Dirigentes Lojistas de Muriaé - CDL, associação privada, inscrita no CNPJ sob o nº 20.302.311/0001-12, para a transferência de recursos financeiros no valor de R$ 150.000,00 (cento e cinquenta mil reais), destinados ao custeio de programas culturais, à instalação de decoração e iluminação natalina em logradouros públicos e à manutenção de equipamentos utilizados nas comemorações de Natal.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. As despesas decorrentes da implementação deste convênio correrão por conta de dotação orçamentária consignada no orçamento vigente.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todas as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 09 de setembro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.437, de 9 de setembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07427",
+   "short": "Lei 7427/2025",
+   "title": "Lei nº 7.427, de 5 de setembro de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8280",
+   "first_law": "lei-2025-07427",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-08",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8280/lei_no_7.427_de_2025_-_dispoe_sobre_a_protecao_os_direitos_a_acessibilidade_e_a_inclusao_das_pessoas_com_nanismo_no_municipio.pdf",
+     "sha256": "1b9a915cd20d4971f0913acce70c2b8b5a9993ccc0ed90420343874163041c02",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.427/2025 \"Dispõe sobre a proteção, os direitos, a acessibilidade e a inclusão das pessoas com nanismo no Município de Muriaé, e dá outras providências.\"\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Esta Lei estabelece normas para a promoção da igualdade de oportunidades, acessibilidade, respeito e inclusão das pessoas com nanismo no Município de Muriaé - MG.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Para efeitos desta Lei, considera-se pessoa com nanismo aquela que apresenta altura adulta inferior a 1,45 metro, conforme parâmetros da Organização Mundial da Saúde (OMS) e Decreto Federal nº 5.296/2004.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - As pessoas com nanismo são reconhecidas como pessoas com deficiência física, fazendo jus a todos os direitos previstos na Lei Brasileira de Inclusão da Pessoa com Deficiência (Lei nº 13.146/2015) e demais legislações correlatas.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Fica assegurado às pessoas com nanismo, no âmbito do Município de Muriaé:\nI - Atendimento prioritário em repartições públicas, hospitais, unidades de saúde, bancos e demais estabelecimentos;\nII - Direito ao uso de assentos preferenciais no transporte público municipal;\nIII - Direito à adaptação de mobiliário urbano, balcões, caixas eletrônicos, bebedouros e sanitários públicos;\nIV - Direito à matrícula e permanência em instituições públicas e privadas de ensino com adaptação do ambiente escolar.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - O Poder Público deverá promover, de forma progressiva, as adaptações urbanas e arquitetônicas necessárias para garantir o acesso pleno das pessoas com nanismo aos espaços públicos e serviços.\n§ 1º - Os novos projetos de edificações públicas e equipamentos urbanos devem considerar as dimensões adequadas ao uso por pessoas com baixa estatura.\n§ 2º - A Administração Municipal poderá firmar convênios com entidades especializadas para promover ações de conscientização, capacitação de servidores e diagnóstico de acessibilidade.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - A Secretaria Municipal de Educação deverá garantir atendimento educacional especializado para estudantes com nanismo, promovendo:\nI - Formação continuada de professores sobre inclusão e respeito à diversidade corporal;\nII - Disponibilização de materiais e recursos pedagógicos adaptados.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º - A Secretaria Municipal de Saúde assegurará:\nI - Atendimento médico humanizado, com foco nas especificidades do nanismo;\nII - Acompanhamento multiprofissional e encaminhamentos especializados;\nIII - Campanhas de orientação sobre direitos e saúde das pessoas com nanismo.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º - O Poder Executivo Municipal poderá, em parceria com instituições públicas e privadas, desenvolver ações de conscientização, campanhas educativas, oficinas e eventos voltados à valorização da pessoa com nanismo e ao combate ao capacitismo.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º - O Poder Executivo regulamentará esta Lei no prazo de 90 (noventa) dias após sua publicação, definindo os órgãos competentes pela fiscalização e pelas medidas administrativas.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10º",
+       "kind": "article",
+       "text": "Art. 10º - O descumprimento das obrigações previstas nesta Lei sujeitará os infratores, quando for o caso, a:\nI - Advertência;\nII - Multa administrativa;\nIII - Suspensão temporária de funcionamento (quando envolver órgãos ou estabelecimentos conveniados).\n"
+      },
+      "art-0011": {
+       "label": "Art. 11º",
+       "kind": "article",
+       "text": "Art. 11º - As despesas decorrentes da execução desta Lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12º",
+       "kind": "article",
+       "text": "Art. 12º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 05 de setembro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.427, de 5 de setembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07426",
+   "short": "Lei 7426/2025",
+   "title": "Lei nº 7.426, de 5 de setembro de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8279",
+   "first_law": "lei-2025-07426",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-08",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8279/lei_no_7.426_de_2025_-_institui_no_municipio_de_muriae_o_outubro_verde__mes_de_conscientizacao_sobre_o_nanismo.pdf",
+     "sha256": "6a2022b9a401a6399e5c8d17c001a1df3540a429d304ff755071b85fde7574d9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.426/2025 \"Institui no Município de Muriaé o \"Outubro Verde\" - Mês de Conscientização sobre o Nanismo - e o Dia Municipal de Combate ao Preconceito contra Pessoas com Nanismo, e dá outras providências.\"\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica instituído, no Município de Muriaé, o \"Outubro Verde\" como o Mês de Conscientização sobre o Nanismo, a ser celebrado anualmente durante todo o mês de outubro.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Fica instituído o Dia Municipal de Combate ao Preconceito contra Pessoas com Nanismo, a ser comemorado anualmente no dia 25 de outubro, com o objetivo de:\nI - Informar a população sobre as características do nanismo;\nII - Combater o preconceito e a discriminação contra pessoas com nanismo;\nIII - Promover ações educativas e culturais que valorizem a diversidade corporal e a inclusão social;\nIV - Apoiar políticas públicas de inclusão e acessibilidade para pessoas com nanismo.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Durante o mês de outubro, o Poder Público Municipal poderá, em parceria com escolas, instituições públicas e privadas, promover ações educativas, palestras, eventos e campanhas de conscientização voltadas à valorização da pessoa com nanismo.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - O mês e o dia instituídos por esta Lei passarão a integrar o Calendário Oficial de Eventos do Município de Muriaé.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, podendo ser suplementadas, se necessário.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 05 de setembro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.426, de 5 de setembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07425",
+   "short": "Lei 7425/2025",
+   "title": "Lei nº 7.425, de 5 de setembro de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8278",
+   "first_law": "lei-2025-07425",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-08",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8278/lei_no_7.425_de_2025_-_validade_indeterminada_de_laudos_medicos_que_atestem_deficiencia_de_natureza_permanente_-_correta.pdf",
+     "sha256": "7e11daf1b79b5d0eaf2ecbc2435b7654fb0a9fa3fac80290b49c980a0f8d2035",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.425/2025 Dispõe sobre a validade indeterminada de laudos médicos que atestem deficiência de natureza permanente, no âmbito do Município de Muriaé, e dá outras providências.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º- Fica estabelecido, no âmbito do Município de Muriaé, que os laudos médicos que atestem deficiência permanente de natureza física, mental, intelectual ou sensorial terão validade indeterminada, para todos os efeitos legais.\n§1º Para os fins desta Lei, entende-se como deficiência permanente aquela que não apresenta possibilidade de cura ou reversão, conforme avaliação médica especializada.\n§2º A validade indeterminada aplica-se à utilização do laudo para fins de:\nI - solicitação ou renovação de benefícios sociais e assistenciais;\nII - isenção na aquisição de bens e serviços;\nIII - acesso a políticas públicas municipais;\nIV - comprovação da condição para usufruto de direitos garantidos em leis municipais.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º- O laudo médico deverá conter:\nI - a identificação completa do paciente e do profissional emitente, com assinatura e registro no conselho de classe (CRM ou equivalente);\nII - o tipo e a classificação da deficiência;\nIII - a caracterização como condição permanente, conforme avaliação médica;\nIV - a data da emissão.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º- Esta Lei não se aplica a laudos utilizados para fins previdenciários ou periciais, cuja exigência de prazo e revalidação segue regras específicas da legislação federal.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º- Os órgãos da administração pública municipal deverão adaptar seus sistemas e procedimentos para aceitar laudos permanentes sem exigência de renovação periódica, salvo nos casos de revisão legalmente prevista.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º- Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 05 de setembro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.425, de 5 de setembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07424",
+   "short": "Lei 7424/2025",
+   "title": "Lei nº 7.424, de 5 de setembro de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8277",
+   "first_law": "lei-2025-07424",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-08",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8277/lei_no_7.424_de_2025_-_declara_a_exposicao_agropecuaria_industrial_e_comercial_de_muriae_como_patrimonio_cultural_e_imaterial_do_municipio.pdf",
+     "sha256": "cde40c67a03978c55711003b773979e5b60f8fe09f4b6b74e552f59d964abd18",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.424/2025 Declara a Exposição Agropecuária, Industrial e Comercial de Muriaé como Patrimônio Cultural e Imaterial do Município de Muriaé e dá outras providências.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º- Fica declarada como Patrimônio Cultural e Imaterial do Município de Muriaé a Exposição Agropecuária, Industrial e Comercial de Muriaé, tradicionalmente realizada desde outubro de 1943, em reconhecimento à sua relevância histórica, social, econômica, turística e cultural para a cidade e região.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º- O Poder Executivo Municipal, por meio de seus órgãos competentes, adotará as medidas necessárias ao registro, preservação e promoção da Exposição Agropecuária, Industrial e Comercial de Muriaé como bem cultural imaterial.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º- A Exposição será inserida no calendário oficial de eventos do Município de Muriaé.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º- Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 05 de setembro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.424, de 5 de setembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07423",
+   "short": "Lei 7423/2025",
+   "title": "Lei nº 7.423, de 5 de setembro de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8276",
+   "first_law": "lei-2025-07423",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-08",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8276/lei_no_7.423_de_2025_-_altera_a_lei_municipal_n.o_6.608_de_2023_-_medidas_de_auxilio_a_mulher_que_se_sinta_em_situacao_de_risco.pdf",
+     "sha256": "d18689989c30f237482f2284519325e5da0be03ba759820ada64ad1d46bb65d8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.423/2025 \"Altera a Lei Municipal n.º 6.608/2023, que obriga bares, restaurantes, casas noturnas e de eventos a adotar medidas de auxílio à mulher que se sinta em situação de risco, e dá outras providências\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Altera o § 1º do artigo 2º da Lei Municipal n.º 6.608/2023, que passa a vigorar com a seguinte redação:\n\"§ 1º Os bares, restaurantes, casas noturnas e estabelecimentos similares localizados no Município de Muriaé ficam obrigados a afixar, nos banheiros femininos, comunicado informativo sobre a possibilidade de solicitação de ajuda em caso de situação de violência, assédio ou qualquer outra forma de constrangimento\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Renumera-se o § 2º do artigo 2º da Lei Municipal n.º 6.608/2023 para § 3º, e insere-se o seguinte:\n\"§ 2º O comunicado afixado nos banheiros femininos deverá conter, de forma clara e discreta, orientação sobre a utilização de código ou palavra-chave (criado pelo estabelecimento), a ser informado ao atendente, gerente ou segurança do estabelecimento, para que a vítima possa ser auxiliada de forma segura e sigilosa. O conteúdo do comunicado deverá conter, no mínimo:\nI - mensagem de sobre apoio e acolhimento;\nII - instruções objetivas sobre como proceder para pedir ajuda;\nIII - número de telefone da Central de Atendimento à Mulher - Ligue 180\".\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Renumera-se o artigo 3º da Lei Municipal n.º 6.608/2023 para artigo 4º, e insere-se o seguinte:\n\"Art. 3º - Os estabelecimentos deverão capacitar seus funcionários, especialmente os que atuam no atendimento ao público, para identificar e acolher os sinais de pedido de ajuda feitos por meio do código estabelecido\"\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 05 de setembro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.423, de 5 de setembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07422",
+   "short": "Lei 7422/2025",
+   "title": "Lei nº 7.422, de 4 de setembro de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8275",
+   "first_law": "lei-2025-07422",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-05",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8275/lei_no_7.422_de_2025_-_declara_de_utilidade_publica_o_sao_cristovao_futebol_clube.pdf",
+     "sha256": "aaf9d58bc644c48c77070d8678cccfde200cbd8b345de1c279322f617867f4a2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.422 /2025 Declara de utilidade pública o São Cristóvão Futebol Clube e dá outras providências.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica declarado de utilidade pública, para todos os efeitos legais, o São Cristóvão Futebol Clube, entidade civil sem fins lucrativos, inscrita no CNPJ sob o nº 20.343.513/0001-02, fundada em 21/04/1953, com sede neste Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A referida entidade tem por finalidade a promoção, difusão e prática do futebol, bem como a realização de atividades esportivas, culturais e sociais voltadas ao lazer, à integração comunitária, à formação cidadã e ao desenvolvimento de jovens atletas.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O reconhecimento de que trata esta Lei não gera qualquer tipo de ônus para o Poder Público Municipal.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 04 de setembro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.422, de 4 de setembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07421",
+   "short": "Lei 7421/2025",
+   "title": "Lei nº 7.421, de 3 de setembro de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8269",
+   "first_law": "lei-2025-07421",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-04",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8269/lei_no_7.421_de_2025_-_da_denominacao_de_capela_ediberto_antonio_ferreira_para_a_capela_localizada_em_macuco..pdf",
+     "sha256": "2650aac237bc3d03e817df5a7922f1366af4e04a358c8f00a6a31cdb88aa4be7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.421 /2025 \"Dá denominação de Capela Ediberto Antônio Ferreira para a Capela localizada no Distrito de Macuco e dá outras providências.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica oficializado e denominado, por força desta Lei de Capela Ediberto Antônio Ferreira para a Capela localizada no Distrito de Macuco.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. O Poder Executivo deverá comunicar aos órgãos e concessionárias de serviços públicos, bem como determinar a confecção de placa indicativa, afixando-a no referido local.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todas as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 18 de agosto de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.421, de 3 de setembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07418",
+   "short": "Lei 7418/2025",
+   "title": "Lei nº 7.418, de 3 de setembro de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8274",
+   "first_law": "lei-2025-07418",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-04",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8274/lei_no_7.418_de_2025_-_erotizacao_es_exualizacao_precoce_de_criancas_e_adolescentes..pdf",
+     "sha256": "3ebc63b02aa29160a6468fbcb1a94f371b7bdc2a50463b1bce717e6366e6d06c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.418 /2025 \"Dispõe sobre a proibição de exposição de crianças e adolescentes, no Município de Muriaé, a atividades escolares, danças, manifestações culturais, exposições de arte e eventos, de qualquer natureza, que contribuam para a sexualização precoce; dispõe também sobre inclusão de medidas de conscientização, prevenção e combate à erotização infantil no âmbito supracitado.\"\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1°. No âmbito do ensino básico do Município de Muriaé e de qualquer instituição com a presença de crianças e adolescentes ficam proibidas:\nI - a realização, com efetiva participação ou simples presença de crianças e adolescentes, de eventos ou manifestações culturais de dança cujas coreografias sejam pornográficas, eróticas ou obscenas ou que exponham, de qualquer forma, crianças e adolescentes à erotização precoce;\nII - a promoção, ensino e permissão, pelas autoridades da rede de ensino ou líderes de instituições, da prática de danças ou manifestações culturais cujos conteúdo ou movimentos sujeitem a criança e adolescente à exposição sexual;\nIII - a realização, com efetiva participação ou simples presença de crianças e adolescentes, de exposições de arte cujo conteúdo seja pornográfico, erótico ou obsceno.\nParágrafo único. As proibições descritas neste artigo aplicam-se a todo e qualquer evento com a presença de crianças e adolescentes, ainda que promovidos por entidades privadas ou pessoas físicas.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. Para fins desta Lei, considera-se sexualização precoce qualquer forma de expressão que:\nI - Objetive ou estimule a erotização de crianças e adolescentes;\nII - Apresente crianças e adolescentes em situações de conteúdo sexualizado, erótico ou pornográfico;\nIII - Utilize crianças e adolescentes para fins de exploração sexual ou erótica;\nIV - Promova a erotização de crianças e adolescentes através de vestuário, maquiagem, acessórios ou comportamentos;\nV - Incentive a participação de crianças e adolescentes em concursos de beleza ou similares que visem a erotização;\nVI - Divulgue conteúdo erótico ou pornográfico para crianças e adolescentes.\n§1º. Considera-se pornográfico, erótico ou obsceno conteúdos que veiculem imagens ou objetos que mostrem seminudez ou nudez, bem como imagens, objetos, textos ou músicas que aludam à prática ou insinuação de relação sexual ou de ato libidinoso.\n§2º. Inclui-se no conceito de conteúdo pornográfico, erótico ou obsceno o contato visual ou de fato de crianças com o corpo nu ou seminu de artistas.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3°. O disposto nesta lei aplica-se a qualquer modalidade de dança, exposição de arte ou manifestação cultural pornográficas, eróticas ou obscenas, nos termos dos parágrafos do artigo anterior.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. Qualquer pessoa maior de idade que estiver em eventos, manifestações culturais ou exposições de arte que envolvam o conteúdo pornográfico, erótico ou obsceno, na cidade de Muriaé, e verificar a presença ou participação de crianças e adolescentes no ato, poderá acionar o Conselho Tutelar, que deverá promover a saída da criança ou adolescente do recinto.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5°. Sem prejuízo da medida do artigo anterior, qualquer pessoa física ou jurídica, especialmente pais ou responsáveis, poderá representar à Administração Pública e ao Ministério Público quando houver violação ao disposto nesta lei.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º. O Poder Executivo cassará a autorização de realização de eventos, manifestações culturais e exposições artísticas que descumprirem o referido nesta lei.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7°",
+       "kind": "article",
+       "text": "Art. 7°. As escolas Municipais de Muriaé deverão incluir em seu projeto pedagógico medidas de conscientização, orientação, prevenção e combate à erotização infantil e sexualização precoce.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º. O Conselho Municipal dos Direitos da Criança e do Adolescente (CMDCA) e a Secretaria Municipal de Assistência Social, em parceria com outras secretarias e órgãos competentes, promoverão campanhas de conscientização sobre os riscos da erotização precoce e os mecanismos de proteção dos direitos das crianças e adolescentes.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º. Constituem objetivos a serem atingidos:\nI - prevenir e combater a prática da erotização e sexualização infantil no comportamento e aprendizado social das crianças;\nII - capacitar docentes e equipe pedagógica para a implementação das ações de discussão, prevenção, orientação e solução do problema;\nIII - orientar a família dos envolvidos em situação de erotização precoce, visando a normalização comportamental, o pleno desenvolvimento humano e a convivência harmônica no ambiente social;\nIV - envolver a família no processo de construção da cultura do combate à erotização infantil.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. Para cumprimento dos objetivos previstos no art. 7º, será estabelecido no âmbito municipal um fórum de discussão aberto para famílias serem orientadas e conscientizadas sobre os problemas da sexualização precoce, bem como para que sejam ajudadas, psicológica e humanamente, caso já possuam tal problema no âmbito familiar.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. Esta Lei entra em vigor na data da sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 03 de setembro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.418, de 3 de setembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07430",
+   "short": "Lei 7430/2025",
+   "title": "Lei nº 7.430, de 2 de setembro de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8281",
+   "first_law": "lei-2025-07430",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-04",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8281/lei_no_7.430_de_2025_-_ldo_r_1.706.38700.pdf",
+     "sha256": "0803cf4a11f05578d34e7da598325cb652cf42ed82121ba493db8dadd911bf3e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.430 /2025 \"Acrescenta dispositivo à Lei Municipal nº 7.007 de 26 de junho de 2024\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - O Anexo III da Lei nº 7.007/2024, fica acrescido da seguinte alteração SAÚDE Projeto Atividade: 2.594 - FORTALECIMENTOS DAS AÇÕES NA APS - RES. 10092/25 Projeto Atividade: 2.595 - CUSTEIO DA UNIDADE DE ACOLHIMENTO E CONSULTÓRIO NA RUA - RES. 10028/25 Projeto Atividade: 2.596 - CENTROS DE ATENÇÃO PSICOSSOCIAL - CAPS - RES.\n10025/25\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todas as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 02 de setembro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.430, de 2 de setembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07428",
+   "short": "Lei 7428/2025",
+   "title": "Lei nº 7.428, de 2 de setembro de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8270",
+   "first_law": "lei-2025-07428",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-03",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8270/lei_no_7.428_de_2025_-_abertura_de_credito_suplementar_-_anulacao_e_excesso_-_r_4.707.88400.pdf",
+     "sha256": "284ba0bddf79800e21dc2fc2c8fd2e1275340b98bb2d11f18396ad7c99a5d7a0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.428 /2025 \"Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Suplementar na Lei Orçamentária nº 7.151, de 06 de dezembro de 2024\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal autorizado a proceder, por ato próprio, a abertura de Crédito Adicional Suplementar, conforme art. 41, inciso I, da Lei nº 4.320/64, na importância de R$ 4.707.884,00 (quatro milhões, setecentos e sete mil, oitocentos e oitenta e quatro reais), conforme especificação abaixo.\n02 - EXECUTIVO 06 - SECRETARIA MUNICIPAL DE SAÚDE 06 - GESTÃO PLENA 10.302.0040.2.521 INCREMENTO TEMPORÁRIO PARA ENTIDADES FILANTRÓPICAS 4450.42.00 1120 AUXÍLIOS 1.710.84 - Transferência Especial dos Estados - Estado - Emendas parlamentares de bancada R$ 1.527.210,00 __________________________________________________________________ TOTAL R$ 1.527.210,00 02 - EXECUTIVO 06 - SECRETARIA MUNICIPAL DE SAÚDE 02 - FMS - FUNDO MUNICIPAL DE SAÚDE - RP 10.122.0001.2.108 PAGAMENTO PESSOAL E ENCARGOS SOCIAIS 3190.11.00 908 VENCIMENTOS E VANTAGENS FIXAS - PESSOAL CIVIL 1.600.99 Transf Fundo a Fundo de Rec SUS provenientes do Governo Federal - Bloco de Manut das Ações e Serviços Públicos de Saúde R$ 1.600.000,00 __________________________________________________________________ TOTAL R$ 1.600.000,00 02 - EXECUTIVO 06 - SECRETARIA MUNICIPAL DE SAÚDE 06 - GESTÃO PLENA 10.302.0040.2.520 MANUTENÇÃO DAS ATIVIDADES DO CONTROLE AVALIAÇÃO E REGULAÇÃO 3390.39.00 1117 OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA 2.600.99 Transf Fundo a Fundo de Rec SUS provenientes do Governo Federal - Bloco de Manut das Ações e Serviços Públicos de Saúde R$ 1.580.674,00 __________________________________________________________________ TOTAL R$ 1.580.674,00 __________________________________________________________________ TOTAL GERAL R$ 4.707.884,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Para o atendimento do crédito transcrito no artigo anterior deste ato, fica igualmente a Chefia do Poder Executivo Municipal, conforme art. 43, § 1º, inciso III, da Lei 4.320/64, autorizada a utilizar como recursos aqueles provenientes de anulação, parcial ou total, das seguintes dotações orçamentárias:\n02 - EXECUTIVO 06 - SECRETARIA MUNICIPAL DE SAÚDE 06 - GESTÃO PLENA 10.302.0040.2.520 MANUTENÇÃO DAS ATIVIDADES DO CONTROLE AVALIAÇÃO E REGULAÇÃO 3390.39.00 1117 OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA 1.600.99 Transf Fundo a Fundo de Rec SUS provenientes do Governo Federal - Bloco de Manut das Ações e Serviços Públicos de Saúde R$ 1.600.000,00 __________________________________________________________________ TOTAL R$ 1.600.000,00\nParágrafo Primeiro - Fica igualmente a Chefia do Poder Executivo Municipal, autorizada a utilizar como recursos aqueles provenientes de Excesso de Arrecadação, no valor de R$ 1.527.210,00 (um milhão, quinhentos e vinte e sete mil, duzentos e dez reais) na conta do Banco do Brasil 0286-0.83936-1, código da receita 2.4.2.9.99.00.01.06.00, conforme art. 43, § 1º, inciso II da Lei 4.320/64.\nParágrafo Segundo - Fica igualmente a Chefia do Poder Executivo Municipal, autorizada a utilizar como recursos aqueles provenientes de Superávit Financeiro, no valor de R$ 1.580.674,00 (um milhão, quinhentos e oitenta mil, seiscentos e setenta e quatro reais) na conta do Banco do Brasil 0286-0.81287-0, código da receita 1.7.2.3.50.00.01.97, conforme art. 43, § 1º, inciso I da Lei 4.320/64.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Os créditos das dotações constantes desta lei poderão ser anulados ou suplementados, caso necessário, no decorrer do exercício financeiro de 2025.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todas as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 02 de setembro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.428, de 2 de setembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07420",
+   "short": "Lei 7420/2025",
+   "title": "Lei nº 7.420, de 2 de setembro de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8268",
+   "first_law": "lei-2025-07420",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-03",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8268/lei_no_7.420_de_2025_-_da_denominacao_capela_jose_de_alencar_para_a_capela_de_itamuri.pdf",
+     "sha256": "c35c927abf3f8d63b39f5cf4166e39078328c66a637bd712ba1aecf0c18f0fcb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.420 /2025 \"Dá denominação de Capela José Alencar para a Capela localizada no Distrito de Itamuri e dá outras providências.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica oficializado e denominado, por força desta Lei de Capela José Alencar para a Capela localizada no Distrito de Itamuri.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. O Poder Executivo deverá comunicar aos órgãos e concessionárias de serviços públicos, bem como determinar a confecção de placa indicativa, afixando-a no referido local.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todas as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 02 de setembro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.420, de 2 de setembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07417",
+   "short": "Lei 7417/2025",
+   "title": "Lei nº 7.417, de 1 de setembro de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8231",
+   "first_law": "lei-2025-07417",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-02",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8231/lei_no_7.417_de_2025_-_reconhece_o_cachorrao_do_paulinho_como_patrimonio_cultural_imaterial_do_municipio.pdf",
+     "sha256": "046ac60447bbb0f15096376a82eafb2fdc59b6d8177a2756f465249f310c255e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.417 / 2025 Reconhece o \"Cachorrão do Paulinho\" como Patrimônio Cultural Imaterial do Município de Muriaé/MG e da outras providências.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica reconhecida como Patrimônio Cultural do Município de Muriaé/MG o \"Cachorrão do Paulinho\", considerado o ponto de parada para lanches na região central de Muriaé, mais precisamente na Av. Constantino Pinto, amplamente difundida e valorizada em todo território municipal.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O reconhecimento inclui o conjunto de sabores, modos de preparo e recepção, que já perdura desde 1992 na cidade.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - A secretaria Municipal de Cultura, adotará medidas para salvaguardar, registro, valorização e promoção do bem cultural reconhecido nesta Lei.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - O poder Executivo poderá apoiar pequenos produtores, vendedores ambulantes e espaços tradicionais que mantenham a tradição do \"Cachorrão do Paulinho\", respeitando-se a legislação sanitária vigente.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - Esta lei entrará em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 01 de setembro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.417, de 1 de setembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07413",
+   "short": "Lei 7413/2025",
+   "title": "Lei nº 7.413, de 1 de setembro de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8230",
+   "first_law": "lei-2025-07413",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-02",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8230/lei_no_7.413_de_2025_-dispoe_sobre_o_desembarque_de_mulheres_e_idosos_usuarios_do_sistema_de_transporte_coletivo_urbano_de_muriae.pdf",
+     "sha256": "1b5adcbbb468b84e4edca43c297759228299690c2c03113cc6bcb6153167f01c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.413 / 2025 Dispõe sobre o desembarque de mulheres e idosos, usuários do Sistema de Transporte Coletivo Urbano de Muriaé, e dá outras providências.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º- As mulheres e os idosos que utilizam o transporte coletivo urbano de passageiros no Município de Muriaé podem optar pelo local mais seguro e acessível para desembarque a partir das 20 horas até às 5 horas do dia seguinte, durante o período de operação das linhas de transporte.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º- A parada para desembarque deverá ocorrer em local que obedeça ao trajeto regular da linha e onde não seja proibida a parada de veículos, garantindo sempre a segurança e a fluidez do trânsito.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º- As despesas decorrentes da execução desta Lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º- O Poder Executivo regulamentará esta Lei, no que couber, no prazo máximo de 60 (sessenta) dias a contar da data de sua publicação, estabelecendo os procedimentos operacionais necessários para sua plena efetividade, em conjunto com as empresas concessionárias ou permissionárias do serviço.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º- Esta Lei entrará em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 01 de setembro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.413, de 1 de setembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07363",
+   "short": "Lei 7363/2025",
+   "title": "Lei nº 7.363, de 1 de setembro de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8229",
+   "first_law": "lei-2025-07363",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-02",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8229/lei_no_7.363_de_2025_-.pdf",
+     "sha256": "b2761b8d6ac98fd8fc36a24dff18df812b196d41dae1d53c248bba882c83f313",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.363 / 2025 Institui o Programa Municipal de Proteção dos Direitos da Pessoa Acometida por Síndrome de Fibromialgia, Fadiga Crônica, Síndrome Complexa de Dor Regional e outras doenças correlatas, e dá outras providências.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º- Fica instituído, no âmbito do Município de Muriaé, o Programa Municipal de Proteção dos Direitos da Pessoa Acometida por Síndrome de Fibromialgia, Síndrome da Fadiga Crônica, Síndrome Complexa de Dor Regional e doenças correlatas, com o objetivo de garantir atendimento integral, multidisciplinar e humanizado às pessoas diagnosticadas com tais condições.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º- As ações do programa obedecerão às seguintes diretrizes:\nI - atendimento multidisciplinar integrado nas áreas de saúde, assistência social, psicologia, fisioterapia, reabilitação e outras necessárias ao bem-estar da pessoa acometida;\nII - participação da comunidade, associações de pacientes e familiares na implantação, acompanhamento e avaliação das ações;\nIII - disseminação de informações sobre as doenças mencionadas, seus sintomas, tratamentos e implicações;\nIV - incentivo à formação e capacitação de profissionais especializados no diagnóstico, tratamento e apoio às pessoas acometidas e seus familiares;\nV - estímulo à inclusão e permanência dessas pessoas no mercado de trabalho, respeitadas suas limitações funcionais;\nVI - estímulo à realização de estudos e pesquisas sobre a prevalência e características dessas doenças no município.\nParágrafo único. O Poder Executivo poderá firmar convênios ou parcerias com instituições públicas ou privadas, com preferência para entidades sem fins lucrativos, para cumprimento das diretrizes estabelecidas neste artigo.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º- O Poder Executivo Municipal poderá promover estudos para a criação de um Cadastro Municipal de Pessoas com Síndrome de Fibromialgia, Fadiga Crônica, Síndrome Complexa de Dor Regional e doenças correlatas, com objetivo de:\nI - identificar as condições de saúde e necessidades assistenciais dessas pessoas;\nII - acompanhar clinicamente, social e laboralmente os pacientes cadastrados;\nIII - assegurar e monitorar o acesso às políticas públicas de proteção social.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º- As despesas decorrentes da execução desta Lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º- Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 01 de setembro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.363, de 1 de setembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07362",
+   "short": "Lei 7362/2025",
+   "title": "Lei nº 7.362, de 1 de setembro de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8228",
+   "first_law": "lei-2025-07362",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-02",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8228/lei_no_7.362_de_2025_-_disponibilizacao_voluntaria_de_cadeiras_de_rodas_infantis_nas_escolas_da_rede_municipal_de_muriae.pdf",
+     "sha256": "e6a72ca5cd8f61d2533d9f4f2e9c6d8fbff06bd4e8db033e77b8943b4b0e4260",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.362 / 2025 Dispõe sobre a disponibilização voluntária de cadeiras de rodas infantis nas escolas da Rede Municipal de Ensino de Muriaé e dá outras providências.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º- Fica autorizada, no âmbito do Município de Muriaé, disponibilização voluntária de, no mínimo, uma cadeira de rodas infantil em cada unidade escolar da Rede Municipal de Ensino de Muriaé, para uso de alunos com deficiência ou mobilidade reduzida, bem como para situações emergenciais.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º- As cadeiras de rodas disponibilizadas deverão:\nI - Ser adequadas para crianças, garantindo conforto e segurança;\nII - Estar em perfeito estado de conservação e higienização;\nIII - Ser de fácil acesso para uso imediato em caso de necessidade.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º- O Poder Executivo poderá celebrar parcerias público-privadas para a aquisição de cadeiras de rodas, seja por meio de empréstimos em regime de comodato ou por meio de doações provenientes de associações e empresas do comércio local.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º- As despesas decorrentes da execução desta Lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário ou parcerias conforme Artigo 3º.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º- Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 01 de setembro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.362, de 1 de setembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07419",
+   "short": "Lei 7419/2025",
+   "title": "Lei nº 7.419, de 29 de agosto de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8219",
+   "first_law": "lei-2025-07419",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-01",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8219/lei_no_7.419_de_2025-_altera_lei_n.o_7.330_-_convenio_com_associacao_bom_viver_1.pdf",
+     "sha256": "e9c4ea4e15c0661d6a1943f210b3bd37c5091b4a1a47738e9955dbd13db16d73",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº. 7.419 /2025 Altera dispositivo na 7.330, de 02 de julho de 2025.\nO Prefeito de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica alterado o Art. 1º, da Lei Municipal n.º 7.330, de 02 de julho de 2025, que passa a vigorar com a seguinte redação:\n\"Art. 1º. Fica o Chefe do Poder Executivo Municipal, através da Secretaria Municipal de Desenvolvimento Social , autorizado a firmar convênio com a ASSOCIAÇÃO BOM VIVER, associação privada, inscrita no CNPJ sob o n. 55.504.322/0001-60, com sede à Rua Carolina Brum, n.º 35, Chácara Doutor Brum, Muriaé/MG, CEP: 36.889-049, para a transferência de recursos financeiros no valor de até R$ 300.000,00 (trezentos mil reais), destinados à oferta de apoio recreativo, psicológico, cognitivo, entre outros serviços, às crianças acolhidas na Casa Lar.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. Esta lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todas as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 29 de agosto de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.419, de 29 de agosto de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07416",
+   "short": "Lei 7416/2025",
+   "title": "Lei nº 7.416, de 29 de agosto de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8218",
+   "first_law": "lei-2025-07416",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-01",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8218/lei_no_7.416_de_2025_-_ponte_antonio_mescolin_..._1.pdf",
+     "sha256": "df7ec7488e6e6daadb741a5665b90d355a4f3a52f9b66bb3e0013c2ef352725a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.416 /2025 \"Dá denominação de Ponte Antônio Mescolin para a ponte localizada na comunidade de São João do Glória e dá outras providências.\"\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica oficializado e denominado, por força desta Lei de Ponte Anônio Mescolin para a ponte situada na Fazenda Santa Fé, com coordenadas geográficas 21°05'17.3\"S e 42°19'33.8\"W, localizada na Comunidade de São João do Glória.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. O Poder Executivo deverá comunicar aos órgãos e concessionárias de serviços públicos, bem como determinar a confecção de placa indicativa, afixando-a no referido local.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todas as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 29 de agosto de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.416, de 29 de agosto de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07404",
+   "short": "Lei 7404/2025",
+   "title": "Lei nº 7.404, de 28 de agosto de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8259",
+   "first_law": "lei-2025-07404",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-08-29",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8259/lei_no_7.404_de_2025_-_marcio_augusto_gomes.pdf",
+     "sha256": "e2ea492ccc3078c2643d00ccd687644b742a54c81f0be3fc23e990afce299d81",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.404 / 2025 \"Dispõe sobre outorga do Título de Cidadania Honorária Muriaeense\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgado o Título de Cidadão Honorário Muriaeense a MARCIO AUGUSTO GOMES.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 04 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 28 de agosto de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.404, de 28 de agosto de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07403",
+   "short": "Lei 7403/2025",
+   "title": "Lei nº 7.403, de 28 de agosto de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8258",
+   "first_law": "lei-2025-07403",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-08-29",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8258/lei_no_7.403_de_2025_-ednei_jose_vardiero...pdf",
+     "sha256": "9699ba472aae9dc7fe363b6e41cc2bc9fec9164151a5e513935348e3b10736fc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.403 / 2025 \"Dispõe sobre outorga do Título de Honra ao Mérito\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgado o Título de Honra ao Mérito a EDNEI JOSÉ VARDIERO.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 04 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 28 de agosto de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.403, de 28 de agosto de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07402",
+   "short": "Lei 7402/2025",
+   "title": "Lei nº 7.402, de 28 de agosto de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8257",
+   "first_law": "lei-2025-07402",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-08-29",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8257/lei_no_7.402_de_2025_-jose_vieira_coelho.pdf",
+     "sha256": "fccd1970422308389ca67c608d388bdcc7dc394d538b4da076f5378a876b7cc9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.402 / 2025 \"Dispõe sobre outorga do Título de Honra ao Mérito\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgado o Título de Honra ao Mérito a JOSÉ VIEIRA COELHO.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 04 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 28 de agosto de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.402, de 28 de agosto de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07401",
+   "short": "Lei 7401/2025",
+   "title": "Lei nº 7.401, de 28 de agosto de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8256",
+   "first_law": "lei-2025-07401",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-08-28",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8256/lei_no_7.401_de_2025_-fernanda_cristina_goncalves_costa.pdf",
+     "sha256": "0507557f35b08b1e7dda3d85691a0c2a16b5fe4958972e12f1e8ca350e9a0288",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.401 / 2025 \"Dispõe sobre outorga do Título de Honra ao Mérito\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgado o Título de Honra ao Mérito a FERNANDA CRISTINA GONÇALVES COSTA.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 04 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 28 de agosto de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.401, de 28 de agosto de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07400",
+   "short": "Lei 7400/2025",
+   "title": "Lei nº 7.400, de 28 de agosto de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8255",
+   "first_law": "lei-2025-07400",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-08-29",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8255/lei_no_7.400_de_2025_-lucas_luciano_furtado_de_miranda...pdf",
+     "sha256": "8e1f67f72ed565e05f36bd392db9fda4127d971831db2ba90aca42ccb6765b04",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.400 / 2025 \"Dispõe sobre outorga do Título de Honra ao Mérito\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgado o Título de Honra ao Mérito a LUCAS LUCIANO FURTADO DE MIRANDA.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 04 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 28 de agosto de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.400, de 28 de agosto de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07399",
+   "short": "Lei 7399/2025",
+   "title": "Lei nº 7.399, de 28 de agosto de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8254",
+   "first_law": "lei-2025-07399",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-08-29",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8254/lei_no_7.399_de_2025_-marcel_vinicius_de_queiroz.pdf",
+     "sha256": "8ad8ff38c18765c1462f4aa9c2bb64bba0052e9185512910461d52c4d39fd6ca",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.399 / 2025 \"Dispõe sobre outorga do Título de Honra ao Mérito\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgado o Título de Honra ao Mérito a MARCEL VINÍCIUS DE QUEIROZ.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 04 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 28 de agosto de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.399, de 28 de agosto de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07398",
+   "short": "Lei 7398/2025",
+   "title": "Lei nº 7.398, de 28 de agosto de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8253",
+   "first_law": "lei-2025-07398",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-08-29",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8253/lei_no_7.398_de_2025_-daniel_martins_de_paiva.pdf",
+     "sha256": "5934af99b00499c4500aedd835ec7911e4d84b5dd3a821c2e576a2c8da5d90a7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.398 / 2025 \"Dispõe sobre outorga do Título de Honra ao Mérito\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgado o Título de Honra ao Mérito a DANIEL MARTINS DE PAIVA.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 04 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 28 de agosto de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.398, de 28 de agosto de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07397",
+   "short": "Lei 7397/2025",
+   "title": "Lei nº 7.397, de 28 de agosto de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8252",
+   "first_law": "lei-2025-07397",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-08-29",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8252/lei_no_7.397_de_2025_-luiz_claudio_lacerda.pdf",
+     "sha256": "4c42fd8091e69a136daffde74f0ba06b8d796cbfa5319d63e4a07bc5ef6fcedd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.397 / 2025 \"Dispõe sobre outorga do Título de Honra ao Mérito\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgado o Título de Honra ao Mérito a LUIZ CLAUDIO LACERDA.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 04 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 28 de agosto de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.397, de 28 de agosto de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07396",
+   "short": "Lei 7396/2025",
+   "title": "Lei nº 7.396, de 28 de agosto de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8251",
+   "first_law": "lei-2025-07396",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-08-29",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8251/lei_no_7.396_de_2025_-maycon_paulo_da_silva.pdf",
+     "sha256": "c0d22ccd69d265214e17476a88c4e3683040050853d7e97051cd69074faeb3db",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.396 / 2025 \"Dispõe sobre outorga do Título de Honra ao Mérito\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgado o Título de Honra ao Mérito a MAYCON PAULO DA SILVA.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 04 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 28 de agosto de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.396, de 28 de agosto de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07395",
+   "short": "Lei 7395/2025",
+   "title": "Lei nº 7.395, de 28 de agosto de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8250",
+   "first_law": "lei-2025-07395",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-08-29",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8250/lei_no_7.395_de_2025_-ana_paula_gomes_teodoro_oliveira..pdf",
+     "sha256": "229766245330c1c79771636585079cdabad2f3b41b3f64ed74f194d3af23042c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.395 / 2025 \"Dispõe sobre outorga do Título de Cidadania Honorária Muriaeense\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgado o Título de Cidadão Honorário Muriaeense a ANA PAULA GOMES TEODORO OLIVEIRA.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 04 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 28 de agosto de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.395, de 28 de agosto de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07394",
+   "short": "Lei 7394/2025",
+   "title": "Lei nº 7.394, de 28 de agosto de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8249",
+   "first_law": "lei-2025-07394",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-08-29",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8249/lei_no_7.394_de_2025_-luciano_rodrigues_couri.pdf",
+     "sha256": "6aacc74f119a2db14f7b8437638ae60e3837732bd6e52c2091e20b064f693927",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.394 / 2025 \"Dispõe sobre outorga do Título de Honra ao Mérito\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgado o Título de Honra ao Mérito a LUCIANO RODRIGUES COURI.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 04 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 28 de agosto de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.394, de 28 de agosto de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07393",
+   "short": "Lei 7393/2025",
+   "title": "Lei nº 7.393, de 28 de agosto de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8248",
+   "first_law": "lei-2025-07393",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-08-29",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8248/lei_no_7.393_de_2025_-albino_pinto_da_rocha.pdf",
+     "sha256": "39e71668e451ab2feb6298f21f1341e0c37ffc54311030731571a316b3a042fe",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.393 / 2025 \"Dispõe sobre outorga do Título de Cidadania Honorária Muriaeense\"\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgado o Título de Cidadão Honorário Muriaeense a ALBINO PINTO DA ROCHA.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 04 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 28 de agosto de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.393, de 28 de agosto de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07392",
+   "short": "Lei 7392/2025",
+   "title": "Lei nº 7.392, de 28 de agosto de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8247",
+   "first_law": "lei-2025-07392",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-08-29",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8247/lei_no_7.392_de_2025_-paula_cristina_do_espirito_santo.pdf",
+     "sha256": "d7d3d6534107bff91b11ad4516a90bb038267eebb444c6ea0e1702284d006e98",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.392 / 2025 \"Dispõe sobre outorga do Título de Honra ao Mérito\"\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgado o Título de Honra ao Mérito a PAULA CRISTINA DO ESPÍRITO SANTO.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 04 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 28 de agosto de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.392, de 28 de agosto de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07391",
+   "short": "Lei 7391/2025",
+   "title": "Lei nº 7.391, de 28 de agosto de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8246",
+   "first_law": "lei-2025-07391",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-08-29",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8246/lei_no_7.391_de_2025_-luiz_gustavo_de_oliveira..pdf",
+     "sha256": "235bf41a3f41404bf6df6a10ede46191669416b6c52d785eab07b06e1e96392a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.391 / 2025 \"Dispõe sobre outorga do Título Honra ao Mérito\"\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgado o Título de Honra ao Mérito a LUIZ GUSTAVO DE OLIVEIRA.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 04 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 28 de agosto de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.391, de 28 de agosto de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07390",
+   "short": "Lei 7390/2025",
+   "title": "Lei nº 7.390, de 28 de agosto de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8245",
+   "first_law": "lei-2025-07390",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-08-29",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8245/lei_no_7.390_de_2025_-guilherme_jandre_dala_paula.pdf",
+     "sha256": "11376d07d911c41eed3f11a122022e3ae9c16367530bdd6df0099f2ed8bed3eb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.390 / 2025 \"Dispõe sobre outorga do Título de Honra ao Mérito\"\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgado o Título de Honra ao Mérito a GUILHERME JANDRE DALA PAULA.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 04 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 28 de agosto de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.390, de 28 de agosto de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07389",
+   "short": "Lei 7389/2025",
+   "title": "Lei nº 7.389, de 28 de agosto de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8244",
+   "first_law": "lei-2025-07389",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-08-29",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8244/lei_no_7.389_de_2025_-aquila_serra_cabral.pdf",
+     "sha256": "feed8dfc73126384ddf951b76f6f4cd4fa891fdc32271c6a399cd30fcfcc234e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.389 / 2025 \"Dispõe sobre outorga do Título de Cidadania Honorária Muriaeense\"\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgado o Título de Cidadão Honorário Muriaeense a ÁQUILA SERRA CABRAL.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 04 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 28 de agosto de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.389, de 28 de agosto de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07388",
+   "short": "Lei 7388/2025",
+   "title": "Lei nº 7.388, de 28 de agosto de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8243",
+   "first_law": "lei-2025-07388",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-08-29",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8243/lei_no_7.388_de_2025_-franciel_nogueira_martins_de_souza.pdf",
+     "sha256": "6bfff4e77748dad15b1a454ac31b45ca6aa6907b08c3e4faa579ad0e8d52ef42",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.388 / 2025 \"Dispõe sobre outorga do Título de Honra ao Mérito\"\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgado o Título de Honra ao Mérito a FRANCIEL NOGUEIRA MARTINS DE SOUZA.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 04 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 28 de agosto de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.388, de 28 de agosto de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07387",
+   "short": "Lei 7387/2025",
+   "title": "Lei nº 7.387, de 28 de agosto de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8242",
+   "first_law": "lei-2025-07387",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-08-29",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8242/lei_no_7.387_de_2025_-edilaine_aparecida_martins_luz.pdf",
+     "sha256": "27026c92218787e78a0ead386cc1be868a9038fd9aa1193ac8cfba4fbb99f554",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.387 / 2025 \"Dispõe sobre outorga do Título de Cidadania Honorária Muriaeense\"\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgado o Título de Cidadão Honorário Muriaeense a EDILAINE APARECIDA MARTINS LUZ.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 04 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 28 de agosto de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.387, de 28 de agosto de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07386",
+   "short": "Lei 7386/2025",
+   "title": "Lei nº 7.386, de 28 de agosto de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8241",
+   "first_law": "lei-2025-07386",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-08-29",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8241/lei_no_7.386_de_2025_-amaral_moises_rodrigues.pdf",
+     "sha256": "d8f2add701235fa613e1b0887b800683e199e6908d63a9ad60f6139e76cffdcb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.386 / 2025 \"Dispõe sobre outorga do Título de Honra ao Mérito\"\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgado o Título de Honra ao Mérito a AMARAL MOISES RODRIGUES.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 04 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 28 de agosto de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.386, de 28 de agosto de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07385",
+   "short": "Lei 7385/2025",
+   "title": "Lei nº 7.385, de 28 de agosto de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8240",
+   "first_law": "lei-2025-07385",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-08-29",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8240/lei_no_7.385_de_2025_-marisa_pereira_pedrosa.pdf",
+     "sha256": "bd95b52ca36c5e77131dddcdd7128f8623820b29db85e538888646d0d17453c2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.385 / 2025 \"Dispõe sobre outorga do Título de Honra ao Mérito\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgado o Título de Honra ao Mérito a MARISA PEREIRA PEDROSA.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 04 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 28 de agosto de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.385, de 28 de agosto de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07384",
+   "short": "Lei 7384/2025",
+   "title": "Lei nº 7.384, de 28 de agosto de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8239",
+   "first_law": "lei-2025-07384",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-08-29",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8239/lei_no_7.384_de_2025_-rui_vale_matos_junior.pdf",
+     "sha256": "19737cdaf42a35c6c611e3cd2c3babb9740473cd9f41ae4a361ce53abd9953bc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.384 / 2025 \"Dispõe sobre outorga do Título de Cidadania Honorária Muriaeense\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgado o Título de Cidadão Honorário Muriaeense a RUI VALE DE MATOS JUNIOR.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 04 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 28 de agosto de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.384, de 28 de agosto de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07383",
+   "short": "Lei 7383/2025",
+   "title": "Lei nº 7.383, de 28 de agosto de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8238",
+   "first_law": "lei-2025-07383",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-08-29",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8238/lei_no_7.383_de_2025_-eduardo_lima_malafaia.pdf",
+     "sha256": "c4bb097c8b573aed5b6c21a74a38b86f3119e9aacf834a5fdbe1ff19f8228cde",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.383 / 2025 \"Dispõe sobre outorga do Título de Honra ao Mérito\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgado o Título de Honra ao Mérito a EDUARDO LIMA MALAFAIA.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 04 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 28 de agosto de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.383, de 28 de agosto de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07382",
+   "short": "Lei 7382/2025",
+   "title": "Lei nº 7.382, de 28 de agosto de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8237",
+   "first_law": "lei-2025-07382",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-08-29",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8237/lei_no_7.382_de_2025_-marcelo_de_lima_magalhaes..pdf",
+     "sha256": "99aeb8232e512519ab1f417b265b8216c868c6a056eab975d8ee4ad18ddfcd40",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.382 / 2025 \"Dispõe sobre outorga do Título de Cidadania Honorária Muriaeense\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgado o Título de Cidadão Honorário Muriaeense a MARCELO DE LIMA MAGALHÃES.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 04 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 28 de agosto de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.382, de 28 de agosto de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07381",
+   "short": "Lei 7381/2025",
+   "title": "Lei nº 7.381, de 28 de agosto de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8236",
+   "first_law": "lei-2025-07381",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-08-29",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8236/lei_no_7.381_de_2025_-daniel_marcos_de_paula_oliveira..pdf",
+     "sha256": "d1b2ecf6bd575aae7c33dad63a9b9ac9e978173974d9abb26a6875c89b55748f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.381 / 2025 \"Dispõe sobre outorga do Título de Honra ao Mérito\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgado o Título de Honra ao Mérito a DANIEL MARCOS DE PAULA OLIVEIRA.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 04 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 28 de agosto de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.381, de 28 de agosto de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07380",
+   "short": "Lei 7380/2025",
+   "title": "Lei nº 7.380, de 28 de agosto de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8235",
+   "first_law": "lei-2025-07380",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-08-29",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8235/lei_no_7.380_de_2025_-_maria_beatriz_pinheiro.pdf",
+     "sha256": "38301a1b062d34633773b2477c6905eccb69e973876a2ac3d7361eac8b97f5a3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.380 / 2025 \"Dispõe sobre outorga do Título de Cidadania Honorária Muriaeense\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgado o Título de Cidadão Honorário Muriaeense a MARIA BEATRIZ PINHEIRO.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 04 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 28 de agosto de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.380, de 28 de agosto de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07379",
+   "short": "Lei 7379/2025",
+   "title": "Lei nº 7.379, de 28 de agosto de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8234",
+   "first_law": "lei-2025-07379",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-08-29",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8234/lei_no_7.379_de_2025_-_maria_jose_carvalho_naha.pdf",
+     "sha256": "7ffb9c88414083548b0dcbc36ef0c9072bc11d24a62bc92b842d97f336f97f5a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.379 / 2025 \"Dispõe sobre outorga do Título de Honra ao Mérito\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgado o Título de Honra ao Mérito a MARIA JOSÉ CARVALHO NAHA.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 04 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 28 de agosto de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.379, de 28 de agosto de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07375",
+   "short": "Lei 7375/2025",
+   "title": "Lei nº 7.375, de 28 de agosto de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8226",
+   "first_law": "lei-2025-07375",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-08-29",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8226/lei_no_7.375_de_2025_-jose_geraldo_de_freitas.pdf",
+     "sha256": "dfd75b469e8b9cdd1f5aa93ae81889b3d326531fda524a619eeb72b4272e433c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.375 / 2025 \"Dispõe sobre outorga do Título de Cidadania Honorária Muriaeense\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte Lei:\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgado o Título de Honra ao Mérito a JOSÉ GERALDO DE FREITAS.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 04 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 27 de agosto de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.375, de 28 de agosto de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07378",
+   "short": "Lei 7378/2025",
+   "title": "Lei nº 7.378, de 27 de agosto de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8233",
+   "first_law": "lei-2025-07378",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-08-28",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8233/lei_no_7.378_de_2025_-_wendel_cristiano_soares_de_mesquita.pdf",
+     "sha256": "36c3075975b1ef7a2e839e568e3fab25628924f260c169cbb802616c27c32426",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.378 / 2025 \"Dispõe sobre outorga do Título de Cidadania Honorária Muriaeense\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgado o Título de Cidadão Honorário Muriaeense a WENDEL CRISTIANO SOARES DE MESQUITA.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 04 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 27 de agosto de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.378, de 27 de agosto de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07377",
+   "short": "Lei 7377/2025",
+   "title": "Lei nº 7.377, de 27 de agosto de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8232",
+   "first_law": "lei-2025-07377",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-08-28",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8232/lei_no_7.377_de_2025_-_jader_augusto_de_oliveira_silva.pdf",
+     "sha256": "33781a79a7d073209773237a6e5ec766487590cdeb7397b6d1dd9d5d55c5e1dd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.377 / 2025 \"Dispõe sobre outorga do Título de Cidadania Honorária Muriaeense\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgado o Título de Cidadão Honorário Muriaeense a JADER AUGUSTO DE OLIVEIRA SILVA.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 04 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 27 de agosto de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.377, de 27 de agosto de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}

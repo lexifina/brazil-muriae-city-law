@@ -1,10 +1,3 @@
-MISMATCH lei-2025-07510 2025-11-19: matched 198/939; next source: 'Art1ºFicaoChefedoPoderExecutivoMunicipalautorizadoaacrescentaràsMetasFísicasdaLe'; unplaced: ['art-0001', 'art-0002']
-MISMATCH lei-2025-07509 2025-11-19: matched 231/3935; next source: 'Art1ºFicaoChefedoPoderExecutivoMunicipalautorizadoaprocederporatopróprioaabertur'; unplaced: ['art-0001', 'art-0002', 'art-0003', 'art-0004']
-MISMATCH lei-2025-07488 2025-11-06: matched 175/18377; next source: 'Art1ºFicaalteradooAnexoIXdaLeiComplementarnº4182de28dedezembrode2011quepassaavig'; unplaced: ['art-0001', 'art-0002', 'art-0003', 'art-0004']
-45 versions checked, 3 mismatches
-MISMATCH lei-2025-07483 2025-10-23: matched 199/962; next source: 'Art1ºFicaoChefedoPoderExecutivoMunicipalautorizadoaacrescentaràsMetasFísicasdaLe'; unplaced: ['art-0001', 'art-0002']
-MISMATCH lei-2025-07454 2025-09-18: matched 199/1173; next source: 'Art1ºFicaoChefedoPoderExecutivoMunicipalautorizadoaacrescentaràsMetasFísicasdaLe'; unplaced: ['art-0001', 'art-0002']
-47 versions checked, 2 mismatches
-MISMATCH lei-2025-07431 2025-09-03: matched 199/1117; next source: 'Art1ºFicaoChefedoPoderExecutivoMunicipalautorizadoaacrescentaràsMetasFísicasdaLe'; unplaced: ['art-0001', 'art-0002']
-MISMATCH lei-2025-07429 2025-09-03: matched 231/3328; next source: 'Art1ºFicaoChefedoPoderExecutivoMunicipalautorizadoaprocederporatopróprioaabertur'; unplaced: ['art-0001', 'art-0002', 'art-0003', 'art-0004']
-49 versions checked, 2 mismatches
+42 versions checked, 0 mismatches
+45 versions checked, 0 mismatches
+47 versions checked, 0 mismatches
