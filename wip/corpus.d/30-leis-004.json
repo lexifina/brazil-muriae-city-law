@@ -1,0 +1,2541 @@
+{
+ "country": {
+  "code": "BR-MG-MURIAE",
+  "name": "Muriaé",
+  "slug": "brazil-muriae-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Muriaé (SAPL)",
+   "email": "sapl@muriae.mg.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Muriaé, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.muriae.mg.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Muriaé, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.muriae.mg.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-02",
+   "licence": "Texts: Câmara Municipal de Muriaé, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.muriae.mg.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "45 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2026-07633": {
+   "label": "Lei nº 7.633, de 21 de maio de 2026",
+   "title": "Dá denominação da estrada Vivaldi Lyrio de Carvalho, a logradouro Público e dá outras providências",
+   "kind": "law",
+   "enacted": "2026-05-21",
+   "published": "2026-05-22",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8553",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07640": {
+   "label": "Lei nº 7.640, de 19 de maio de 2026",
+   "title": "Autoriza o Município de Muriaé a firmar Convênio com o Núcleo dos Criadores do Cavalo Mangalarga Marchador de Muriaé e Região.",
+   "kind": "law",
+   "enacted": "2026-05-19",
+   "published": "2026-05-21",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8556",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07639": {
+   "label": "Lei nº 7.639, de 19 de maio de 2026",
+   "title": "\"Acrescenta dispositivo à Lei Municipal nº 7.294 de 11 de junho de 2025\"",
+   "kind": "law",
+   "enacted": "2026-05-19",
+   "published": "2026-05-19",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8552",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07638": {
+   "label": "Lei nº 7.638, de 19 de maio de 2026",
+   "title": "\"Acrescenta ação às Metas Físicas da Lei nº 7.478 de 28 de outubro de 2025, Plano Plurianual do Município de Muriaé\"",
+   "kind": "law",
+   "enacted": "2026-05-19",
+   "published": "2026-05-21",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8551",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07637": {
+   "label": "Lei nº 7.637, de 19 de maio de 2026",
+   "title": "\"Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Especial na Lei Orçamentária nº 7.518, de 15 de dezembro de 2025\"",
+   "kind": "law",
+   "enacted": "2026-05-19",
+   "published": "2026-05-21",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8550",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07636": {
+   "label": "Lei nº 7.636, de 19 de maio de 2026",
+   "title": "Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Suplementar na Lei Orçamentária nº 7.518, de 15 de dezembro de 2025.",
+   "kind": "law",
+   "enacted": "2026-05-19",
+   "published": "2026-05-21",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8549",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07631": {
+   "label": "Lei nº 7.631, de 18 de maio de 2026",
+   "title": "Acrescenta o art. 3º-A na Lei Municipal n° 7.559/2026, que dispõe sobre a responsabilidade do Poder Executivo de Muriaé em garantir cuidados para os animais que acompanham moradores em situação de rua e estabelecer medidas para a proteção e o bem-estar desses animais.\"",
+   "kind": "law",
+   "enacted": "2026-05-18",
+   "published": "2026-05-19",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8548",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07632": {
+   "label": "Lei nº 7.632, de 14 de maio de 2026",
+   "title": "Dispõe sobre o exercício do comércio ambulante e popular e de quiosques nos espaços públicos do Município de Muriaé e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-05-14",
+   "published": "2026-05-15",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8546",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07630": {
+   "label": "Lei nº 7.630, de 7 de maio de 2026",
+   "title": "Revoga na sua Totalidade as Leis n°s 7.359/2025, 7.360/2025 e 7.471/2025 e concede efeito repristinatório às Leis n°s 7.108/2024, 7.113/2024 e 7.114//2024, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-05-07",
+   "published": "2026-05-11",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8545",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07629": {
+   "label": "Lei nº 7.629, de 7 de maio de 2026",
+   "title": "Declara de utilidade pública o SOFOCO Futebol Clube, no Município de Muriaé",
+   "kind": "law",
+   "enacted": "2026-05-07",
+   "published": "2026-05-11",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8544",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07628": {
+   "label": "Lei nº 7.628, de 4 de maio de 2026",
+   "title": "Acrescenta dispositivo à Lei Municipal nº 7.294 de 11 de junho de 2025.",
+   "kind": "law",
+   "enacted": "2026-05-04",
+   "published": "2026-05-05",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8543",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07627": {
+   "label": "Lei nº 7.627, de 4 de maio de 2026",
+   "title": "Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Especial na Lei Orçamentária nº 7.518, de 15 de dezembro de 2025.",
+   "kind": "law",
+   "enacted": "2026-05-04",
+   "published": "2026-05-04",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8542",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07626": {
+   "label": "Lei nº 7.626, de 4 de maio de 2026",
+   "title": "Acrescenta ação às Metas Físicas da Lei nº 7.478 de 28 de outubro de 2025, Plano Plurianual do Município de Muriaé.",
+   "kind": "law",
+   "enacted": "2026-05-04",
+   "published": "2026-05-05",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8541",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07625": {
+   "label": "Lei nº 7.625, de 4 de maio de 2026",
+   "title": "Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Suplementar na Lei Orçamentária nº 7.518, de 15 de dezembro de 2025.",
+   "kind": "law",
+   "enacted": "2026-05-04",
+   "published": "2026-05-05",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8540",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07621": {
+   "label": "Lei nº 7.621, de 4 de maio de 2026",
+   "title": "\"Declara de utilidade pública o Instituto Baluarte da Amazônia e dá outras providências\".",
+   "kind": "law",
+   "enacted": "2026-05-04",
+   "published": "2026-05-05",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8536",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07624": {
+   "label": "Lei nº 7.624, de 28 de abril de 2026",
+   "title": "Acrescenta ação às Metas Físicas da Lei nº 7.478 de 28 de outubro de 2025, Plano Plurianual do Município de Muriaé.",
+   "kind": "law",
+   "enacted": "2026-04-28",
+   "published": "2026-04-29",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8539",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07623": {
+   "label": "Lei nº 7.623, de 28 de abril de 2026",
+   "title": "Acrescenta dispositivo à Lei Municipal nº 7.294 de 11 de junho de 2025.",
+   "kind": "law",
+   "enacted": "2026-04-28",
+   "published": "2026-04-29",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8538",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07622": {
+   "label": "Lei nº 7.622, de 28 de abril de 2026",
+   "title": "Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Especial na Lei Orçamentária nº 7.518, de 15 de dezembro de 2025.",
+   "kind": "law",
+   "enacted": "2026-04-28",
+   "published": "2026-04-29",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8537",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07620": {
+   "label": "Lei nº 7.620, de 28 de abril de 2026",
+   "title": "Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Suplementar na Lei Orçamentária nº 7.518, de 15 de dezembro de 2025.",
+   "kind": "law",
+   "enacted": "2026-04-28",
+   "published": "2026-04-29",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8535",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07615": {
+   "label": "Lei nº 7.615, de 15 de abril de 2026",
+   "title": "Dá denominação da Praça de Gerson Carneiro de Melo a área situada no Bairro Cardoso de Melo.",
+   "kind": "law",
+   "enacted": "2026-04-15",
+   "published": "2026-04-16",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8525",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07607": {
+   "label": "Lei nº 7.607, de 15 de abril de 2026",
+   "title": "Institui o Programa Municipal de Pavimentação Ecológica de Estradas Rurais no Município de Muriaé/MG e estabelece diretrizes para sua execução, em conformidade com a legislação vigente.",
+   "kind": "law",
+   "enacted": "2026-04-15",
+   "published": "2026-04-17",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8527",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07619": {
+   "label": "Lei nº 7.619, de 14 de abril de 2026",
+   "title": "Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Especial na Lei Orçamentária nº 7.518, de 15 de dezembro de 2025.",
+   "kind": "law",
+   "enacted": "2026-04-14",
+   "published": "2026-04-15",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8531",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07618": {
+   "label": "Lei nº 7.618, de 14 de abril de 2026",
+   "title": "Altera dispositivo na Lei Municipal n.º 3.244, de 28 de abril de 2006.",
+   "kind": "law",
+   "enacted": "2026-04-14",
+   "published": "2026-04-15",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8530",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07616": {
+   "label": "Lei nº 7.616, de 14 de abril de 2026",
+   "title": "Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Suplementar na Lei Orçamentária nº 7.518, de 15 de dezembro de 2025.",
+   "kind": "law",
+   "enacted": "2026-04-14",
+   "published": "2026-04-15",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8529",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07613": {
+   "label": "Lei nº 7.613, de 8 de abril de 2026",
+   "title": "Institui a Campanha \"Saúde Delas\" de prevenção de doenças no âmbito do Município de Muriaé e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-04-08",
+   "published": "2026-04-09",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8514",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07612": {
+   "label": "Lei nº 7.612, de 8 de abril de 2026",
+   "title": "Reconhece como de utilidade pública, a Associação Doris Vida",
+   "kind": "law",
+   "enacted": "2026-04-08",
+   "published": "2026-04-09",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8513",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07606": {
+   "label": "Lei nº 7.606, de 8 de abril de 2026",
+   "title": "Institui a campanha Maio Laranja no âmbito do Município de Muriaé, destinada à promoção de ações de enfrentamento à violência sexual contra crianças e adolescentes.",
+   "kind": "law",
+   "enacted": "2026-04-08",
+   "published": "2026-04-09",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8512",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07601": {
+   "label": "Lei nº 7.601, de 8 de abril de 2026",
+   "title": "Institui a Política Municipal de Educação Digital para o Combate à Misoginia nas Redes no âmbito da Rede Municipal de Educação de Muriaé/Minas Gerais e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-04-08",
+   "published": "2026-04-09",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8511",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07600": {
+   "label": "Lei nº 7.600, de 8 de abril de 2026",
+   "title": "\"Institui o Programa Comunidade Parceira no âmbito do Município de Muriaé e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2026-04-08",
+   "published": "2026-04-09",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8510",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07598": {
+   "label": "Lei nº 7.598, de 8 de abril de 2026",
+   "title": "Acrescenta o parágrafo § 4° ao art. 30 da Lei Municipal nº 5.934, de 06 de dezembro de 2019",
+   "kind": "law",
+   "enacted": "2026-04-08",
+   "published": "2026-04-09",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8509",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07614": {
+   "label": "Lei nº 7.614, de 7 de abril de 2026",
+   "title": "Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Suplementar na Lei Orçamentária nº 7.518, de 15 de dezembro de 2025.",
+   "kind": "law",
+   "enacted": "2026-04-07",
+   "published": "2026-04-08",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8506",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07611": {
+   "label": "Lei nº 7.611, de 7 de abril de 2026",
+   "title": "Denomina \"Espaço Público Professor Adellunar Marge\" o espaço localizado dentro da Praça Coronel Pacheco de Medeiros, neste município.",
+   "kind": "law",
+   "enacted": "2026-04-07",
+   "published": "2026-04-08",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8505",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07610": {
+   "label": "Lei nº 7.610, de 7 de abril de 2026",
+   "title": "Autoriza o Município de Muriaé a firmar Convênio com a Associação Muriaé dos Autistas - AMA Muriaé.",
+   "kind": "law",
+   "enacted": "2026-04-07",
+   "published": "2026-04-08",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8504",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07609": {
+   "label": "Lei nº 7.609, de 7 de abril de 2026",
+   "title": "Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Suplementar na Lei Orçamentária nº 7.518, de 15 de dezembro de 2025.",
+   "kind": "law",
+   "enacted": "2026-04-07",
+   "published": "2026-04-08",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8503",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07608": {
+   "label": "Lei nº 7.608, de 7 de abril de 2026",
+   "title": "Autoriza o Município de Muriaé a firmar convênio com a Associação de Apoio aos Surdos de Muriaé/MG.",
+   "kind": "law",
+   "enacted": "2026-04-07",
+   "published": "2026-04-08",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8502",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07605": {
+   "label": "Lei nº 7.605, de 7 de abril de 2026",
+   "title": "Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Suplementar na Lei Orçamentária nº 7.518, de 15 de dezembro de 2025.",
+   "kind": "law",
+   "enacted": "2026-04-07",
+   "published": "2026-04-08",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8507",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07604": {
+   "label": "Lei nº 7.604, de 7 de abril de 2026",
+   "title": "Autoriza o Município de Muriaé a celebrar convênio com o Grupo de Artesãos de Belisário para transferência de recursos financeiros oriundos de Emenda Parlamentar - Transferência Especial do Estado.",
+   "kind": "law",
+   "enacted": "2026-04-07",
+   "published": "2026-04-08",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8501",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07603": {
+   "label": "Lei nº 7.603, de 7 de abril de 2026",
+   "title": "Autoriza o Município de Muriaé a celebrar convênio com o Operário Futebol Clube para transferência de recursos financeiros oriundos de Emenda Parlamentar de Transferência Especial Federal.",
+   "kind": "law",
+   "enacted": "2026-04-07",
+   "published": "2026-04-08",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8500",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07602": {
+   "label": "Lei nº 7.602, de 7 de abril de 2026",
+   "title": "Autoriza o Município de Muriaé a celebrar convênio, por intermédio da FUNDARTE, com o Nacional Atlético Clube.",
+   "kind": "law",
+   "enacted": "2026-04-07",
+   "published": "2026-04-08",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8499",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07592": {
+   "label": "Lei nº 7.592, de 6 de abril de 2026",
+   "title": "Institui a prioridade e a flexibilização de requisitos para inclusão de mulheres em situação de violência doméstica e familiar nos programas habitacionais e de assentamento do Município de Muriaé/MG.",
+   "kind": "law",
+   "enacted": "2026-04-06",
+   "published": "2026-04-07",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8497",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07599": {
+   "label": "Lei nº 7.599, de 31 de março de 2026",
+   "title": "Denomina \"Cozinha Comunitária Marcos Guarino de Oliveira Filho\" a unidade localizada no Bairro Padre Tiago.",
+   "kind": "law",
+   "enacted": "2026-03-31",
+   "published": "2026-04-01",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8498",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07594": {
+   "label": "Lei nº 7.594, de 30 de março de 2026",
+   "title": "Altera a Lei nº 7.517/2025.",
+   "kind": "law",
+   "enacted": "2026-03-30",
+   "published": "2026-03-31",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8521",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07593": {
+   "label": "Lei nº 7.593, de 30 de março de 2026",
+   "title": "Institui no Município de Muriaé a Semana Municipal de Conscientização e Atenção à Fibromialgia, estabelece diretrizes para atendimento e acompanhamento das pessoas diagnosticadas com a síndrome, reconhece o direito ao uso do Cordão de Girassol como instrumento auxiliar de identificação e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-03-30",
+   "published": "2026-03-31",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8520",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07591": {
+   "label": "Lei nº 7.591, de 30 de março de 2026",
+   "title": "Institui o dia 17 de outubro como o Dia de Luto e de Memória às Mulheres Vítimas de Feminicídio no âmbito do Município de Muriaé/MG, estabelece diretrizes para a criação de memoriais físicos e simbólicos, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-03-30",
+   "published": "2026-03-31",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8519",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07582": {
+   "label": "Lei nº 7.582, de 19 de março de 2026",
+   "title": "Altera a Lei 6.867/2023, que \"Institui a Comenda do Mérito Personalidade Rural José Antônio Pereira no município de Muriaé e dá outras providências\".",
+   "kind": "law",
+   "enacted": "2026-03-19",
+   "published": "2026-03-23",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8494",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2026-07633",
+   "short": "Lei 7633/2026",
+   "title": "Lei nº 7.633, de 21 de maio de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8553",
+   "first_law": "lei-2026-07633",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-22",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8553/lei_no_7.633_de_2026.-_da_denominacao_de_vivaldi_lyrio_de_carvalho_a_estrada_do_corrego_da_laje.pdf",
+     "sha256": "1afa5f0ef561b1d3e609ff91dab37a8d18d5090e1a90c86ee15c5d1e3873c529",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N.º 7.633 /2026 \"Dá denominação da Estrada Vivaldi Lyrio de Carvalho, a logradouro público e dá outras providências\".\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica oficializado e denominado, por força desta Lei, \"Estrada Vivaldi Lyrio de Carvalho\" a via pública atualmente conhecida como 'Estrada do Córrego da Laje, localizada neste Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O Poder Executivo deverá comunicar aos órgãos e concessionárias de serviços públicos, bem como mandará confeccionar e afixar placas indicativas no referido local.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 21 de maio de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.633, de 21 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07640",
+   "short": "Lei 7640/2026",
+   "title": "Lei nº 7.640, de 19 de maio de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8556",
+   "first_law": "lei-2026-07640",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-21",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8556/lei_no_7.640_de_2026._-_convenio_prefeitura_x_mangalarga_machador_-_2026.pdf",
+     "sha256": "287550132ce78afbe55f90dee70a3831368fc8d11cef76fe694b86d637ade664",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N.º 7.640 /2026 Autoriza o Município de Muriaé a firmar Convênio com o Núcleo dos Criadores do Cavalo Mangalarga Marchador de Muriaé e Região\".\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica o Chefe do Poder Executivo Municipal, através da FUNDARTE - Fundação de Cultura e Artes de Muriaé, autorizado a firmar convênio com o Núcleo dos Criadores do Cavalo Mangalarga Marchador de Muriaé e Região, pessoa jurídica de direito privado, sem fins lucrativos, inscrita no Cadastro Nacional de Pessoa Jurídica sob o n.º 26.951.586/0001-63, para transferência de recursos financeiros no valor de até R$ 30.000,00 (trinta mil reais) como custeio para realização do evento \"9ª Exposição Especializada do Cavalo Mangalarga Marchador de Muriaé\", previsto para ser realizado entre os dias 24 a 28 de junho de 2026, no Parque de Exposições Lael Varella.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. As despesas decorrentes da implementação deste convênio correrão por conta de dotação orçamentária consignada no orçamento vigente.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 21 de maio de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.640, de 19 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07639",
+   "short": "Lei 7639/2026",
+   "title": "Lei nº 7.639, de 19 de maio de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8552",
+   "first_law": "lei-2026-07639",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-19",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8552/lei_no_7.639_de_2026_-_ldo_-_r_526.02178.pdf",
+     "sha256": "94b3d0b4e56adb0b6fe2f72feb12921a21158cfd010f3c621c3c815fff3c1067",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei nº 7.639 /2026 \"Acrescenta dispositivo à Lei Municipal nº 7.294 de 11 de junho de 2025\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - O Anexo III da Lei nº 7.294/2025, fica acrescido da seguinte alteração:\nSAÚDE Projeto Atividade: 2.748 - PROGRAMA REDE ALYNE Projeto Atividade: 2.749 - PREVENÇÃO DE ENDEMIAS COM ÊNFASE EM ARBOVIROSES - PORT. 2298/23 Projeto Atividade: 2.750 - PROGRAMA DE QUALIFICAÇÃO DAS AÇÕES DE VIGILÂNCIA EM SAÚDE (PQA-VS) Projeto Atividade: 2.751 - ENFRENTAMENTO DE ARBOVIROSES E DOENÇAS TRANSMISSÍVEIS - RES. 10600/25 Projeto Atividade: 2.752 - ESTRATÉGIA DE VACINAÇÃO NAS ESCOLAS - PORT.\n10205/26\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 19 de maio de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.639, de 19 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07638",
+   "short": "Lei 7638/2026",
+   "title": "Lei nº 7.638, de 19 de maio de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8551",
+   "first_law": "lei-2026-07638",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-21",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8551/lei_no_7.638_de_2026_-_ppa_-__r_526.02178.pdf",
+     "sha256": "fd8fe2d160365608603f57faaca5c6c762fe0ab60c061cd2d400c086761f29a4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei nº 7.638 /2026 \"Acrescenta ação às Metas Físicas da Lei nº 7.478 de 28 de outubro de 2025, Plano Plurianual do Município de Muriaé\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal, autorizado a acrescentar às Metas Físicas da Lei 7.478/25 os seguintes projetos:\nPROGRAMA: 0040 - MÉDIA E ALTA COMPLEXIDADE HOSPITALAR E AMBULATORIAL PROGRAMA: 0041 - GESTÃO E VIGILÂNCIA EM SAÚDE AÇÃO TAREFA ÓRGÃO PRODUTO UNIDADE DE MEDIDA METAS FÍSICAS Projeto Atividade:\n2748 - PROGRAMA REDE ALYNE Serviços Administrativos Prestados Saúde Manutenção Percentual AÇÃO TAREFA ÓRGÃO PRODUTO UNIDADE DE MEDIDA METAS FÍSICAS Projeto Atividade:\n2749 - PREVENÇÃO DE ENDEMIAS COM ÊNFASE EM ARBOVIROSES - PORT. 2298/23 Serviços Administrativos Prestados Saúde Manutenção Percentual AÇÃO TAREFA ÓRGÃO PRODUTO UNIDADE DE MEDIDA METAS FÍSICAS Projeto Atividade:\n2750 - PROGRAMA DE QUALIFICAÇÃO DAS AÇÕES DE VIGILÂNCIA EM SAÚDE (PQA-VS) Serviços Administrativos Prestados Saúde Manutenção Percentual\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 19 de maio de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.638, de 19 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07637",
+   "short": "Lei 7637/2026",
+   "title": "Lei nº 7.637, de 19 de maio de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8550",
+   "first_law": "lei-2026-07637",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-21",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8550/lei_no_7.637_de_2026-_especial_-_superavit_anulacao_-_r_526.02178.pdf",
+     "sha256": "587e0ed163d2082d841844f03293b37eafbcd86ecb7266e7c95787a94b3fb9ad",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei nº 7.637 /2026 \"Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Especial na Lei Orçamentária nº 7.518, de 15 de dezembro de 2025\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal autorizado a proceder, por ato próprio, a abertura de Crédito Adicional Especial, conforme art. 41, inciso II, da Lei nº 4.320/64, na importância de R$ 526.021,78 (quinhentos e vinte e seis mil, vinte e um reais e setenta e oito centavos), conforme especificação abaixo.\n02 - EXECUTIVO 06 - SECRETARIA MUNICIPAL DE SAÚDE 01 - FMS - FUNDO MUNICIPAL DE SAÚDE - VINCULADOS 0010.0305.0041.2739 - AÇÕES DE METAS ESTRATÉGICAS DE VIGILÂNCIA EM SAÚDE - RES. 7153/20 2390 3339039000000000000 - Outros serviços de terceiros - pessoa jurídica 26210000099 R$ 61.000,00 __________________________________________________________________ TOTAL R$ 61.000,00 02.06.01.0010.0301.0040.2748 - PROGRAMA REDE ALYNE 2391 3339030000000000000 - Material de consumo 26000000099 R$ 2.992,00 2392 3339039000000000000 - Outros serviços de terceiros - pessoa jurídica 26000000099 R$ 20.930,75 __________________________________________________________________ TOTAL R$ 23.922,75 02.06.01.0010.0305.0041.2749 - PREVENÇÃO DE ENDEMIAS COM ÊNFASE EM ARBOVIROSES - PORT. 2298/23 2393 3339030000000000000 - Material de consumo 26000000099 R$ 50,02 2394 3339339000000000000 - Outros serviços de terceiros - pessoa jurídica 26000000099 R$ 20.158,29 __________________________________________________________________ TOTAL R$ 20.208,31 02.06.01.0010.0305.0041.2750 - PROGRAMA DE QUALIFICAÇÃO DAS AÇÕES DE VIGILÂNCIA EM SAÚDE (PQA-VS) 2395 3339030000000000000 - Material de consumo 26000000099 R$ 63.621,66 __________________________________________________________________ TOTAL R$ 63.621,66 02.06.01.0010.0305.0041.2751 - ENFRENTAMENTO DE ARBOVIROSES E DOENÇAS TRANSMISSÍVEIS - RES. 10600/25 2396 3339030000000000000 - Material de consumo 26210000099 2397 3339039000000000000 - Outros serviços de terceiros - pessoa jurídica 26210000099 __________________________________________________________________ TOTAL 02.06.01.0010.0305.0041.2752 - ESTRATÉGIA DE VACINAÇÃO NAS ESCOLAS - PORT. 10205/26 2398 3339030000000000000 - Material de consumo 16000000099 R$ 10.000,00 2399 3339039000000000000 - Outros serviços de terceiros - pessoa jurídica 16000000099 R$ 34.945,06 __________________________________________________________________ TOTAL R$ 44.945,06 __________________________________________________________________ TOTAL GERAL\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Para o atendimento do crédito transcrito no artigo anterior deste ato, fica igualmente a Chefia do Poder Executivo Municipal, autorizada a utilizar como recursos aqueles provenientes de Superávit Financeiro, R$ 61.000,00 (sessenta e um mil reais) conta Banco do Brasil 001.0286-0.73.116-1; no valor de R$ 107.752,72 (cento e sete mil, setecentos e cinquenta e dois reais e setenta e dois centavos) na conta Caixa Econômica Federal 104.0133.624071-5, no valor de R$ 312.324,00 (trezentos e doze mil, trezentos e vinte e quatro reais) na conta Banco do Brasil 001.0286-0.84610-4, conforme art. 43, § 1º, inciso I da Lei 4.320/64.\nParágrafo Único - Fica igualmente a Chefia do Poder Executivo Municipal, conforme art. 43, § 1º, inciso III, da Lei 4.320/64, autorizada a utilizar como recursos aqueles provenientes de anulação, parcial ou total, das seguintes dotações orçamentárias:\n02 - EXECUTIVO 06 - SECRETARIA MUNICIPAL DE SAÚDE 06 - GESTÃO PLENA 0010.0302.0040.2520 - GESTAO DAS ATIVIDADES DO CONTROLE AVALIAÇÃO E REGULAÇÃO 1005 3339039000000000000 - Outros serviços de terceiros - pessoa jurídica 16000000099 R$ 44.945,06 __________________________________________________________________ TOTAL R$ 44.945,06\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Os créditos das dotações constantes desta lei poderão ser anulados ou suplementados, caso necessário, no decorrer do exercício financeiro de 2026.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 19 de maio de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.637, de 19 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07636",
+   "short": "Lei 7636/2026",
+   "title": "Lei nº 7.636, de 19 de maio de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8549",
+   "first_law": "lei-2026-07636",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-21",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8549/lei_no_7.636_de_2026-_suplementar_-_superavit_-_r_1.472.61323.pdf",
+     "sha256": "6349069940702b4caec0c153579448a416d183f86d5fefe89f86241bcbf250db",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei nº 7.636 /2026 \"Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Suplementar na Lei Orçamentária nº 7.518, de 15 de dezembro de 2025\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal autorizado a proceder, por ato próprio, a abertura de Crédito Adicional Suplementar, conforme art. 41, inciso I, da Lei nº 4.320/64, na importância de R$ 1.472.613,23 (um milhão, quatrocentos e setenta e dois mil, seiscentos e treze reais e vinte e três centavos), conforme especificação abaixo.\n02 - EXECUTIVO 06 - SECRETARIA MUNICIPAL DE SAÚDE 01 - FMS - FUNDO MUNICIPAL DE SAÚDE - VINCULADOS 0010.0301.0037.2411 - GESTÃO DO CENTRO DE ESPECIALIDADES ODONTOLÓGICAS (CEO) 2389 3449052000000000000 - Equipamentos e material permanente 26000000099 __________________________________________________________________ TOTAL 02.06.01.0010.0303.0039.2665 - GESTÃO DO PROGRAMA DE QUALIFICAÇÃO DA ASSITÊNCIA FARMACÊUTICA 2387 3339030000000000000 - Material de consumo 26000000099 R$ 12.000,00 2388 3339039000000000000 - Outros serviços de terceiros - pessoa jurídica 26000000099 R$ 6.000,00 __________________________________________________________________ TOTAL R$ 18.000,00 02.06.01.0010.0301.0037.2717 - GESTÃO DAS AÇÕES DA SAÚDE PRISIONAL 2372 3339030000000000000 - Material de consumo 26210000099 R$ 80.774,82 2384 3339036000000000000 - Outros serviços de terceiros - pessoa física 26210000099 R$ 3.499,58 2385 3339048000000000000 - Outros auxílios financeiros a pessoas físicas 26210000099 R$ 7.040,00 2386 3339339000000000000 - Outros serviços de terceiros - pessoa jurídica 26210000099 __________________________________________________________________ TOTAL 02.06.01.0010.0305.0041.2739 - AÇÕES DE METAS ESTRATÉGICAS DE VIGILÂNCIA EM SAÚDE - RES. 7153/20 2257 3339030000000000000 - Material de consumo 26210000099 R$ 73.000,00 2259 3319004000000000000 - Contratação por tempo determinado 26210000099 R$ 30.000,00 2260 3339339000000000000 - Outros serviços de terceiros - pessoa jurídica 26210000099 __________________________________________________________________ TOTAL 02.06.01.010.0303.0039.2438 - POLÍTICA DE DESCENTRALIZAÇÃO DO COMPONENTE ESPECIALIZADO DA ASSISTÊNCIA FARMACÊUTICA 2229 3339030000000000000 - Material de consumo 26210000099 R$ 5.000,00 2230 3339039000000000000 - Outros serviços de terceiros - pessoa jurídica 26210000099 R$ 5.000,00 2231 3319011000000000000 - Vencimentos e vantagens fixas - pessoal civil 26210000099 R$ 47.000,00 2232 3339037000000000000 - Locação de mão-de-obra 26210000099 R$ 38.644,22 __________________________________________________________________ TOTAL R$ 95.644,22 __________________________________________________________________ TOTAL GERAL R$ 1.472.613,23\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Para o atendimento do crédito transcrito no artigo anterior deste ato, fica igualmente a Chefia do Poder Executivo Municipal, autorizada a utilizar como recursos aqueles provenientes de Superávit Financeiro, no valor de 271.837,68 (duzentos e setenta e um mil, oitocentos e trinta e sete reais e sessenta e oito centavos) na conta Caixa Econômica Federal 101.0133.624071-5; no valor de R$ 662.131,33 (seiscentos e sessenta e dois mil, cento e trinta e um reais e trinta e três centavos) na conta do Banco do Brasil 001.0286-0.72977-9; no valor de R$ 443.000,00 (quatrocentos e quarenta e três mil reais) na conta Banco do Brasil 001.0286-0.73116-1; no valor de R$ 95.644,22 (noventa e cinco mil, seiscentos e quarenta e quatro reais e vinte e dois centavos) na conta Banco do Brasil 001.0286-0.74508-1, conforme art. 43, § 1º, inciso I da Lei 4.320/64.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Os créditos das dotações constantes desta lei poderão ser anulados ou suplementados, caso necessário, no decorrer do exercício financeiro de 2026.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 19 de maio de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.636, de 19 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07631",
+   "short": "Lei 7631/2026",
+   "title": "Lei nº 7.631, de 18 de maio de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8548",
+   "first_law": "lei-2026-07631",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-19",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8548/lei_no_7.631_de_2026_-dispoe_sobre_a_responsabilidade_do_poder_executivo_de_muriae_em_garantir_cuidados_para_os_animais_que_acompanham_moradores.pdf",
+     "sha256": "5fbae178ba1cff460a09b614760391dd2f93ee609b380d6ed87e015997f3d11d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 7.631 /2026 \"Acrescenta o art. 3º-A na Lei Municipal nº 7.559/2026, que dispõe sobre a responsabilidade do Poder Executivo de Muriaé em garantir cuidados para os animais que acompanham moradores em situação de rua e estabelece medidas para a proteção e o bem-estar desses animais\".\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica acrescentado à Lei nº 7.559/2026 o art. 3º-A, verbis:\n\"Art. 3º-A: O atendimento de saúde, vacinação, esterilização e demais cuidados necessários aos animais mencionados nesta Lei será realizado prioritariamente pela Secretaria Municipal de Meio Ambiente e Sustentabilidade ou órgão equivalente.\nParágrafo Único: O Município poderá firmar convênios e parcerias com universidades, clínicas veterinárias, organizações não governamentais e profissionais habilitados para complementar os serviços prestados pela Secretaria Municipal de Meio Ambiente e Sustentabilidade ou órgão equivalente.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 18 de maio de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.631, de 18 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07632",
+   "short": "Lei 7632/2026",
+   "title": "Lei nº 7.632, de 14 de maio de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8546",
+   "first_law": "lei-2026-07632",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-15",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8546/lei_no_7.632_de_2026_-_ambulantes_-_quiosque.pdf",
+     "sha256": "85cd0f545d61141061caa843789ad107e8b5d3c068c43b7ea8a0bf14007c0389",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.632 /2026 Dispõe sobre o exercício do comércio ambulante e popular e de quiosques nos espaços públicos do Município de Muriaé e dá outras providências.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## CAPÍTULO I DISPOSIÇÕES GERAIS\nArt. 1º. O comércio ambulante, o comércio popular e os quiosques em vias, praças, logradouros e demais espaços públicos do Município de Muriaé são regulados por esta Lei.\n§1º. Para efeitos desta Lei, são abrangidos:\nI - o comerciante ambulante, pessoa física ou jurídica que exerce atividade econômica em caráter móvel, eventual ou itinerante, em espaço público;\nII - o permissionário de comércio popular, autorizado a ocupar ponto fixo em área pública para exploração de atividade de venda de produtos e/ ou prestação de serviços;\nIII - o permissionário de quiosque, autorizado a utilizar estrutura física previamente definida e instalada em espaço público, devidamente licitado, para exercício de determinada atividade econômica.\n§2º. Considera-se espaço público as vias, praças, parques e demais áreas previamente definidas pelo Poder Executivo.\n§3º. Esta Lei aplica-se a todas as modalidades de venda direta de bens em espaço público, fixo ou itinerante, inclusive programas de incentivo ao empreendedorismo e geração de renda.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "## CAPÍTULO II DA CLASSIFICAÇÃO DAS ATIVIDADES AMBULANTES\nArt. 2º. O comércio ambulante no Município de Muriaé é classificado nas seguintes modalidades:\nI - Ambulante Churrasquinho: atividade de comercialização de alimentos preparados em grelhas, espetos ou similares em espaço público;\nII - Ambulante Exceto Churrasquinho: atividade de comercialização de itens como água de coco, algodão doce, maçã do amor, balas, bombons, pipoca, queijos, biscoitos, plantas, chaveiros e produtos similares, devendo a ocupação do espaço público observar o limite máximo linear de 2 (dois) metros;\nIII - Ambulante de Brinquedos: atividade voltada à recreação em brinquedos;\nIV - Ambulante com Veículo Utilitário: atividade exercida em veículo de pequeno porte (utilitário), adaptado para venda de produtos;\nV - Ambulante com Veículo Tipo Carga: atividade exercida em caminhão ou veículo de maior porte, para venda de mercadorias;\nVI - Ambulante Eventual: aquele que atua em eventos específicos, temporários ou comemorativos, autorizados pelo Município;\nVII - Ambulante Artesanato: atividade voltada à venda de produtos artesanais de confecção própria;\nVIII - Ambulante Itinerante: atividade de venda realizada em deslocamento constante, sem ponto fixo;\nIX - Ambulante Trailer: atividade exercida em trailer adaptado para a venda de produtos alimentícios.\n§1º. O Poder Executivo poderá criar outras classificações, observadas as características específicas da atividade.\n§2º. A classificação constará expressamente no Termo de Autorização de Uso expedido ao permissionário.\n§3º. Os ambulantes poderão utilizar tendas desmontáveis, de cor branca, com dimensões máximas de 2m x 2m, exclusivamente para proteção contra sol e chuva, desde que não prejudiquem a circulação de pedestres nem ultrapassem o espaço autorizado.\n§4º. Aos ambulantes da modalidade Churrasquinho fica autorizada a utilização de uma mesa de apoio de madeira, com dimensões não superiores a 1 (um) metro linear, destinada exclusivamente ao apoio de utensílios e produtos.\n§5º. O ambulante que exerça atividade com veículo utilitário, de carga ou trailer deverá possuir veículo devidamente licenciado no exercício vigente e registrado no Estado de Minas Gerais, sendo obrigatória a comprovação desta condição no momento da autorização e em cada renovação anual.\n§6º. Ao ambulante que utilize trailer para o exercício de sua atividade não será permitida a instalação sobre as praças públicas, devendo o mesmo se estabelecer exclusivamente em vias públicas, mediante prévia autorização do DEMUTTRAN.\n§7º. É obrigação do ambulante que necessitar de energia elétrica solicitar, junto à companhia de energia responsável, o seu próprio padrão individual de luz, sendo vedada a ligação clandestina em rede pública.\n§8º. O Poder Público não se responsabilizará por quaisquer incidentes de natureza civil, trabalhista ou de consumo ocorridos em decorrência da atividade exercida pelo ambulante, permissionário de comércio popular ou permissionário de quiosques, cabendo a estes adotar todas as medidas de segurança necessárias.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "## CAPÍTULO III DO PERMISSIONÁRIO DE COMÉRCIO POPULAR\nArt. 3°. O permissionário de comércio popular deverá utilizar única e exclusivamente o box concedido pela Administração Municipal, sendo proibida a utilização de calçadas, vias públicas ou áreas externas como mostruário, depósito ou extensão do ponto.\n§1º. Cada box deverá possuir padrão individual de energia elétrica, sendo de responsabilidade do permissionário o custeio, manutenção e regularização junto à companhia fornecedora.\n§2º. A segurança do box e dos bens ali existentes é de inteira responsabilidade do permissionário.\n§ 3º. É vedada qualquer modificação estrutural do box, bem como a utilização do espaço para finalidade diversa daquela originalmente autorizada, salvo mediante decisão favorável em processo administrativo regular que a conceda.\n§ 4°. A autorização mencionada no parágrafo anterior será expedida pela autoridade administrativa competente, conforme definido em regulamento do Poder Executivo.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "## CAPÍTULO IV DO PERMISSIONÁRIO DE QUIOSQUE\nArt. 4°. O permissionário de quiosque deverá utilizar única e exclusivamente a estrutura concedida pela Administração Municipal, sendo proibida a utilização de calçadas, vias públicas ou áreas externas como mostruário, depósito e/ou publicidade.\n§1º. É proibida a utilização dos quiosques para fins de publicidade que não seja do próprio permissionário, devendo observar-se os moldes e padrões visuais definidos pela FUNDARTE.\n§2º. Cada quiosque deverá possuir padrão individual de energia elétrica e de abastecimento de água, sob responsabilidade do permissionário.\n§3º. Para autorização do uso de mesas e cadeiras, deverá ser protocolado processo administrativo próprio no Setor de Gestão do Espaço Público.\n§4º. O horário de funcionamento dos quiosques será de livre iniciativa do permissionário, não estando sujeito a limitação prévia, podendo ocorrer em qualquer dia e horário, desde que observadas as normas municipais relativas ao controle de ruído, à perturbação do sossego público e demais disposições legais aplicáveis.\n§ 5º. Quando da ocorrência de festas, shows, exposições e demais eventos oficiais ou autorizados pelo Município, o horário de funcionamento dos quiosques poderá ser estendido, respeitadas as normas de segurança, sanitárias e de ordem pública.\n§ 6º. Fica expressamente vedada a utilização de caixas de som, amplificadores ou qualquer equipamento sonoro que possa gerar ruído, independentemente do horário de funcionamento.\n§7º. A segurança e manutenção da estrutura do quiosque são de inteira responsabilidade do permissionário.\n§8º. Os quiosques serão classificados e distribuídos conforme o ramo de atividade, observando-se os seguintes segmentos:\nI - Lanchonete;\nII - Banca cultural e bomboniere;\nIII - Chaveiro.\n§9º. A distribuição e destinação dos quiosques deverão obedecer aos critérios de interesse público, priorizando o equilíbrio entre os tipos de atividade, a vocação do local e o atendimento às necessidades da população e do entorno.\n§10. Os permissionários dos quiosques que desenvolvam atividades nos ramos de lanchonete, chaveiro, banca cultural e bomboniere deverão observar integralmente as normas sanitárias federais, estaduais e municipais vigentes, especialmente as editadas pela Agência Nacional de Vigilância Sanitária (ANVISA) e pela Vigilância Sanitária do Estado de Minas Gerais, no que couber.\n§11. Para o exercício de atividades de lanchonete e bomboniere, será obrigatória a observância das seguintes exigências sanitárias mínimas:\nI - manutenção de boas práticas de manipulação de alimentos, conforme legislação editada pela Agência Nacional de Vigilância Sanitária (ANVISA) e pela Vigilância Sanitária do Estado de Minas Gerais;\nII - conservação adequada dos produtos perecíveis e não perecíveis, com controle de temperatura, validade e armazenamento;\nIII - disponibilidade de lavatório exclusivo para higienização das mãos, dotado de sabão líquido, papel toalha e lixeira com tampa;\nIV - uso de uniformes e equipamentos de proteção individual adequados pelos manipuladores de alimentos;\nV - manutenção de condições adequadas de limpeza, ventilação e iluminação do ambiente;\nVI - obtenção e manutenção atualizada do alvará sanitário expedido pela autoridade competente.\n§12. As atividades de chaveiro e banca cultural deverão garantir a higiene, organização e segurança do espaço, vedando-se o acúmulo de materiais inflamáveis, sucatas ou resíduos em áreas de circulação, e mantendo-se o local em condições adequadas de limpeza e conservação, conforme orientações da Vigilância Sanitária Municipal.\n§13. As demais normas complementares de vigilância sanitária previstas na legislação federal, estadual e municipal aplicam-se subsidiariamente às disposições deste capítulo, especialmente no que se refere à inspeção, fiscalização e controle das condições de higiene, segurança e saúde pública.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "## CAPÍTULO V DAS MESAS E CADEIRAS\nArt. 5°. As mesas e cadeiras utilizadas pelos permissionários de quiosques e ambulantes deverão obedecer ao padrão estabelecido pelo Município, conforme modelo constante em anexo próprio do decreto regulamentador.\n§ 1º. O mobiliário referido no caput deverá ser confeccionado em madeira, mantendo acabamento uniforme e harmônico, e acompanhado de ombrelones na cor branca, de modo a garantir a padronização visual e a adequada ocupação do espaço público.\n§ 2º. A utilização de mesas e cadeiras em logradouros públicos estará sujeita ao pagamento de preço público, cujo valor será fixado por conjunto, conforme tabela definida em ato do Poder Executivo Municipal.\n§ 3º. É vedada a utilização de mesas, cadeiras e ombrelones fora do padrão estabelecido ou sem a devida autorização municipal, sob pena de advertência e posterior aplicação das sanções previstas nesta Lei.\n§ 4º. O permissionário ou ambulante será responsável pela manutenção, conservação e limpeza das mesas, cadeiras e ombrelones sob sua responsabilidade, devendo garantir o bom estado de uso e a segurança dos usuários.\n§ 5º. Fica estabelecido o prazo de 120 (cento e vinte) dias, contados da data de publicação desta Lei, podendo ser prorrogado por igual período mediante justificativa, para que os permissionários e ambulantes promovam a substituição ou adequação de seus mobiliários ao padrão determinado pelo Município, sob pena de aplicação das sanções cabíveis em caso de descumprimento.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "## CAPÍTULO VI DO PAGAMENTO DAS TAXAS E DO PREÇO PÚBLICO\nArt. 6º. O exercício das atividades de comércio ambulante, de comércio popular e de quiosques em espaços públicos do Município de Muriaé estará sujeito:\nI - ao pagamento da Taxa de Alvará de Localização e Funcionamento, nos termos do Código Tributário Municipal;\nII - ao pagamento de Preço Público pelo uso do espaço público, em razão da utilização privativa de bem público.\n§1º. Os valores do preço público serão fixados por ato do Poder Executivo, observados critérios de razoabilidade, proporcionalidade, localização, metragem ocupada e natureza da atividade exercida.\n§2º. O pagamento do preço público constitui condição para a emissão, renovação e manutenção da autorização ou permissão de uso, sem prejuízo da cobrança da taxa por meios próprios.\n§3º. O inadimplemento do preço público nos prazos estabelecidos poderá implicar:\nI - a suspensão da autorização ou permissão de uso, assegurado o contraditório e a ampla defesa;\nII - a inscrição do débito em dívida ativa municipal, após notificação prévia;\nIII - a cassação da autorização, em caso de inadimplemento superior a 90 (noventa) dias, mediante processo administrativo.\n§5º. O Poder Executivo poderá conceder descontos, isenções ou parcelamentos específicos em programas de incentivo ao empreendedorismo ou de regularização fiscal.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7°",
+       "kind": "article",
+       "text": "## CAPÍTULO VII DAS OBRIGAÇÕES\nArt. 7°. Compete ao permissionário e ao ambulante:\nI - zelar pela ordem, moralidade e limpeza do local em que exerce suas atividades, promovendo a limpeza das imediações ao término do expediente;\nII - efetuar o pagamento de todos os encargos decorrentes da autorização ou da permissão, quando exigíveis, sob pena das sanções previstas nesta Lei;\nIII - manter a autorização de uso em local visível;\nIV - comercializar apenas mercadorias em perfeitas condições de consumo, observando a legislação sanitária e o Código de Defesa do Consumidor;\nV - exercer exclusivamente a atividade autorizada, respeitando os limites demarcados do espaço público e os horários estabelecidos;\nVI - colaborar com a fiscalização municipal sempre que solicitado;\nVII - utilizar apenas as estruturas padronizadas previstas nesta Lei.\nParágrafo único. A utilização de qualquer outro tipo de estrutura, cor de tenda, mesa, veículo ou equipamento diverso do autorizado será considerada infração grave, sujeitando o infrator à aplicação de multa e, em caso de reincidência, à cassação da autorização e ou apreensão dos bens.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8°",
+       "kind": "article",
+       "text": "## CAPÍTULO VIII DAS VEDAÇÕES\nArt. 8°. O comércio ambulante e os permissionários de quiosques e comércio popular, somente poderão exercer sua atividade em locais previamente autorizados pelo Município, observadas as seguintes vedações:\nI - comercializar produtos ilícitos, falsificados ou de procedência duvidosa, ou diferentes do proposto no ramo atividade, nos casos de quiosque;\nII - ceder, transferir, alugar ou vender o ponto autorizado;\nIII - ocupar área além da permitida;\nIV - praticar jogos de azar não regulamentados;\nV - apresentar-se sob efeito de álcool ou entorpecentes durante suas atividades;\nVI - instalar letreiros luminosos ou quaisquer elementos que estejam em desacordo com o padrão urbanístico e arquitetônico definido pelo Município;\nVII - utilizar árvores, postes, bancos ou mobiliário urbano para exposição de mercadorias sem autorização;\nVIII - obstruir vias, calçadas, entradas de prédios ou áreas de segurança pública;\nIX - a instalação, durante o horário de funcionamento bancário, a menos de 50 (cinquenta) metros de instituições bancárias, caixas eletrônicos ou correspondentes bancários, quando houver prejuízo à segurança, à circulação de pessoas ou à organização do espaço urbano, conforme avaliação da Administração Pública;\nX - a instalação em entradas e saídas de galerias, estacionamentos, passagens de pedestres, rampas de acessibilidade, pontos de táxi, pontos de ônibus ou áreas de carga e descarga;\nXI - a instalação em locais que comprometam a visibilidade de sinais de trânsito, semáforos ou placas de sinalização;\nXII - a ocupação em áreas de estacionamento rotativo, exceto quando expressamente autorizado pelo Município.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9°",
+       "kind": "article",
+       "text": "Art. 9°. É proibida a venda de bebidas alcoólicas por ambulantes, permissionários de quiosques e de comércio popular.\n§1º. A vedação não se aplica ao ambulante que possua estabelecimento comercial fixo, devidamente licenciado e com alvará específico para a venda de bebidas alcoólicas.\n§2º. A distância mínima estabelecida no inciso IX deste artigo deverá ser verificada pelo Setor de Gestão de Espaço Público no momento da análise do processo administrativo para concessão da autorização.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "## CAPÍTULO IX DAS PENALIDADES\nArt. 10. O descumprimento das disposições desta Lei sujeitará o infrator às seguintes penalidades, aplicáveis de forma progressiva e cumulativa, conforme a gravidade da infração:\nI - advertência por escrito, com prazo de 15 (quinze) dias para regularização;\nII - multa, classificada em:\na) leve, no valor correspondente a 25 UPFM;\nb) média, no valor correspondente a 50 UPFM;\nc) grave, no valor correspondente a 100 UPFM;\nIII - suspensão da autorização de uso por até 30 (trinta) dias;\nIV - cassação da autorização, nos casos de reincidência ou infração grave, mediante processo administrativo.\n§ 1º. Findo o prazo previsto no inciso I, sem a devida comprovação de regularização ou resposta satisfatória, o agente fiscal competente determinará a aplicação da penalidade subsequente prevista neste artigo;\n§2º. São infrações consideradas leves:\nI - a violação das obrigações previstas no artigo 7°, incisos I, III e V e art. 8°, incisos III, IV, V, VI e XII.\n§3°. São consideradas Infrações médias:\nI - a violação das obrigações e das vedações previstas no artigo 7°, inciso VII e art. 8°, incisos VII e VIII.\n§4°. São consideradas Infrações graves:\nI - a violação das obrigações e das vedações previstas no artigo 7°, incisos II, IV e VI e art.\n8°, incisos I, II, IX, X e XI.\n§5 °. As multas deverão ser quitadas no prazo máximo de 15 (quinze) dias corridos contados da notificação;\nI - A não quitação no prazo implicará inscrição em dívida ativa municipal;\nII - A reincidência em infração da mesma natureza dentro do período de 12 (doze) meses elevará a penalidade para a categoria imediatamente superior.\nIII - A reincidência em multa grave ou a prática de infração grave ensejará a suspensão da autorização de uso ou sua cassação definitiva, conforme avaliação da autoridade competente.\n§6 º. Os produtos apreendidos em decorrência de comércio irregular poderão ser retidos pelo prazo de até 30 (trinta) dias, contados da data de expedição do Auto de Apreensão, período em que permanecerão à disposição do interessado na Secretaria Municipal de Desenvolvimento Econômico, para retirada mediante comprovação da regularização da atividade e quitação das eventuais penalidades aplicadas.\n§7º. Findo o prazo previsto no parágrafo anterior, as mercadorias não reclamadas poderão ser destinadas à Secretaria Municipal de Desenvolvimento Social e à Secretaria Municipal de Educação, prioritariamente, ou a outro órgão municipal que delas possa fazer bom uso, para fins de doação e aproveitamento social.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "## CAPÍTULO X DISPOSIÇÕES FINAIS\nArt. 11. O Poder Executivo regulamentará esta Lei no prazo de 90 (noventa) dias, especialmente quanto:\nI - aos documentos necessários para a instrução dos processos administrativos;\nII - aos critérios operacionais de fiscalização e uso do espaço público;\nIII - à forma de cálculo e cobrança do preço público, observados os parâmetros estabelecidos nesta Lei.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. Revogam-se as disposições em contrário.\nMuriaé/MG, 14 de maio de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.632, de 14 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07630",
+   "short": "Lei 7630/2026",
+   "title": "Lei nº 7.630, de 7 de maio de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8545",
+   "first_law": "lei-2026-07630",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-11",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8545/lei_no_7.630_de_2026_-revoga_na_sua_totalidade_as_leis_nos_7.359_7.360_7.471_e_concede_efeito_repristinatorio_as_leis_nos_7.108_7.113_e_7.114.pdf",
+     "sha256": "32c49877f2cf8f80a297e9ecf33a02c1d224f51f08c4b1c7f034831346e200b5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 7.630 /2026 \"Revoga na sua totalidade as Leis nºs 7.359/2025, 7.360/2025 e 7.471/2025 e concede efeito repristinatório às leis nºs 7.108/2024, 7.113/2024 e 7.114/2024, e dá outras providências.\"\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Ficam revogadas, na sua totalidade, as leis nºs 7.359/2025, 7.360/2025 e 7.471/2025.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Fica concedido o efeito repristinatório às Leis nºs 7.108/2024, 7.113/2024 e 7114/2024.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 07 de maio de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.630, de 7 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07629",
+   "short": "Lei 7629/2026",
+   "title": "Lei nº 7.629, de 7 de maio de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8544",
+   "first_law": "lei-2026-07629",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-11",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8544/lei_no_7.629_de_2026_-reconhece_como_de_utilidade_publica_o_sofoco_futebol_clube.pdf",
+     "sha256": "d6bab21e8cee72e97f27794d5414a5ac64de1aa47e2ad719693588a8efcb6175",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 7.629 /2026 \"Reconhece como de Utilidade Pública o Sofocó Futebol Clube\".\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica declarado de utilidade pública, para todos os efeitos legais, o Sofocó Futebol Clube, inscrita no CNPJ sob o nº 49.798.921/0001-30, fundada em 03/03/2023, com sede neste Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 07 de maio de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.629, de 7 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07628",
+   "short": "Lei 7628/2026",
+   "title": "Lei nº 7.628, de 4 de maio de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8543",
+   "first_law": "lei-2026-07628",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-05",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8543/lei_no_7.628_de_2026-_ldo_-_r_14.35391.pdf",
+     "sha256": "39afe54d70a60e3336995ff86e8781fc6f7f278e3df118419d53e064f9a30f97",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei nº 7.628 /2026 \"Acrescenta dispositivo à Lei Municipal nº 7.294 de 11 de junho de 2025\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - O Anexo III da Lei nº 7.294/2025, fica acrescido da seguinte alteração:\nSAÚDE Projeto Atividade: 2.747 - AÇÕES DE COMBATE AO AEDES AEGYPTI (VANT)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 04 de maio de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.628, de 4 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07627",
+   "short": "Lei 7627/2026",
+   "title": "Lei nº 7.627, de 4 de maio de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8542",
+   "first_law": "lei-2026-07627",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-04",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8542/lei_no_7.627_de_2026_-_abertura_de_credito_suplementar_-_superavit_-_r_14.35391.pdf",
+     "sha256": "dd3cf9412ce5923ad104b07c9265e7f36061c75f20d8165a0c308c22f8ac0069",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei nº 7.627 /2026 \"Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Especial na Lei Orçamentária nº 7.518, de 15 de dezembro de 2025\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal autorizado a proceder, por ato próprio, a abertura de Crédito Adicional Especial, conforme art. 41, inciso II, da Lei nº 4.320/64, na importância de R$ 14.353,91 (quatorze mil, trezentos e cinquenta e três reais e noventa e um centavos), conforme especificação abaixo.\n02 - EXECUTIVO 06 - SECRETARIA MUNICIPAL DE SAÚDE 01 - FMS - FUNDO MUNICIPAL DE SAÚDE - VINCULADOS 0010.0305.0041.2747 - AÇÕES DE COMBATE AO AEDES AEGYPTI (VANT) 2381 3339039000000000000 - Outros serviços de terceiros - pessoa jurídica 26210000099 R$ 14.353,91 __________________________________________________________________ TOTAL R$ 14.353,91\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Para o atendimento do crédito transcrito no artigo anterior deste ato, fica igualmente a Chefia do Poder Executivo Municipal, autorizada a utilizar como recursos aqueles provenientes de Superávit Financeiro, R$ 14.353,91 (quatorze mil, trezentos e cinquenta e três reais e noventa e um centavos) conta Banco do Brasil 001.0286-0.78150-9, conforme art. 43, § 1º, inciso I da Lei 4.320/64.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Os créditos das dotações constantes desta lei poderão ser anulados ou suplementados, caso necessário, no decorrer do exercício financeiro de 2026.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 04 de maio de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.627, de 4 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07626",
+   "short": "Lei 7626/2026",
+   "title": "Lei nº 7.626, de 4 de maio de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8541",
+   "first_law": "lei-2026-07626",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-05",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8541/lei_no_7.626_de_2026_-_ppa_-_r_14.35391.pdf",
+     "sha256": "b4c78a92e9afecd71f8e08391280d56a75cd86225013c9b235f93ca306a70ac0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei nº 7.626 /2026 \"Acrescenta ação às Metas Físicas da Lei nº 7.478 de 28 de outubro de 2025, Plano Plurianual do Município de Muriaé\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal, autorizado a acrescentar às Metas Físicas da Lei 7.478/25 os seguintes projetos:\nPROGRAMA: 0041 - GESTÃO E VIGILÂNCIA EM SAÚDE\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 04 de maio de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.626, de 4 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07625",
+   "short": "Lei 7625/2026",
+   "title": "Lei nº 7.625, de 4 de maio de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8540",
+   "first_law": "lei-2026-07625",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-05",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8540/lei_no_7.625_de_2026_-_abertura_de_credito_suplementar_-_superavit_-_r_2.974.51006.pdf",
+     "sha256": "512ea20f952f854c0e418889a46f04f13e68333795e72dff479026b0567c61fe",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.625 /2026 \"Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Suplementar na Lei Orçamentária nº 7.518, de 15 de dezembro de 2025\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal autorizado a proceder, por ato próprio, a abertura de Crédito Adicional Suplementar, conforme art. 41, inciso I, da Lei nº 4.320/64, na importância de R$ 2.974.510,06 (dois milhões, novecentos e setenta e quatro mil, quinhentos e dez mil reais e seis centavos), conforme especificação abaixo.\n02 - EXECUTIVO 06 - SECRETARIA MUNICIPAL DE SAÚDE 01 - FMS - FUNDO MUNICIPAL DE SAÚDE - VINCULADOS 0010.0301.0037.2703 - GESTÃO DAS ATIVIDADES DA POLITICA ESTADUAL DE PROMOÇAO DA SAÚDE - POEPS 2365 3339030000000000000 - Material de consumo 2366 3339039000000000000 - Outros serviços de terceiros - pessoa jurídica __________________________________________________________________ TOTAL 02.06.01.0010.0302.0040.2718 - SERVIÇO DE ATENÇÃO DOMICILIAR - SAD/EMAP 2367 3339030000000000000 - Material de consumo 2213 3339030000000000000 - Material de consumo 2214 3339039000000000000 - Outros serviços de terceiros - pessoa jurídica 2368 3339039000000000000 - Outros serviços de terceiros - pessoa jurídica R$ 50.000,00 2319 3339339000000000000 - Outros serviços de terceiros - pessoa jurídica R$ 78.000,00 __________________________________________________________________ TOTAL 02.06.01.0010.0305.0041.2152 - GESTÃO DAS ATIVIDADES DO PROGRAMA CONTROLE E VIGILÂNCIA EPIDEMIOLÓGICA 2373 3319004000000000000 - Contratação por tempo determinado 2374 3319013000000000000 - Obrigações patronais __________________________________________________________________ TOTAL 02.06.01.0010.0301.0037.2507 - ESTRATÉGIA SAÚDE DA FAMÍLIA - ACS 2375 3319004000000000000 - Contratação por tempo determinado 2376 3319013000000000000 - Obrigações patronais __________________________________________________________________ TOTAL 02.06.01.0010.0301.0037.2122 - POLÍTICA ESTADUAL DE FINANCIAMENTO DA ATENÇÃO PRIMÁRIA 2371 3339039000000000000 - Outros serviços de terceiros - pessoa jurídica __________________________________________________________________ TOTAL 02.06.01.0010.0301.0037.2717 - GESTÃO DAS AÇÕES DA SAÚDE PRISIONAL 2372 3339030000000000000 - Material de consumo R$ 77.116,99 __________________________________________________________________ TOTAL R$ 77.116,99 02.06.01.0010.0302.0040.2138 - GESTÃO DAS ATIVIDADES DO CENTRO ESPECIALIZADO ODONTOLÓGICO 2220 3339030000000000000 - Material de consumo __________________________________________________________________ TOTAL __________________________________________________________________ TOTAL GERAL R$ 2.974.510,06\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Para o atendimento do crédito transcrito no artigo anterior deste ato, fica igualmente a Chefia do Poder Executivo Municipal, autorizada a utilizar como recursos aqueles provenientes de Superávit Financeiro, no valor de R$ 293.017,74 (duzentos e noventa e três mil, dezessete reais e setenta e quatro centavos) na conta Banco do Brasil 001.0286-0.61594-3; no valor de R$ 1.656.185,94 (um milhão, seiscentos e cinquenta e seis mil, cento e oitenta e cinco reais e noventa e quatro centavos) na conta Caixa Econômica Federal 104.0133.624071-5; no valor de R$ 240.345,36 (duzentos e quarenta mil, trezentos e quarenta e cinco reais e trinta e seis centavos) na conta Banco do Brasil 001.0286-0.47126-7; no valor de R$ 77.116,99 (setenta e sete mil, cento de dezesseis reais e noventa e nove centavos) na conta Banco do Brasil 001.0286-0.72977-9; no valor de R$ 316.365,26 (trezentos e dezesseis mil, trezentos e sessenta e cinco reais e vinte e seis centavos); no valor de R$ 391.478,77 (trezentos e noventa e um mil, quatrocentos e setenta e oito reais e setenta e sete centavos, conforme art. 43, § 1º, inciso I da Lei 4.320/64.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Os créditos das dotações constantes desta lei poderão ser anulados ou suplementados, caso necessário, no decorrer do exercício financeiro de 2026.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 04 de maio de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.625, de 4 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07621",
+   "short": "Lei 7621/2026",
+   "title": "Lei nº 7.621, de 4 de maio de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8536",
+   "first_law": "lei-2026-07621",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-05",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8536/lei_no_7.621_de_2026_-declara_de_utilidade_publica_o_instituto_baluarte_da_amazonia_e_da_outras_providencias.pdf",
+     "sha256": "ea71035489a26cb2ef8ab135fb72c3d83d89e65407af38974e1cbfec8db453e9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 7.621 /2026 \"Declara de utilidade pública o Instituto Baluarte da Amazônia e dá outras providências\".\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica declarado de utilidade pública, para todos os efeitos legais, o Instituto Baluarte da Amazonia, entidade civil sem fins lucrativos, inscrita no CNPJ sob o nº 33.308.515/0002-93, com início das atividades em 11/02/2025, com sede neste Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - A referida entidade tem por finalidade desenvolver atividades de interesse público, especialmente nas áreas:\nI - defesa de direitos sociais;\nII - promoção - da saúde, educação e assistência social;\nIII - promoção da cultura e das artes, incluindo produção teatral, musical e de dança;\nIV - realização e promoção de eventos esportivos;\nV - desenvolvimento de atividades comunitárias e associativas;\nVI - proteção e amparo à população em situação de vulnerabilidade;\nVII - outras atividades sociais correlatas.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - O reconhecimento de que trata esta Lei não gera qualquer tipo de ônus para o Poder Público Municipal.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 04 de maio de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.621, de 4 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07624",
+   "short": "Lei 7624/2026",
+   "title": "Lei nº 7.624, de 28 de abril de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8539",
+   "first_law": "lei-2026-07624",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-29",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8539/lei_no_7.624_de_2026_-_ppa_-_r_249.42754.pdf",
+     "sha256": "d4587070a6c228fcce1d23c9d85f2154b1893c29e88b4e325dec8c4933888193",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei nº 7.624 /2026 \"Acrescenta ação às Metas Físicas da Lei nº 7.478 de 28 de outubro de 2025, Plano Plurianual do Município de Muriaé\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal, autorizado a acrescentar às Metas Físicas da Lei 7.478/25 os seguintes projetos:\nPROGRAMA: 0041 - GESTÃO E VIGILÂNCIA EM SAÚDE\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 28 de abril de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.624, de 28 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07623",
+   "short": "Lei 7623/2026",
+   "title": "Lei nº 7.623, de 28 de abril de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8538",
+   "first_law": "lei-2026-07623",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-29",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8538/lei_no_7.623_de_2023_-_ldo_-_r_249.42754.pdf",
+     "sha256": "3abe1489ee3f2e31f39ae90d03fcbab0efb24a493fc91817e91f1dd8e4aa9e33",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei nº 7.623 /2026 \"Acrescenta dispositivo à Lei Municipal nº 7.294 de 11 de junho de 2025\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - O Anexo III da Lei nº 7.294/2025, fica acrescido da seguinte alteração:\nSAÚDE Projeto Atividade:\n2.756 - PROJETO PROVISÓRIO PARA ENFRENTAMENTO ARBOVIROSES - RES. 9201/9316\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 28 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.623, de 28 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07622",
+   "short": "Lei 7622/2026",
+   "title": "Lei nº 7.622, de 28 de abril de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8537",
+   "first_law": "lei-2026-07622",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-29",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8537/lei_no_7.622_de_2026_-_abertura_de_credito_especial_superavit_anulacao_-_r_249.42754.pdf",
+     "sha256": "b516b23971cb75a00dc352511d02effdcf198a00c22288eb050f727466da211a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei nº 7.622 /2026 \"Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Especial na Lei Orçamentária nº 7.518, de 15 de dezembro de 2025\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal autorizado a proceder, por ato próprio, a abertura de Crédito Adicional Especial, conforme art. 41, inciso II, da Lei nº 4.320/64, na importância de R$ 249.427,54 (duzentos e quarenta e nove mil, quatrocentos e vinte e sete reais e cinquenta e quatro centavos), conforme especificação abaixo.\n02 - EXECUTIVO 06 - SECRETARIA MUNICIPAL DE SAÚDE 01 - FMS - FUNDO MUNICIPAL DE SAÚDE - VINCULADOS 0010.0301.0037.2456 - EQUIPE DE CONSULTÓRIO DE RUA APS 2359 3339034000000000000 - Outras despesas de pessoal decorrentes de contratos de terceirização 26000000099 R$ 111.240,00 __________________________________________________________________ TOTAL R$ 111.240,00 02.06.01.0010.0304.0041.2154 - GESTÃO DAS ATIVIDADES DO PROGRAMA CONTROLE E VIGILÂNCIA SANITÁRIA 2360 3319011000000000000 - Vencimentos e vantagens fixas - pessoal civil 26000000099 R$ 60.500,00 __________________________________________________________________ TOTAL R$ 60.500,00 02.06.01.0010.0305.0041.2746 - PROJETO PROVISÓRIO PARA ENFRENTAMENTO ARBOVIROSES - RES. 9201/9316 2362 3339030000000000000 - Material de consumo 26210000099 R$ 141,67 2363 3339339000000000000 - Outros serviços de terceiros - pessoa jurídica 26210000099 R$ 69.545,87 __________________________________________________________________ TOTAL R$ 69.687,54 02.06.01.0010.0301.0037.2703 - GESTÃO DAS ATIVIDADES DA POLITICA ESTADUAL DE PROMOÇAO DA SAÚDE 2364 3339014000000000000 - Diárias - pessoal civil 16210000099 R$ 8.000,00 __________________________________________________________________ TOTAL R$ 8.000,00 __________________________________________________________________ TOTAL GERAL R$ 249.427,54\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Para o atendimento do crédito transcrito no artigo anterior deste ato, fica igualmente a Chefia do Poder Executivo Municipal, autorizada a utilizar como recursos aqueles provenientes de Superávit Financeiro, no valor de R$ 171.740,00 (cento e setenta e um mil, setecentos e quarenta reais) na conta da Caixa Econômica Federal 101.0133.624071-5; no valor de R$ 69.687,54 (sessenta e nove mil, seiscentos e oitenta e sete reais e cinquenta e quatro centavos) na conta do Banco do Brasil 001.0286-0.78535-0, conforme art. 43, § 1º, inciso I da Lei 4.320/64.\nParágrafo Único - Fica igualmente a Chefia do Poder Executivo Municipal, conforme art. 43, § 1º, inciso III, da Lei 4.320/64, autorizada a utilizar como recursos aqueles provenientes de anulação, parcial ou total, das seguintes dotações orçamentárias:\n02 - EXECUTIVO 06 - SECRETARIA MUNICIPAL DE SAÚDE 06 - GESTÃO PLENA 0010.0302.0001.2563 - PAGAMENTO DE SALDOS CONSTANTES 1002 3445042000000000000 - Auxílios 16210000099 R$ 8.000,00 __________________________________________________________________ TOTAL R$ 8.000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Os créditos das dotações constantes desta lei poderão ser anulados ou suplementados, caso necessário, no decorrer do exercício financeiro de 2026.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 28 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.622, de 28 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07620",
+   "short": "Lei 7620/2026",
+   "title": "Lei nº 7.620, de 28 de abril de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8535",
+   "first_law": "lei-2026-07620",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-29",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8535/lei_no_7.620_de_2026_-_abertura_de_credito_suplementar_-_superavit_-r_7.266.18916.pdf",
+     "sha256": "c5e2f9e8b1c3ca44e02cdbcf72faddda536b479581b57eea4c8dae6e83560509",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei nº 7.620 /2026 \"Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Suplementar na Lei Orçamentária nº 7.518, de 15 de dezembro de 2025\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal autorizado a proceder, por ato próprio, a abertura de Crédito Adicional Suplementar, conforme art. 41, inciso I, da Lei nº 4.320/64, na importância de R$ 7.266.189,16 (sete milhões, duzentos e sessenta e seis mil, cento e oitenta e nove reais e dezesseis centavos), conforme especificação abaixo.\n02 - EXECUTIVO 06 - SECRETARIA MUNICIPAL DE SAÚDE 06 - GESTÃO PLENA 0010.0302.0040.2520 - GESTAO DAS ATIVIDADES DO CONTROLE AVALIAÇÃO E REGULAÇÃO 2350 3445042000000000000 - Auxílios 26210000099 R$ 722.575,00 __________________________________________________________________ TOTAL R$ 722.575,00 02 - EXECUTIVO 06 - SECRETARIA MUNICIPAL DE SAÚDE 01 - FMS - FUNDO MUNICIPAL DE SAÚDE - VINCULADOS 0010.0303.0039.2347 - GESTÃO DAS ATIVIDADES DA FARMÁCIA MUNICIPAL 3339032000000000000 - Material, bem ou serviço para distribuição gratuita 26000000099 R$ 322.796,93 __________________________________________________________________ TOTAL R$ 322.796,93 02.06.01.0010.0302.0040.2131 - MANUTENÇÃO DAS ATIVIDADES DA ATENÇÃO PSICOSOCIAL - CAPS 2352 3339037000000000000 - Locação de mão-de-obra 26000000099 R$ 573.240,51 2353 3339039000000000000 - Outros serviços de terceiros - pessoa jurídica 26000000099 R$ 480.000,00 2354 3339339000000000000 - Outros serviços de terceiros - pessoa jurídica 26000000099 R$ 300.000,00 __________________________________________________________________ TOTAL R$ 1.353.240,51 02.06.01.0010.0302.0040.2508 - GESTÃO DAS ATIVIDADES DA SECRETARIA 2355 3339030000000000000 - Material de consumo 26000000099 R$ 766.344,26 2356 3339339000000000000 - Outros serviços de terceiros - pessoa jurídica 26000000099 R$ 1.279.429,63 2357 3339037000000000000 - Locação de mão-de-obra 26000000099 R$ 2.500.000,00 2358 3339039000000000000 - Outros serviços de terceiros - pessoa jurídica 26000000099 R$ 50.000,00 __________________________________________________________________ TOTAL R$ 4.595.773,89 02 - EXECUTIVO 07 - SECRETARIA MUNICIPAL DESENVOLVIMENTO SOCIAL 03 - FUNDO MUNICIPAL DE ASSISTENCIA SOCIAL - ADMINISTRATIVO 0008.0242.0049.2182 - MANUTENÇÃO DO NAIS - NÚCLEO DE ATENDIMENTO A INCLUSÃO SOCIAL 2324 3319004000000000000 - Contratação por tempo determinado 27030000000 R$ 160.000,00 2325 3319013000000000000 - Obrigações patronais 27030000000 R$ 20.000,00 2326 3319094000000000000 - Indenizações e restituições trabalhistas 27030000000 R$ 15.000,00 2327 3339030000000000000 - Material de consumo 27030000000 R$ 26.802,83 2328 3339036000000000000 - Outros serviços de terceiros - pessoa física 27030000000 R$ 5.000,00 2329 3339039000000000000 - Outros serviços de terceiros - pessoa jurídica 27030000000 R$ 15.000,00 2330 3339047000000000000 - Obrigações tributárias e contributivas 27030000000 R$ 5.000,00 2331 3449052000000000000 - Equipamentos e material permanente 27030000000 R$ 25.000,00 __________________________________________________________________ TOTAL R$ 271.802,83 __________________________________________________________________ TOTAL GERAL R$ 7.266.189,16\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Para o atendimento do crédito transcrito no artigo anterior deste ato, fica igualmente a Chefia do Poder Executivo Municipal, autorizada a utilizar como recursos aqueles provenientes de Superávit Financeiro, no valor de R$ 422.575,00 (quatrocentos e vinte e dois mil, quinhentos e setenta e cinco reais) na conta do Banco do Brasil 001.0286-0.85038-1; no valor de R$ 300.000,00 (trezentos mil reais) na conta Banco do Brasil 001.0286-0.85439-5; no valor de R$ 322.796,93 (trezentos e vinte e dois mil, setecentos e noventa e seis reais e noventa e três centavos) na conta Caixa Econômica Federal 104.0133.624071-5; no valor de R$ 1.353.240,51 (um milhão, trezentos e cinquenta e três mil, duzentos e quarenta reais e cinquenta e um centavos) na conta Caixa Econômica Federal 101.0133; no valor de R$ 4.595.773,89 (quatro milhões, quinhentos e noventa e cinco mil, setecentos e setenta e três reais e oitenta e nove centavos) na conta Banco do Brasil 001.0286-0.624071-5 e no valor de R$ 271.802,83 (duzentos e setenta e um mil, oitocentos e dois reais e oitenta e três centavos) na conta Banco do Brasil 001.0286-0.74996-6, conforme art. 43, § 1º, inciso I da Lei 4.320/64.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Os créditos das dotações constantes desta lei poderão ser anulados ou suplementados, caso necessário, no decorrer do exercício financeiro de 2026.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 28 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.620, de 28 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07615",
+   "short": "Lei 7615/2026",
+   "title": "Lei nº 7.615, de 15 de abril de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8525",
+   "first_law": "lei-2026-07615",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-16",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8525/lei_no_7.615_de_2026_-da_denominacao_da_praca_de_gerson_carneiro_de_melo_a_area_situada_no_bairro_cardoso_de_melo.pdf",
+     "sha256": "0c65d80c42835bf909d6d08b17beaab8deecff8a083bf416322cadfadb0482fc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº. 7.615 /2026 Dá denominação da Praça de Gerson Carneiro de Melo a área situada no Bairro Cardoso de Melo O Prefeito Municipal De Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1°- Fica denominada \"Praça Gerson Carneiro de Melo\" a área situada na esquina entre a Avenida Gerson Carneiro de Melo e a Rua Pedro Afonso Gaudino, no bairro Cardoso de Melo, nesta cidade.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2°- O Poder Executivo providenciará a devida comunicação aos órgãos competentes e á concessionárias de serviços públicos, bem como determinará a confecção e a fixação de placa indicativa no local.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º- Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 15 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.615, de 15 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07607",
+   "short": "Lei 7607/2026",
+   "title": "Lei nº 7.607, de 15 de abril de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8527",
+   "first_law": "lei-2026-07607",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-17",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8527/lei_7.607-26.pdf",
+     "sha256": "838627c5f333701f8ba3f27177d0c5e98a3bf433073af9308c81720afa260f8b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N.º 7.607/2026 Institui o Programa Municipal de Pavimentação Ecológica de Estradas Rurais no Município de Muriaé/MG e estabelece diretrizes para sua execução, em conformidade com a legislação vigente.\nO Prefeito Municipal De Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica instituído, no âmbito do Município de Muriaé, o Programa Municipal de Pavimentação Ecológica de Estradas Rurais, com a finalidade de promover a melhoria da infraestrutura viária rural por meio da utilização de tecnologias sustentáveis, observado o interesse público e a eficiência administrativa.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. O Programa tem como objetivos:\nI - melhorar as condições de trafegabilidade das estradas vicinais;\nII - aumentar a durabilidade das obras de pavimentação rural;\nIII - promover a sustentabilidade ambiental por meio do reaproveitamento de resíduos sólidos;\nIV - reduzir custos de manutenção da malha viária rural;\nV - incentivar o uso de tecnologias ambientalmente adequadas na engenharia pública municipal.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Constitui diretriz do Programa a utilização preferencial de soluções de pavimentação ecológica nas obras de pavimentação, recuperação e manutenção de vias rurais, considerando sua maior durabilidade comprovada, resistência estrutural e eficiência técnica, sempre que houver viabilidade técnica e econômica devidamente demonstrada.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. Para os fins desta Lei, consideram-se soluções de pavimentação ecológica aquelas que utilizem materiais reciclados, reaproveitados ou de menor impacto ambiental, tais como borracha de pneumáticos inservíveis, resíduos da construção civil, materiais fresados, escória, polímeros ou outras tecnologias sustentáveis reconhecidas por normas técnicas e ambientais vigentes.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º. A implementação das ações previstas nesta Lei observará, obrigatoriamente:\nI - a realização de Estudo Técnico Preliminar (ETP), que comprove a viabilidade técnica, econômica e ambiental da solução adotada;\nII - a compatibilidade com o planejamento orçamentário e financeiro do Município;\nIII - o atendimento às normas técnicas de engenharia e ambientais aplicáveis;\nIV - a observância dos princípios da eficiência, economicidade e desenvolvimento sustentável.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º. Os processos licitatórios e contratações públicas relacionados ao Programa observarão as disposições da Lei nº 14.133/2021, podendo o Município estabelecer critérios de preferência técnica para soluções sustentáveis, desde que devidamente justificados no processo administrativo.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º. Compete ao Poder Executivo Municipal regulamentar a presente Lei, podendo:\nI - definir critérios técnicos e operacionais para execução do Programa;\nII - estabelecer prioridades conforme o interesse público, especialmente quanto ao escoamento da produção agrícola e transporte escolar;\nIII - firmar convênios, parcerias ou consórcios com outros entes públicos ou privados;\nIV - promover ações de incentivo à reutilização de resíduos sólidos.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º. O Programa será executado de forma progressiva, conforme disponibilidade orçamentária e financeira, não gerando obrigação imediata de execução integral.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º. As despesas decorrentes desta Lei correrão por conta de dotações orçamentárias próprias.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 15 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.607, de 15 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07619",
+   "short": "Lei 7619/2026",
+   "title": "Lei nº 7.619, de 14 de abril de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8531",
+   "first_law": "lei-2026-07619",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-15",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8531/lei_no_7.619_de_2026_-_abertura_de_credito_especial_-_superavit_-_r_306.83019.pdf",
+     "sha256": "fc245e739ec0dd5b97706f488ff56cf221cbe601af94013ff0c199031a72b779",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei nº 7.619 /2026 \"Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Especial na Lei Orçamentária nº 7.518, de 15 de dezembro de 2025\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal autorizado a proceder, por ato próprio, a abertura de Crédito Adicional Especial, conforme art. 41, inciso II, da Lei nº 4.320/64, na importância de R$ 306.830,19 (trezentos e três mil, oitocentos e trinta reais e dezenove centavos), conforme especificação abaixo.\n02 - EXECUTIVO 06 - SECRETARIA MUNICIPAL DE SAÚDE 01 - FMS - FUNDO MUNICIPAL DE SAÚDE - VINCULADOS 0010.0305.0041. 2509 - PROGRAMA CONTROLE E VIGILÂNCIA EPIDEMIOLÓGICA EQUIPE DE APOIO 2347 3339037000000000000 - Locação de mão-de-obra 26000000099 R$ 207.755,83 __________________________________________________________________ TOTAL R$ 207.755,83 02.06.01.0010.0305.0041. 2157 - GESTÃO DAS ATIVIDADES DO PROGRAMA AÇÕES E METAS IST/AIDS 2348 3339037000000000000 - Locação de mão-de-obra 26000000099 R$ 99.074,36 __________________________________________________________________ TOTAL R$ 99.074,36 __________________________________________________________________ TOTAL GERAL R$ 306.830,19\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Para o atendimento do crédito transcrito no artigo anterior deste ato, fica igualmente a Chefia do Poder Executivo Municipal, autorizada a utilizar como recursos aqueles provenientes de Superávit Financeiro, R$ 306.830,19 (trezentos e três mil, oitocentos e trinta reais e dezenove centavos) conta da Caixa Econômica Federal 104.0133.624071-5, conforme art. 43, § 1º, inciso I da Lei 4.320/64.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Os créditos das dotações constantes desta lei poderão ser anulados ou suplementados, caso necessário, no decorrer do exercício financeiro de 2026.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 14 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.619, de 14 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07618",
+   "short": "Lei 7618/2026",
+   "title": "Lei nº 7.618, de 14 de abril de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8530",
+   "first_law": "lei-2026-07618",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-15",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8530/lei_no_7.618_de_2026_-_altera_lei_municipal_n.o_3.244_de_2006.pdf",
+     "sha256": "29cbdefbe2700bdb14397ac72814a1d0edeb0130ade410d95769467f0e929261",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº. 7.618 /2026 Altera dispositivo na Lei Municipal n.º 3.244, de 28 de abril de 2006.\nO Prefeito de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica alterado o Art. 17, Lei Municipal n.º 3.244, de 28 de abril de 2006, que passa a vigorar com a seguinte redação:\n\"Art. 17. É vedado o fornecimento ou compartilhamento de dados cadastrais, funcionais ou financeiros dos servidores públicos municipais a terceiros, especialmente às instituições financeiras, para fins de oferta, prospecção ou comercialização de operações de crédito consignado, ressalvadas as hipóteses previstas nesta Lei.\n§1º. Excepcionalmente, poderão ser compartilhados dados estritamente necessários à operacionalização do sistema eletrônico de gestão, controle e reserva da margem consignável, bem como à administração das consignações em folha de pagamento, quando realizado por meio de sistema oficialmente contratado ou autorizado pela Administração Pública Municipal.\n§2º. O compartilhamento de dados previsto no §1º deverá observar:\nI - a limitação do compartilhamento aos dados estritamente indispensáveis ao cálculo, controle e gestão da margem consignável dos servidores e à operacionalização das consignações em folha de pagamento;\nII - a vedação ao fornecimento ou compartilhamento de dados pessoais, cadastrais ou funcionais que não sejam necessários à operacionalização do sistema, bem como de dados de contato ou comunicação pessoal dos servidores, tais como número de telefone, endereço de e-mail ou quaisquer outros meios de contato direto;\nIII - a utilização das informações exclusivamente para a operacionalização e controle das consignações em folha;\nIV - a observância da legislação de proteção de dados pessoais, especialmente da Lei Federal n.º 13.709, de 14 de agosto de 2018;\nV - a adoção de mecanismos de segurança da informação, controle de acesso e rastreabilidade das operações realizadas no sistema.\n§3º. Os dados pessoais tratados no âmbito do sistema deverão ser utilizados exclusivamente para a finalidade de operacionalização das consignações em folha de pagamento, sendo vedada sua retenção ou utilização para qualquer outra finalidade.\n§4º. O descumprimento das disposições deste artigo sujeitará os responsáveis às sanções administrativas, civis e penais cabíveis, sem prejuízo das penalidades contratuais aplicáveis.\n§5º. O servidor público municipal poderá, a qualquer tempo, mediante requerimento formal dirigido à Secretaria Municipal de Administração, manifestar oposição ao compartilhamento de seus dados pessoais com terceiros.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. Esta lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 14 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.618, de 14 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07616",
+   "short": "Lei 7616/2026",
+   "title": "Lei nº 7.616, de 14 de abril de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8529",
+   "first_law": "lei-2026-07616",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-15",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8529/lei_no_7.616_de_2026_-_abertura_de_credito_suplementar_-_superavit_-r_1.235.78323.pdf",
+     "sha256": "9fa823ff58a862ceffc74eebc7e4ebe81ccef88075748fabcff2ccfdc9a266a6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei nº 7.616 /2026 \"Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Suplementar na Lei Orçamentária nº 7.518, de 15 de dezembro de 2025\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal autorizado a proceder, por ato próprio, a abertura de Crédito Adicional Suplementar, conforme art. 41, inciso I, da Lei nº 4.320/64, na importância de R$ 1.235.783,23 (um milhão, duzentos e trinta e cinco mil, setecentos e oitenta e três reais e vinte e três centavos), conforme especificação abaixo.\n02 - EXECUTIVO 06 - SECRETARIA MUNICIPAL DE SAÚDE 01 - FMS - FUNDO MUNICIPAL DE SAÚDE - VINCULADOS 0010.0302.0040.2508 - GESTÃO DAS ATIVIDADES DA SECRETARIA 2312 3339339000000000000 - Outros serviços de terceiros - pessoa jurídica 26590000099 R$ 1.235.783,23 __________________________________________________________________ TOTAL R$ 1.235.783,23\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Para o atendimento do crédito transcrito no artigo anterior deste ato, fica igualmente a Chefia do Poder Executivo Municipal, autorizada a utilizar como recursos aqueles provenientes de Superávit Financeiro, no valor de R$ 1.235.783,23 (um milhão, duzentos e trinta e cinco mil, setecentos e oitenta e três reais e vinte e três centavos) na conta da Caixa Econômica Federal 104.0133.624071-5, conforme art. 43, § 1º, inciso I da Lei 4.320/64.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Os créditos das dotações constantes desta lei poderão ser anulados ou suplementados, caso necessário, no decorrer do exercício financeiro de 2026.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 14 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.616, de 14 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07613",
+   "short": "Lei 7613/2026",
+   "title": "Lei nº 7.613, de 8 de abril de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8514",
+   "first_law": "lei-2026-07613",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-09",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8514/lei_no_7.613_de_2026_-institui_a_campanha_saude_delas_1.pdf",
+     "sha256": "c4f64a950fc1312ddcee0a4a88e3af2619b310afad2a4bac80a3c4bb1d549db4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.613 / 2026 Institui a Campanha \"Saúde Delas\" de prevenção de doenças no âmbito do Município de Muriaé e dá outras providências.\nO Prefeito Municipal De Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º- Fica instituída, no âmbito do Município de Muriaé, a Campanha \"Saúde Delas\", com o objetivo de promover a conscientização, prevenção, diagnóstico precoce e acompanhamento de doenças que acometem as mulheres.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º- A Campanha \"Saúde Delas\" integrará as ações da rede municipal de saúde, especialmente no âmbito da Atenção Primária, observando as diretrizes das políticas públicas de saúde da mulher.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º- A Campanha será desenvolvida por meio de ações educativas, preventivas e assistenciais, incluindo:\nI - realização de campanhas informativas em unidades de saúde, escolas e espaços públicos;\nII - orientação e acolhimento das mulheres;\nIII - encaminhamento para consultas e exames;\nIV - promoção de mutirões de atendimento, quando necessário.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º- A Campanha incentivará a realização de exames preventivos e de diagnóstico, incluindo:\nI - mamografia;\nII - ultrassonografia;\nIII - exames laboratoriais;\nIV - outros exames indicados pelos profissionais de saúde.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º- As ações da Campanha priorizarão:\nI - mulheres em situação de vulnerabilidade social;\nII - residentes em áreas rurais ou de difícil acesso;\nIII - mulheres com deficiência;\nIV - aquelas com maior risco epidemiológico, conforme avaliação dos profissionais de saúde.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º- As mulheres atendidas pela Campanha poderão ter prioridade no agendamento e na realização de exames e atendimentos, conforme critérios clínicos e a organização da rede municipal de saúde.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º-Os atendimentos e exames deverão ser realizados, preferencialmente, nas unidades de saúde mais próximas da residência ou local de trabalho da paciente, observada a capacidade operacional do Município.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º- O Poder Executivo poderá estabelecer metas anuais para a Campanha, incluindo indicadores de atendimento, exames realizados e alcance das ações.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º- Para a execução da presente Lei, o Poder Executivo poderá:\nI - firmar parcerias com instituições públicas e privadas;\nII - celebrar convênios com órgãos estaduais e federais;\nIII - atuar em conjunto com instituições de ensino e entidades da sociedade civil;\nIV - utilizar meios físicos e digitais para divulgação das ações.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10- O Poder Executivo poderá divulgar relatórios periódicos com os resultados da Campanha, garantindo transparência quanto às ações realizadas.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11- As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, podendo ser suplementadas, se necessário, bem como por recursos provenientes de convênios, emendas parlamentares e programas estaduais e federais.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12- A Campanha será realizada de forma contínua, podendo ter intensificação em períodos específicos definidos pelo Poder Executivo, especialmente em datas relacionadas à saúde da mulher.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13- O Poder Executivo poderá regulamentar a Lei no que couber, podendo realizar parceria com a iniciativa privada.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14- Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 08 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.613, de 8 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07612",
+   "short": "Lei 7612/2026",
+   "title": "Lei nº 7.612, de 8 de abril de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8513",
+   "first_law": "lei-2026-07612",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-09",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8513/lei_no_7.612_de_2026_-reconhece_como_de_utilidade_publica_a_associacao_doris_vida..pdf",
+     "sha256": "18dd670b03d1047ec9ad0c86f5af3ff7e9581591fe315dc8e4349b040b9e2d9d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.612 / 2026 Reconhece como de utilidade pública, a Associação Doris Vida.\nO Prefeito Municipal De Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Fica reconhecida como de utilidade pública, no âmbito do Município de Muriaé, a ASSOCIAÇÃO DORIS VIDA, pessoa jurídica de direito privado, sem fins lucrativos, inscrita no Cadastro Nacional de Pessoa Jurídica - CNPJ, sob o n° 34.880.014/0001-69.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° Esta Lei entra em vigor na data de sua publicação MANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 08 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.612, de 8 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07606",
+   "short": "Lei 7606/2026",
+   "title": "Lei nº 7.606, de 8 de abril de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8512",
+   "first_law": "lei-2026-07606",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-09",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8512/lei_no_7.606_de_2026_-institui_a_campanha_maio_laranja_no_ambito_do_municipio_de_muriae_destinada_a_promocao_de_acoes_de_enfrentamento_a_violencia_sexual_contra_criancas_e_adolescentes.pdf",
+     "sha256": "572fab54cd5f5d717d49930988c36634fff8040592445728a8b55bf7e644440b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.606 / 2026 Institui a campanha Maio Laranja no âmbito do Município de Muriaé, destinada à promoção de ações de enfrentamento à violência sexual contra crianças e adolescentes.\nO Prefeito Municipal De Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º -Fica instituída, no âmbito do Município de Muriaé, a campanha Maio Laranja, a ser realizada anualmente no mês de maio, com a finalidade de promover a conscientização, a prevenção e o enfrentamento da violência sexual contra crianças e adolescentes.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º -A Campanha Maio Laranja terá como referência o dia 18 de maio, data nacionalmente dedicada ao combate ao abuso e à exploração sexual de crianças e adolescentes.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º- São objetivos da campanha Maio Laranja:\nI - ampliar a conscientização acerca da gravidade e das consequências da violência sexual contra crianças e adolescentes;\nII - divulgar informações sobre prevenção, identificação de sinais de violência, formas de proteção e canais oficiais de atendimento e proteção da criança e do adolescente;\nIII - incentivar a denúncia;\nIV - fortalecer a cultura de proteção integral às crianças e adolescentes;\nV - estimular articulação entre o poder Público e a sociedade civil em ações de orientação e mobilização social sobre a temática.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º- Durante a campanha Maio Laranja, poderão ser promovidas, sem caráter obrigatório, ações de natureza educativa, informativa, preventiva e de mobilização social, tais como:\nI - palestras, debates, seminários, oficinas, rodas de conversa, campanhas educativas e atividades de orientação;\nII - divulgação de materiais informativos em espaços públicos, estabelecimentos de ensino, unidades de atendimento e meio digitais;\nIII - iniciativas voltadas à difusão dos canais de denúncia e dos mecanismos de proteção previstos na legislação vigente.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º- As ações relacionadas à Campanha Maio Laranja poderão ser desenvolvidas pelo Poder Público em articulação com instituições de ensino públicas e privadas, conselhos de direitos, órgãos da rede de proteção, entidades da sociedade civil, empresa e demais instituições que atuem, direta ou indiretamente, na promoção e defesa dos direitos da criança e do adolescente.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6°",
+       "kind": "article",
+       "text": "Art. 6°- A divulgação da Campanha Maio Laranja deverá observar, sempre que for aplicável, a legislação municipal vigente sobre veiculação de informações e canais de denúncias relativas à proteção de crianças e adolescentes.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7°",
+       "kind": "article",
+       "text": "Art. 7°- A campanha Maio Laranja utilizará como símbolo visual um laço na cor laranja, representativo da luta contra a violência sexual infantil.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º- As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, observados a conveniência administrativa e a disponibilidade orçamentária e financeira, podendo ser suplementadas, se necessário, não implicando a criação de despesas obrigatórias e de caráter continuado.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º- Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 08 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.606, de 8 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07601",
+   "short": "Lei 7601/2026",
+   "title": "Lei nº 7.601, de 8 de abril de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8511",
+   "first_law": "lei-2026-07601",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-09",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8511/lei_no_7.601_de_2026_-institui_politica_municipal_de_educacao_digital_para_combate_a_misoginia_nas_redes_sociais_no_ambito_da_rde_municipal_de_educacao.pdf",
+     "sha256": "68555e4301d4ea3ce0d81b878d02ccc11c6a207201d1b4104c59e47cce468b9f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.601 / 2026 \"Institui a Política Municipal de Educação Digital para o Combate à Misoginia nas Redes Sociais no âmbito da Rede Municipal de Educação de Muriaé/Minas Gerais e dá outras providências.\"\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## CAPÍTULO I - DO OBJETO E DO ÂMBITO DE APLICAÇÃO\nArt. 1º. Fica instituída a Política Municipal de Educação Digital para o Combate à Misoginia nas Redes Sociais, no âmbito da Rede Municipal de Educação de Muriaé/MG, com a finalidade de promover o letramento digital, a cidadania tecnológica e a equidade de gênero nas escolas da rede municipal de educação.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. Para os fins desta Lei, considera-se:\nI - Misoginia Digital: toda forma de violência, ódio, desprezo, aversão, discriminação, constrangimento, exposição ou perseguição contra mulheres realizada por meio de tecnologias digitais, redes sociais, aplicativos de mensagens, plataformas online ou quaisquer outros meios eletrônicos;\nII - Deepfakes Sexuais: manipulação de imagens, vídeos e áudios, frequentemente feitos por meio de ferramentas de inteligência artificial, que retratam nudez ou cunho sexual sem o consentimento das pessoas retratadas, caracterizando uma violação da imagem, da privacidade e da dignidade da vítima;\nIII - Cultura \"Redpill\": ideologias misóginas, antifeministas e de supremacia masculina, que desumanizam, atacam e buscam controlar mulheres, manifestando-se por meio de conteúdos digitais com teor discriminatório e desinformativo;\nIV - Cyberbullying: bullying realizado por meio da rede de computadores, de rede social, de aplicativos, de jogos on-line ou por qualquer outro meio ou ambiente digital, ou transmitida em tempo real, podendo ser caracterizado por ações agressivas, intimidações, perseguições, humilhações ou ações vexatórias no ambiente virtual, incluindo a manipulação de imagens e vídeos, conforme as definições da Lei nº 14.811, de 12 de janeiro de 2024;\nV - Cidadania Digital: conjunto de habilidades, normas éticas e comportamentos responsáveis adotados para navegar, interagir e utilizar a internet de forma segura e crítica, promovendo o bem-estar coletivo e o respeito aos direitos humanos no ambiente virtual.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "## CAPÍTULO II - DOS PRINCÍPIOS E OBJETIVOS\nArt. 4º. A Política Municipal de Educação Digital para o Combate à Misoginia nas Redes Sociais será orientada pelos seguintes princípios:\nI - dignidade da pessoa humana, previsto no art. 1º, inciso III, da Constituição Federal;\nII - igualdade de direitos e oportunidades entre mulheres e homens;\nIII - uso ético, crítico e responsável das tecnologias digitais;\nIV - prevenção e enfrentamento da violência de gênero em ambientes digitais;\nV - inclusão digital com equidade;\nVI - respeito aos direitos humanos e à diversidade.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º. Constituem objetivos da Política:\nI - prevenir a misoginia e outras formas de violência de gênero, inclusive em ambientes virtuais;\nII - promover a educação midiática, a alfabetização digital e a cidadania tecnológica com perspectiva de gênero;\nIII - incentivar a participação de meninas e adolescentes nas áreas de ciência, tecnologia, engenharia e matemática (STEM);\nIV - contribuir para a formação de profissionais da educação para atuação pedagógica inclusiva e livre de estereótipos de gênero;\nV - fomentar a produção e utilização de materiais didáticos acessíveis e inclusivos;\nVI - conscientizar pais, responsáveis e comunidade escolar sobre segurança digital e igualdade de gênero;\nVII - promover o debate sobre riscos éticos relacionados ao uso de tecnologias emergentes, incluindo conteúdos sintéticos e manipulações digitais.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "## CAPÍTULO III - DOS EIXOS ESTRUTURANTES\nArt. 6º. A implementação da Política poderá considerar, entre outros, os seguintes eixos estruturantes, observadas as condições da Administração Municipal:\nI - Inclusão Digital com Equidade:\na) ampliação do acesso a equipamentos e conectividade nas escolas da rede municipal de educação;\nb) desenvolvimento de iniciativas para o monitoramento da utilização de recursos tecnológicos, preferencialmente com recorte de gênero;\nc) estímulo à permanência e protagonismo de meninas em atividades tecnológicas.\nII - Educação Digital Escolar:\na) inserção transversal de conteúdos sobre cidadania digital e igualdade de gênero nas práticas pedagógicas;\nb) desenvolvimento de projetos interdisciplinares voltados à tecnologia e direitos humanos;\nc) incentivo à produção de conhecimento científico por alunas das escolas da rede municipal de educação.\nIII - Formação e Capacitação:\na) desenvolvimento de ações de formação continuada para os profissionais da educação sobre educação digital inclusiva;\nb) promoção da capacitação para identificação e enfrentamento ao cyberbullying e à violência de gênero online;\nc) estímulo a metodologias pedagógicas que promovam igualdade de oportunidades.\nIV - Cidadania e Proteção Digital:\na) desenvolvimento de campanhas de prevenção à violência digital;\nb) elaboração de protocolos escolares de prevenção e enfrentamento ao cyberbullying, com atenção ao recorte de gênero;\nc) promoção do uso seguro e responsável das tecnologias digitais.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "## CAPÍTULO IV - DA GOVERNANÇA E COOPERAÇÃO\nArt. 7º. A Administração Municipal poderá coordenar as ações relativas à Política, no âmbito de suas competências e estrutura.\nParágrafo único. A Administração Municipal poderá, para tanto, buscar articulação e celebrar parcerias com:\nI - outras secretarias municipais;\nII - universidades públicas e privadas;\nIII - institutos de pesquisa;\nIV - organizações da sociedade civil;\nV - órgãos da rede de proteção à criança e ao adolescente, incluindo serviços de assistência social, saúde e proteção de direitos;\nVI - outras pessoas físicas ou jurídicas que se mostrem convenientes para o objeto desta lei.\nVII - empresas, entidades e organizações da iniciativa privada;\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º. Fica instituída a \"Semana de Combate à Misoginia nas Redes Sociais\" nas escolas da rede municipal de educação, na semana que antecede ou compreende o dia 25 de novembro (Dia Internacional pela Eliminação da Violência contra a Mulher), destinada à conscientização sobre a violência de gênero no ambiente digital e à promoção do uso responsável da internet.\n§ 1º. As iniciativas de que trata o caput terão como objetivos:\nI - promover a reflexão crítica sobre misoginia, violência digital e discursos de ódio contra mulheres no ambiente online;\nII - estimular o respeito, a igualdade de gênero e a convivência ética nas redes sociais e demais ambientes digitais;\nIII - orientar estudantes sobre segurança digital, proteção de dados pessoais e prevenção à violência online;\nIV - incentivar a participação de meninas e jovens mulheres nas áreas de ciência, tecnologia, engenharia e matemática (STEM).\n§ 2º No contexto dessa iniciativa, a Administração Municipal poderá desenvolver, entre outras atividades:\nI - palestras, oficinas, debates e rodas de conversa;\nII - atividades pedagógicas e projetos interdisciplinares;\nIII - campanhas educativas e ações de conscientização;\nIV - atividades voltadas à cidadania digital e à promoção da igualdade de gênero.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º. As ações e diretrizes previstas nesta Lei deverão observar as diretrizes da Base Nacional Comum Curricular - BNCC e da legislação educacional vigente.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "## CAPÍTULO V - DAS DISPOSIÇÕES FINAIS\nArt. 10. As despesas decorrentes da execução desta Lei correrão por conta das dotações orçamentárias próprias, podendo ser suplementadas se necessário, observadas as disponibilidades financeiras e a organização administrativa do Poder Executivo.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. O Poder Executivo poderá regulamentar esta Lei no que couber.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 08 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.601, de 8 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07600",
+   "short": "Lei 7600/2026",
+   "title": "Lei nº 7.600, de 8 de abril de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8510",
+   "first_law": "lei-2026-07600",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-09",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8510/lei_no_7.600_de_2026_-institui_o_programa_comunidade_parceira_no_ambito_do_municipio_de_muriae_e_da_outras_providencias.pdf",
+     "sha256": "2a0abffdab99db3d547c825cb7b667a2e0677cbd44e91862fbcf2893c789db31",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.600 / 2026 Institui o Programa Comunidade Parceira no âmbito do Município de Muriaé e dá outras providências.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica instituído, no âmbito do Município de Muriaé, o Programa Comunidade Parceira, com a finalidade de promover parcerias entre o Poder Público Municipal e entidades comunitárias, religiosas, associações civis e organizações da sociedade civil, para o desenvolvimento de ações de interesse social, respeitados os princípios da legalidade, impessoalidade, moralidade, publicidade e eficiência.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O Programa Comunidade Parceira tem como objetivos:\nI - fortalecer ações sociais voltadas ao atendimento de pessoas e famílias em situação de vulnerabilidade social;\nII - ampliar o alcance de políticas públicas por meio da cooperação com entidades que já atuam nas comunidades;\nIII - incentivar a participação cidadã e o voluntariado;\nIV - promover a inclusão social, a dignidade humana e a melhoria da qualidade de vida da população;\nV - otimizar recursos públicos por meio de parcerias transparentes e fiscalizadas.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Poderão participar do Programa Comunidade Parceira:\nI - associações comunitárias;\nII - entidades religiosas legalmente constituídas;\nIII - organizações não governamentais;\nIV - instituições sem fins lucrativos que desenvolvam atividades sociais, educacionais, culturais, esportivas ou assistenciais.\n§ 1º A participação no programa não poderá implicar qualquer tipo de discriminação religiosa, ideológica ou política.\n§ 2º É vedada a utilização do programa para fins de proselitismo religioso ou partidário.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - As parcerias poderão envolver, entre outras ações:\nI - distribuição de alimentos, roupas e itens de necessidade básica;\nII - ações de apoio à família, à infância, à juventude e à pessoa idosa;\nIII - atividades educativas, culturais e esportivas;\nIV - programas de prevenção às drogas, à violência e à evasão escolar;\nV - apoio psicossocial e ações de promoção da saúde emocional;\nVI - mutirões comunitários e ações de cidadania.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - As parcerias firmadas no âmbito do Programa Comunidade Parceira deverão observar:\nI - a formalização por meio de instrumentos jurídicos adequados;\nII - critérios objetivos de seleção das entidades participantes;\nIII - a prestação de contas dos recursos eventualmente utilizados;\nIV - a fiscalização pelo Poder Executivo Municipal;\nV - a ampla transparência das ações desenvolvidas.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - O Poder Executivo poderá regulamentar esta Lei no que couber, estabelecendo normas complementares para o funcionamento do Programa Comunidade Parceira.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º - As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 08 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.600, de 8 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07598",
+   "short": "Lei 7598/2026",
+   "title": "Lei nº 7.598, de 8 de abril de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8509",
+   "first_law": "lei-2026-07598",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-09",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8509/lei_no_7.598_de_2026_-_direito_da_pessoa_com_tea_de_ingressar_e_permanecer_em_estabelecimetnos_publicos_e_privado_de_uso_coletivo_portando_alimetnos.pdf",
+     "sha256": "3532a93a169c501eea3636372d374ac832fb2195f6b1a5fd9c1e8b6ce50772dc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.598 / 2026 \"Acrescenta o parágrafo § 4° ao art. 30 da Lei Municipal nº 5.934, de 06 de dezembro de 2019, para assegurar, no âmbito do Município de Muriaé, o direito da pessoa com Transtorno do Espectro Autista - TEA de ingressar e permanecer em estabelecimentos públicos e privados de uso coletivo portando alimentos para consumo próprio e utensílios de alimentação, e dá outras providências\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º- O art. 30 da Lei Municipal nº 5.934, de 06 de dezembro de 2019, passa a vigorar acrescido do parágrafo §3°, com a seguinte redação:\n\"Art. 30. Na prestação de atendimento prioritário os estabelecimentos públicos e privados devem manter nas placas ou avisos que sinalizam a prioridade o símbolo mundial da conscientização sobre o Transtorno do Espectro Autista - TEA.\n……………………………………\n§ 4° - Fica garantido à pessoa com Transtorno do Espectro Autista (TEA), que possua necessidades alimentares específicas, o direito de ingressar e permanecer em estabelecimentos públicos e privados de uso coletivo no Município de Muriaé portando alimentos destinados ao consumo próprio, bem como, utensílios utilizados em sua alimentação.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º- Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 08 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.598, de 8 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07614",
+   "short": "Lei 7614/2026",
+   "title": "Lei nº 7.614, de 7 de abril de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8506",
+   "first_law": "lei-2026-07614",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-08",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8506/lei_no_7.614_de_2026_-_abertura_de_credito_suplementar_-_superavit_r_5.000.00000.pdf",
+     "sha256": "2dd881ffd2c782b6162011b2222adaaef6277321b6334d148fa6f4a767c84e2f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.614 /2026 \"Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Suplementar na Lei Orçamentária nº 7.518, de 15 de dezembro de 2025\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal autorizado a proceder, por ato próprio, a abertura de Crédito Adicional Suplementar, conforme art. 41, inciso I, da Lei nº 4.320/64, na importância de R$ 5.000.000,00 (cinco milhões de reais), conforme especificação abaixo.\n02 - EXECUTIVO 08 - SECRETARIA MUNICIPAL DE OBRAS PÚBLICAS 01 - ADMINISTRATIVO 0015.0451.0015.1057 - EXECUÇÃO DA PAVIMENTAÇÃO: DE VIAS EM ASFALTO, PARALELEPÍPEDO 3687 3449051000000000000 - Obras e instalações 27010000099 R$ 5.000.000,00 __________________________________________________________________ TOTAL R$ 5.000.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Para o atendimento do crédito transcrito no artigo anterior deste ato, fica igualmente a Chefia do Poder Executivo Municipal, autorizada a utilizar como recursos aqueles provenientes de Superávit Financeiro, no valor de R$ 5.000.000,00 (cinco milhões de reais) na conta Banco do Brasil 001.0286.85665-7, conforme art. 43, § 1º, inciso I da Lei 4.320/64.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Os créditos das dotações constantes desta lei poderão ser anulados ou suplementados, caso necessário, no decorrer do exercício financeiro de 2026.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 07 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.614, de 7 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07611",
+   "short": "Lei 7611/2026",
+   "title": "Lei nº 7.611, de 7 de abril de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8505",
+   "first_law": "lei-2026-07611",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-08",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8505/lei_no_7.611_de_2026_-_denomina_espaco_publico_professor_adellunar_marge.pdf",
+     "sha256": "b3009327ece910e5ab2e01b20b8a598ceb05039c93b6cb10e82b988f56693131",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº. 7.611 /2026 Denomina \"Espaço Público Professor Adellunar Marge\" o espaço localizado dentro da Praça Coronel Pacheco de Medeiros, neste município.\nO Prefeito de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º - Fica denominado Espaço Público Professor Adellunar Marge o espaço localizado dentro da Praça Coronel Pacheco de Medeiros, situado em frente à Escola São Paulo, de frente para o prolongamento da rua Barão do Monte Alto até a esquina com a rua Efigênia de Freitas, neste município de Muriaé.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 07 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.611, de 7 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07610",
+   "short": "Lei 7610/2026",
+   "title": "Lei nº 7.610, de 7 de abril de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8504",
+   "first_law": "lei-2026-07610",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-08",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8504/lei_no_7.610_de_2026_-_convenio_-_muriae_x_ama_-_r_100.00000.pdf",
+     "sha256": "df673a328cd4c967898e0ee0bb9bfa5b6999a554f6d1bd909f070f03c2a98844",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.610 /2026 Autoriza o Município de Muriaé a firmar Convênio com a Associação Muriaé dos Autistas - AMA Muriaé.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica o Chefe do Poder Executivo Municipal autorizado a firmar convênio com a ASSOCIAÇÃO MURIAÉ DOS AUTISTAS - AMA MURIAÉ, associação privada, inscrita no CNPJ sob o n.º 23.409.942/0001-23, com sede à Rua Davi Vieira da Silva, n.º 35, Bairro São Gotardo, Muriaé/MG, CEP: 36.880-222, para transferência de recursos financeiros no valor de R$ 100.000,00 (cem mil reais), destinados ao auxílio no funcionamento da associação e ao atendimento de crianças com Transtorno do Espectro Autista - TEA.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. As despesas decorrentes da implementação deste convênio correrão por conta de dotação orçamentária consignada no orçamento vigente.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 07 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.610, de 7 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07609",
+   "short": "Lei 7609/2026",
+   "title": "Lei nº 7.609, de 7 de abril de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8503",
+   "first_law": "lei-2026-07609",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-08",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8503/lei_no_7.609_de_2026-_abertura_de_credito_suplementar_-_r_4.563.04724.pdf",
+     "sha256": "430a9cba6a726276f2bf7ca5cc1d1a9fc8e63e6f1e0f80964f951833ae54bb74",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.609 /2026 \"Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Suplementar na Lei Orçamentária nº 7.518, de 15 de dezembro de 2025\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal autorizado a proceder, por ato próprio, a abertura de Crédito Adicional Suplementar, conforme art. 41, inciso I, da Lei nº 4.320/64, na importância de R$ 4.563.047,24 (quatro milhões, quinhentos e sessenta e três mil, quarenta e sete reais e vinte e quatro centavos), conforme especificação abaixo.\n02 - EXECUTIVO 05 - SECRETARIA MUNICIPAL DE EDUCAÇÃO 03 - FUNDEB 0012.0361.0035.2103 - PAGAMENTO PESSOAL E ENCARGOS SOCIAIS - 70% 2339 3319011000000000000 - Vencimentos e vantagens fixas - pessoal civil 25400000070 R$ 2.000.000,00 2340 3319004000000000000 - Contratação por tempo determinado 25400000070 R$ 308.567,20 2341 3319113000000000000 - Obrigações patronais 25400000070 R$ 1.000.000,00 2342 3319011000000000000 - Vencimentos e vantagens fixas - pessoal civil 25420000070 R$ 54.480,04 __________________________________________________________________ TOTAL R$ 3.363.047,24 02.05.03.0012.0365.0036.2106 - PAGAMENTO PESSOAL E ENCARGOS SOCIAIS - 70% - EDUC. INFANTIL 2343 3319011000000000000 - Vencimentos e vantagens fixas - pessoal civil 25400000070 R$ 600.000,00 __________________________________________________________________ TOTAL R$ 600.000,00 02.05.03.0012.0365.0036.2656 - PAGAMENTO PESSOAL E ENCARGOS SOCIAIS 70% EDUC. INFANTIL - PR 2344 3319011000000000000 - Vencimentos e vantagens fixas - pessoal civil 25400000070 R$ 600.000,00 __________________________________________________________________ TOTAL R$ 600.000,00 __________________________________________________________________ TOTAL GERAL R$ 4.563.047,24\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Para o atendimento do crédito transcrito no artigo anterior deste ato, fica igualmente a Chefia do Poder Executivo Municipal, autorizada a utilizar como recursos aqueles provenientes de Superávit Financeiro, no valor de R$ 4.563.047,24 (quatro milhões, quinhentos e sessenta e três mil, quarenta e sete reais e vinte e quatro centavos) na conta Banco do Brasil 001.0286.65273-3, conforme art. 43, § 1º, inciso I da Lei 4.320/64.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Os créditos das dotações constantes desta lei poderão ser anulados ou suplementados, caso necessário, no decorrer do exercício financeiro de 2026.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 07 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.609, de 7 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07608",
+   "short": "Lei 7608/2026",
+   "title": "Lei nº 7.608, de 7 de abril de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8502",
+   "first_law": "lei-2026-07608",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-08",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8502/lei_no_7.608_de_2026_-_convenio_-_muriae_x_associacao_de_apoio_aos_surdos.pdf",
+     "sha256": "00ddc585b5daa33edb1c8b258170d79c2a8183a89ff0deca860c3ddba594bd9d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº. 7.608 /2026 Autoriza o Município de Muriaé a firmar convênio com a Associação de Apoio aos Surdos de Muriaé/MG.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica o Chefe do Poder Executivo Municipal autorizado a firmar convênio com a Associação de Apoio aos Surdos de Muriaé/MG, associação privada, inscrita no CNPJ sob o nº 41.933.676/0001-15, para transferência de recursos financeiros no valor de R$ 30.000,00 (trinta mil reais), destinados à execução do projeto Curso de Língua Brasileira de Sinais - LIBRAS, a ser realizado no Centro de Treinamento Profissional.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. As despesas decorrentes da implementação deste convênio correrão por conta de dotação orçamentária consignada no orçamento vigente.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 07 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.608, de 7 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07605",
+   "short": "Lei 7605/2026",
+   "title": "Lei nº 7.605, de 7 de abril de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8507",
+   "first_law": "lei-2026-07605",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-08",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8507/lei_no_7.605_de_2026_-_abertura_de_credito_suplementar_-_excesso_-_r_485.00000_1.pdf",
+     "sha256": "d0856c9f49b093b66938efde6ce3d29e63c09cbc25ecfe3b96334b8522046070",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº. 7.605 /2026 \"Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Suplementar na Lei Orçamentária nº 7.518, de 15 de dezembro de 2025\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal autorizado a proceder, por ato próprio, a abertura de Crédito Adicional Suplementar, conforme art. 41, inciso I, da Lei nº 4.320/64, na importância de R$ 485.000,00 (quatrocentos e oitenta e cinco mil reais), conforme especificação abaixo.\n02 - EXECUTIVO 03 - SECRETARIA MUNICIPAL DE ADMINISTRAÇÃO 0004.0122.0001.2021 - MANUTENÇÃO DAS ATIVIDADES DA SECRETARIA 2337 3449052000000000000 - Equipamentos e material permanente 17000000099 R$ 485.000,00 __________________________________________________________________ TOTAL R$ 485.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Para o atendimento do crédito transcrito no artigo anterior deste ato, fica igualmente a Chefia do Poder Executivo Municipal, autorizada a utilizar como recursos aqueles provenientes de Excesso de Arrecadação, no valor de R$ 485.000,00 (quatrocentos e oitenta e cinco mil reais) na conta da Caixa Econômica Federal 104.0133.572595981-0, conforme art. 43, § 1º, inciso II da Lei 4.320/64.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Os créditos das dotações constantes desta lei poderão ser anulados ou suplementados, caso necessário, no decorrer do exercício financeiro de 2026.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 07 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.605, de 7 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07604",
+   "short": "Lei 7604/2026",
+   "title": "Lei nº 7.604, de 7 de abril de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8501",
+   "first_law": "lei-2026-07604",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-08",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8501/lei_no_7.604_de_2026_-_emenda_parlamentar_-_convenio_muriae_x_artesaos.pdf",
+     "sha256": "1fff139bb64276c038bae77f4163f076643289ca7374fc3893b0cb05af96b47f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº. 7.604 /2026 Autoriza o Município de Muriaé a celebrar convênio com o Grupo de Artesãos de Belisário para transferência de recursos financeiros oriundos de Emenda Parlamentar - Transferência Especial do Estado.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica o Poder Executivo Municipal autorizado a celebrar convênio com o GRUPO DE ARTESÃOS DE BELISÁRIO, associação privada inscrita no CNPJ sob o n.º 07.181.384/0001-35, com sede na Rua Cel. Luciano Alves Pereira, n.º 900, distrito de Belisário, neste Município de Muriaé/MG, visando ao repasse de recursos financeiros no valor de R$ 30.000,00 (trinta mil reais), provenientes de Emenda Parlamentar - Transferência Especial do Estado, e destinam-se ao apoio e fortalecimento das atividades culturais e artesanais desenvolvidas pela entidade.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 07 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.604, de 7 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07603",
+   "short": "Lei 7603/2026",
+   "title": "Lei nº 7.603, de 7 de abril de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8500",
+   "first_law": "lei-2026-07603",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-08",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8500/lei_no_7.603_de_2026-_emenda_parlamentar_-__convenio_muriae_x_operario.pdf",
+     "sha256": "0c562d9f8de170d75ad3755b42424bbf5d8dff91d50a8a36e9da483a05b6dfd8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº. 7.603 /2026 Autoriza o Município de Muriaé a celebrar convênio com o Operário Futebol Clube para transferência de recursos financeiros oriundos de Emenda Parlamentar de Transferência Especial Federal.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica o Poder Executivo Municipal autorizado a celebrar convênio com o OPERÁRIO FUTEBOL CLUBE, associação privada inscrita no CNPJ sob o n.º 20.349.452/0001-90, com sede na Rua Juiz de Fora, s/n, bairro Santa Terezinha, neste Município de Muriaé/MG, visando ao repasse de recursos financeiros no valor de R$ 396.000,00 (trezentos e noventa e seis mil reais), oriundos de Emenda Parlamentar - Transferência Especial Federal, e destinam-se ao apoio e fortalecimento das atividades esportivas desenvolvidas pela entidade no Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 07 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.603, de 7 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07602",
+   "short": "Lei 7602/2026",
+   "title": "Lei nº 7.602, de 7 de abril de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8499",
+   "first_law": "lei-2026-07602",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-08",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8499/lei_no_7.602_de_2026_-_convenio_muriae_x_nac.pdf",
+     "sha256": "53db59285422352c1ec1767dd31878c2253ccfb1d21ca75c5709dcbf309003ab",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº. 7.602 /2026 Autoriza o Município de Muriaé a celebrar convênio, por intermédio da FUNDARTE, com o Nacional Atlético Clube.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica o Poder Executivo Municipal autorizado a celebrar convênio, por intermédio da FUNDARTE - Fundação de Cultura e Artes de Muriaé, com o NACIONAL ATLÉTICO CLUBE, associação privada inscrita no CNPJ sob o n.º 22.789.234/0001-00, com sede no Município de Muriaé/MG, visando ao repasse de recursos financeiros no valor de R$ 100.000,00 (cem mil reais), destinados ao custeio de ações voltadas à ampliação e ao fortalecimento do esporte e do lazer no Município de Muriaé.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 07 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.602, de 7 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07592",
+   "short": "Lei 7592/2026",
+   "title": "Lei nº 7.592, de 6 de abril de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8497",
+   "first_law": "lei-2026-07592",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-07",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8497/lei_no_7.592_de_2026_-_prioridade_e_a_flexibilizacao_de_requisitos_para_inclusao_de_mulheres_em_situacao_de_violencia_domestica_e_familiar_nos_programas_habitacionais_e_assentamento.pdf",
+     "sha256": "5a03fd064ff45d9c826cb6013c5d7ae4e4f675523a146261f5f72958f4451dcd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.592 /2026 Institui a prioridade e a flexibilização de requisitos para inclusão de mulheres em situação de violência doméstica e familiar nos programas habitacionais e de assentamento do Município de Muriaé/MG.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Institui a prioridade de atendimento e a reserva de no mínimo 8% (oito por cento) das vagas em todos os programas de habitação de interesse social mantidos pelo Poder Público para mulheres em situação de violência doméstica e familiar.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Para os fins desta Lei, a situação de violência será comprovada mediante a apresentação de, ao menos, um dos seguintes documentos:\nI - Cópia do Boletim de Ocorrência expedido pela autoridade policial;\nII - Cópia da decisão judicial concessiva de Medida Protetiva de Urgência;\nIII - Laudo ou parecer técnico social emitido por órgão da rede de atendimento, como CRAS, CREAS ou Centros de Referência da Mulher.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Os requisitos de elegibilidade e a tramitação de processos administrativos nos programas habitacionais poderão ser flexibilizados em situações de risco iminente à vida, garantindo:\nI - Tramitação prioritária e agilizada de todos os atos e diligências procedimentais;\nII - Acesso imediato a modalidades temporárias, como Auxílio-Aluguel Social ou Locação Social, até a definição judicial sobre os bens ou inclusão em programa definitivo.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - O processo de atendimento e comprovação dar-se-á com absoluto sigilo, sendo vedada a exigência de novos documentos comprobatórios no período de dois anos após a concessão da prioridade.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - O Poder Executivo deverá regulamentar a presente lei no prazo de 90 (noventa) dias, a contar de sua publicação.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 06 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.592, de 6 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07599",
+   "short": "Lei 7599/2026",
+   "title": "Lei nº 7.599, de 31 de março de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8498",
+   "first_law": "lei-2026-07599",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-01",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8498/lei_no_7.599_de_2026_-_denomina_cozinha_comunitaria_marcos_guarino_de_oliveira_filho.pdf",
+     "sha256": "9d1794b487182104581aeb202d87af4bf5661ec4f3af50c3b1d08ab29b4a075c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.599 /2026 Denomina \"Cozinha Comunitária Marcos Guarino de Oliveira Filho\" a unidade localizada no Bairro Padre Tiago.\nO Prefeito de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º - Fica denominada Cozinha Comunitária Marcos Guarino de Oliveira Filho a unidade de segurança alimentar e nutricional localizada na Rua Espírito Santo, s/n, Bairro Padre Tiago, neste município de Muriaé.\n.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entra em vigor na data de sua publicação.\nMuriaé, 31 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.599, de 31 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07594",
+   "short": "Lei 7594/2026",
+   "title": "Lei nº 7.594, de 30 de março de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8521",
+   "first_law": "lei-2026-07594",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-31",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8521/lei_7.594-26.pdf",
+     "sha256": "0355aa70e9d89fc9e9d443d915eb3811e9dfd48dd5cbb2ea22f18269719cb194",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº. 7.594 /2026 Altera a Lei nº 7.517/2025.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O art. 2º da Lei Municipal nº 7.517/2025 passa a vigorar com a seguinte redação:\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. O Conselho Municipal de Desenvolvimento, Tecnologia, Inovação e Pesquisa (COMDETIP) será composto por, no mínimo, 30 (trinta) membros titulares e seus respectivos suplentes, com mandato de 2 (dois) anos, permitida uma única recondução, respeitada a seguinte composição:\nArt. 2º Os incisos I, II, III e VI do art. 2º da Lei Municipal nº 7.517/2025 passam a vigorar com a seguinte redação:\nI - quatorze representantes do Poder Público Municipal, sendo um da Secretaria Municipal de Saúde, um da Secretaria Municipal de Administração, dois da Secretaria Municipal de Desenvolvimento Econômico e dez indicados por outras secretarias ou órgãos municipais com atuação relacionada à inovação, tecnologia, desenvolvimento econômico ou educação e um representante do Poder Público Estadual, indicado pela Secretaria do Estado de Desenvolvimento Econômico;\nII - quatro representantes de instituições de ensino superior e/ou tecnológico, com atuação no município;\nIII - cinco representantes de entidades empresariais e do setor produtivo, sendo um da Câmara de Dirigentes Lojistas de Muriaé (CDL), dois de cooperativas de crédito com atuação local e dois de sindicatos ou instituições do terceiro setor;\nVI - dois representantes de instituição de saúde;\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 30 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.594, de 30 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07593",
+   "short": "Lei 7593/2026",
+   "title": "Lei nº 7.593, de 30 de março de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8520",
+   "first_law": "lei-2026-07593",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-31",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8520/lei_7.593-26.pdf",
+     "sha256": "8aee14d302e7363bd639684c8d8b4b9ce66c1190ff5a378a5ef578d40168ad0c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº. 7.593 /2026 Institui no Município de Muriaé a Semana Municipal de Conscientização e Atenção à Fibromialgia, estabelece diretrizes para atendimento e acompanhamento das pessoas diagnosticadas com a síndrome, reconhece o direito ao uso do Cordão de Girassol como instrumento auxiliar de identificação e dá outras providências.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica instituída no Município de Muriaé a Semana Municipal de Conscientização e Atenção à Fibromialgia, a ser realizada anualmente na semana que compreender o dia 12 de maio, data internacional de conscientização da fibromialgia.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. A Semana Municipal de Conscientização e Atenção à Fibromialgia tem como objetivos:\nI - promover a conscientização da população sobre a fibromialgia, seus sintomas, formas de tratamento e impactos na qualidade de vida;\nII - incentivar o diagnóstico precoce e o tratamento adequado;\nIII - orientar pacientes, familiares e cuidadores sobre o manejo da doença;\nIV - ampliar o acesso da população aos serviços de avaliação e orientação médica especializada;\nV - promover a capacitação e sensibilização dos profissionais da rede municipal de saúde.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Durante a Semana Municipal de Conscientização e Atenção à Fibromialgia poderão ser realizadas, entre outras, as seguintes ações:\nI - mutirões de atendimento e triagem de pacientes com suspeita de fibromialgia;\nII - avaliações médicas com profissionais especialistas, especialmente reumatologistas, visando diagnóstico clínico e orientação adequada;\nIII - encaminhamento para exames e acompanhamento terapêutico quando necessário;\nIV - rodas de conversa, palestras, seminários e encontros educativos com profissionais da saúde e pacientes;\nV - campanhas educativas sobre sintomas, diagnóstico, tratamento e direitos das pessoas com fibromialgia;\nVI - distribuição de materiais informativos;\nVII - ações de promoção da saúde e qualidade de vida, com orientação sobre atividade física, saúde mental e manejo da dor;\nVIII - articulação com instituições de saúde, universidades e entidades da sociedade civil.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. O Município, por meio da Secretaria Municipal de Saúde, poderá promover avaliação clínica especializada, especialmente com profissionais da área de reumatologia, visando diagnóstico e orientação adequada aos pacientes.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º. As pessoas que possuírem laudo médico que comprove o diagnóstico de fibromialgia poderão ser incluídas em programas de acompanhamento contínuo na rede municipal de saúde, podendo receber atendimento multidisciplinar, conforme avaliação clínica.\n§1º O acompanhamento poderá envolver profissionais das áreas de:\nI - reumatologia\nII - fisioterapia\nIII - psicologia\nIV - terapia ocupacional\nV - educação física\nVI - outras especialidades necessárias ao tratamento e controle da dor crônica.\n§2º O acompanhamento terá como objetivo promover melhora da qualidade de vida, controle dos sintomas e orientação permanente aos pacientes.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º. As pessoas que participarem dos mutirões de avaliação, triagem ou acompanhamento previstos nesta Lei, bem como aquelas já diagnosticadas com fibromialgia mediante laudo médico, poderão ter acesso facilitado aos exames necessários à confirmação diagnóstica e ao acompanhamento clínico, conforme avaliação médica e disponibilidade da rede municipal de saúde.\n§1º Entre os exames que poderão ser solicitados, conforme indicação médica, incluem-se exames laboratoriais, exames de imagem e outros procedimentos necessários ao diagnóstico diferencial e acompanhamento da condição.\n§2º O objetivo do acesso facilitado aos exames é reduzir o tempo de diagnóstico, permitir avaliação adequada dos sintomas e garantir acompanhamento clínico eficiente aos pacientes.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º. Fica reconhecido no município o Cordão de Girassol como instrumento auxiliar de identificação das pessoas com deficiências ocultas ou condições de saúde não imediatamente visíveis, incluindo a fibromialgia.\n§1º As pessoas diagnosticadas com fibromialgia poderão utilizar o Cordão de Girassol como forma de identificação, mediante apresentação de laudo médico ou documento equivalente.\n§2º O uso do Cordão de Girassol tem por finalidade facilitar o reconhecimento da condição de saúde do usuário e promover maior compreensão, acolhimento e atendimento adequado nos serviços públicos e privados.\n§3º O uso do cordão não substitui outros documentos comprobatórios, quando exigidos pela legislação.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º. Os órgãos públicos municipais poderão promover campanhas de orientação e capacitação de servidores para reconhecimento do Cordão de Girassol e acolhimento adequado às pessoas com fibromialgia e outras condições invisíveis.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º. O Poder Executivo poderá firmar parcerias e cooperações técnicas com:\nI - hospitais e clínicas do município\nII - instituições de ensino superior\nIII - associações e entidades de apoio a pacientes com doenças crônicas\nIV - profissionais especialistas da área da saúde.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. As ações previstas nesta Lei poderão ser realizadas nas:\nI - Unidades Básicas de Saúde\nII - Centros de especialidades\nIII - hospitais\nIV - auditórios públicos\nV - outros espaços adequados à realização das atividades.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. O Poder Executivo poderá incluir a Semana Municipal de Conscientização e Atenção à Fibromialgia no calendário oficial de eventos do município.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. As despesas decorrentes da execução desta Lei correrão por conta das dotações orçamentárias próprias, podendo ser suplementadas se necessário.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 30 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.593, de 30 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07591",
+   "short": "Lei 7591/2026",
+   "title": "Lei nº 7.591, de 30 de março de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8519",
+   "first_law": "lei-2026-07591",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-31",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8519/lei_7.591-26.pdf",
+     "sha256": "cec732c98972bd057b86e6743f30b3f359bd878f24ba7261d2a381b540811c9b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº. 7.591 /2026 \"Institui o dia 17 de outubro como o Dia de Luto e de Memória às Mulheres Vítimas de Feminicídio no âmbito do Município de Muriaé/MG, estabelece diretrizes para a criação de memoriais físicos e simbólicos, e dá outras providências.\"\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica instituído o dia 17 (dezessete) de outubro como o Dia de Luto e de Memória às Mulheres Vítimas de Feminicídio no Município de Muriaé/MG.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - São diretrizes e objetivos desta Lei:\nI - Honrar a memória das mulheres vítimas de feminicídio e prestar solidariedade aos seus familiares;\nII - Garantir às sobreviventes e famílias o direito à memória e à verdade como parte das políticas de reparação;\nIII - Promover a conscientização sobre a violência de gênero através da ocupação simbólica de espaços públicos;\nIV - Identificar falhas na rede de proteção a partir da análise das trajetórias das vítimas.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Para a efetivação da memória e reparação, o Poder Público poderá:\nI - Implementar o Projeto Banco Vermelho em praças e parques, instalando assentos na cor vermelha que simbolizem o lugar ocupado pelas vítimas e contenham informações sobre canais de denúncia e ajuda;\nII - Priorizar a denominação de novos logradouros, prédios e espaços públicos com o nome de mulheres vítimas de feminicídio ou ícones da luta pelos direitos das mulheres;\nIII - Instituir um Memorial, um registro (físico ou digital) que documente as histórias de superação das sobreviventes e a memória das que se foram.\nIV - Realizar parcerias com a iniciativa privada e entidades de classe.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 30 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.591, de 30 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07582",
+   "short": "Lei 7582/2026",
+   "title": "Lei nº 7.582, de 19 de março de 2026",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8494",
+   "first_law": "lei-2026-07582",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-23",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2026/8494/lei_no_7.582_de_2026_-_altera_a_lei_6867_de_2023_que_institui_a_comenda_do_merito_personalidade_rural_jose_antonio_pereira.pdf",
+     "sha256": "098e02414f9e128c52af1eea23194e5b3257db1dfcfa6d2b140b0917593f2132",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.582/ 2026 Altera a Lei 6867/2023, que \"Institui a Comenda do Mérito Personalidade Rural José Antônio Pereira no município de Muriaé e dá outras providências\".\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Altera o art. 4º que passa a ter a seguinte redação:\n"
+      },
+      "art-0004": {
+       "label": "Art. 4",
+       "kind": "article",
+       "text": "Art. 4 - As indicações para Outorga da Comenda José Antônio Pereira serão feitas da seguinte forma abaixo descrita e encaminhadas à Câmara Municipal.\na) pelo Poder Legislativo Municipal, uma indicação feita por cada um dos vereadores;\nb) pelo Prefeito Municipal, uma indicação;\nc) pelo Vice-Prefeito Municipal, uma indicação;\nArt. 2º - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 19 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.582, de 19 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
