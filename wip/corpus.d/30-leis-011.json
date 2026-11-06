@@ -1,0 +1,1880 @@
+{
+ "country": {
+  "code": "BR-MG-MURIAE",
+  "name": "Muriaé",
+  "slug": "brazil-muriae-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Muriaé (SAPL)",
+   "email": "sapl@muriae.mg.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Muriaé, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.muriae.mg.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Muriaé, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.muriae.mg.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Câmara Municipal de Muriaé, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.muriae.mg.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "36 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2025-07283": {
+   "label": "Lei nº 7.283, de 28 de maio de 2025",
+   "title": "Autoriza o Município de Muriaé a firmar Convênio com o Projeto Cultural Capoeira Ressignificar.",
+   "kind": "law",
+   "enacted": "2025-05-28",
+   "published": "2025-05-29",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8120",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07281": {
+   "label": "Lei nº 7.281, de 28 de maio de 2025",
+   "title": "Institui a Política Municipal de incentivo ao uso de bicicleta no Município de Muriaé, e dá outras providências",
+   "kind": "law",
+   "enacted": "2025-05-28",
+   "published": "2025-05-29",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8121",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07273": {
+   "label": "Lei nº 7.273, de 22 de maio de 2025",
+   "title": "Altera o anexo VII Lei n° 5.348/2016 que ''Dispõe sobre o Plano de Cargos, Carreira, Vencimentos e Estrutura Organizacional dos Servidores da Câmara Municipal de Muriaé'' e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-05-22",
+   "published": "2025-05-23",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8114",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07270": {
+   "label": "Lei nº 7.270, de 22 de maio de 2025",
+   "title": "Altera a Lei 6840/2023 que ''Cria o troféu aluno nota 10 no âmbito da Câmara Municipal de Muriaé-MG e dá outras providências''.",
+   "kind": "law",
+   "enacted": "2025-05-22",
+   "published": "2025-05-23",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8113",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07258": {
+   "label": "Lei nº 7.258, de 22 de maio de 2025",
+   "title": "Da denominação de rua das Palmeiras, no bairro Napoleão a logradouro público e da outras providências.",
+   "kind": "law",
+   "enacted": "2025-05-22",
+   "published": "2025-05-23",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8104",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07269": {
+   "label": "Lei nº 7.269, de 21 de maio de 2025",
+   "title": "Reconhece como de utilidade pública o Instituto Lírio do Vale",
+   "kind": "law",
+   "enacted": "2025-05-21",
+   "published": "2025-05-22",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8106",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07277": {
+   "label": "Lei nº 7.277, de 20 de maio de 2025",
+   "title": "Altera dispositivo na Lei n.º 5.330, de 1º de novembro de 2016.",
+   "kind": "law",
+   "enacted": "2025-05-20",
+   "published": "2025-05-21",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8111",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07276": {
+   "label": "Lei nº 7.276, de 20 de maio de 2025",
+   "title": "Acrescenta dispositivo à Lei Municipal nº 7.007 de 26 de junho de 2024",
+   "kind": "law",
+   "enacted": "2025-05-20",
+   "published": "2025-05-20",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8110",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07275": {
+   "label": "Lei nº 7.275, de 20 de maio de 2025",
+   "title": "Acrescenta ação às Metas Físicas da Lei nº 6.290 de 09 de dezembro de 2021, Plano Plurianual do Município de Muriaé",
+   "kind": "law",
+   "enacted": "2025-05-20",
+   "published": "2025-05-21",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8109",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07274": {
+   "label": "Lei nº 7.274, de 20 de maio de 2025",
+   "title": "Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Especial na Lei Orçamentária nº 7.151, de 06 de dezembro de 2024",
+   "kind": "law",
+   "enacted": "2025-05-20",
+   "published": "2025-05-21",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8108",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07267": {
+   "label": "Lei nº 7.267, de 20 de maio de 2025",
+   "title": "Denomina de Veraldo Alves de Paiva a ponte que será construída sobre o curso d'água no Distrito de Boa Família, Zona Rural do Município de Muriaé.",
+   "kind": "law",
+   "enacted": "2025-05-20",
+   "published": "2025-05-21",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8112",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07266": {
+   "label": "Lei nº 7.266, de 19 de maio de 2025",
+   "title": "INSTITUI NO ÂMBITO DO MUNICÍPIO DE MURIAÉ, O MÊS DE AGOSTO COMO MÊS DA PRIMEIRA INFÂNCIA",
+   "kind": "law",
+   "enacted": "2025-05-19",
+   "published": "2025-05-20",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8103",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07262": {
+   "label": "Lei nº 7.262, de 19 de maio de 2025",
+   "title": "Reconhece como Patrimônio Cultural de Natureza Imaterial do Município de Muriaé a tradicional Festa do Dia do Trabalhador, realizada em 1º de maio, no bairro Santa Terezinha.",
+   "kind": "law",
+   "enacted": "2025-05-19",
+   "published": "2025-05-20",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8099",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07265": {
+   "label": "Lei nº 7.265, de 13 de maio de 2025",
+   "title": "Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Suplementar na Lei Orçamentária nº 7.151, de 06 de dezembro de 2024.",
+   "kind": "law",
+   "enacted": "2025-05-13",
+   "published": "2025-05-14",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8102",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07263": {
+   "label": "Lei nº 7.263, de 13 de maio de 2025",
+   "title": "Autoriza Abertura de Crédito Suplementar e dá outras providências",
+   "kind": "law",
+   "enacted": "2025-05-13",
+   "published": "2025-05-14",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8100",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07257": {
+   "label": "Lei nº 7.257, de 7 de maio de 2025",
+   "title": "Altera e acrescenta dispositivos da Lei Municipal nº 6.849/2023, que \"Institui a Semana de Segurança e Saúde nas Escolas da Rede Municipal de ensino\".",
+   "kind": "law",
+   "enacted": "2025-05-07",
+   "published": null,
+   "url": "https://sapl.muriae.mg.leg.br/norma/8096",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07261": {
+   "label": "Lei nº 7.261, de 6 de maio de 2025",
+   "title": "Autoriza o Município de Muriaé a firmar Convênio com a Associação Cultural e Promocional Maior Viola Caipira Do Mundo para realização do Festival de Outono.",
+   "kind": "law",
+   "enacted": "2025-05-06",
+   "published": null,
+   "url": "https://sapl.muriae.mg.leg.br/norma/8098",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07260": {
+   "label": "Lei nº 7.260, de 6 de maio de 2025",
+   "title": "Autoriza o Município de Muriaé a firmar Convênio com Nacional Atlético para ampliação e fortalecimento do esporte e lazer",
+   "kind": "law",
+   "enacted": "2025-05-06",
+   "published": null,
+   "url": "https://sapl.muriae.mg.leg.br/norma/8097",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07256": {
+   "label": "Lei nº 7.256, de 6 de maio de 2025",
+   "title": "Dá denominação de Edson Clemente Pereira à Estrada que liga o Distrito de Belisário a Comunidade de São Domingos, nesta cidade de Muriaé",
+   "kind": "law",
+   "enacted": "2025-05-06",
+   "published": null,
+   "url": "https://sapl.muriae.mg.leg.br/norma/8095",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07254": {
+   "label": "Lei nº 7.254, de 5 de maio de 2025",
+   "title": "\"Declara de Utilidade Pública a Associação PROJETO ENEZIO\"",
+   "kind": "law",
+   "enacted": "2025-05-05",
+   "published": null,
+   "url": "https://sapl.muriae.mg.leg.br/norma/8094",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07248": {
+   "label": "Lei nº 7.248, de 5 de maio de 2025",
+   "title": "Institui no Calendário Oficial de eventos do Município de Muriaé - MG, a SEMANA MUNICIPAL DO LIXO ZERO, e dá outras providência.",
+   "kind": "law",
+   "enacted": "2025-05-05",
+   "published": null,
+   "url": "https://sapl.muriae.mg.leg.br/norma/8091",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07250": {
+   "label": "Lei nº 7.250, de 30 de abril de 2025",
+   "title": "Altera dispositivos na Lei Complementar n.º 5.441, de 21 de junho de 2017 e Lei Complementar n.º 5.915, de 02 de dezembro de 2019",
+   "kind": "law",
+   "enacted": "2025-04-30",
+   "published": null,
+   "url": "https://sapl.muriae.mg.leg.br/norma/8092",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07255": {
+   "label": "Lei nº 7.255, de 29 de abril de 2025",
+   "title": "Acrescenta ação às Metas Físicas da Lei nº 6.290 de 09 de dezembro de 2021, Plano Plurianual do Município de Muriaé",
+   "kind": "law",
+   "enacted": "2025-04-29",
+   "published": "2025-04-30",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8088",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07253": {
+   "label": "Lei nº 7.253, de 29 de abril de 2025",
+   "title": "Acrescenta dispositivo à Lei Municipal nº 7.007 de 26 de junho de 2024",
+   "kind": "law",
+   "enacted": "2025-04-29",
+   "published": "2025-04-30",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8087",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07252": {
+   "label": "Lei nº 7.252, de 29 de abril de 2025",
+   "title": "Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Especial na Lei Orçamentária nº 7.151, de 06 de dezembro de 2024.",
+   "kind": "law",
+   "enacted": "2025-04-29",
+   "published": "2025-04-30",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8086",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07249": {
+   "label": "Lei nº 7.249, de 29 de abril de 2025",
+   "title": "Dá denominação aos Centros de Referência de Assistência Social (CRAS) localizados no Município de Muriaé e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-04-29",
+   "published": "2025-04-30",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8085",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07245": {
+   "label": "Lei nº 7.245, de 29 de abril de 2025",
+   "title": "Altera a Lei nº 5.953/2020, Dispõe sobre a proibição da VENDA, queima, soltura, manuseio, transporte e o uso de fogos de artifício e artefatos pirotécnicos acima de 70 decibéis, tecnicamente classificados como fogos de tiro, no município de Muriaé e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-04-29",
+   "published": "2025-04-30",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8084",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07244": {
+   "label": "Lei nº 7.244, de 22 de abril de 2025",
+   "title": "Institui a Semana Municipal dos Avós no Município de Muriaé e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-04-22",
+   "published": "2025-04-23",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8080",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07243": {
+   "label": "Lei nº 7.243, de 22 de abril de 2025",
+   "title": "INSTITUI O DIA MUNICIPAL DO HIP HOP E A SEMANA MUNICIPAL DO HIP HOP NO MUNICÍPIO DE MURIAÉ E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2025-04-22",
+   "published": "2025-04-23",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8079",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07242": {
+   "label": "Lei nº 7.242, de 9 de abril de 2025",
+   "title": "Institui o Dia da Mãe Atípica no Município de Muriaé",
+   "kind": "law",
+   "enacted": "2025-04-09",
+   "published": "2025-04-09",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8072",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07229": {
+   "label": "Lei nº 7.229, de 4 de abril de 2025",
+   "title": "INSTITUI A SEMANA MUNICIPAL DO MEIO AMBIENTE NO MUNICÍPIO DE MURIAÉ E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2025-04-04",
+   "published": "2025-04-08",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8066",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07228": {
+   "label": "Lei nº 7.228, de 4 de abril de 2025",
+   "title": "Declara de Utilidade Pública a Associação dos Produtores Rurais de Santa Lúcia e São Tomé",
+   "kind": "law",
+   "enacted": "2025-04-04",
+   "published": "2025-04-08",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8065",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07236": {
+   "label": "Lei nº 7.236, de 2 de abril de 2025",
+   "title": "Acrescenta dispositivo à Lei Municipal nº 7.007 de 26 de junho de 2024",
+   "kind": "law",
+   "enacted": "2025-04-02",
+   "published": "2025-04-03",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8064",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07235": {
+   "label": "Lei nº 7.235, de 2 de abril de 2025",
+   "title": "Acrescenta ação às Metas Físicas da Lei nº 6.290 de 09 de dezembro de 2021, Plano Plurianual do Município de Muriaé",
+   "kind": "law",
+   "enacted": "2025-04-02",
+   "published": "2025-04-03",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8063",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07232": {
+   "label": "Lei nº 7.232, de 2 de abril de 2025",
+   "title": "Acrescenta dispositivo à Lei Municipal nº 7.007 de 26 de junho de 2024",
+   "kind": "law",
+   "enacted": "2025-04-02",
+   "published": "2025-04-03",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8061",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07231": {
+   "label": "Lei nº 7.231, de 2 de abril de 2025",
+   "title": "Acrescenta ação às Metas Físicas da Lei nº 6.290 de 09 de dezembro de 2021, Plano Plurianual do Município de Muriaé",
+   "kind": "law",
+   "enacted": "2025-04-02",
+   "published": "2025-04-03",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8060",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2025-07283",
+   "short": "Lei 7283/2025",
+   "title": "Lei nº 7.283, de 28 de maio de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8120",
+   "first_law": "lei-2025-07283",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-29",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8120/lei_no_7.283_de_2025_-_convenio_projeto_cultural_capoeira_ressignificar.pdf",
+     "sha256": "4bd8e9e29f24fcf02b72bc44ea9f89db8a33ea31039eea5b49ffa9cc35384ea3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.283 /2025 Autoriza o Município de Muriaé a firmar Convênio com o Projeto Cultural Capoeira Ressignificar.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal, através da FUNDARTE - Fundação de Cultura e Artes de Muriaé autorizado a firmar convênio com o Projeto Cultural Capoeira Ressignificar, associação privada, com sede no Sítio Boa Esperança, S/N, Km 4 da Estrada do distrito de Vermelho, Muriaé-MG, CEP 36.892-500, inscrito no CNPJ sob o nº 02.074.210/0001-50, para transferência de recursos financeiros no valor de R$20.00,00 (vinte mil reais) como repasse financeiro para viabilizar a participação de atletas do projeto no Campeonato Mundial de Capoeira que ocorrerá na cidade de Brasília-DF, nos dias 24 a 28 de junho de 2025.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - As despesas decorrentes da implementação deste convênio de responsabilidade do Município de Muriaé correrão por dotação orçamentária própria.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todas as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 27 de maio de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.283, de 28 de maio de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07281",
+   "short": "Lei 7281/2025",
+   "title": "Lei nº 7.281, de 28 de maio de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8121",
+   "first_law": "lei-2025-07281",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-29",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8121/lei_no_7.281_de_2025_-_incentivo_ao_uso_da_bicicleta_e_implantacao_de_infraestrutura_cicloviaria.pdf",
+     "sha256": "5c48d4b7dbf902ed86601c937e01fa026218eba52549e372f22368a138b4c717",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.281 /2025 \"Institui a Política Municipal de Incentivo ao uso da bicicleta no Município de Muriaé e dá outras providências\".\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º- Institui a Política Municipal de Incentivo ao Uso da Bicicleta no Município de Muriaé com o objetivo de promover a mobilidade urbana sustentável, saúde, lazer e a integração modal.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º- São diretrizes desta Política:\nI - Promover a bicicleta como modal de transporte eficiente, econômico, não poluente e promotor de saúde;\nII - Integrar a malha cicloviária com os demais modais de transporte, especialmente o transporte público coletivo;\nIII - Garantir a segurança e o conforto dos ciclistas;\nIV - Conectar áreas residenciais, comerciais, de serviços, educacionais e de lazer através da rede cicloviária;\nV - Priorizar a implantação da infraestrutura cicloviária em vias com maior volume de tráfego motorizado e onde há grande circulação de ciclistas;\nVI - Promover a educação e a conscientização de motoristas, ciclistas e pedestres sobre o compartilhamento seguro do espaço viário;\nVII - Prever a instalação de paraciclos e bicicletários em locais estratégicos, como órgãos públicos, escolas, parques, praças e terminais de transporte coletivo;\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - O Poder Executivo regulamentará esta Lei no que couber, no prazo de 90 dias a partir de sua publicação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º_ Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 28 de maio de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.281, de 28 de maio de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07273",
+   "short": "Lei 7273/2025",
+   "title": "Lei nº 7.273, de 22 de maio de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8114",
+   "first_law": "lei-2025-07273",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-23",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8114/lei_no_7.273_de_2025_-_plano_de_cargos_carreira_da_camara_-_assessor_de_impresa.pdf",
+     "sha256": "30a0d44de7e03912634133abf773dc00eb253d691aed47a5da16507ee0f68a37",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.273 /2025 \"Altera o anexo VII da Lei nº 5.348/2016 que Dispõe sobre o Plano de Cargos, Carreira, Vencimentos e Estrutura Organizacional dos Servidores da Câmara Municipal de Muriaé e dá outras providências\".\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Altera o cargo de Assessor de Imprensa no anexo VII da Lei nº 5.348/2016, que passa a vigorar com a seguinte redação:\nd - ASSESSOR DE IMPRENSA: Cargo com exigência de nível superior de escolaridade, com experiência comprovada em jornalismo e designer gráfico, com ênfase em CorelDraw, com atuação profissional comprovada por meio de portfólio na produção e edição de textos jornalísticos para mídia impressa/internet e televisão, com jornada de 20hs (vinte horas) semanais cumpridas nas dependências da Câmara Municipal de Muriaé, com atribuição de supervisionar os trabalhos do setor de Imprensa, acompanhar a agenda da Presidência da Câmara nas atividades administrativas e de representação, internas e externas; redigir textos institucionais para prestação de informações ao público; sugerir a redação ou nelas auxiliar em relação às matérias a serem divulgadas ou publicadas na imprensa, originárias da Câmara Municipal e que se identifiquem como sendo de interesse público; assessorar o(a) Diretor(a) de Geral na criação, elaboração e divulgação dos meios de mídia que se fizerem necessários ao esclarecimento e divulgação das atividades do Legislativo, sempre em perfeita consonância com a Presidência e Mesa Diretora; colher suporte jurídico junto ao Diretor Jurídico na divulgação de matérias que envolvam os projetos de lei aprovados; manter atualizado o arquivo das autoridades;\nassessorar o Presidente e/ou os Vereadores que estiverem exercendo função de representação oficial da Câmara em outras solenidades, participar de todas as reuniões da Câmara e cumprir com as demais determinações da Mesa da Câmara, desde que relacionadas ao desempenho das atribuições do cargo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 22 de maio de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.273, de 22 de maio de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07270",
+   "short": "Lei 7270/2025",
+   "title": "Lei nº 7.270, de 22 de maio de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8113",
+   "first_law": "lei-2025-07270",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-23",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8113/lei_no_7.270_de_2025_-_cria_o_trofeu_aluno_nota_10.pdf",
+     "sha256": "a77a534d7428c3199dde2323671934a1933b3998ed3f119b4c381bd93162f612",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.270 /2025 \"Altera a Lei nº 6.840/2023, que Cria o troféu aluno nota 10 no âmbito da Câmara Municipal de Muriaé - MG e dá outras providências.\"\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Altera o art. 2º, que passa a ter a seguinte redação:\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Será reconhecido, ao final do ano letivo, 01 (um) aluno do Ensino Fundamental e 01 (um) aluno do Ensino Médio de todas as instituições de ensino do Município, públicas e privadas, que obtiverem a melhor avaliação para receber a premiação no ano seguinte.\nArt. 2º - Altera o art. 4, passando a seguinte redação:\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Cada escola encaminhará à Câmara Municipal de Muriaé/MG, na primeira quinzena do mês de fevereiro, os nomes dos alunos a serem premiados, bem como, o nome de seus pais e o endereço para correspondência.\nArt. 3º - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 22 de maio de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.270, de 22 de maio de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07258",
+   "short": "Lei 7258/2025",
+   "title": "Lei nº 7.258, de 22 de maio de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8104",
+   "first_law": "lei-2025-07258",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-23",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8104/lei_no_7.258-2025-_promulgada.pdf",
+     "sha256": "c0b54eafdef0f78bb1d67878d8d1ae516c21bcde9089d587a1bee16bc0e6dc1c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 7.258 / 2025 Dá denominação de rua das Palmeiras, no Bairro Napoleão a logradouro Público e dá outras providencias.\nO Presidente da Câmara Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º Dá denominação de rua das Palmeiras a rua denominada de rua Neuza Maria de Souza Moreira de Oliveira, localizada no bairro Napoleão, nesta cidade.\n"
+      },
+      "art-0002": {
+       "label": "Art.2º",
+       "kind": "article",
+       "text": "Art.2º O poder executivo fará a devida comunicação as concessionárias de serviços públicos, e aos demais órgãos públicos.\n"
+      },
+      "art-0003": {
+       "label": "Art.3º",
+       "kind": "article",
+       "text": "Art.3º Esta lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 22 de maio de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.258, de 22 de maio de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07269",
+   "short": "Lei 7269/2025",
+   "title": "Lei nº 7.269, de 21 de maio de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8106",
+   "first_law": "lei-2025-07269",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-22",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8106/lei_no_7.269_de_2025_-_reconhece_como_de_utilidade_publica_o_instituto_lirio_do_vale.pdf",
+     "sha256": "8ba39918db17998317613d9b38dcd561c228735a9dc463e9d924a577e32fa824",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.269 /2025 Reconhece como de Utilidade Pública o Instituto Lírio do Vale.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica reconhecida como de utilidade pública, no âmbito do Município de Muriaé, a Instituto Lírio do Vale, inscrita no CNPJ sob o nº 52.221.798/0001-03, entidade sem fins lucrativos com sede e atuação neste Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 21 de maio de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.269, de 21 de maio de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07277",
+   "short": "Lei 7277/2025",
+   "title": "Lei nº 7.277, de 20 de maio de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8111",
+   "first_law": "lei-2025-07277",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-21",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8111/lei_no_7.277_de_2025-_altera_lei_n.o_5.330.2016_-_aeroporto.pdf",
+     "sha256": "770db94b6cc92fb5044f8d76b996fc1fb2d8764f37f113bc5bd474daf6a74ebe",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº. 7.277 /2025 Altera dispositivo na Lei n.º 5.330, de 1º de novembro de 2016.\nO Prefeito de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica alterada a redação do Art. 2º, da Lei n.º 5.330, de 1º de novembro de 2016, que passa a vigorar com a seguinte redação:\n\"Art. 2º. A concessão de uso para instalação de hangares destinados à aviação privada, escolas de aviação e atividades aero desportivas, nos termos desta Lei, será realizada a título oneroso, com prazo máximo de 5 (cinco) anos, admitidas renovações sucessivas a critério da Administração, e condicionada ao pagamento anual de preço público, calculado por metro quadrado (m²) da área concedida, conforme valor estabelecido em ato próprio.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 20 de maio de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.277, de 20 de maio de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07276",
+   "short": "Lei 7276/2025",
+   "title": "Lei nº 7.276, de 20 de maio de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8110",
+   "first_law": "lei-2025-07276",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-20",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8110/lei_no_7.276_de_2025_-_ldo_-_r_100.00000.pdf",
+     "sha256": "cb99184e57a97d1dd6eb4523019c0630831649867f11f7422404d510b71d1c31",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.276 /2025 \"Acrescenta dispositivo à Lei Municipal nº 7.007 de 26 de junho de 2024\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - O Anexo III da Lei nº 7.007/2024, fica acrescido da seguinte alteração EDUCAÇÃO Projeto Atividade: 1.256 - TRANSFERÊNCIA ESPECIAL DO ESTADO\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 20 de maio de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.276, de 20 de maio de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07275",
+   "short": "Lei 7275/2025",
+   "title": "Lei nº 7.275, de 20 de maio de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8109",
+   "first_law": "lei-2025-07275",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-21",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8109/lei_no_7.275_de_2025_-_ppa_-r_100.00000.pdf",
+     "sha256": "87f4e5dba7481b89e64fc0b065fe840d260716bc61396a07da1fe677742ccab3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.275 /2025 \"Acrescenta ação às Metas Físicas da Lei nº 6.290 de 09 de dezembro de 2021, Plano Plurianual do Município de Muriaé\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal, autorizado a acrescentar às Metas Físicas da Lei 6.290 os seguintes projetos:\nPROGRAMA: 0028 - PROMOÇÃO ENSINO FUNDAMENTAL\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 20 de maio de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.275, de 20 de maio de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07274",
+   "short": "Lei 7274/2025",
+   "title": "Lei nº 7.274, de 20 de maio de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8108",
+   "first_law": "lei-2025-07274",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-21",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8108/lei_no_7.274_de_2025_-_especial_superavit_e_anulacao_desenv_econ_-_r_100.00000.pdf",
+     "sha256": "0f2eafb48054b06ab6549728480d1b0d03495ad95bd7c9eb35c07f317c629384",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.274 /2025 \"Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Especial na Lei Orçamentária nº 7.151, de 06 de dezembro de 2024\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal autorizado a proceder, por ato próprio, a abertura de Crédito Adicional Especial, conforme art. 41, inciso II, da Lei nº 4.320/64, na importância de R$ 100.000,00 (cem mil reais), conforme especificação abaixo.\n02 - EXECUTIVO 05 - SECRETARIA MUNICIPAL DE EDUCAÇÃO 04 - PROGRAMAS E CONVENIOS 12.361.0028.1.256 TRANSFERÊNCIA ESPECIAL DO ESTADO 3390.93.00 INDENIZAÇÕES E RESTITUIÇÕES 2.710.83 - Transferência Especial dos Estados - Estado - Emendas parlamentares individuais R$ 1.000,00 4490.52.00 EQUIPAMENTOS E MATERIAL PERMANENTE 2.710.83 - Transferência Especial dos Estados - Estado - Emendas parlamentares individuais R$ 89.000,00 __________________________________________________________________ TOTAL R$ 90.000,00 02 - EXECUTIVO 02 - SECRETARIA MUNICIPAL DE DESENVOLVIMENTO ECONÔMICO E RELAÇÕES INSTITUCIONAIS 01 - MANUTENÇÃO DAS ATIVIDADES DO DESENVOLVIMENTO ECONÔMICO 04.122.0001.2.012 MANUTENÇÃO DAS ATIVIDADES DA SECRETARIA DE DESENVOLVIMENTO ECONOMICO 3391.39.00 OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA 1.500.99 - Recursos não Vinculados de Impostos R$ 10.000,00 __________________________________________________________________ TOTAL R$ 10.000,00 __________________________________________________________________ TOTAL GERAL R$ 100.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Para o atendimento do crédito transcrito no artigo anterior deste ato, fica igualmente a Chefia do Poder Executivo Municipal, conforme art. 43, § 1º, inciso III, da Lei 4.320/64, autorizada a utilizar como recursos aqueles provenientes de anulação, parcial ou total, das seguintes dotações orçamentárias:\n02 - EXECUTIVO 02 - SECRETARIA MUNICIPAL DE DESENVOLVIMENTO ECONÔMICO E RELAÇÕES INSTITUCIONAIS 01 - MANUTENÇÃO DAS ATIVIDADES DO DESENVOLVIMENTO ECONÔMICO 04.122.0001.2.012 MANUTENÇÃO DAS ATIVIDADES DA SECRETARIA DE DESENVOLVIMENTO ECONOMICO 3390.39.00 178 OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA 1.500.99 - Recursos não Vinculados de Impostos R$ 10.000,00 __________________________________________________________________ TOTAL R$ 10.000,00\nParágrafo Único - Fica igualmente a Chefia do Poder Executivo Municipal, autorizada a utilizar como recursos aqueles provenientes de Superávit Financeiro, no valor de R$ 90.000,00 (noventa mil reais) na conta do Banco do Brasil 001.0286-0.79274-8, conforme art. 43, § 1º, inciso I da Lei 4.320/64.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Os créditos das dotações constantes desta lei poderão ser anulados ou suplementados, caso necessário, no decorrer do exercício financeiro de 2025.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 20 de maio de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.274, de 20 de maio de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07267",
+   "short": "Lei 7267/2025",
+   "title": "Lei nº 7.267, de 20 de maio de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8112",
+   "first_law": "lei-2025-07267",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-21",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8112/lei_no_7.267_de_2025_-_denomina_ponte_veraldo_alves_de_paiva.pdf",
+     "sha256": "bae3eff06cdcf03dded64c778dde83303701079c503213727a80a3c8e14be097",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.267 /2025 Denomina de Veraldo Alves de Paiva a ponte que será construída sobre o curso d'água no Distrito de Boa Família, Zona Rural do Município de Muriaé.\nO Prefeito de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º - Fica denominada de Veraldo Alves de Paiva a ponte a ser construída sobre o curso d'água no Distrito de Boa Família, Zona Rural do Município de Muriaé, conforme as coordenadas geográficas 21°10'54.1\"S 42°27'42.8\"W.\n.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 20 de maio de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.267, de 20 de maio de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07266",
+   "short": "Lei 7266/2025",
+   "title": "Lei nº 7.266, de 19 de maio de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8103",
+   "first_law": "lei-2025-07266",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-20",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8103/lei_no_7.266_de_2025.pdf",
+     "sha256": "7b1acbd6a17974f37023b9ca8cdda71d731ab8a6793e993d9f03cb51e048806b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.266/2025 \"Institui, no âmbito do Município de Muriaé, o mês de agosto como Mês da Primeira Infância\".\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído o mês de agosto como o Mês da Primeira Infância para promoção de ações de conscientização sobre a importância da atenção integral às gestantes, às crianças de até 6 (seis) anos de idade e às suas famílias.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º No Mês da Primeira Infância, serão realizadas ações integradas da rede de proteção com o objetivo de promover:\nI - amplo conhecimento sobre o significado da primeira infância à família, à sociedade, aos órgãos do poder público, aos meios de comunicação social, aos setores empresarial e acadêmico, entre outros;\nII - respeito à especificidade do período da primeira infância, considerada a diversidade das infâncias brasileiras;\nIII - oferta de atendimento integral e multiprofissional à criança na primeira infância e à sua família, especialmente nos primeiros 1.000 (mil) dias de vida, consideradas as áreas prioritárias previstas na Lei Federal nº 13.257, de 8 de março de 2016;\nIV - ênfase nas ações de promoção de vínculos afetivos saudáveis, de nutrição, de imunização, do direito de brincar e de prevenção de acidentes e doenças na primeira infância;\nV - educação continuada e valorização dos profissionais que atuam com crianças na primeira infância e com suas famílias;\nVI - divulgação de investimentos e resultados de projetos e de programas destinados à promoção do desenvolvimento humano integral na primeira infância;\nVII - disseminação da importância do investimento na primeira infância, com vistas à promoção e ao desenvolvimento de políticas, de programas, de ações e de atividades para garantir prioridade e efetivação dos direitos ao público da primeira infância.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Durante o Mês da Primeira Infância, se dará especial atenção à discussão e à votação de proposições legislativas que, de forma direta ou indireta, beneficiem as crianças na primeira infância.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 19 de Maio de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.266, de 19 de maio de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07262",
+   "short": "Lei 7262/2025",
+   "title": "Lei nº 7.262, de 19 de maio de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8099",
+   "first_law": "lei-2025-07262",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-20",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8099/lei_no_7.262_de_2025.pdf",
+     "sha256": "f019a6bbdafda683292f5d6b49456cfcc05466340f635c11f2e47d5171051728",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.262/2025 \"Reconhece como Patrimônio Cultural de Natureza Imaterial do Município de Muriaé a tradicional Festa do Dia do Trabalhador, realizada em 1º de maio, no bairro Santa Terezinha.\"\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º Fica reconhecida como Patrimônio Cultural de Natureza Imaterial do Município de Muriaé a tradicional Festa do Dia do Trabalhador, comemorada anualmente em 1º de maio no bairro Santa Terezinha.\n"
+      },
+      "art-0002": {
+       "label": "Art.2º",
+       "kind": "article",
+       "text": "Art.2º A festividade integra manifestações religiosas, esportivas, culturais e sociais que representam a história, a identidade e os valores de todo o município de Muriaé.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 19 de Maio de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.262, de 19 de maio de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07265",
+   "short": "Lei 7265/2025",
+   "title": "Lei nº 7.265, de 13 de maio de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8102",
+   "first_law": "lei-2025-07265",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-14",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8102/lei_no_7.265_de_2025-_abertura_de_credito_suplementar_anulacao_-_r_540.00000.pdf",
+     "sha256": "12e8f8765beb69602fd747f37683a0d2a82ea00e399ab634ce9ead86de332c92",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei nº 7.265 /2025 \"Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Suplementar na Lei Orçamentária nº 7.151, de 06 de dezembro de 2024\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal autorizado a proceder, por ato próprio, a abertura de Crédito Adicional Suplementar, conforme art. 41, inciso I, da Lei nº 4.320/64, na importância de R$ 540.000,00 (quinhentos e quarenta mil reais), conforme discriminado abaixo:\n02 - EXECUTIVO 06 - SECRETARIA MUNICIPAL DE SAÚDE 01 - FMS - FUNDO MUNICIPAL DE SAÚDE - VINCULADOS 10.305.0041.2.722 MANUTENÇÃO DAS ATIVIDADES DO SAE AMPLIADO 3393.39.00 900 OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA 2.621.99 Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual R$ 200.000,00 __________________________________________________________________ TOTAL R$ 200.000,00 02.06.01.10.302.0040.2.508 MANUTENÇÃO DAS ATIVIDADES DA SECRETARIA 3390.37.00 825 LOCAÇÃO DE MÃO DE OBRA 1.621.99 Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual R$ 340.000,00 __________________________________________________________________ TOTAL R$ 340.000,00 __________________________________________________________________ TOTAL GERAL R$ 540.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Para o atendimento do crédito transcrito no artigo anterior deste ato, fica igualmente a Chefia do Poder Executivo Municipal, conforme art. 43, § 1º, inciso III, da Lei 4.320/64, autorizada a utilizar como recursos aqueles provenientes de anulação, parcial ou total, das seguintes dotações orçamentárias:\n02 - EXECUTIVO 06 - SECRETARIA MUNICIPAL DE SAÚDE 01 - FMS - FUNDO MUNICIPAL DE SAÚDE - VINCULADOS 10.305.0041.2.722 MANUTENÇÃO DAS ATIVIDADES DO SAE AMPLIADO 3190.04.00 896 CONTRATAÇÃO POR TEMPO DETERMINADO 2.621.99 Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual R$ 200.000,00 __________________________________________________________________ TOTAL R$ 200.000,00 02 - EXECUTIVO 06 - SECRETARIA MUNICIPAL DE SAÚDE 06 - GESTÃO PLENA 10.302.0001.2.563 PAGAMENTO DE SALDOS CONSTANTES 1.621.99 Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual R$ 340.000,00 __________________________________________________________________ TOTAL R$ 340.000,00 __________________________________________________________________ TOTAL GERAL R$ 540.000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Os créditos das dotações constantes desta lei poderão ser anulados ou suplementados, caso necessário, no decorrer do exercício financeiro de 2025.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 13 de maio de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.265, de 13 de maio de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07263",
+   "short": "Lei 7263/2025",
+   "title": "Lei nº 7.263, de 13 de maio de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8100",
+   "first_law": "lei-2025-07263",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-14",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8100/lei_no_7.263_de_2025_-_abertura_de_suplementacao_4.174.00000_-_demsur.pdf",
+     "sha256": "691aeceed876aa41bc697c9f6448b574ecee53a8193f6393e749c95c77ea9f00",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei nº 7.263/ 2025 \"Autoriza Abertura de Crédito Suplementar e dá outras providências.\"\nO Prefeito Municipal de Muriaé, Estado de Minas Gerais, Sr. MARCOS GUARINO DE OLIVEIRA, no uso de suas atribuições conferidas em Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica aberto CRÉDITO ADICIONAL SUPLEMENTAR no valor de R$ 4.174.000,00 (Quatro Milhões, Cento e Setenta e Quatro Mil Reais), conforme especificação abaixo, para atender as despesas correntes nas seguintes dotações orçamentárias:\nSubunidade - 01 - ADMINISTRAÇÃO 17.122.0001.2.225 PAGAMENTO PESSOAL, ADICIONAIS E ENCARGOS SOCIAIS - DEM ADMINISTRATIVO 17.122.0001.2.225 3190.11.00 14 VENCIMENTOS E VANTAGENS FIXAS €23 PESSOAL CIVIL Subunidade - 01 - ADMINISTRAÇÃO 17.122.0001.2.225 PAGAMENTO PESSOAL, ADICIONAIS E ENCARGOS SOCIAIS - DEM ADMINISTRATIVO 17.122.0001.2.225 3191.13.00 19 OBRIGAÇÕES PATRONAIS Subunidade - 02 - ÁGUA POTÁVEL 17.512.0057.2.279 PAGAMENTO PESSOAL, ADICIONAIS E ENCARGOS SOCIAIS - DEM ÁGUA POTÁVEL 17.512.0057.2.279 3190.11.00 49 VENCIMENTOS E VANTAGENS FIXAS €23 PESSOAL CIVIL Fonte: 1.753.00 - Recursos Provenientes de Taxas, Contribuições e Preços Públicos.....................................R$ 293.000,00 Subunidade - 02 - ÁGUA POTÁVEL 17.512.0057.2.279 PAGAMENTO PESSOAL, ADICIONAIS E ENCARGOS SOCIAIS - DEM ÁGUA POTÁVEL 17.512.0057.2.279 3191.13.00 53 OBRIGAÇÕES PATRONAIS Fonte: 1.753.00 - Recursos Provenientes de Taxas, Contribuições e Preços Públicos.....................................R$ 628.000,00 Subunidade - 02 - ÁGUA POTÁVEL 17.512.0057.2.378 PAGAMENTO CARTÃO ALIMENTAÇÃO SERVIDOR MUNICIPAL - DEM ÁGUA POTÁVEL 17.512.0057.2.378 3390.46.00 58 AUXÍLIO-ALIMENTAÇÃO Fonte: 1.753.00 - Recursos Provenientes de Taxas, Contribuições e Preços Públicos.....................................R$ 13.000,00 Subunidade - 04 - ESGOTO 17.512.0059.2.280 PAGAMENTO PESSOAL, ADICIONAIS E ENCARGOS SOCIAIS - DEM ESGOTO 17.512.0059.2.280 3190.11.00 79 VENCIMENTOS E VANTAGENS FIXAS €23 PESSOAL CIVIL Fonte: 1.753.00 - Recursos Provenientes de Taxas, Contribuições e Preços Públicos.....................................R$ 12.000,00 Subunidade - 04 - ESGOTO 17.512.0059.2.280 PAGAMENTO PESSOAL, ADICIONAIS E ENCARGOS SOCIAIS - DEM ESGOTO 17.512.0059.2.280 3191.13.00 83 OBRIGAÇÕES PATRONAIS Fonte: 1.753.00 - Recursos Provenientes de Taxas, Contribuições e Preços Públicos.....................................R$ 336.000,00 Subunidade - 05 - LIMPEZA URBANA 17.452.0044.2.278 PAGAMENTO PESSOAL, ADICIONAL E ENCARGOS SOCIAIS - DEM LIMPEZA URBANA 17.452.0044.2.278 3191.13.00 103 OBRIGAÇÕES PATRONAIS Fonte: 1.753.00 - Recursos Provenientes de Taxas, Contribuições e Preços Públicos.....................................R$ 95.000,00 Subunidade - 10 - MANEJO RESÍDUOS SÓLIDOS 17.452.0044.2.605 PAGAMENTO PESSOAL, ADICIONAL E ENCARGOS SOCIAIS - DEM MANEJO RESÍDUOS SÓLIDOS 17.452.0044.2.605 3190.11.00 122 VENCIMENTOS E VANTAGENS FIXAS €23 PESSOAL CIVIL Fonte: 1.753.00 - Recursos Provenientes de Taxas, Contribuições e Preços Públicos.....................................R$ 1.560.000,00 Subunidade - 10 - MANEJO RESÍDUOS SÓLIDOS 17.452.0044.2.605 PAGAMENTO PESSOAL, ADICIONAL E ENCARGOS SOCIAIS - DEM MANEJO RESÍDUOS SÓLIDOS 17.452.0044.2.605 3190.16.00 124 OUTRAS DESPESAS VARIÁVEIS - PESSOAL CIVIL Fonte: 1.753.00 - Recursos Provenientes de Taxas, Contribuições e Preços Públicos.....................................R$ 90.000,00 Subunidade - 10 - MANEJO RESÍDUOS SÓLIDOS 17.452.0044.2.605 PAGAMENTO PESSOAL, ADICIONAL E ENCARGOS SOCIAIS - DEM MANEJO RESÍDUOS SÓLIDOS 17.452.0044.2.605 3191.13.00 126 OBRIGAÇÕES PATRONAIS Fonte: 1.753.00 - Recursos Provenientes de Taxas, Contribuições e Preços Públicos.....................................R$ 420.000,00 TOTAL ADICIONADO ................................................................................ R$ 4.174.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Os recursos utilizados para EXECUÇÃO do presente Crédito, serão aqueles previstos no art. 43 da Lei Federal nº 4.320/64, conforme especificação abaixo:\nSubunidade - 01 - ADMINISTRAÇÃO 17.122.0001.2.225 PAGAMENTO PESSOAL, ADICIONAIS E ENCARGOS SOCIAIS - DEM ADMINISTRATIVO 17.122.0001.2.225 3190.13.00 15 OBRIGAÇÕES PATRONAIS Subunidade - 01 - ADMINISTRAÇÃO 17.122.0001.2.225 PAGAMENTO PESSOAL, ADICIONAIS E ENCARGOS SOCIAIS - DEM ADMINISTRATIVO 17.122.0001.2.225 3191.13.00 19 OBRIGAÇÕES PATRONAIS Subunidade - 01 - ADMINISTRAÇÃO 17.122.0001.2.227 PAGAMENTO CARTÃO ALIMENTAÇÃO SERVIDOR MUNICIPAL - DEM ADMINISTRATIVO 17.122.0001.2.227 3390.46.00 22 AUXÍLIO-ALIMENTAÇÃO Fonte: 1.753.00 - Recursos Provenientes de Taxas, Contribuições e Preços Públicos...............................R$ 73.000,00 Subunidade - 02 - ÁGUA POTÁVEL 17.512.0057.2.279 PAGAMENTO PESSOAL, ADICIONAIS E ENCARGOS SOCIAIS - DEM ÁGUA POTÁVEL 17.512.0057.2.279 3190.13.00 50 OBRIGAÇÕES PATRONAIS Fonte: 1.753.00 - Recursos Provenientes de Taxas, Contribuições e Preços Públicos...............................R$ 11.000,00 Subunidade - 02 - ÁGUA POTÁVEL 17.512.0057.2.279 PAGAMENTO PESSOAL, ADICIONAIS E ENCARGOS SOCIAIS - DEM ÁGUA POTÁVEL 17.512.0057.2.279 3190.16.00 51 OUTRAS DESPESAS VARIÁVEIS - PESSOAL CIVIL Subunidade - 02 - ÁGUA POTÁVEL 17.512.0057.2.279 PAGAMENTO PESSOAL, ADICIONAIS E ENCARGOS SOCIAIS - DEM ÁGUA POTÁVEL 17.512.0057.2.279 3190.94.00 52 INDENIZAÇÕES E RESTITUIÇÕES TRABALHISTAS Subunidade - 02 - ÁGUA POTÁVEL 17.512.0057.2.283 MANUTENÇÃO - DEM ÁGUA POTÁVEL 17.512.0057.2.283 3390.39.00 57 OUTROS SERVIÇOS DE TERCEIROS €23 PESSOA JURÍDICA Subunidade - 03 - ÁGUA PLUVIAL 17.512.0058.2.281 PAGAMENTO PESSOAL, ADICIONAIS E ENCARGOS SOCIAIS - DEM ÁGUA PLUVIAL 17.512.0058.2.281 3190.11.00 65 VENCIMENTOS E VANTAGENS FIXAS €23 PESSOAL CIVIL Fonte: 1.753.00 - Recursos Provenientes de Taxas, Contribuições e Preços Públicos...............................R$ 45.000,00 Subunidade - 03 - ÁGUA PLUVIAL 17.512.0058.2.281 PAGAMENTO PESSOAL, ADICIONAIS E ENCARGOS SOCIAIS - DEM ÁGUA PLUVIAL 17.512.0058.2.281 3190.13.00 66 OBRIGAÇÕES PATRONAIS Fonte: 1.753.00 - Recursos Provenientes de Taxas, Contribuições e Preços Públicos...............................R$ 49.999,00 Subunidade - 03 - ÁGUA PLUVIAL 17.512.0058.2.281 PAGAMENTO PESSOAL, ADICIONAIS E ENCARGOS SOCIAIS - DEM ÁGUA PLUVIAL 17.512.0058.2.281 3190.16.00 67 OUTRAS DESPESAS VARIÁVEIS - PESSOAL CIVIL Fonte: 1.753.00 - Recursos Provenientes de Taxas, Contribuições e Preços Públicos...............................R$ 67.000,00 Subunidade - 03 - ÁGUA PLUVIAL 17.512.0058.2.281 PAGAMENTO PESSOAL, ADICIONAIS E ENCARGOS SOCIAIS - DEM ÁGUA PLUVIAL 17.512.0058.2.281 3191.13.00 69 OBRIGAÇÕES PATRONAIS Fonte: 1.753.00 - Recursos Provenientes de Taxas, Contribuições e Preços Públicos...............................R$ 7.000,00 Subunidade - 03 - ÁGUA PLUVIAL 17.512.0058.2.376 PAGAMENTO CARTÃO ALIMENTAÇÃO SERVIDOR MUNICIPAL - DEM ÁGUA PLUVIAL 17.512.0058.2.376 3390.46.00 74 AUXÍLIO-ALIMENTAÇÃO Subunidade - 04 - ESGOTO 17.512.0059.2.280 PAGAMENTO PESSOAL, ADICIONAIS E ENCARGOS SOCIAIS - DEM ESGOTO 17.512.0059.2.280 3190.13.00 80 OBRIGAÇÕES PATRONAIS Fonte: 1.753.00 - Recursos Provenientes de Taxas, Contribuições e Preços Públicos...............................R$ 99.999,00 Subunidade - 04 - ESGOTO 17.512.0059.2.280 PAGAMENTO PESSOAL, ADICIONAIS E ENCARGOS SOCIAIS - DEM ESGOTO 17.512.0059.2.280 3190.16.00 81 OUTRAS DESPESAS VARIÁVEIS - PESSOAL CIVIL Fonte: 1.753.00 - Recursos Provenientes de Taxas, Contribuições e Preços Públicos...............................R$ 63.000,00 Subunidade - 04 - ESGOTO 17.512.0059.2.280 PAGAMENTO PESSOAL, ADICIONAIS E ENCARGOS SOCIAIS - DEM ESGOTO 17.512.0059.2.280 3190.94.00 82 INDENIZAÇÕES E RESTITUIÇÕES TRABALHISTAS Subunidade - 04 - ESGOTO 17.512.0059.2.284 MANUTENÇÃO - DEM ESGOTO 17.512.0059.2.284 3390.39.00 87 OUTROS SERVIÇOS DE TERCEIROS €23 PESSOA JURÍDICA Subunidade - 04 - ESGOTO 17.512.0059.2.377 PAGAMENTO CARTÃO ALIMENTAÇÃO SERVIDOR MUNICIPAL - DEM ESGOTO 17.512.0059.2.377 3390.46.00 88 AUXÍLIO-ALIMENTAÇÃO Subunidade - 04 - ESGOTO 17.512.0059.1.147 AQUISIÇÃO VEÍCULOS, MÁQUINAS, EQUIPAMENTOS - DEM ESGOTO 17.512.0059.1.147 4490.52.00 92 EQUIPAMENTOS E MATERIAL PERMANENTE Fonte: 1.753.00 - Recursos Provenientes de Taxas, Contribuições e Preços Públicos...............................R$ 87.975,00 Subunidade - 05 - LIMPEZA URBANA 17.452.0044.2.231 CAPINA, ROÇAGEM, VARRIÇÃO DE LOGRADOUROS PÚBLICOS - DEM LIMPEZA URBANA 17.452.0044.2.231 3390.39.00 96 OUTROS SERVIÇOS DE TERCEIROS €23 PESSOA JURÍDICA Subunidade - 05 - LIMPEZA URBANA 17.452.0044.2.278 PAGAMENTO PESSOAL, ADICIONAL E ENCARGOS SOCIAIS - DEM LIMPEZA URBANA 17.452.0044.2.278 3190.11.00 99 VENCIMENTOS E VANTAGENS FIXAS €23 PESSOAL CIVIL Subunidade - 05 - LIMPEZA URBANA 17.452.0044.2.278 PAGAMENTO PESSOAL, ADICIONAL E ENCARGOS SOCIAIS - DEM LIMPEZA URBANA 17.452.0044.2.278 3190.13.00 100 OBRIGAÇÕES PATRONAIS Fonte: 1.753.00 - Recursos Provenientes de Taxas, Contribuições e Preços Públicos...............................R$ 62.000,00 Subunidade - 05 - LIMPEZA URBANA 17.452.0044.2.278 PAGAMENTO PESSOAL, ADICIONAL E ENCARGOS SOCIAIS - DEM LIMPEZA URBANA 17.452.0044.2.278 3190.16.00 101 OUTRAS DESPESAS VARIÁVEIS - PESSOAL CIVIL Fonte: 1.753.00 - Recursos Provenientes de Taxas, Contribuições e Preços Públicos...............................R$ 99.999,00 Subunidade - 05 - LIMPEZA URBANA 17.512.0044.2.379 PAGAMENTO CARTÃO ALIMENTAÇÃO SERVIDOR MUNICIPAL - DEM LIMPEZA URBANA 17.512.0044.2.379 3390.46.00 111 AUXÍLIO-ALIMENTAÇÃO Subunidade - 10 - MANEJO RESÍDUOS SÓLIDOS 17.452.0044.2.307 PAGAMENTO CARTÃO ALIMENTAÇÃO SERVIDOR MUNICIPAL - DEM MANEJO RESÍDUOS SÓLIDOS 17.452.0044.2.307 3390.46.00 120 AUXÍLIO-ALIMENTAÇÃO Fonte: 1.753.00 - Recursos Provenientes de Taxas, Contribuições e Preços Públicos...............................R$ 92.000,00 Subunidade - 10 - MANEJO RESÍDUOS SÓLIDOS 17.452.0044.2.605 PAGAMENTO PESSOAL, ADICIONAL E ENCARGOS SOCIAIS - DEM MANEJO RESÍDUOS SÓLIDOS 17.452.0044.2.605 3190.13.00 123 OBRIGAÇÕES PATRONAIS Fonte: 1.753.00 - Recursos Provenientes de Taxas, Contribuições e Preços Públicos...............................R$ 29.000,00 Subunidade - 10 - MANEJO RESÍDUOS SÓLIDOS 17.452.0044.2.605 PAGAMENTO PESSOAL, ADICIONAL E ENCARGOS SOCIAIS - DEM MANEJO RESÍDUOS SÓLIDOS 17.452.0044.2.605 3190.94.00 125 INDENIZAÇÕES E RESTITUIÇÕES TRABALHISTAS Subunidade - 10 - MANEJO RESÍDUOS SÓLIDOS 17.452.0044.2.606 MANUTENÇÃO - DEM MANEJO RESÍDUOS SÓLIDOS 17.452.0044.2.606 3390.39.00 130 OUTROS SERVIÇOS DE TERCEIROS €23 PESSOA JURÍDICA TOTAL REDUZIDO............................................. R$ 4.174.000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Os créditos das dotações constante desta lei poderão ser anulados ou suplementados caso necessário no decorrer do exercício financeiro de 2024.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 13 de maio de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.263, de 13 de maio de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07257",
+   "short": "Lei 7257/2025",
+   "title": "Lei nº 7.257, de 7 de maio de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8096",
+   "first_law": "lei-2025-07257",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-07",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8096/lei_7.257-25.pdf",
+     "sha256": "8d25c5d3a39cf56d4759c7a00eb184f1f9d2d2db6c2f4558a18b5a6365c36b8e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.257 /2025 \"Altera e acrescenta dispositivos da Lei Municipal nº 6.849/2023, que \"Institui a Semana de Segurança e Saúde nas Escolas da Rede Municipal de ensino\".\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º-Altera o Caput do artigo 1º da Lei Municipal nº 6.849/2023, que passa a vigorar com a seguinte redação:\n\"Art. 1º - Fica instituída a SEMANA DE SEGURANÇA e SAÚDE (CIPA) e de COMBATE ao ASSÉDIO (CIPA - A), nas Escolas da Rede Pública Municipal\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Fica acrescido o inciso V, ao artigo 2º da Lei Municipal nº 6.849/2023, com a seguinte redação:\n\"Art. 2º ..........................\nV - Combater situações de assédio e promover a conscientização sobre um ambiente escolar seguro e respeitoso\";\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 07 de maio de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.257, de 7 de maio de 2025; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07261",
+   "short": "Lei 7261/2025",
+   "title": "Lei nº 7.261, de 6 de maio de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8098",
+   "first_law": "lei-2025-07261",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-06",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8098/lei_7.261-25.pdf",
+     "sha256": "50f254d9a988ecfc70c9118c05e6a37ab609302bcb27a0de4ad7052f565cb8c6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.261 /2025 Autoriza o Município de Muriaé a firmar Convênio com a Associação Cultural e Promocional Maior Viola Caipira Do Mundo para realização do Festival de Outono\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica o Chefe do Poder Executivo Municipal, através da FUNDARTE - Fundação de Cultura e Artes de Muriaé, autorizado a firmar convênio com a ASSOCIACAO CULTURAL E PROMOCIONAL MAIOR VIOLA CAIPIRA DO MUNDO, associação privada, inscrita no CNPJ sob o n. 38.318.120/0001-04, com sede à Rua Danilo Amaro, n.º 40, Distrito de Boa Família, Muriaé/MG, CEP: 36.892-100, para transferência de recursos financeiros no valor de R$100.000,00 (cem mil reais) como custeio para realização do Projeto \"Festival de Outono\", com previsão de realização nos dias 08, 09, 10 e 11 de maio, no SESC Muriaé.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. As despesas decorrentes da implementação deste convênio correrão por conta de dotação orçamentária consignada no orçamento vigente.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 06 de maio de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.261, de 6 de maio de 2025; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07260",
+   "short": "Lei 7260/2025",
+   "title": "Lei nº 7.260, de 6 de maio de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8097",
+   "first_law": "lei-2025-07260",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-06",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8097/lei_7.260-25.pdf",
+     "sha256": "72a1fc1c5009d5596c09e93d72dc2395e99f819ab986de836d8b94d6ece42615",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.260 /2025 Autoriza o Município de Muriaé a firmar Convênio com Nacional Atlético para ampliação e fortalecimento do esporte e lazer\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica o Chefe do Poder Executivo Municipal autorizado a firmar convênio, por intermédio da FUNDARTE - Fundação de Cultura e Artes de Muriaé, com o NACIONAL ATLÉTICO CLUBE, associação privada com sede na BR-356, bairro Leblon, nesta cidade de Muriaé-MG, inscrita no CNPJ sob o nº 22.789.234/0001-00, visando à transferência de recursos financeiros no valor de R$ 100.000,00 (cem mil reais), destinados ao custeio de ações voltadas à ampliação e ao fortalecimento do esporte e do lazer no Município de Muriaé.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. As despesas decorrentes da implementação deste convênio correrão por conta de dotação orçamentária consignada no orçamento vigente.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 06 de maio de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.260, de 6 de maio de 2025; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07256",
+   "short": "Lei 7256/2025",
+   "title": "Lei nº 7.256, de 6 de maio de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8095",
+   "first_law": "lei-2025-07256",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-06",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8095/lei_7.256-25.pdf",
+     "sha256": "4bae12c4322509d6a53d3131011e902c9b82eed936eceef74fe0cde806b09c33",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.256 /2025 Dá denominação de Edson Clemente Pereira à Estrada que liga o Distrito de Belisário a Comunidade de São Domingos, nesta cidade de Muriaé\".\nO Prefeito de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º - Fica denominada de Edson Clemente Pereira a estrada que liga o Distrito de Belisário a Comunidade de São Domingos, zona rural do Município de Muriaé, conforme as coordenadas geográficas 20°56'55.0\"S 42°27'32.0\"W.\n.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 06 de maio de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.256, de 6 de maio de 2025; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07254",
+   "short": "Lei 7254/2025",
+   "title": "Lei nº 7.254, de 5 de maio de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8094",
+   "first_law": "lei-2025-07254",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-05",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8094/lei_7.254-25.pdf",
+     "sha256": "799a2f8e7d3c78d18c234b4d9b0ad5754392a1f6aaa89c856f003365ae2ef949",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.254 / 2025 \"Declara de Utilidade Pública a Associação Projeto Enézio.\"\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º- Fica declarada de Utilidade Pública a Asociação Projeto Enézio, pessoa jurídica de direito privado, sem fins lucrativos, inscrita no Cadastro Nacional de Pessoa Jurídica, sob o nº 52.997.235/0001-1.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º- Esta lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 05 de maio de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.254, de 5 de maio de 2025; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07248",
+   "short": "Lei 7248/2025",
+   "title": "Lei nº 7.248, de 5 de maio de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8091",
+   "first_law": "lei-2025-07248",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-05",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8091/lei_7.248-25.pdf",
+     "sha256": "fa93305ee8cbedbd2c715bd7380466a417a00c447aecf714c767b4a53d29151f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.248 / 2025 Institui no Calendário Oficial de eventos do Município de Muriaé - MG, a SEMANA MUNICIPAL DO LIXO ZERO, e dá outras providências.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica instituído no Calendário Oficial de Eventos do Município de Muriaé - MG, a SEMANA MUNICIPAL DO LIXO ZERO.\nParágrafo único. A \"SEMANA MUNICIPAL DO LIXO ZERO\" será celebrada, anualmente, na última semana do mês de outubro.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - A Semana Municipal do Lixo Zero será realizada, anualmente, como instrumento de política pública socioambiental e tem como objetivos:\nI - proporcionar ambientes para discussão e conscientização sobre a temática dos resíduos sólidos no município, envolvendo a sociedade civil organizada, poder público, iniciativa privada e população em geral;\nII - fomentar a economia solidaria e a inclusão social;\nIII - propor soluções para a redução, reutilização, reciclagem, compostagem e não geração de resíduos sólidos;\nIV - promover ações educativas e de conscientização sobre a temática;\nV - incentivar o consumo consciente;\nVI - realizar palestras, fóruns, debates, seminários, audiências públicas para esclarecimentos da população, propagandas publicitarias, distribuição de folhetos informativos e eventos em geral sobre a temática, bem como ações coletivas de limpeza em espaços públicos do município;\nVII - disseminar e proporcionar a produção científica e acadêmica.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - O Poder Executivo Municipal, através de órgão competente, será responsável pela organização da \"SEMANA MUNICIPAL DO LIXO ZERO\", estabelecendo as atividades e ações a serem desenvolvidas no evento.\nParágrafo único. É facultado o Poder Público convidar instituições, entidades e membros da sociedade civil organizada para participar da organização e realização do evento que trata a presente Lei.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - O Poder Executivo Municipal regulamentará a presente Lei, no que couber.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - Esta lei entra em vigor na data de sua publicação, mantidas inalteradas as demais disposições e revogadas as disposições em contrário.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 05 de maio de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.248, de 5 de maio de 2025; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07250",
+   "short": "Lei 7250/2025",
+   "title": "Lei nº 7.250, de 30 de abril de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8092",
+   "first_law": "lei-2025-07250",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-04-30",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8092/lei_7.250-25.pdf",
+     "sha256": "98c46b4cc7a2c8ddbaa9e34518e0b62d2e35621a61ad19ea134cbc34e7174e3c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.250/2025 Altera dispositivos na Lei Complementar n.º 5.441, de 21 de junho de 2017 e Lei Complementar n.º 5.915, de 02 de dezembro de 2019.\nO Prefeito de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica alterado o Art. 10, da Lei Complementar n.º 5.441, de 21 de junho de 2017, que passa a vigorar com a seguinte redação:\n\"Art. 10. O uso comercial compreende:\nI - Comércio Local: Atividades comerciais varejistas de atendimento local e recorrência diária; (em estabelecimento de pequeno porte, com até 250 m² (quinhentos metros quadrados), de área construída); à exceção de supermercados, quando a área poderá atingir 10.000m² (dez mil metros quadrados) e Farmácia e Padaria, quando a área poderá atingir 2.000 m² (dois mil metros quadrados).\nII - Comércio de Bairro: Atividades comerciais varejistas de atendimento ao nível de bairro e recorrência periódica regular em estabelecimentos de porte médio, com até 500 m² (quinhentos metros quadrados) de área construída, à exceção de supermercados, quando a área poderá atingir 10.000 m² (dez mil metros quadrados) e Farmácia e Padaria, quando a área poderá atingir 2.000 m² (dois mil metros quadrados).\nIII - omissis; e\nIV - omissis.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. Fica alterado o Art. 11, da Lei Complementar n.º 5.441, de 21 de junho de 2017, que passa a vigorar com a seguinte redação:\n\"Art. 11. O uso \"Serviço\" compreende as seguintes categorias:\nI - Serviço Local: Atividade de serviço ligadas ao atendimento ao nível local, em estabelecimentos de pequeno porte; (com até 250 m² (duzentos e cinquenta metros quadrados) de área construída); à exceção de academia, que poderá a atingir 2.000m² (dois mil metros quadrados), de área construída e Casas de Festas e Eventos que poderão atingir 1.000m² (mil metros quadrados).\nII - Serviço de Bairro: Atividade de serviço ligada ao atendimento ao nível de bairro, em estabelecimentos de porte médio; (com até 500 m² - quinhentos metros quadrados - de área construída); à exceção de academia, que poderá a atingir 2.000m² (dois mil metros quadrados), de área construída e Casas de Festas e Eventos que poderão atingir 1.000m² (mil metros quadrados).\nIII - omissis; e\nIV - omissis.\nParágrafo único. omissis\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Fica alterado o Art. 12, da Lei Complementar n.º 5.441, de 21 de junho de 2017, que passa a vigorar com a seguinte redação:\n\"Art. 12. O uso industrial compreende:\nI - Micro Indústria: Atividade de manufatura e transformação industrial, não poluente, conivente com as demais categorias de uso e com características de equipamentos e instalações compatíveis com área construída máxima de 300 m² (trezentos metros quadrados), à exceção de confecção de peças do vestuário em geral que poderá atingir 2.000m² (dois mil metros quadrados)\nII - Indústria de Pequeno Porte: Atividade de manufatura e transformação industrial, não poluente, conivente com as demais categorias de uso e com características de instalações e equipamentos compatíveis com a segurança de pessoas e bens, em edificações com área construída máxima de 500 m² (quinhentos metros quadrados), à exceção de confecção de peças do vestuário em geral que poderá atingir 2.000m² (dois mil metros quadrados)\nIII - Indústria de Médio Porte: Atividade de manufatura e transformação industrial, não poluente, compatível com outras categorias de uso, em edificações com até 2.000 m² (dois mil metros quadrados) de área construída; e\nIV - omissis.\n§1º. omissis.\n§2º. omissis.\"\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. Fica alterado o Art. 28, da Lei Complementar n.º 5.915, de 02 de dezembro de 2019, que passa a vigorar com a seguinte redação:\n\"Art. 28. O COMUPLAN contará com membros titulares e seus respectivos suplentes, conforme a seguinte:\nI - Como membro nato, o Secretário Municipal de Obras Públicas e Urbanismo e, como seu suplente, servidor desta Secretaria, por ele indicado ou das Secretarias que vierem a lhe substituir;\nII - 01 (um) representante do Poder Executivo Municipal, indicado pela Secretaria Municipal de Meio Ambiente e Sustentabilidade e seu respectivo suplente;\nIII - 02 (dois) representantes do Poder Executivo Municipal, indicados pela Secretaria Municipal de Obras Públicas e Urbanismo, ou outra que vier a lhe substituir, e seus respectivos suplentes;\nIV - 02 (dois) representantes do Poder Executivo Municipal, indicados pela Secretaria Municipal de Desenvolvimento Econômico e Inovação Social, ou outra que vier a lhe substituir, e seus respectivos suplentes;\nV - 01 (um) representante do Poder Executivo Municipal, indicado pela FUNDARTE, e seu respectivo suplente;\nVI - 02 (dois) representantes do Poder Executivo Municipal, indicados pelo DEMSUR, e seus respectivos suplentes;\nVII - 01 (um) representante do Poder Executivo Municipal, indicado pela Secretaria Municipal de Saúde e Sustentabilidade e seu respectivo suplente;\nVIII - 01 (um) representante do Setor Técnico, indicado pela Associação Muriaeense de Engenheiros e Arquitetos - AMEA, e seu respectivo suplente;\nIX - 01 (um) representante do Setor Técnico, indicado pela Conselho Regional de Engenharia e Agronomia - CREA, e seu respectivo suplente/\nX - 01 (um) representante do Setor Técnico, indicado pela Conselho de Arquitetura e Urbanismo de Minas Gerais - CAU/MG, e seu respectivo suplente;\nXI - 01 (um) representante do Setor Técnico, indicado pela 36ª Subseção da Ordem dos Advogados do Brasil, e seu respectivo suplente;\nXII - 01 (um) representante do Setor Empresarial, indicado pela Câmara dos Dirigentes Lojistas de Muriaé - CDL, e seu respectivo suplente;\nXIII - 01 (um) representante da Sociedade Civil, indicado pelas Instituições de Ensino Superior da Região que possuírem parceria com o Município de Muriaé, e seu respectivo suplente;\nXIV - 04 (quatro) representantes do Setor Popular, indicados por entidade representativa das Associações dos Bairros de Muriaé, e seus respectivos suplentes;\nXV - 01 (um) representante do Corpo de Bombeiros Militar, indicado pelo Batalhão, e seu respectivo suplemente;\nXVI - 01 (um) representante da Defesa Civil de Muriaé, indicado pelo Executivo Municipal, e seu respectivo suplemente;\nXVII - 01 (um) representante do DEMUTTRAN - Departamento Municipal de Transporte e Trânsito, indicado pelo Executivo Municipal e seu respectivo suplente;\nXVIII - 01 (um) representante do Setor Técnico, indicado pela Associação dos Arquitetos e Urbanistas da Microrregião de Muriaé - AAUMM, e seu respectivo suplente.\"\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º. Fica alterado o Art. 169, da Lei Complementar n.º 5.915, de 02 de dezembro de 2019, que passa a vigorar com a seguinte redação:\n\"Art. 169. Os empreendimentos que obrigatoriamente deverão apresentar o EIV à municipalidade são:\nI - Residenciais, comerciais ou de uso misto, que possuam mais de 125 unidades autônomas ou com área igual ou superior a 10.000 m², escolhendo-se o critério mais restritivo;\nII - Parcelamentos do solo que resultem em mais de 200 lotes para fins urbanos, ou que obtiveram a alteração de uso por meio do instrumento Outorga Onerosa de Alteração de Uso do Solo;\nIII - Edificações ou equipamentos com capacidade para reunir mais de 500 pessoas simultaneamente;\nIV - Quaisquer atividades de comércio e serviços com área de terreno superior a 4.000m²;\nV - Indústrias, ou loteamentos com fins industriais, de qualquer área;\nVI - Aqueles sujeitos ao EIA, sendo esses condicionados pela legislação ambiental;\nVII - Que possuam guarda de veículos com mais de 50 vagas de garagem;\nVIII - Causadores de modificações estruturais no sistema viário, segundo indicação do DEMUTTRAN; e\nIX - Equipamentos urbanos, a saber:\na) Aterros Sanitários e Usinas de Reciclagem;\nb) Cemitérios e Necrotérios;\nc) Matadouros e Abatedouros;\nd) Presídios, Aquartelamentos, Corpo de Bombeiros;\ne) Terminais Rodoviários, Ferroviários e Aeroviários;\nf) Terminais de Carga;\ng) Hospitais; e\nh) Escolas, Teatros e Ginásios Esportivos.\n§1º. Fica a critério do COMUPLAN a exigência de EIV para os usos não apresentados no caput.\n§2º. Poderá o COMUPLAN dispensar a exigência do EIV para os casos em que julgar necessário.\"\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º. Fica alterado o caput Art. 170, da Lei Complementar n.º 5.915, de 02 de dezembro de 2019, que passa a vigorar com a seguinte redação:\n\"Art. 170. O EIV deverá ser apresentado à Secretaria Municipal de Obras Públicas e Urbanismo, sendo uma cópia impressa e uma cópia digital.\"\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º. Fica alterado o Art. 172, da Lei Complementar n.º 5.915, de 02 de dezembro de 2019, que passa a vigorar com a seguinte redação:\n\"Art. 172. O EIV deverá conter, no mínimo:\nI - Caracterização do imóvel:\na) Zoneamento e parâmetros urbanísticos permitidos e os que serão adotados;\nb) Topografia e caracterização geológica do solo na área do empreendimento, indicando áreas com inaptidão para o uso em função de declividades acentuadas, ou outros fatores; e\nc) Caracterização do meio ambiente na área do empreendimento, incluindo, se houver:\nflora e fauna, restrições ambientais, proximidade com Unidades de Conservação, rios, nascentes e cursos d`água, indicando as respectivas APPs.\nII - Caracterização do empreendimento;\na) Quadro de dimensionamento, contendo área total do terreno, área total prevista a ser construída, área institucional, área do sistema viário, área das faixas não edificáveis, áreas verdes e de preservação e respectivos percentuais; e\nb) População atendida com as características e quantidades.\"\nIII - Fases de implantação e operação, contendo:\na) Horário previsto de funcionamento/uso;\nb) Área de carga e descarga;\nc) Etapas da implantação do empreendimento, com detalhamento de movimentações de terra previstas, se houver; e\nd) Existência de áreas de interesse paisagístico, histórico, cultural, arquitetônico e/ou natural na área do empreendimento, sua caracterização e como se inserem no empreendimento;\nIV - Soluções para saneamento ambiental do empreendimento, incluindo desenhos, plantas, mapas, croquis de esclarecimento e identificação para caracterização e dimensionamento do:\na) Sistema de drenagem pluvial;\nb) Sistema de coleta e tratamento de esgotamento sanitário;\nc) Sistema de coleta, transporte e disposição de resíduos sólidos domiciliares, resíduos de construção civil e de poda de árvores, entre outros; e\nd) Sistema de abastecimento de água.\nV - Caracterização da AEI:\na) Equipamentos e serviços públicos existentes, com identificação em planta;\nb) Disponibilidade de transporte coletivo e sua caracterização, com identificação dos logradouros atendidos em planta;\nc) Zoneamento e principais usos, identificados também em planta;\nd) Redes de abastecimento público;\ne) Infraestrutura viária, regional e local, e sua caracterização, com destaque para os principais acessos ao empreendimento; e\nf) Caracterização do meio ambiente na área do entorno imediato, incluindo, se houver:\nflora e fauna, restrições ambientais, proximidade com Unidades de Conservação, rios, nascentes e cursos d'água, indicando as respectivas APPS.\nVI - Matriz de avaliação dos impactos positivos e negativos potencialmente gerados no bairro e no Município pelo empreendimento, que deverão englobar:\na) Impactos físicos;\nb) Impactos ambientais;\nc) Impactos socioeconômicos (população residente e instalada na AEI);\nd) Localização do impacto;\ne) Momento de incidência (implantação ou operação);\nf) Duração do impacto; e\ng) Indicação do tipo de impacto (positivo ou negativo).\nVII - Demais aspectos de análise:\na) Poluição sonora, atmosférica e hídrica geradas durante a implantação e operação do empreendimento;\nb) Vibração gerada durante a implantação e operação do empreendimento;\nc) Periculosidade: gerada durante a implantação e operação do empreendimento; e\nd) Riscos ambientais gerados durante a implantação e operação do empreendimento.\nVIII - Ações de prevenção, mitigação e/ou compensação dos impactos negativos, indicando:\na) Compromissos do empreendedor, com prazos de implantação; e\nb) Sugestões para o Poder Público.\nIX - Documento de responsabilidade técnica de execução do estudo, expedida por órgão de classe, e demais informações que contribuam para a leitura rápida e clara do trabalho, incluindo cópias de documentos, pareceres e aprovações de órgãos públicos e/ou concessionárias.\"\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º. Fica alterado o caput do Art. 173, da Lei Complementar n.º 5.915, de 02 de dezembro de 2019, que passa a vigorar com a seguinte redação:\n\"Art. 173. A avaliação é de responsabilidade da Secretaria Municipal de Obras Públicas e Urbanismo cuja devolutiva deve constar.\"\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º. Fica alterado o caput do Art. 174, da Lei Complementar n.º 5.915, de 02 de dezembro de 2019, que passa a vigorar com a seguinte redação:\n\"Art. 174. De posse do parecer da Secretaria Municipal de Obras Públicas e Urbanismo, e demais pareceres, caso existam, o COMUPLAN deve emitir o parecer final, que pode ser.\"\n"
+      },
+      "art-0010": {
+       "label": "Art. 10º",
+       "kind": "article",
+       "text": "Art. 10º. Fica criado o Item 314-B, Atividade: Casas de Festas e Eventos, com permissividade Local, Bairro e Principal, no Anexo V - Discriminação das Categorias de Uso, da Lei Complementar n.º 5.441, de 21 de junho de 2017.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11º",
+       "kind": "article",
+       "text": "Art. 11º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 30 de abril de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.250, de 30 de abril de 2025; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07255",
+   "short": "Lei 7255/2025",
+   "title": "Lei nº 7.255, de 29 de abril de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8088",
+   "first_law": "lei-2025-07255",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-04-30",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8088/lei_7.255-25.pdf",
+     "sha256": "fea93f7e6cbbc2465a987e5a1daf98407fc4b03dca06b6cbde39abbef411da1b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei nº 7.255 /2025 \"Acrescenta ação às Metas Físicas da Lei nº 6.290 de 09 de dezembro de 2021, Plano Plurianual do Município de Muriaé\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal, autorizado a acrescentar às Metas Físicas da Lei 6.290 os seguintes projetos:\nPROGRAMA: 0040 - MÉDIA E ALTA COMPLEXIDADE HOSPITALAR E AMBULATORIAL\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 29 de abril de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.255, de 29 de abril de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07253",
+   "short": "Lei 7253/2025",
+   "title": "Lei nº 7.253, de 29 de abril de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8087",
+   "first_law": "lei-2025-07253",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-04-30",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8087/lei_7.253-25.pdf",
+     "sha256": "6d57de74c4c4287dfda5368bf521e17069535faa09b1e4b3571c75174129b67b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei nº 7.253 /2025 \"Acrescenta dispositivo à Lei Municipal nº 7.007 de 26 de junho de 2024\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - O Anexo III da Lei nº 7.007/2024, fica acrescido da seguinte alteração SAÚDE Projeto Atividade: 2.582 - PROJETO AQUISIÇÃO DE FANTASIA DO ZÉ GOTINHA - RES.\n9842/24\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 29 de abril de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.253, de 29 de abril de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07252",
+   "short": "Lei 7252/2025",
+   "title": "Lei nº 7.252, de 29 de abril de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8086",
+   "first_law": "lei-2025-07252",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-04-30",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8086/lei_7.252-25.pdf",
+     "sha256": "e56ab381af86520b235103c5dcbc7e1b1f057f00d1e83cd651b04af726dd7021",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.252 /2025 \"Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Especial na Lei Orçamentária nº 7.151, de 06 de dezembro de 2024\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Chefe do Poder Executivo Municipal autorizado a proceder, por ato próprio, a abertura de Crédito Adicional Especial, conforme art. 41, inciso II, da Lei nº 4.320/64, na importância de R$ 497.000,00 (quatrocentos e noventa e sete mil reais), conforme especificação abaixo.\n02 - EXECUTIVO 06 - SECRETARIA MUNICIPAL DE SAÚDE 01 - FMS - FUNDO MUNICIPAL DE SAÚDE - VINCULADOS 10.305.0040.2.582 PROJETO AQUISIÇÃO DE FANTASIA DO ZÉ GOTINHA - RES. 9842/24 3390.30.00 MATERIAL DE CONSUMO 2.621.99 Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual R$ 7.000,00 ______________________________________________________________ TOTAL R$ 7.000,00 02 - EXECUTIVO 06 - SECRETARIA MUNICIPAL DE SAÚDE 02 - FMS - FUNDO MUNICIPAL DE SAÚDE - RP 10.122.0001.2.109 MANUTENÇÃO DAS ATIVIDADES DA SECRETARIA 3190.91.00 SENTENÇAS JUDICIAIS 1.500.95 Rec destinados à Ações e Serviços Públicos de Saúde R$ 460.000,00 _____________________________________________________________ TOTAL R$ 460.000,00 02 - EXECUTIVO 01 - GABINETE DO PREFEITO 01 - ADMINISTRATIVO 04.122.0001.2.002 PAGAMENTO DE PESSOAL E ENCARGOS SOCIAIS 3390.96.00 RESSARCIMENTO DE DESPESAS DE PESSOAL REQUISITADO 1.500.99 - Recursos não Vinculados de Impostos R$ 30.000,00 ______________________________________________________________ TOTAL R$ 30.000,00 ______________________________________________________________ TOTAL GERAL R$ 497.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para o atendimento do crédito transcrito no artigo anterior deste ato, fica igualmente a Chefia do Poder Executivo Municipal, conforme art. 43, § 1º, inciso III, da Lei 4.320/64, autorizada a utilizar como recursos aqueles provenientes de anulação, parcial ou total, das seguintes dotações orçamentárias:\n02 - EXECUTIVO 06 - SECRETARIA MUNICIPAL DE SAÚDE 02 - FMS - FUNDO MUNICIPAL DE SAÚDE - RP 10.302.0040.2.705 ASSISTÊNCIA MÉDICA DE RETAGUARDA DA URGÊNCIA E EMERGÊNCIA 3350.43.00 1067 SUBVENÇÕES SOCIAIS 1.500.95 Rec destinados à Ações e Serviços Públicos de Saúde R$ 460.000,00 ______________________________________________________________ TOTAL R$ 460.000,00 02 - EXECUTIVO 01 - GABINETE DO PREFEITO 01 - ADMINISTRATIVO 04.122.0001.2.002 PAGAMENTO DE PESSOAL E ENCARGOS SOCIAIS 3190.11.00 29 VENCIMENTOS E VANTAGENS FIXAS - PESSOAL CIVIL 1.500.99 - Recursos não Vinculados de Impostos R$ 30.000,00 _____________________________________________________________ TOTAL R$ 30.000,00 ______________________________________________________________ TOTAL GERAL R$ 490.000,00\nParágrafo Único - Fica igualmente a Chefia do Poder Executivo Municipal, autorizada a utilizar como recursos aqueles provenientes de Superávit Financeiro, no valor de R$ 7.000,00 (sete mil reais) na conta do Banco do Brasil 001.0286-0.82180-2, conforme art. 43, § 1º, inciso I da Lei 4.320/64.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os créditos das dotações constantes desta lei poderão ser anulados ou suplementados, caso necessário, no decorrer do exercício financeiro de 2025.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 29 de abril de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.252, de 29 de abril de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07249",
+   "short": "Lei 7249/2025",
+   "title": "Lei nº 7.249, de 29 de abril de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8085",
+   "first_law": "lei-2025-07249",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-04-30",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8085/lei_7.249-25.pdf",
+     "sha256": "7fcf3e87e9f3616f863f62f60d008aa0931005ad4997828b9b95aa4a88a06c08",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.249 / 2025 \"Dá denominação aos Centros de Referência de Assistência Social (CRAS) localizados no Município de Muriaé e dá outras providências.\"\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica oficializado e denominado de \"Centro de Referência de Assistência Social - CRAS São Joaquim\" o Centro de Referência de Assistência Social - CRAS localizado no Bairro São Joaquim, no Município de Muriaé, Estado de Minas Gerais.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. Fica oficializado e denominado de \"Centro de Referência de Assistência Social - CRAS Profª Ionyr Bastos Dias\" o Centro de Referência de Assistência Social - CRAS localizado no Bairro Santa Terezinha, no Município de Muriaé, Estado de Minas Gerais.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Fica oficializado e denominado de \"Centro de Referência de Assistência Social - CRAS Dr. Lenine Brum Junqueira Passos\" o Centro de Referência de Assistência Social - CRAS localizado no Distrito de Itamuri, no Município de Muriaé, Estado de Minas Gerais.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. Fica oficializado e denominado de \"Centro de Referência de Assistência Social - CRAS Dom Delfim\" o Centro de Referência de Assistência Social - CRAS localizado no Bairro Barra, no Município de Muriaé, Estado de Minas Gerais.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º. Fica oficializado e denominado de \"Centro de Referência de Assistência Social - CRAS Vermelho\" o Centro de Referência de Assistência Social - CRAS localizado no Distrito de Vermelho, no Município de Muriaé, Estado de Minas Gerais.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 29 de abril de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.249, de 29 de abril de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07245",
+   "short": "Lei 7245/2025",
+   "title": "Lei nº 7.245, de 29 de abril de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8084",
+   "first_law": "lei-2025-07245",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-04-30",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8084/lei_7.245-25.pdf",
+     "sha256": "aed9f2007a3dfc50c8a582c2162665c056f21c75faf181ea94ff6d1ca44e7c3d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.245/2025 \"Altera a Lei nº 5.953/2020, Dispõe sobre a proibição da venda, queima, soltura, manuseio, transporte e o uso de fogos de artifício e artefatos pirotécnicos acima de 70 decibéis, tecnicamente classificados como fogos de tiro, no município de Muriaé e dá outras providências.\"\nO Prefeito Municipal de Muriaé, Faço saber que a Câmara Municipal aprovou, e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A Ementa da Lei 5.953/2020, passará a ter a seguinte redação:\n\"Dispõe sobre a proibição venda, queima, soltura e manuseio de fogos de artifício e artefatos pirotécnicos acima de 70 decibéis, tecnicamente classificados como \"fogos de tiro\" no município de Muriaé e dá outras providências.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O artigo 1º \"caput\" e em seu § 2º da Lei nº 5.953/2020, passará a ter a seguinte redação:\n\"Art. 1º São proibidos no Município de Muriaé, a VENDA, queima, soltura, manuseio, o fornecimento, a manutenção em depósito e o uso de fogos de artifício de estampido e de quaisquer artefatos pirotécnicos que produzam estampidos. …\n§ 2º Esta Lei não se aplica aos fogos de artifício de estampido e de quaisquer artefatos pirotécnicos cujo efeito principal esperado, seja o visual, e que produzam níveis máximos de pressão sonora de até 70 dB (setenta decibéis).\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Artigo 3º \"caput\", e seu parágrafo único, da Lei nº 5.953/2020, passará a ter a seguinte redação:\n\"Art 2º O poder executivo regulamentará a presente lei no que couber.\nParágrafo único. A regulamentação da lei a que se refere o caput ocorrerá no prazo máximo de 60 (sessenta) dias a contar da data de sua publicação.\"\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 29 de abril de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.245, de 29 de abril de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07244",
+   "short": "Lei 7244/2025",
+   "title": "Lei nº 7.244, de 22 de abril de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8080",
+   "first_law": "lei-2025-07244",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-04-23",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8080/lei_7.244-25.pdf",
+     "sha256": "b947b56c9145da7cc05e24c89da91417d668f28d4fcfaa9c529f43daf09509a8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.244/2025 Institui a Semana Municipal dos Avós no Município de Muriaé e dá outras providências.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída, no município de Muriaé, a Semana Municipal dos Avós, a ser comemorada anualmente, na última semana do mês de julho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O objetivo deste projeto é promover o reconhecimento, a valorização e o respeito aos avós, destacando a importância do papel dos avós nas famílias e na sociedade, além de promover o fortalecimento dos laços familiares intergeracionais, pelo dia dos avós, comemorado sempre em 26 de julho.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Durante a Semana Municipal dos Avós, o Poder Público municipal poderá promover, em parceria com a sociedade civil, ações voltadas para:\nI - Conscientizar a população sobre a importância dos avós na formação e no fortalecimento dos vínculos familiares;\nII - Valorizar o papel dos avós como transmissores de cultura, conhecimentos e valores, desempenhando um papel crucial no desenvolvimento emocional e educacional das novas gerações;\nIII - Incentivar a convivência intergeracional, promovendo a integração entre avós e netos, além de outras faixas etárias da sociedade;\nIV - Garantir e divulgar os direitos dos avós, especialmente no que tange à convivência familiar, à saúde, à educação e ao bem-estar social;\nV - Promover o respeito à experiência de vida e ao legado dos avós, incentivando o reconhecimento público de sua contribuição para o fortalecimento da sociedade e das famílias.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Poder Executivo regulamentará a presente Lei no que for necessário para sua implementação.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 22 de abril de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.244, de 22 de abril de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07243",
+   "short": "Lei 7243/2025",
+   "title": "Lei nº 7.243, de 22 de abril de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8079",
+   "first_law": "lei-2025-07243",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-04-23",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8079/lei_7.243-25.pdf",
+     "sha256": "e3c1b355398d05abf17e944b65d14be821684cccd286eb26313ffeb243ef5d85",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.243/2025 INSTITUI O DIA MUNICIPAL DO HIP HOP E A SEMANA MUNICIPAL DO HIP HOP NO MUNICÍPIO DE MURIAÉ E DÁ OUTRAS PROVIDÊNCIAS.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído o dia Municipal do Hip Hop e a Semana Municipal do Hip Hop, a ser comemorada anualmente na semana do dia 12 de Novembro, em alusão ao primeiro grande evento de Hip Hop no Brasil, o \"Festival de Hip Hop\", em São Paulo. Esse evento foi essencial para consolidar o movimento e a cultura Hip Hop no país. Além disso, a data marca a primeira vez em que o Rap, break dance, graffiti e o DJ foram amplamente apresentados ao público brasileiro.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Durante essa semana, serão realizadas atividades culturais e educativas voltadas para a valorização do movimento Hip Hop, envolvendo a participação de:\nI - Escolas da rede municipal e estadual públicas e privadas;\nII - Prefeitura Municipal de Muriaé;\nIII - Secretarias municipais de Educação, saúde, Desenvolvimento Social, Direitos Humanos e demais dispositivos vinculados ao poder executivo;\nIV - Fundação de Cultura e Artes de Muriaé (FUNDARTE);\nV - Departamento Municipal de Saneamento Urbano (DEMSUR);\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As atividades promovidas durante a Semana Municipal do Hip Hop poderão incluir, entre outras:\nI - Palestras e debates sobre a história e a influência do Hip Hop na sociedade;\nII - Oficinas de MC (rima e composição), DJ (discotecagem e produção musical), Break dance e Grafite;\nIII - Apresentações artísticas e batalhas de rima entre jovens talentos locais;\nIV - Murais de grafite para revitalização de espaços públicos e como intervenção ambiental;\nV - Roda de conversa com artistas e agentes culturais locais;\nVI - Mostra audiovisual sobre o Hip Hop e suas influências sociais;\nVII - Intervenções culturais em espaços públicos e escolares;\nVIII - Atividades que promovam a inclusão social por meio da cultura Hip Hop;\nIX - Ações educativas sobre direitos humanos e cidadania vinculadas ao movimento Hip Hop.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A Prefeitura Municipal de Muriaé, por meio de suas secretarias e autarquias competentes, poderá firmar parcerias com entidades, organizações culturais, artistas independentes e coletivos para a realização das atividades previstas nesta Lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 22 de abril de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.243, de 22 de abril de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07242",
+   "short": "Lei 7242/2025",
+   "title": "Lei nº 7.242, de 9 de abril de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8072",
+   "first_law": "lei-2025-07242",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-04-09",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8072/lei_no_7.242_de_2025_dia_da_mae_atipica_1.pdf",
+     "sha256": "ac7dde3ffb5caac42ef557e298f42a42744f66d742173e7e356d8ee7aebddb03",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.242/2025 INSTITUI O DIA DA MÃE ATÍPICA, NO MUNICÍPIO DE MURIAÉ.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica instituído o Dia da Mãe Atípica, no Município de Muriaé, a ser comemorado, anualmente, em 30 de novembro.\nParágrafo único. Para fins desta Lei, considera-se mãe atípica, conforme redação do §1º, do artigo 1º da Lei 7.105/2024.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. O Dia da Mãe Atípica tem como propósito celebrar e honrar as mães que enfrentam desafios extraordinários na criação de seus filhos, incluídos aqueles com deficiências, transtornos ou condições de saúde atípicas.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Anualmente, na semana do dia 30 de novembro, poderão ser promovidas atividades e iniciativas que visem a valorização, apoio e inclusão das mães atípicas, utilizando de diretriz a Lei 7.105/2024, o programa \"Cuidando de Quem Cuida\".\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º. O Poder Executivo regulamentará esta Lei, no que couber.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 09 de abril de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.242, de 9 de abril de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07229",
+   "short": "Lei 7229/2025",
+   "title": "Lei nº 7.229, de 4 de abril de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8066",
+   "first_law": "lei-2025-07229",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-04-08",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8066/lei_no_7.229_de_2025_-_institui_a_semana_municipal_do_meio_ambiente.pdf",
+     "sha256": "804df4eeb14bd500a9bb822f95f217a995783cb02e1c93602423c53aaa0169f2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.229 /2025 INSTITUI A SEMANA MUNICIPAL DO MEIO AMBIENTE NO MUNICÍPIO DE MURIAÉ E DÁ OUTRAS PROVIDÊNCIAS.\nO Prefeito de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica instituída a Semana Municipal do Meio Ambiente no Município de Muriaé, a ser comemorada anualmente na primeira semana do mês de junho, em consonância com o Dia Mundial do Meio Ambiente, celebrado em 5 de junho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. A Semana Municipal do Meio Ambiente tem como objetivo promover a conscientização ambiental e incentivar a participação ativa da população na preservação e recuperação dos recursos naturais do município.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Durante a Semana Municipal do Meio Ambiente, poderão ser realizadas atividades educativas, culturais e práticas ambientais, incluindo, entre outras:\nI - Palestras, seminários, debates sobre temas ambientais;\nII - Campanhas de conscientização sobre educação ambiental e bem-estar animal, envolvendo escolas, a comunidade, os Centros de Referência de Assistência Social (CRAS) e demais equipamentos públicos vinculados à Prefeitura de Muriaé;\nIII - Plantio de árvores, recuperação de áreas degradadas e proteção de Minas e nascentes.\nIV - Exposições e feiras de sustentabilidade;\nV - Mutirões de limpeza em áreas públicas e cursos d'água;\nVI - Incentivo à coleta seletiva e reciclagem;\nVII - Premiações para projetos e iniciativas voltadas à preservação ambiental.\nVIII - Eventos científicos de temática ambiental, como congressos, seminários e encontros;\nIX - Parcerias com universidades, institutos de pesquisa e organizações ambientais para desenvolvimento de projetos educativos e científicos.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. O Poder Executivo poderá firmar parcerias com instituições de ensino, organizações não governamentais, cooperativas, empresas privadas e demais entidades interessadas na realização das atividades previstas nesta Lei, sendo alguma delas:\nI - Secretaria Municipal de Meio Ambiente e Sustentabilidade e demais secretarias vinculadas a prefeitura de Muriaé;\nII - Instituições de ensino públicas e privadas;\nIII - Conselho Municipal de Defesa do Meio Ambiente (CODEMA);\nIV - ONGs e coletivos ambientais;\nV - Cooperativas que atuam no município de Muriaé;\nVI - Fundação de Cultura e Arte de Muriaé (FUNDARTE), para contribuir com atividades culturais e artísticas voltadas à educação ambiental;\nVII - Departamento de saneamento urbano de Muriaé (DEMSUR).\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º. As despesas decorrentes da execução desta Lei correrão por conta das dotações orçamentárias próprias, podendo ser suplementadas, se necessário.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 04 de abril de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.229, de 4 de abril de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07228",
+   "short": "Lei 7228/2025",
+   "title": "Lei nº 7.228, de 4 de abril de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8065",
+   "first_law": "lei-2025-07228",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-04-08",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8065/lei_no_7.228_de_2025_declara_utilidade_publica_associacao_santa_lucia_e_sao_tome_-_pdf.pdf",
+     "sha256": "bb3e7c5fb5fc98fb8b3ec549c105499a9489c992852dfb412fd8300114667155",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.228 /2025 \"Declara de Utilidade Pública a Associação dos Produtores Rurais de Santa Lúcia e São Tomé\" O Prefeito de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica declarada de Utilidade Pública a Associação dos Produtores Rurais de Santa Lúcia e São Tomé, pessoa jurídica de direito privado, sem fins lucrativos, inscrita no Cadastro Nacional de Pessoa Jurídica, sob o nº 53.461.490/0001-90.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 04 de abril de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.228, de 4 de abril de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07236",
+   "short": "Lei 7236/2025",
+   "title": "Lei nº 7.236, de 2 de abril de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8064",
+   "first_law": "lei-2025-07236",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-04-03",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8064/lei_no_7.236-2025_-_ldo-_r_714.78219_-_assinado_1.pdf",
+     "sha256": "a26a6c2965f5792c8e56822fc71b2a51b974312f147aebb86602298568364369",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.236 /2025 \"Acrescenta dispositivo à Lei Municipal nº 7.007 de 26 de junho de 2024\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - O Anexo III da Lei nº 7.007/2024, fica acrescido da seguinte alteração SAÚDE Projeto Atividade: 2.581 - PROGRAMA SAÚDE NA ESCOLA (PSE) - PORT.\n5608/24\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 02 de abril de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.236, de 2 de abril de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07235",
+   "short": "Lei 7235/2025",
+   "title": "Lei nº 7.235, de 2 de abril de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8063",
+   "first_law": "lei-2025-07235",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-04-03",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8063/lei_no_7.235-2025_-_ppa__-_r_714.78219_-_assinado.pdf",
+     "sha256": "101107a31f393659721df988156710ea00597fa44467369cfe0d6ab0efdafd89",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.235 /2025 \"Acrescenta ação às Metas Físicas da Lei nº 6.290 de 09 de dezembro de 2021, Plano Plurianual do Município de Muriaé\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal, autorizado a acrescentar às Metas Físicas da Lei 6.290 os seguintes projetos:\nPROGRAMA: 0037 - ATENÇÃO BÁSICA DE SAÚDE\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 02 de abril de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.235, de 2 de abril de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07232",
+   "short": "Lei 7232/2025",
+   "title": "Lei nº 7.232, de 2 de abril de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8061",
+   "first_law": "lei-2025-07232",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-04-03",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8061/lei_no_7.232-2025_-_ldo_-_r_327.42186_-_assinado.pdf",
+     "sha256": "e35c20146ae73c57f3f9983cba8241580c095b10f2db22bf041f68566341286e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.232 /2025 \"Acrescenta dispositivo à Lei Municipal nº 7.007 de 26 de junho de 2024\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - O Anexo III da Lei nº 7.007/2024, fica acrescido da seguinte alteração DIREITOS HUMANOS Projeto Atividade: 2.579 - FUNDO MUNICIPAL DOS DIREITOS DA CRIANÇA E DO ADOLESCENTE Projeto Atividade: 2.580 - FUNDO MUNICIPAL DE ASSISTÊNCIA AO IDOSO\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 02 de abril de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.232, de 2 de abril de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07231",
+   "short": "Lei 7231/2025",
+   "title": "Lei nº 7.231, de 2 de abril de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8060",
+   "first_law": "lei-2025-07231",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-04-03",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8060/lei_no_7.231-2025_-_ppa_-_r_327.42186_-_assinado.pdf",
+     "sha256": "6e4713ee228d97c14cee9db353aeffa5c573b6479cf75c0362d369f8fab90662",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.231 /2025 \"Acrescenta ação às Metas Físicas da Lei nº 6.290 de 09 de dezembro de 2021, Plano Plurianual do Município de Muriaé\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal, autorizado a acrescentar às Metas Físicas da Lei 6.290 os seguintes projetos:\nPROGRAMA: 0126 - PROMOÇAO DA CIDADANIA E VALORIZAÇAO DA DIVERSIDADE\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 02 de abril de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.231, de 2 de abril de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
