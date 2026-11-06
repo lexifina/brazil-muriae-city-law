@@ -1,0 +1,2093 @@
+{
+ "country": {
+  "code": "BR-MG-MURIAE",
+  "name": "Muriaé",
+  "slug": "brazil-muriae-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Muriaé (SAPL)",
+   "email": "sapl@muriae.mg.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Muriaé, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.muriae.mg.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Muriaé, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.muriae.mg.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Câmara Municipal de Muriaé, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.muriae.mg.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "38 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2025-07187": {
+   "label": "Lei nº 7.187, de 11 de fevereiro de 2025",
+   "title": "\"Acrescenta dispositivo à Lei Municipal nº 7.007 de 26 de junho de 2024\"",
+   "kind": "law",
+   "enacted": "2025-02-11",
+   "published": "2025-02-12",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8003",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07186": {
+   "label": "Lei nº 7.186, de 11 de fevereiro de 2025",
+   "title": "Acrescenta dispositivo à Lei Municipal nº 7.007 de 26 de junho de 2024.",
+   "kind": "law",
+   "enacted": "2025-02-11",
+   "published": "2025-02-12",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8002",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07185": {
+   "label": "Lei nº 7.185, de 11 de fevereiro de 2025",
+   "title": "\"Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Especial na Lei Orçamentária nº 7.151, de 06 de dezembro de 2025\"",
+   "kind": "law",
+   "enacted": "2025-02-11",
+   "published": "2025-02-12",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8001",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07184": {
+   "label": "Lei nº 7.184, de 11 de fevereiro de 2025",
+   "title": "\"Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Especial na Lei Orçamentária nº 7.151, de 06 de dezembro de 2025\".",
+   "kind": "law",
+   "enacted": "2025-02-11",
+   "published": "2025-02-12",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8000",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07183": {
+   "label": "Lei nº 7.183, de 11 de fevereiro de 2025",
+   "title": "\"Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Especial na Lei Orçamentária nº 7.151, de 06 de dezembro de 2025\"",
+   "kind": "law",
+   "enacted": "2025-02-11",
+   "published": "2025-02-12",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7999",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07174": {
+   "label": "Lei nº 7.174, de 11 de fevereiro de 2025",
+   "title": "Acrescenta ação às Metas Físicas da Lei nº 6.290 de 09 de dezembro de 2021, Plano Plurianual do Município de Muriaé",
+   "kind": "law",
+   "enacted": "2025-02-11",
+   "published": "2025-02-11",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7993",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07173": {
+   "label": "Lei nº 7.173, de 11 de fevereiro de 2025",
+   "title": "Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Especial na Lei Orçamentária nº 7.151, de 06 de dezembro de 2024",
+   "kind": "law",
+   "enacted": "2025-02-11",
+   "published": "2025-02-12",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7992",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07172": {
+   "label": "Lei nº 7.172, de 11 de fevereiro de 2025",
+   "title": "Acrescenta dispositivo à Lei Municipal nº 7.007 de 26 de junho de 2024",
+   "kind": "law",
+   "enacted": "2025-02-11",
+   "published": "2025-02-12",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7991",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07168": {
+   "label": "Lei nº 7.168, de 14 de janeiro de 2025",
+   "title": "Acrescenta ação às Metas Físicas da Lei nº 6.290 de 09 de dezembro de 2021, Plano Plurianual do Município de Muriaé",
+   "kind": "law",
+   "enacted": "2025-01-14",
+   "published": "2025-01-15",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7976",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07167": {
+   "label": "Lei nº 7.167, de 14 de janeiro de 2025",
+   "title": "Acrescenta dispositivo à Lei Municipal nº 7.007 de 26 de junho de 2024",
+   "kind": "law",
+   "enacted": "2025-01-14",
+   "published": "2025-01-15",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7975",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07166": {
+   "label": "Lei nº 7.166, de 14 de janeiro de 2025",
+   "title": "Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Especial na Lei Orçamentária nº 7.151, de 06 de dezembro de 2024.",
+   "kind": "law",
+   "enacted": "2025-01-14",
+   "published": "2025-01-15",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7974",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07164": {
+   "label": "Lei nº 7.164, de 14 de janeiro de 2025",
+   "title": "Institui no Município de Muriaé o \"Serviço Acolhimento em Família Acolhedora\", que visa propiciar acolhimento familiar de crianças e adolescentes afastados do convívio familiar por decisão judicial.",
+   "kind": "law",
+   "enacted": "2025-01-14",
+   "published": "2025-01-15",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7972",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07142": {
+   "label": "Lei nº 7.142, de 13 de dezembro de 2024",
+   "title": "Institui a dispensa do pedido médico para realização de mamografia de rastreamento do câncer nas mulheres através do Sistema Único de Saúde - SUS, no âmbito Municipal.",
+   "kind": "law",
+   "enacted": "2024-12-13",
+   "published": "2024-12-13",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7961",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07162": {
+   "label": "Lei nº 7.162, de 11 de dezembro de 2024",
+   "title": "Altera o ANEXO III - TIPOS DE EDIFICAÇÃO, da lei n°5.441, de 21 de Junho de 2017",
+   "kind": "law",
+   "enacted": "2024-12-11",
+   "published": null,
+   "url": "https://sapl.muriae.mg.leg.br/norma/7960",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07161": {
+   "label": "Lei nº 7.161, de 9 de dezembro de 2024",
+   "title": "Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Suplementar na Lei Orçamentária nº 6.869, de 11 de janeiro de 2024.",
+   "kind": "law",
+   "enacted": "2024-12-09",
+   "published": "2024-12-10",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7953",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07156": {
+   "label": "Lei nº 7.156, de 9 de dezembro de 2024",
+   "title": "Declara de Utilidade Pública a Associação dos Moradores de Belisário",
+   "kind": "law",
+   "enacted": "2024-12-09",
+   "published": "2024-12-10",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7958",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07152": {
+   "label": "Lei nº 7.152, de 6 de dezembro de 2024",
+   "title": "Reconhece como de utilidade pública, em Âmbito Municipal, os Lions Clubes de Muriaé HELEN KELLER e BARRA.",
+   "kind": "law",
+   "enacted": "2024-12-06",
+   "published": "2024-12-10",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7954",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07151": {
+   "label": "Lei nº 7.151, de 6 de dezembro de 2024",
+   "title": "Dispõe sobre o Orçamento Anual do Município de Muriaé para o exercício financeiro de 2025 - LOA 2025",
+   "kind": "law",
+   "enacted": "2024-12-06",
+   "published": "2024-12-09",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7952",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07157": {
+   "label": "Lei nº 7.157, de 3 de dezembro de 2024",
+   "title": "Altera a Lei nº 7.147, de 12 de novembro de 2024, para permitir o pagamento de créditos devidos ao Departamento Municipal de Saneamento Urbano - DEMSUR em condições excepcionais.",
+   "kind": "law",
+   "enacted": "2024-12-03",
+   "published": "2024-12-04",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7948",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07153": {
+   "label": "Lei nº 7.153, de 3 de dezembro de 2024",
+   "title": "Dá denominação de Rua Machado de Assis à logradouro público situado no Bairro Alto do Castelo 2 e dá outras providências",
+   "kind": "law",
+   "enacted": "2024-12-03",
+   "published": "2024-12-10",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7955",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07137": {
+   "label": "Lei nº 7.137, de 21 de novembro de 2024",
+   "title": "Altera a lei 6964/2004 que da denominação de rua Ademar Acácio da Silva",
+   "kind": "law",
+   "enacted": "2024-11-21",
+   "published": "2024-11-22",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7939",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07150": {
+   "label": "Lei nº 7.150, de 19 de novembro de 2024",
+   "title": "Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Suplementar na Lei Orçamentária nº 6.869, de 11 de janeiro de 2024",
+   "kind": "law",
+   "enacted": "2024-11-19",
+   "published": "2024-11-19",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7936",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07148": {
+   "label": "Lei nº 7.148, de 19 de novembro de 2024",
+   "title": "Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Suplementar na Lei Orçamentária nº 6.869, de 11 de janeiro de 2024 e inclusão de fonte.",
+   "kind": "law",
+   "enacted": "2024-11-19",
+   "published": "2024-11-21",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7934",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07145": {
+   "label": "Lei nº 7.145, de 19 de novembro de 2024",
+   "title": "Declara de utilidade Pública a União Planetária Amor e Vida - UPAV.",
+   "kind": "law",
+   "enacted": "2024-11-19",
+   "published": "2024-11-22",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7945",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07144": {
+   "label": "Lei nº 7.144, de 19 de novembro de 2024",
+   "title": "Declara de utilidade Pública a associação Moralar Brasil - Asmolar Brasil.",
+   "kind": "law",
+   "enacted": "2024-11-19",
+   "published": "2024-11-22",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7944",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07143": {
+   "label": "Lei nº 7.143, de 19 de novembro de 2024",
+   "title": "Dispõe sobre a doação de livros em desuso das escolas municipais para associações de catadores de materiais recicláveis e dá outras providências",
+   "kind": "law",
+   "enacted": "2024-11-19",
+   "published": "2024-11-22",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7943",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07141": {
+   "label": "Lei nº 7.141, de 19 de novembro de 2024",
+   "title": "Institui o Programa 'Muriaé para Todos' de Espaços de Lazer e Convivência em Áreas Urbanas e Rurais, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2024-11-19",
+   "published": "2024-11-22",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7942",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07140": {
+   "label": "Lei nº 7.140, de 19 de novembro de 2024",
+   "title": "Institui Dia Municipal do Serviço do Lions Clube e dá outras providências",
+   "kind": "law",
+   "enacted": "2024-11-19",
+   "published": "2024-11-22",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7941",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07139": {
+   "label": "Lei nº 7.139, de 19 de novembro de 2024",
+   "title": "Institui o Dia Municipal de Valorização da Família no município de Muriaé.",
+   "kind": "law",
+   "enacted": "2024-11-19",
+   "published": "2024-11-22",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7940",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07146": {
+   "label": "Lei nº 7.146, de 13 de novembro de 2024",
+   "title": "Autoriza o Município de Muriaé a firmar Convênio com a \"Associação Musical Lira São Tarcísio\".",
+   "kind": "law",
+   "enacted": "2024-11-13",
+   "published": "2024-11-14",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7932",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07147": {
+   "label": "Lei nº 7.147, de 12 de novembro de 2024",
+   "title": "Reabre, excepcionalmente, o prazo para adesão ao Programa de Regularização Extraordinária Fiscal, denominado \"FIQUE EM DIA\", instituído pela Lei nº 6.506, de 28 de setembro de 2022.",
+   "kind": "law",
+   "enacted": "2024-11-12",
+   "published": "2024-11-13",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7933",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07138": {
+   "label": "Lei nº 7.138, de 5 de novembro de 2024",
+   "title": "Autoriza o Município de Muriaé, através da FUNDARTE - Fundação de Cultura e Arte de Muriaé, a firmar Convênio com a Câmara dos Dirigentes Logistas - CDL Muriaé",
+   "kind": "law",
+   "enacted": "2024-11-05",
+   "published": "2024-11-06",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7938",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07136": {
+   "label": "Lei nº 7.136, de 5 de novembro de 2024",
+   "title": "Altera a Lei de Diretrizes Orçamentárias nº 7.007, 26 junho de 2024, em seus Anexos I e III",
+   "kind": "law",
+   "enacted": "2024-11-05",
+   "published": "2024-11-06",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7937",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07135": {
+   "label": "Lei nº 7.135, de 5 de novembro de 2024",
+   "title": "Altera o Art.1° da Lei Municipal n° 3.736/2009, que \"Dá denominação de Quadra Poliesportiva José Pedrosa Neta\" e dá outras providências.",
+   "kind": "law",
+   "enacted": "2024-11-05",
+   "published": "2024-11-06",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7926",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07132": {
+   "label": "Lei nº 7.132, de 23 de outubro de 2024",
+   "title": "Dá denominação a logradouro público de rua Izalino Gonçalves Monteiro, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2024-10-23",
+   "published": "2024-10-24",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7922",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07129": {
+   "label": "Lei nº 7.129, de 23 de outubro de 2024",
+   "title": "Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Especial na Lei Orçamentária nº 6.869, de 19 de dezembro de 2023",
+   "kind": "law",
+   "enacted": "2024-10-23",
+   "published": "2024-10-24",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7919",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07127": {
+   "label": "Lei nº 7.127, de 23 de outubro de 2024",
+   "title": "Acrescenta ação às Metas Físicas da Lei nº 6.290 de 09 de dezembro de 2021, Plano Plurianual do Município de Muriaé",
+   "kind": "law",
+   "enacted": "2024-10-23",
+   "published": "2024-10-24",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7917",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07125": {
+   "label": "Lei nº 7.125, de 23 de outubro de 2024",
+   "title": "Dá denominação de Praça Sebastião Canêdo Zanco à Praça da Parte Alta do Bairro Planalto, rua 12(doze), e dá outras providências",
+   "kind": "law",
+   "enacted": "2024-10-23",
+   "published": "2024-10-24",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7916",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2025-07187",
+   "short": "Lei 7187/2025",
+   "title": "Lei nº 7.187, de 11 de fevereiro de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8003",
+   "first_law": "lei-2025-07187",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-02-12",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8003/lei_no_7.187_de_2024_-_ldo_-_r_1.649.28690.pdf",
+     "sha256": "afe26f769d301d821973e7326188589bacd1f859545fac34552dcd3f2c41895c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei nº 7.187 /2025 \"Acrescenta dispositivo à Lei Municipal nº 7.007 de 26 de junho de 2024\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - O Anexo III da Lei nº 7.007/2024, fica acrescido da seguinte alteração SAÚDE Projeto Atividade: 2.576 - ASSISTÊNCIA FARMACÊUTICA - COVID-19 - RES. 7156/20 Projeto Atividade: 2.577 - POLÍTICA DE ASSESSORAMENTO E GERENCIAMENTO DE POLÍTICAS PÚBLICAS - RES. 9741/24 Projeto Atividade: 2.543 - ASSISTÊNCIA FINANCEIRA EMERGENCIAL APS - EQUIPE eMULTI - PORT. 2858/23 Projeto Atividade: 2.549 - POLÍTICA DE ESTRUTURAÇÃO DA ATENÇÃO PRIMÁRIA - RES. 9470/24\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 11 de fevereiro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.187, de 11 de fevereiro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07186",
+   "short": "Lei 7186/2025",
+   "title": "Lei nº 7.186, de 11 de fevereiro de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8002",
+   "first_law": "lei-2025-07186",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-02-12",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8002/lei_no_7.186_de_2025_-_ldo_-_r_1.218.94584.pdf",
+     "sha256": "5296e7dd3af207cc56f3130a2fe790894c6e350ffdb0e8734a51e20341cf39c7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei nº 7.186 /2025 \"Acrescenta dispositivo à Lei Municipal nº 7.007 de 26 de junho de 2024\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - O Anexo III da Lei nº 7.007/2024, fica acrescido da seguinte alteração SAÚDE Projeto Atividade: 2.562 - FORTALECIMENTO DO CENTRO DE ESPECIALIDADES ODONTOLÓGICAS (CEO) - RES. 8690/23 Projeto Atividade: 2.555 - FORTALECIMENTO À ATENÇÃO ESPECIALIZADA - RES. 9227/23 Projeto Atividade: 2.470 - ESTRUTURAÇÃO DA ATENÇÃO PRIMÁRIA À SAÚDE (APS) - Res. 8429/22 Projeto Atividade: 2.487 - FIM DA TUBERCULOSE COMO PROBLEMA DE SAÚDE PÚBLICA - RES. 8161, Projeto Atividade: 2.489 - AÇÕES RELACIONADAS ÀS DOENÇAS CRÔNICAS NA APS - RES. 5.969/17 Projeto Atividade: 2.546 - PROGRAMA MIGUILIM - SERVIÇOS DE SAÚDE AUDITIVA INFANTIL - RES. 9064/23 Projeto Atividade: 2.523 - INCENTIVO DE AÇÕES DE IMUNIZAÇÃO - RES.\n8888/23\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de Execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 11 de fevereiro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.186, de 11 de fevereiro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07185",
+   "short": "Lei 7185/2025",
+   "title": "Lei nº 7.185, de 11 de fevereiro de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8001",
+   "first_law": "lei-2025-07185",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-02-12",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8001/lei_no_7.185_de_2025_-_abertura_de_credito_especial_superavit_-r_1.218.94584.pdf",
+     "sha256": "20e82230e551df1d6bf49bb620602e6aaf611c7c3fe047893a8ae972fb65ea40",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei nº 7.185 /2025 \"Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Especial na Lei Orçamentária nº 7.151, de 06 de dezembro de 2024\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal autorizado a proceder, por ato próprio, a abertura de Crédito Adicional Especial, conforme art. 41, inciso II, da Lei nº 4.320/64, na importância de R$ 1.218.945,84 (um milhão, duzentos e dezoito mil, novecentos e quarenta e cinco reais e oitenta e quatro centavos), conforme especificação abaixo.\n02 - EXECUTIVO 06 - SECRETARIA MUNICIPAL DE SAÚDE 01 - FMS - FUNDO MUNICIPAL DE SAÚDE - VINCULADOS 10.302.0040.2.562 FORTALECIMENTO DO CENTRO DE ESPECIALIDADES ODONTOLÓGICAS (CEO) - RES. 8690/23 3390.30.00 MATERIAL DE CONSUMO 2.621.99 Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual R$ 105.076,42 __________________________________________________________________ TOTAL R$ 105.076,42 02.06.01.10.302.0040.2.555 FORTALECIMENTO À ATENÇÃO ESPECIALIZADA - RES. 9227/23 4490.52.00 EQUIPAMENTOS E MATERIAL PERMANENTE 2.621.99 Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual R$ 780.826,00 __________________________________________________________________ TOTAL R$ 780.826,00 02.06.01.10.301.0037.2.470 ESTRUTURAÇÃO DA ATENÇÃO PRIMÁRIA À SAÚDE (APS) - Res. 8429/22 3390.30.00 MATERIAL DE CONSUMO 2.621.99 Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual R$ 138.405,47 __________________________________________________________________ TOTAL R$ 138.405,47 02.06.01. 10.305.0041.2.487 FIM DA TUBERCULOSE COMO PROBLEMA DE SAÚDE PÚBLICA - RES. 8161 3390.30.00 MATERIAL DE CONSUMO 2.621.99 Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual R$ 23.000,00 4490.52.00 EQUIPAMENTOS E MATERIAL PERMANENTE 2.621.99 Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual R$ 20,11 __________________________________________________________________ TOTAL R$ 23.020,11 02.06.01. 10.301.0042.2.489 AÇÕES RELACIONADAS ÀS DOENÇAS CRÔNICAS NA APS - RES. 5.969/17 3390.36.00 OUTROS SERVIÇOS DE TERCEIROS - PESSOA FÍSICA 2.621.99 Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual R$ 1.000,00 3390.48.00 OUTROS AUXÍLIOS FINANCEIROS A PESSOAS FÍSICAS 2.621.99 Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual R$ 9.000,00 3390.30.00 MATERIAL DE CONSUMO 2.621.99 Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual R$ 26.392,72 3390.39.00 OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA 2.621.99 Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual R$ 21.546,82 __________________________________________________________________ TOTAL R$ 57.939,54 02.06.01.10.242.0049.2.546 PROGRAMA MIGUILIM - SERVIÇOS DE SAÚDE AUDITIVA INFANTIL - RES. 9064/23 4490.52.00 EQUIPAMENTOS E MATERIAL PERMANENTE 2.621.99 Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual R$ 42.785,00 __________________________________________________________________ TOTAL R$ 42.785,00 02.06.01.10.305.0041.2.523 INCENTIVO DE AÇÕES DE IMUNIZAÇÃO - RES.\n8888/23 3390.14.00 DIÁRIAS - PESSOAL CIVIL 2.621.99 Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual R$ 5.809,09 3390.30.00 MATERIAL DE CONSUMO 2.621.99 Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual R$ 65.084,21 __________________________________________________________________ TOTAL R$ 70.893,30 __________________________________________________________________ TOTAL GERAL R$ 1.218.945,84\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Para o atendimento do crédito transcrito no artigo anterior deste ato, utilizar-se-á como recurso o proveniente de Superávit Financeiro, no valor de R$ 105.076,42 (cento e cinco mil, setenta e seis reais e quarenta e dois centavos) na conta do Banco do Brasil 001.0286-52478-6; no valor de R$ 780.826,00 (setecentos e oitenta mil, oitocentos e vinte e seis reais) na conta do Banco do Brasil 001.0286-78587-3; no valor de R$ 138.405,47 (cento e trinta e oito mil, quatrocentos e cinco reais e quarenta e sete centavos) na conta do Banco do Brasil 001.0286-0.75729-2; no valor de R$ 23.020,11 (vinte e três mil, vinte reais e onze centavos) na conta do Banco do Brasil 001.0286-0.74550-2; no valor de R$ 57.939,54 (cinquenta e sete mil, novecentos e trinta e nove reais e cinquenta e quatro centavos) na conta do Banco do Brasil 001.0286-0.75634-2; no valor de R$ 42.785,00 (quarenta e dois mil, setecentos e oitenta e cinco reais) na conta do Banco do Brasil 001.0286-0.78289-0 e no valor de R$ 70.893,30 (setenta mil, oitocentos e noventa e três reais e trinta centavos) na conta do Banco do Brasil 001.0286-0.77852-4, conforme art. 43,\n§ 1º, inciso I da Lei 4.320/64.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Os créditos das dotações constantes desta lei poderão ser anulados ou suplementados, caso necessário, no decorrer do exercício financeiro de 2025.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de Execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 11 de fevereiro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.185, de 11 de fevereiro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07184",
+   "short": "Lei 7184/2025",
+   "title": "Lei nº 7.184, de 11 de fevereiro de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/8000",
+   "first_law": "lei-2025-07184",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-02-12",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/8000/lei_no_7.184_de_2025_-_abertura_de_credito_especial_-superavit_-_r_1.649.28690.pdf",
+     "sha256": "78fa2345dad3e0acb75db4b4b9f9901d40c1eabc2703eb9c2804abdd522360d6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei nº 7.184 /2025 \"Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Especial na Lei Orçamentária nº 7.151, de 06 de dezembro de 2024\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal autorizado a proceder, por ato próprio, a abertura de Crédito Adicional Especial, conforme art. 41, inciso II, da Lei nº 4.320/64, na importância de R$ 1.649.286,90 (um milhão, seiscentos e quarenta e nove mil, duzentos e oitenta e seis reais e noventa centavos), conforme especificação abaixo.\n02 - EXECUTIVO 06 - SECRETARIA MUNICIPAL DE SAÚDE 01 - FMS - FUNDO MUNICIPAL DE SAÚDE - VINCULADOS 10.303.0039.2.576 ASSISTÊNCIA FARMACÊUTICA - COVID-19 - RES. 7156/20 3390.32.00 MATERIAL, BEM OU SERVIÇO PARA DISTRIBUIÇÃO GRATUITA 2.621.98 Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual para ações de combate ao COVID-19 R$ 54.642,27 __________________________________________________________________ TOTAL R$ 54.642,27 02.06.01.10.301.0037.2.543 ASSISTÊNCIA FINANCEIRA EMERGENCIAL APS - EQUIPE eMULTI - PORT. 2858/23 3390.30.00 MATERIAL DE CONSUMO 2.600.99 Transf Fundo a Fundo de Rec do SUS provenientes do Governo Federal - Bloco de Manut das Ações e Serviços Públicos de Saúde R$ 18.667,26 3390.39.00 OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA 2.600.99 Transf Fundo a Fundo de Rec do SUS provenientes do Governo Federal - Bloco de Manut das Ações e Serviços Públicos de Saúde R$ 2.949,91 4490.52.00 EQUIPAMENTOS E MATERIAL PERMANENTE 2.600.99 Transf Fundo a Fundo de Rec do SUS provenientes do Governo Federal - Bloco de Manut das Ações e Serviços Públicos de Saúde R$ 7.009,00 __________________________________________________________________ TOTAL R$ 28.626,17 02.06.01.10.301.0037.2.549 POLÍTICA DE ESTRUTURAÇÃO DA ATENÇÃO PRIMÁRIA - RES. 9470/24 3390.30.00 MATERIAL DE CONSUMO 2.621.99 Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual R$ 124.183,14 3390.39.00 OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA 2.621.99 Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual R$ 124,00 3390.32.00 MATERIAL, BEM OU SERVIÇO PARA DISTRIBUIÇÃO GRATUITA 2.621.99 Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual R$ 936,32 __________________________________________________________________ TOTAL R$ 125.243,46 02.06.01.10.122.001.2.577 POLÍTICA DE ASSESSORAMENTO E GERENCIAMENTO DE POLÍTICAS PÚBLICAS - RES. 9741/24 4490.52.00 EQUIPAMENTOS E MATERIAL PERMANENTE 2.621.99 Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual R$ 160.000,00 __________________________________________________________________ TOTAL R$ 160.000,00 02 - EXECUTIVO 06 - SECRETARIA MUNICIPAL DE SAÚDE 06 - GESTÃO PLENA 10.302.0040.2.520 MANUTENÇÃO DAS ATIVIDADES DO CONTROLE, AVALIAÇÃO E REGULAÇÃO 4450.42.00 AUXÍLIOS 2.621.99 Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual R$ 1.280.775,00 __________________________________________________________________ TOTAL R$ 1.280.775,00 __________________________________________________________________ TOTAL GERAL R$ 1.649.286,90\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Para o atendimento do crédito transcrito no artigo anterior deste ato, utilizar-se-á como recurso o proveniente de Superávit Financeiro, no valor de R$ 54.642,27 (cinquenta e quatro mil, seiscentos e quarenta e dois reais e vinte e sete centavos) na conta Banco do brasil 001.0286-0.69398-7; no valor de R$ 28.626,17 (vinte e oito mil, seiscentos e vinte e seis reais e dezessete centavos) na conta Caixa Econômica Federal 104.0133.624071-5; no valor de R$ 125.243,46 (cento e vinte e cinco mil, duzentos e quarenta e três reais e quarenta e seis centavos) na conta do Banco do Brasil 001.0286-0.79452-X; no valor de R$ 1.280.775,00 (um milhão, duzentos e oitenta mil, setecentos e setenta e cinco reais) nas contas do Banco do Brasil 001.0286-0.819735, 001.0286-0.81880-1, 001.0286-0.82054-7 e 001.0286-0.82055-5; no valor de R$ 160.000,00 (cento e sessenta mil reais) na conta do Banco do Brasil 001.0286-0.81436-9, conforme art. 43, § 1º, inciso I da Lei 4.320/64.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Os créditos das dotações constantes desta lei poderão ser anulados ou suplementados, caso necessário, no decorrer do exercício financeiro de 2025.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 11 de fevereiro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.184, de 11 de fevereiro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07183",
+   "short": "Lei 7183/2025",
+   "title": "Lei nº 7.183, de 11 de fevereiro de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7999",
+   "first_law": "lei-2025-07183",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-02-12",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/7999/lei_no_7.183_de_2025_-_abertura_de_credito_especial_-_superavit-_r_741.30471.pdf",
+     "sha256": "c69b8193ad02a525ab47fb6d68615f1503fbe4fa76cac33cf66f2371d816ef4d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei nº 7.183 /2025 \"Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Especial na Lei Orçamentária nº 7.151, de 06 de dezembro de 2024\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal autorizado a proceder, por ato próprio, a abertura de Crédito Adicional Especial, conforme art. 41, inciso II, da Lei nº 4.320/64, na importância de R$ 741.304,71 (setecentos e quarenta e um mil, trezentos e quatro reais e setenta e um centavos), conforme especificação abaixo.\n02 - EXECUTIVO 06 - SECRETARIA MUNICIPAL DE SAÚDE 01 - FMS - FUNDO MUNICIPAL DE SAÚDE - VINCULADOS 10.305.0041.2.561 CONTROLE E ASSISTÊNCIA DAS ARBOVIROSES URBANAS - RES. 9435 3390.37.00 LOCAÇÃO DE MÃO DE OBRA 2.621.99 Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual R$ 45.000,00 TOTAL R$ 45.000,00 02.06.01.10.305.0041.2.509 PROGRAMA CONTROLE E VIGILÂNCIA EPIDEMIOLÓGICA EQUIPE DE APOIO 3393.39.00 OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA 2.600.99 Transf Fundo a Fundo de Rec do SUS provenientes do Governo Federal - Bloco de Manut das Ações e Serviços Públicos de Saúde R$ 279.960,94 TOTAL R$ 279.960,94 02.06.01. 10.305.0041.2.157 MANUTENÇÃO DAS ATIVIDADES DO PROGRAMA AÇÕES E METAS IST/AIDS 4490.52.00 EQUIPAMENTOS E MATERIAL PERMANENTE 2.600.99 Transf Fundo a Fundo de Rec do SUS provenientes do Governo Federal - Bloco de Manut das Ações e Serviços Públicos de Saúde R$ 141.343,77 TOTAL R$ 141.343,77 02.06.01.10.302.0040.2.508 MANUTENÇÃO DAS ATIVIDADES DA SECRETARIA 3390.35.00 SERVIÇOS DE CONSULTORIA 2.600.99 Transf Fundo a Fundo de Rec do SUS provenientes do Governo Federal - Bloco de Manut das Ações e Serviços Públicos de Saúde R$ 270.000,00 TOTAL R$ 270.000,00 02 - EXECUTIVO 13 - RELAÇÕES INSTITUCIONAIS 04.122.0001.2.575 MANUTENÇÃO DA SECRETARIA 3390.93.00 INDENIZAÇÕES E RESTITUIÇÕES 1.500.99 - Recursos não Vinculados de Impostos R$ 5.000,00 TOTAL R$ 5.000,00 TOTAL GERAL R$ 741.304,71\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Para o atendimento do crédito transcrito no artigo anterior deste ato, utilizar-se-á como recurso o proveniente de Superávit Financeiro, no valor de R$ 45.000,00 (quarenta e cinco mil reais) na conta Banco do brasil 001.0286-0.79335-3; no valor de R$ 691.304,71 (seiscentos e noventa e um mil, trezentos e quatro reais e setenta e um centavos) na conta da Caixa Econômica Federal 104.0133.624071-5, conforme art. 43, § 1º, inciso I da Lei 4.320/64.\nParágrafo Único - Fica igualmente a Chefia do Poder Executivo Municipal, conforme art. 43, § 1º, inciso III, da Lei 4.320/64, autorizada a utilizar como recursos aqueles provenientes de anulação, parcial ou total, das seguintes dotações orçamentárias:\n02 - EXECUTIVO 01 - GABINETE DO PREFEITO 01 - ADMINISTRATIVO 04.122.0001.2.003 MANUTENÇÃO DAS ATIVIDADES DO GABINETE 3390.35.00 43 SERVIÇOS DE CONSULTORIA 1.500.99 - Recursos não Vinculados de Impostos R$ 5.000,00 TOTAL R$ 5.000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Os créditos das dotações constantes desta lei poderão ser anulados ou suplementados, caso necessário, no decorrer do exercício financeiro de 2025.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 11 de fevereiro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.183, de 11 de fevereiro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07174",
+   "short": "Lei 7174/2025",
+   "title": "Lei nº 7.174, de 11 de fevereiro de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7993",
+   "first_law": "lei-2025-07174",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-02-11",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/7993/lei_no_7.174_de_2025_-_ppa_-_r_1.066.56243_-_sec._agri._e_sec._saude.pdf",
+     "sha256": "93747f82c6f21ab3c81d3ab31af8a35c897bf13e3b9c33d85ae8684292d2b0f1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei nº 7.174 /2025 \"Acrescenta ação às Metas Físicas da Lei nº 6.290 de 09 de dezembro de 2021, Plano Plurianual do Município de Muriaé\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal, autorizado a acrescentar às Metas Físicas da Lei 6.290 os seguintes projetos:\nPROGRAMA: 0025 - VALORIZANDO O DESENVOLVIMENTO RURAL\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 11 de fevereiro de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.174, de 11 de fevereiro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07173",
+   "short": "Lei 7173/2025",
+   "title": "Lei nº 7.173, de 11 de fevereiro de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7992",
+   "first_law": "lei-2025-07173",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-02-12",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/7992/lei_no_7.173_de_2024_-_abertura_de_credito_especial_-_anulacao_-_r_1.066.53243_-_sec._de_agri._e_saude.pdf",
+     "sha256": "41a3b5ff89e488ecfea4c8e830143854f7efb3f47d387de16792a239c5ca672a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei nº 7.173 /2025 \"Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Especial na Lei Orçamentária nº 7.151, de 06 de dezembro de 2024\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal autorizado a proceder, por ato próprio, a abertura de Crédito Adicional Especial, conforme art. 41, inciso II, da Lei nº 4.320/64, na importância de R$ 1.066.562,43 (um milhão, sessenta e seis mil, quinhentos e sessenta e dois reais e quarenta e três centavos), conforme especificação abaixo.\n02 - EXECUTIVO 09 - SECRETARIA MUNICIPAL AGRICULTURA 01 - ADMINISTRATIVO AGRICULTURA 20.606.0025.1.255 - AQUISIÇÃO DE MÁQUINAS, CAMINHÕES, VEÍCULOS E EQUIPAMENTOS 4490.52.00 EQUIPAMENTOS E MATERIAL PERMANENTE 1.700.99 Outras Transferências de Convênios ou Instrumentos Congêneres da União R$ 971.790,00 1.500.99 Recursos não Vinculados de Impostos R$ 34.802,43 __________________________________________________________________ TOTAL R$ 1.006.592,43 02 - EXECUTIVO 06 - SECRETARIA MUNICIPAL DE SAÚDE 01 - FMS - FUNDO MUNICIPAL DE SAÚDE - VINCULADOS 3390.35.00 SERVIÇOS DE CONSULTORIA 1.659.99 Outros Recursos Vinculados à Saúde R$ 59.970,00 __________________________________________________________________ TOTAL R$ 59.970,00 __________________________________________________________________ TOTAL GERAL R$ 1.066.562,43\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Para o atendimento do crédito transcrito no artigo anterior deste ato, fica igualmente a Chefia do Poder Executivo Municipal, conforme art. 43, § 1º, inciso III, da Lei 4.320/64, autorizada a utilizar como recursos aqueles provenientes de anulação, parcial ou total, das seguintes dotações orçamentárias:\n02 - EXECUTIVO 08 - SECRETARIA MUNICIPAL DE OBRAS PÚBLICAS 01 - ADMINISTRATIVO 17.512.0021.1.213 EXECUÇÃO E AMPLIAÇÃO DE SISTEMA DE ESGOTAMENTO SANITÁRIO 4490.51.00 1890 OBRAS E INSTALAÇÕES 1.700.99 Outras Transferências de Convênios ou Instrumentos Congêneres da União R$ 971.790,00 __________________________________________________________________ TOTAL R$ 971.790,00 02 - EXECUTIVO 09 - SECRETARIA MUNICIPAL AGRICULTURA 01 - ADMINISTRATIVO AGRICULTURA 20.122.0001.2.065 MANUTENÇÃO DAS ATIVIDADES DA SECRETARIA 4490.52.00 1925 EQUIPAMENTOS E MATERIAL PERMANENTE 1.500.99 Recursos não Vinculados de Impostos R$ 19.000,00 __________________________________________________________________ TOTAL R$ 19.000,00 02.09.01. 20.122.0001.2.066 MANUTENÇÃO DE MÁQUINAS, EQUIPAMENTOS E VEÍCULOS 3390.39.00 1927 OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA 1.500.99 Recursos não Vinculados de Impostos R$ 15.802,43 __________________________________________________________________ TOTAL R$ 15.802,43 02 - EXECUTIVO 06 - SECRETARIA MUNICIPAL DE SAÚDE 01 - FMS - FUNDO MUNICIPAL DE SAÚDE - VINCULADOS 3390.39.00 826 OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA 1.659.99 Outros Recursos Vinculados à Saúde R$ 59.970,00 __________________________________________________________________ TOTAL R$ 59.970,00 __________________________________________________________________ TOTAL GERAL R$ 1.066.562,43\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Os créditos das dotações constantes desta lei poderão ser anulados ou suplementados, caso necessário, no decorrer do exercício financeiro de 2025.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 11 de fevereiro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.173, de 11 de fevereiro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07172",
+   "short": "Lei 7172/2025",
+   "title": "Lei nº 7.172, de 11 de fevereiro de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7991",
+   "first_law": "lei-2025-07172",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-02-12",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/7991/lei_no_7.172_de_2025_-_ldo_-_r_1.066.56243_-_sec._agri._e_saude.pdf",
+     "sha256": "a13921caf80db017283c47163b99819430ddfac1a95611b64d4f60d0ac1b7c4c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei nº 7.172 /2025 \"Acrescenta dispositivo à Lei Municipal nº 7.007 de 26 de junho de 2024\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - O Anexo III da Lei nº 7.007/2024, fica acrescido da seguinte alteração AGRICULTURA Projeto Atividade: 1.255 - AQUISIÇÃO DE MÁQUINAS, CAMINHÕES, VEÍCULOS E EQUIPAMENTOS\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 11 de fevereiro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.172, de 11 de fevereiro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07168",
+   "short": "Lei 7168/2025",
+   "title": "Lei nº 7.168, de 14 de janeiro de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7976",
+   "first_law": "lei-2025-07168",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-01-15",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/7976/lei_no_7.168_de_2025_-_ldo_-_secretaria_de_relacoes_institucionais.pdf",
+     "sha256": "ad9cad6aabe35061ab364202667d63e89502ece4b757abb89d7fb5f0039ffb0c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei nº 7.168 /2025 \"Acrescenta dispositivo à Lei Municipal nº 7.007 de 26 de junho de 2024\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - O Anexo III da Lei nº 7.007/2024, fica acrescido da seguinte alteração RELAÇÕES INSTITUCIONAIS Projeto Atividade: 2.575 - MANUTENÇÃO DA SECRETARIA\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todas as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 14 de janeiro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.168, de 14 de janeiro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07167",
+   "short": "Lei 7167/2025",
+   "title": "Lei nº 7.167, de 14 de janeiro de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7975",
+   "first_law": "lei-2025-07167",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-01-15",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/7975/lei_no_7.167_de_2025-_ppa_-_secretaria_de_relacoes_institucionais.pdf",
+     "sha256": "42d56c9b5bc9820b3959934fd3d8939eaba8655b0fb6636005e572e18ff0b493",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei nº 7.167 /2025 \"Acrescenta ação às Metas Físicas da Lei nº 6.290 de 09 de dezembro de 2021, Plano Plurianual do Município de Muriaé\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal, autorizado a acrescentar às Metas Físicas da Lei 6.290 os seguintes projetos:\nPROGRAMA: 0001 - GESTÃO INSTITUCIONAL\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todas as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 14 de janeiro de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.167, de 14 de janeiro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07166",
+   "short": "Lei 7166/2025",
+   "title": "Lei nº 7.166, de 14 de janeiro de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7974",
+   "first_law": "lei-2025-07166",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-01-15",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/7974/lei_no_7.166_de_2025_-_abertura_de_credito_especial_anulacao_-_r_263.00000_-_secretaria_de_relacoes_institucionais.pdf",
+     "sha256": "3db9a2ab79cb4c139b8a361b91a6afe0fd429f350ad6572d6dc730f3e3e28b76",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei nº 7.166 /2025 \"Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Especial na Lei Orçamentária nº 7.151, de 06 de dezembro de 2024\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal autorizado a proceder, por ato próprio, a abertura de Crédito Adicional Especial, conforme art. 41, inciso II, da Lei nº 4.320/64, na importância de R$ 263.000,00 (duzentos e sessenta e três mil reais), conforme especificação abaixo.\n02 - EXECUTIVO 13 - RELAÇÕES INSTITUCIONAIS 04.122.001.2.575 MANUTENÇÃO DA SECRETARIA 3190.11.00 VENCIMENTOS E VANTAGENS FIXAS - PESSOAL CIVIL 1.500.99 Recursos não Vinculados de Impostos R$ 220.000,00 3190.13.00 OBRIGAÇÕES PATRONAIS 1.500.99 Recursos não Vinculados de Impostos R$ 27.000,00 3390.14.00 DIÁRIAS - PESSOAL CIVIL 1.500.99 Recursos não Vinculados de Impostos R$ 10.000,00 3190.94.00 INDENIZAÇÕES E RESTITUIÇÕES TRABALHISTAS 1.500.99 Recursos não Vinculados de Impostos R$ 1.000,00 3390.33.00 PASSAGENS E DESPESAS COM LOCOMOÇÃO 1.500.99 Recursos não Vinculados de Impostos R$ 5.000,00 __________________________________________________________________ TOTAL R$ 263.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Para o atendimento do crédito transcrito no artigo anterior deste ato, fica igualmente a Chefia do Poder Executivo Municipal, conforme art. 43, § 1º, inciso III, da Lei 4.320/64, autorizada a utilizar como recursos aqueles provenientes de anulação, parcial ou total, das seguintes dotações orçamentárias:\n02 - EXECUTIVO 01 - GABINETE DO PREFEITO 01 - ADMINISTRATIVO 04.122.0001.2.002 PAGAMENTO DE PESSOAL E ENCARGOS SOCIAIS 3190.11.00 29 VENCIMENTOS E VANTAGENS FIXAS - PESSOAL CIVIL 1.500.99 Recursos não Vinculados de Impostos R$ 220.000,00 3190.13.00 30 OBRIGAÇÕES PATRONAIS 1.500.99 Recursos não Vinculados de Impostos R$ 27.000,00 3190.94.00 33 INDENIZAÇÕES E RESTITUIÇÕES TRABALHISTAS 1.500.99 Recursos não Vinculados de Impostos R$ 1.000,00 __________________________________________________________________ TOTAL R$ 248.000,00 02.01.01.04.122.0001.2.003 MANUTENÇÃO DAS ATIVIDADES DO GABINETE 3390.14.00 39 DIÁRIAS - PESSOAL CIVIL 1.500.99 Recursos não Vinculados de Impostos R$ 10.000,00 3390.33.00 41 PASSAGENS E DESPESAS COM LOCOMOÇÃO 1.500.99 Recursos não Vinculados de Impostos R$ 5.000,00 __________________________________________________________________ TOTAL R$ 15.000,00 __________________________________________________________________ TOTAL R$ 263.000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Os créditos das dotações constantes desta lei poderão ser anulados ou suplementados, caso necessário, no decorrer do exercício financeiro de 2025.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todas as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 14 de janeiro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.166, de 14 de janeiro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07164",
+   "short": "Lei 7164/2025",
+   "title": "Lei nº 7.164, de 14 de janeiro de 2025",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7972",
+   "first_law": "lei-2025-07164",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-01-15",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2025/7972/lei_no_7.164_de_2025-_familia_acolhedora_-_des._social.pdf",
+     "sha256": "9a9702a9ff0aa6908f8864ed3d9eae4b20e2591cb901bf57477e3bf39b544090",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.164 /2025 Institui no Município de Muriaé o \"Serviço Acolhimento em Família Acolhedora\", que visa propiciar acolhimento familiar de crianças e adolescentes afastados do convívio familiar por decisão judicial.\nO Prefeito de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## CAPÍTULO I DISPOSIÇÕES GERAIS\nArt. 1º Fica instituído o \"Serviço de Acolhimento em Família Acolhedora\", atendendo as disposições do artigo 227, caput, e seu §3º, inciso VI, e §7º da Constituição Federal, o artigo 34,\n§1º e o artigo 101, inciso VIII, da lei 8.069/1990 - Estatuto da Criança e do Adolescente, como parte integrante da política de atendimento à criança e ao adolescente do Município de Muriaé, de proteção social especial de alta complexidade, que visa propiciar o acolhimento em família de crianças e adolescentes afastados do convívio familiar por decisão judicial.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Serviço Municipal de Acolhimento em Família Acolhedora terá como objetivos:\nI - reconstrução de vínculos familiares e comunitários;\nII - garantia do direito à convivência familiar e comunitária;\nIII - propiciar às crianças e aos adolescentes o atendimento de suas necessidades individuais de uma forma mais particularizada, procurando minimizar os prejuízos físicos e emocionais ocasionados pelo afastamento temporário de sua família de origem;\nIV - oferecer uma resposta mais personalizada de atendimento ao grupo infanto-juvenil que, temporariamente, precisa ser afastado de sua família de origem;\nV - oferecer atenção especial às crianças e adolescentes, bem como às suas famílias, através de trabalho psicossocial em conjunto com as demais políticas sociais, visando preferencialmente o retorno da criança e do adolescente de forma protegida à família de origem ou sua colocação em família adotiva;\nVI - rompimento do ciclo da violência e da violação de direitos em famílias socialmente vulneráveis;\nVII - inserção e acompanhamento sistemático na rede de serviços, visando à proteção integral da criança e/ou adolescente e de sua família;\nVIII - contribuir na superação da situação vivida pelas crianças e adolescentes com menor grau de sofrimento e perda, preparando-os para a reintegração familiar ou colocação em família adotiva;\nIX - oferecer condições para que o adolescente seja inserido no mundo do trabalho.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "## CAPÍTULO II DO SERVIÇO\nArt. 3º O Serviço é destinado ao acolhimento, em residências de famílias previamente cadastradas, de crianças e adolescentes de 0 (zero) a 18 (dezoito) anos incompletos, que estejam ou não em serviço de acolhimento institucional e afastados do convívio familiar por meio de medida protetiva determinada pelo Poder Judiciário, em função de abandono ou cujas famílias e responsáveis que se encontrem temporariamente impossibilitados de cumprir sua função de cuidado e proteção, até que seja viabilizado seu retorno à família de origem ou, na impossibilidade, o encaminhamento à adoção.\nParágrafo único. Excepcionalmente, será realizado o acolhimento de jovens entre 18 (dezoito) e 21 (vinte e um) anos de idade, dependendo, nestes casos, de parecer técnico em que deverá constar o grau de autonomia alcançado pelo acolhido, a fim de se definir a necessidade de manutenção até os 21 (vinte e um) anos de idade, conforme disposto no art. 2º da Lei nº 8069/1990 - Estatuto da Criança e do Adolescente.\n"
+      },
+      "art-0004": {
+       "label": "Art 4º",
+       "kind": "article",
+       "text": "Art 4º Compete à Secretaria Municipal de Desenvolvimento Social a gestão do Serviço de Acolhimento em Família Acolhedora em cooperação com os serviços públicos e com a rede de organizações de assistência social, tendo como principais parceiros:\nI - Poder Judiciário;\nII - Ministério Público;\nIII - Conselho Tutelar;\nIV - Conselho Municipal dos Direitos da Criança e do Adolescente;\nV - Conselho Municipal de Assistência Social;\nVI - Secretaria Municipal de Saúde;\nVII - Secretaria Municipal de Educação;\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º As crianças e adolescentes somente serão encaminhados para a inclusão no \"Serviço de Família Acolhedora\" por meio de determinação da autoridade judiciária competente, considerando a existência de disponibilidade de famílias cadastradas no Município e a parecer favorável da Equipe Técnica do Serviço de Acolhimento em Família Acolhedora.\nParágrafo único. Cada família acolhedora deverá acolher uma criança/adolescente por vez, exceto quando se tratar de grupo de irmãos ou outro vínculo familiar que justifique o acolhimento conjunto.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "## CAPÍTULO III DA EQUIPE TÉCNICA E COORDENAÇÃO DO SERVIÇO\nArt. 6º O Serviço de Acolhimento em Família Acolhedora contará com Equipe Técnica composta por, no mínimo, um coordenador, um psicólogo e um assistente social, nos termos das normativas regentes, atendendo no máximo 15 crianças ou adolescentes e suas respectivas famílias acolhedoras e de origem.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Compete aos executores do Serviço de Acolhimento em Família Acolhedora:\nI - selecionar e capacitar as famílias ou indivíduos que serão habilitados como \"família acolhedora\", orientando-as sobre os objetivos do Programa, sobre a diferenciação com a medida de adoção, sobre a recepção, manutenção e o desligamento das crianças ou adolescentes, com cursos básicos nas áreas de psicologia, serviço social e direito infanto-juvenil e noções de cuidados médico-sanitários, entre outros.\nII - receber a criança ou o adolescente na sede do serviço, após aplicação da medida de proteção pelo Poder Judiciário e preparar a criança ou o adolescente para o encaminhamento à Família Acolhedora;\nIII - acompanhar o desenvolvimento da criança e do adolescente na Família Acolhedora, fornecendo ao poder Judiciário relatórios psicossociais trimestralmente;\nIV - acompanhar sistematicamente a Família Acolhedora por meio de entrevistas e capacitações periódicas, produzindo relatórios trimestrais.\nV - atender e acompanhar a família de origem, visando a reintegração familiar ou o encaminhamento para família adotiva, fornecendo ao Poder Judiciário relatórios psicossociais trimestralmente;\nVI - garantir que a família de origem mantenha vínculos com a criança ou o adolescente, nos casos em que não houver proibição do Poder Judiciário.\nVII - elaborar o plano individual de atendimento, visando à reintegração familiar ou a colocação em família adotiva, observadas as regras e princípios do Estatuto da Criança e do Adolescente.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º São atribuições da Coordenação do Serviço de Acolhimento em Família Acolhedora, sem prejuízo das demais atribuições não especificadas nesta lei:\nI - enviar o Termo de Adesão e o Termo de Desligamento da família acolhedora para a Divisão de Proteção Social Especial de Média e Alta Complexidade da Secretaria Municipal de Desenvolvimento Social;\nII - encaminhar em tempo hábil relatório mensal ao Departamento Administrativo e Financeiro da Secretaria, no qual deverão constar: data da inserção da família acolhedora; nome do responsável; RG do responsável; CPF do responsável; nome do banco e número da agência e da conta bancária para depósito da bolsa-auxíli; o endereço da família acolhedora; nome da criança(s)/adolescente(s) acolhido(s); data de nascimento; número da medida de proteção;\nperíodo de acolhimento; se a criança e/ou adolescente necessita de cuidados especiais; valor a ser pago;\nIII - remeter, mensalmente, relatório, indicando todos os acolhidos no Serviço ao Juiz competente;\nIV - prestar informações ao Ministério Público e à autoridade judiciária competente sobre as crianças acolhidas;\nV - encaminhar à autoridade judiciária competente o PIA (Plano Individual de Atendimento) de todas as crianças e adolescentes acolhidos;\nVI - cumprir as obrigações previstas nesta Lei, bem como no Estatuto da Criança e do Adolescente - ECA, as orientações técnicas para os Serviços de Acolhimento e legislações e normativas do Sistema Único de Assistência Social (Suas).\nVII - monitorar, supervisionar e orientar a Equipe Técnica e de Apoio na execução do Serviço;\nVIII - acompanhar e monitorar a inserção, a permanência e o desligamento das Famílias Acolhedoras.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º São atribuições da Equipe Técnica, sem prejuízo das demais atribuições não especificadas nesta lei:\nI - cadastrar, avaliar e preparar as famílias acolhedoras;\nII - acompanhar as famílias acolhedoras, família natural e extensa/ampliada, crianças e adolescentes durante o acolhimento;\nIII - acompanhar as crianças e as famílias nos casos de reintegração familiar ou de adoção;\nIV - elaborar e acompanhar a execução do PIA (Plano Individual de Atendimento) de todas as crianças e adolescentes logo após o acolhimento;\nV - acompanhar sistematicamente a família acolhedora, a criança ou o adolescente acolhido e a família natural e ou extensa/ampliada, contando com o apoio dos demais integrantes da rede de atenção e proteção social;\nVI - monitorar as visitas entre crianças, adolescentes, família natural e ou extensa e família acolhedora;\n§1º Sempre que solicitado pela autoridade judiciária, a Equipe Técnica prestará informações sobre a situação da criança acolhida e informará sobre a possibilidade ou não de reintegração familiar, bem como providenciará a realização de relatório com apontamento das vantagens e desvantagens da medida, com vistas a subsidiar as decisões judiciais.\n§2° Quando entender necessário, a Equipe Técnica prestará informações ao Juiz sobre a situação da criança acolhida e as possibilidades ou não de reintegração familiar.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "## CAPÍTULO IV DAS FAMÍLIAS ACOLHEDORAS\nArt. 10. São requisitos para que as famílias participem do \"Serviço de Acolhimento em Família Acolhedora\":\nI - serem residentes em Município de Muriaé há pelo menos 1 (um) ano, sendo vedada a mudança de domicílio;\nII - ao menos um de seus membros seja maior de 21 (vinte e um) anos, sem restrição de sexo ou estado civil;\nIII - diferença de 16 anos entre o acolhido e o responssável pelo acolhimento;\nIV - apresentarem idoneidade moral, boas condições de saúde física e mental e estejam interessadas em ter sob sua responsabilidade crianças e adolescentes, zelando pelo seu bem-estar e desenvolvimento psicoemocional;\nV - não apresentarem problemas psiquiátricos ou de dependência de substâncias psicoativas;\nVI - possuírem disponibilidade para participar do processo de habilitação e das atividades do serviço e capacitações periódicas;\nVII - não manifestarem interesse por adoção da criança e do adolescente ou estarem cadastrados no Sistema Nacional de Adoção do Conselho Nacional de Justiça;\nVIII - estarem os membros da família em comum acordo com o acolhimento;\nIX - apresentar estabilidade familiar vinculada a um estudo socioeconômico.\nParágrafo único. A Equipe Técnica do Serviço poderá justificar a vantagem do acolhimento ainda que não preenchido o requisito do inciso III deste artigo.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. A inscrição das famílias interessadas em participar do \"Serviço de Acolhimento em Família Acolhedora\" será gratuita e permanente, realizada por meio do preenchimento de Ficha de Cadastro do Serviço, cuja disponibilização será amplamente divulgada na imprensa oficial e no sítio eletrônico da Prefeitura Municipal, acompanhada dos documentos abaixo indicados:\nI - Carteira de Identidade - RG e Cadastro de PessoasFísicas - CPF/MF;\nII - Certidão de Nascimento ou Casamento ou comprovante de União Estável;\nIII - Comprovante de residência;\nIV - Certidão negativa de antecedentes criminais;\nV- Atestado de saúde física e mental.\nParágrafo único. Os documentos devem ser solicitados a todos os membros maiores de idade do núcleo familiar.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. A seleção entre as famílias inscritas será realizada por meio de estudo das condições emocionais, sociais e econômicas dos interessados, com a emissão de parecer psicossocial emitido pela equipe técnica do Serviço.\n§ 1º O processo de seleção seguirá as seguintes etapas:\nI - entrevista inicial com a família interessada;\nII - análise da documentação;\nIII - visita domiciliar;\nIV - estudo psicossocial;\nV - formação inicial.\n§ 2º Durante as etapas de seleção será possível a interrupção do processo quando verificado pela equipe técnica que a família não atende aos requisitos necessários para o acolhimento.\n§ 3º Durante o processo de seleção serão observadas, no mínimo, as seguintes características dos postulantes à habilitação:\nI - disponibilidade afetiva e emocional de todos os membros da família, independentemente da idade;\nII - padrão saudável das relações de apego e desapego;\nIII - relações familiares e comunitárias;\nIV - rotina familiar;\nV - não envolvimento de nenhum membro da família com dependência química;\nVI - espaço e condições gerais da residência;\nVII - motivação para a função;\nVIII - aptidão para o cuidado com crianças e adolescentes;\nIX - capacidade de lidar com separação;\nX - flexibilidade;\nXI - tolerância;\nXII - pró-atividade.\n§ 4º Além da avaliação quanto à compatibilidade com a função de acolhimento, o estudo psicossocial realizado pela equipe técnica indicará, outrossim, o perfil de criança e/ou adolescente que cada família inicialmente está habilitada a acolher. É possibilitado durante o processo, ouvir a opinião da família quanto a este aspecto, ainda que no momento da capacitação essa avaliação possa modificar-se.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. Atendidos todos os requisitos, a família participante do Serviço assinará um Termo de Adesão ao Serviço Municipal de Acolhimento em Família Acolhedora.\nParágrafo único. Em caso de interesse de desligamento do Serviço, as famílias acolhedoras deverão formalmente e por escrito solicitar a revogação do Termo de Adesão.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. A preparação das famílias cadastradas que apresentam interesse para habilitação em Família Acolhedora será feita mediante:\nI - participação em capacitação preparatória;\nII - orientação direta às famílias nas visitas domiciliares e entrevistas;\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15. A família acolhedora prestará serviço de caráter voluntário, o qual não gerará, em nenhuma hipótese, vínculo empregatício, funcional, profissional ou previdenciário com o Município ou com a entidade de execução do serviço.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "## CAPÍTULO V DO ACOMPANHAMENTO, DAS RESPONSABILIDADES E DO DESLIGAMENTO\nArt. 16. Compete à Equipe Técnica do Serviço de Acolhimento em Família Acolhedora fazer o encaminhamento da criança ou adolescente para inserção na residência das famílias acolhedoras habilitadas.\n§1º Os profissionais do Serviço de Acolhimento em Família Acolhedora efetuarão o contato com a família acolhedora cadastrada, observadas as características e necessidades da criança e do adolescente, respeitadas as indicações definidas na ocasião do cadastramento (idade, gênero, receptividade para grupo de irmãos, entre outras).\n§2º A família acolhedora será previamente informada com relação à previsão de tempo do acolhimento da criança ou adolescente para o qual foi chamada a acolher, considerando as disposições do Artigo 19 da Lei nº 8.069, de 13 de julho de 1990 - Estatuto da Criança e do Adolescente, devendo ser informada que a duração do acolhimento pode variar de acordo com a situação apresentada.\n§3º O encaminhamento da criança ou adolescente ocorrerá mediante \"Termo de Guarda e Responsabilidade\", concedido em procedimento judicial.\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "Art. 17. As famílias selecionadas receberão acompanhamento e preparação contínua através da Equipe Técnica do Serviço, sendo orientadas sobre os objetivos do Programa, sobre a diferenciação com a medida de adoção, sobre a recepção, manutenção e o desligamento das crianças ou adolescentes.\n"
+      },
+      "art-0018": {
+       "label": "Art. 18",
+       "kind": "article",
+       "text": "Art. 18. O acompanhamento das famílias participantes será feito pela Equipe Técnica do \"Serviço de Família Acolhedora\" através de:\nI - orientação direta nas visitas domiciliares e entrevistas;\nII - obrigatoriedade de participação nos encontros de estudo e troca de experiência com todas as famílias, com abordagem do Estatuto da Criança e do Adolescente, questões sociais relativas à família de origem, relações intrafamiliares, guarda, papel da família acolhedora e outras questões pertinentes;\nIII - participação em cursos e eventos de formação;\nIV - supervisão e visitas periódicas da Equipe Técnica do Serviço.\n"
+      },
+      "art-0019": {
+       "label": "Art. 19",
+       "kind": "article",
+       "text": "Art. 19. A família acolhedora tem a responsabilidade familiar pelas crianças e adolescentes acolhidos, responsabilizando-se por:\nI - todos os direitos e responsabilidades legais reservados ao guardião, obrigando-se à prestação de assistência material, moral e educacional à criança e ao adolescente, conferindo ao seu detentor o direito de opor-se a terceiros, inclusive aos pais, nos termos no artigo 33 do Estatuto da Criança e do Adolescente;\nII - participar do processo de preparação, formação e acompanhamento;\nIII - prestar informações sobre a situação da criança ou adolescente acolhido aos profissionais que estão acompanhando a situação;\nIV - contribuir na preparação da criança ou adolescente para o retorno à família de origem ou família adotante, sempre sob orientação técnica dos profissionais do Serviço de Família Acolhedora e da Vara da Infância e da Juventude;\nV - nos casos de inadaptação, comunicar de imediato a Equipe Técnica do Serviço de Família Acolhedora, responsabilizando-se pelos cuidados da criança ou adolescente acolhido até novo encaminhamento, o qual será determinado pela autoridade judiciária.\n"
+      },
+      "art-0020": {
+       "label": "Art. 20",
+       "kind": "article",
+       "text": "Art. 20. A família poderá ser desligada do Serviço:\nI - por determinação judicial, ouvidos as Equipes Técnicas do Serviço de Família Acolhedora e da Vara da Infância e da Juventude e o parecer do Ministério Público;\nII - em caso de perda de quaisquer dos requisitos previstos no artigo 11 ou descumprimento das obrigações e responsabilidades de acompanhamento;\nIII - por solicitação por escrito da própria família, caso em que a desistência deverá ser planejada visando o bem-estar da criança ou do adolescente e das famílias envolvidas.\n"
+      },
+      "art-0021": {
+       "label": "Art. 21",
+       "kind": "article",
+       "text": "Art. 21. A Equipe Técnica deverá intervir no sentido de preparar gradativamente e de forma adequada a família acolhedora e a criança/adolescente acolhido para os encaminhamentos pertinentes à situação: retorno à família de origem ou família extensa ou colocação em família substituta por meio de adoção, através das seguintes medidas:\nI - a Equipe Técnica, após a reintegração da criança e/ou adolescente à família de origem/extensa fará o acompanhamento por um período de no mínimo 06 meses visando a não reincidência do fato que provocou o afastamento da criança ou do adolescente;\nII - acompanhamento psicossocial à família acolhedora após o desligamento da criança ou do adolescente, sempre que avaliada esta necessidade.\n"
+      },
+      "art-0022": {
+       "label": "Art. 22",
+       "kind": "article",
+       "text": "## CAPÍTULO VI DA BOLSA AUXÍLIO\nArt. 22. A família acolhedora, através do membro designado no Termo de Guarda e Responsabilidade, fará jus a uma bolsa auxílio mensal no valor de 01 (um) salário mínimo, durante o período que perdurar o acolhimento.\n§1º A bolsa-auxílio destina-se ao custeio das despesas com o acolhido, as quais compreendem: alimentação, vestuário, materiais escolares e pedagógicos, serviços e atendimentos especializados complementares à rede pública local, atividades de cultura e lazer, transporte e demais gastos relativos à garantia dos direitos fundamentais previstos no Estatuto da Criança e do Adolescente.\n§2º Em casos de crianças ou adolescentes com deficiência ou com demandas específicas de saúde, devidamente comprovadas com laudo médico, o valor máximo poderá ser ampliado, em até 1/3 (um terço) do montante;\n§3º Em caso de acolhimento, pela mesma família, de mais de uma criança e/ou adolescente, o valor da bolsa auxílio será acrescido de 50% do valor especificado no caput desde artigo para cada criança e/ou adolescente, até o máximo de 2 (duas) vezes o valor mensal, ainda que o número de crianças e/ou adolescentes acolhidos ultrapasse 3 (três).\n§4º Nos casos em que o acolhimento familiar for inferior a 1 (um) mês, a família acolhedora receberá bolsa auxílio proporcionalmente ao tempo do acolhimento (pro rata die), não sendo inferior a 25 (vinte e cinco por cento) do valor mensal.\n§5º O beneficiário do auxílio, uma vez apto a receber o recurso, estará isento da prestação de contas dos gastos, no entanto a equipe técnica acompanhará sistematicamente o atendimento prestado ao acolhido.\n§6º A interrupção do acolhimento familiar, por quaisquer motivos, implica a suspensão imediata da concessão da bolsa-auxílio.\n"
+      },
+      "art-0023": {
+       "label": "Art. 23",
+       "kind": "article",
+       "text": "Art. 23. A utilização pela Família Acolhedora do Benefício de Prestação Continuada - BPC - ou qualquer outro benefício previdenciário ou assistencial do acolhido ficará condicionada a autorização judicial, visando ao atendimento das necessidades do acolhido, condicionada a efetiva prestação de contas e vedada a realização de empréstimos.\n"
+      },
+      "art-0024": {
+       "label": "Art. 24",
+       "kind": "article",
+       "text": "Art. 24. A família acolhedora que tenha recebido o auxílio pecuniário e não tenha cumprido as prescrições desta Lei fica obrigada ao ressarcimento da importância recebida durante o período da irregularidade, sem prejuízo das penalidades previstas em lei.\n"
+      },
+      "art-0025": {
+       "label": "Art. 25",
+       "kind": "article",
+       "text": "## CAPÍTULO VII DAS DISPOSIÇÕES GERAIS\nArt. 25. Fica autorizado ao Executivo Municipal editar normas e procedimentos de execução e fiscalização do \"Serviço de Acolhimento em Família Acolhedora\", através de Decreto Regulamentar, que deverão guardar simetria a legislação nacional, bem como as políticas, planos e orientações dos demais órgãos oficiais.\n"
+      },
+      "art-0026": {
+       "label": "Art. 26",
+       "kind": "article",
+       "text": "Art. 26. A família acolhedora, em nenhuma hipótese, poderá se ausentar do Município de Muriaé com a criança ou adolescente acolhido sem a prévia comunicação à Equipe Técnica do Serviço.\n"
+      },
+      "art-0027": {
+       "label": "Art. 27",
+       "kind": "article",
+       "text": "Art. 27. O Município poderá celebrar convênios com entidades de direito público ou privado, a fim de desenvolver atividades complementares relativas ao Serviço de Família Acolhedora e/ou subsidiar os custos do Serviço de Acolhimento em Família Acolhedora, bem como para a formação continuada da Equipe Técnica do \"Serviço de Família Acolhedora\".\n"
+      },
+      "art-0028": {
+       "label": "Art. 28",
+       "kind": "article",
+       "text": "Art. 28. O Poder Executivo será responsável pela implantação, coordenação geral do Serviço estabelecendo normas e procedimentos para controle, acompanhamento e fiscalização, cuja implantação se dará no prazo de 180 (cento e oitenta) dias de sua publicação.\n"
+      },
+      "art-0029": {
+       "label": "Art. 29",
+       "kind": "article",
+       "text": "Art. 29. Esta lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todas as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 14 de janeiro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.164, de 14 de janeiro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07142",
+   "short": "Lei 7142/2024",
+   "title": "Lei nº 7.142, de 13 de dezembro de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7961",
+   "first_law": "lei-2024-07142",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-12-13",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7961/lei_no_7.142-2024-_promulgada.pdf",
+     "sha256": "fa8be9e4911435329e9e4dd5563082cef1f8e93b4785a2c34ff29637d7b5b4a0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 7.142 / 2024 Institui a dispensa do pedido médico para realização de mamografia de rastreamento do câncer nas mulheres através do Sistema Único de Saúde - SUS -, no âmbito municipal.\nO Presidente da Câmara Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º Fica dispensado o pedido médico para realização de mamografia de rastreamento do câncer nas mulheres que se encontram na idade acima de 40 (quarenta) anos, a cada dois anos, na Rede Pública de Saúde do Município.\nparágrafo único - Para fins do disposto no caput deste artigo, a realização de mamografia de rastreamento do câncer de mama poderá ser feita sem solicitação médica nas mulheres entre quarenta e sessenta e nove anos de idade.\n"
+      },
+      "art-0002": {
+       "label": "Art.2º",
+       "kind": "article",
+       "text": "Art.2º Esta lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 13 de dezembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.142, de 13 de dezembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07162",
+   "short": "Lei 7162/2024",
+   "title": "Lei nº 7.162, de 11 de dezembro de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7960",
+   "first_law": "lei-2024-07162",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-12-11",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7960/lei_no_7.162_de_2024_-_altera_o_anexo_iii__tipos_de_edificacao_da_lei_n.o_5.441_de_21_de_junho_de_2017.pdf",
+     "sha256": "5cfe06e7868dc35fb06b257ddc6b72cfa46071e702bc07639507a68fe9251870",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.162/ 2024 Altera o ANEXO III - TIPOS DE EDIFICAÇÃO, da Lei n.º 5.441, de 21 de junho de 2017 O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O Anexo III - Tipos de Edificação, Lei n.º 5.441, de 21 de julho de 2017, passa a vigorar conforme redação presente no Anexo I desta Lei.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Revogam-se as disposições em contrário.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 11 de dezembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.162, de 11 de dezembro de 2024; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07161",
+   "short": "Lei 7161/2024",
+   "title": "Lei nº 7.161, de 9 de dezembro de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7953",
+   "first_law": "lei-2024-07161",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-12-10",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7953/lei_no_7.161_de_2024_-_abertura_de_credito_suplementar_excesso_-_r__5.000.00000_1_educacao.pdf",
+     "sha256": "ac49fcd023f2b2012490c4938c834d14936f0ae4a2cda6405695d546e746109a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei nº 7.161/2024 \"Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Suplementar na Lei Orçamentária nº 6.869, de 11 de janeiro de 2024\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal autorizado a proceder, por ato próprio, a abertura de Crédito Adicional Suplementar, conforme art. 41, inciso I, da Lei nº 4.320/64, na importância de R$ 5.000.000,00 (cinco milhões de reais), conforme discriminado abaixo:\n02 - EXECUTIVO 05 - SECRETARIA MUNICIPAL DE EDUCAÇÃO 03 - FUNDEB 12.361.0035.2.103 PAGAMENTO PESSOAL E ENCARGOS SOCIAIS - 70% 3190.04.00 550 CONTRATAÇÃO POR TEMPO DETERMINADO 1.540.70 Transferências do FUNDEB - Aplicação no Pagamento da Remuneração dos Profissionais da Educação Básica em Efetivo Exercício R$ 193.000,00 3190.11.00 551 VENCIMENTOS E VANTAGENS FIXAS - PESSOAL CIVIL 1.540.70 Transferências do FUNDEB - Aplicação no Pagamento da Remuneração dos Profissionais da Educação Básica em Efetivo Exercício R$ 3.837.000,00 __________________________________________________________________ TOTAL R$ 4.030.000,00 02.05.03.12.365.0036.2.106 PAGAMENTO PESSOAL E ENCARGOS SOCIAIS - 70% - EDUC. INFANTIL - CRECHE DE 0 a 3 ANOS 3190.04.00 575 CONTRATAÇÃO POR TEMPO DETERMINADO 1.540.70 Transferências do FUNDEB - Aplicação no Pagamento da Remuneração dos Profissionais da Educação Básica em Efetivo Exercício R$ 28.000,00 3190.11.00 576 VENCIMENTOS E VANTAGENS FIXAS - PESSOAL CIVIL 1.540.70 Transferências do FUNDEB - Aplicação no Pagamento da Remuneração dos Profissionais da Educação Básica em Efetivo Exercício R$ 367.000,00 __________________________________________________________________ TOTAL R$ 395.000,00 02.05.03.12.365.0036.2.656 PAGAMENTO PESSOAL E ENCARGOS SOCIAIS 70% EDUC. INFANTIL - PRÉ-ESCOLA 3190.04.00 587 CONTRATAÇÃO POR TEMPO DETERMINADO 1.540.70 Transferências do FUNDEB - Aplicação no Pagamento da Remuneração dos Profissionais da Educação Básica em Efetivo Exercício R$ 45.000,00 3190.11.00 588 VENCIMENTOS E VANTAGENS FIXAS - PESSOAL CIVIL 1.540.70 Transferências do FUNDEB - Aplicação no Pagamento da Remuneração dos Profissionais da Educação Básica em Efetivo Exercício R$ 417.000,00 __________________________________________________________________ TOTAL R$ 462.000,00 02.05.03.12.366.0030.2.386 PAGAMENTO DE PESSOAL E ENCARGOS SOCIAIS (ED. DE JOVENS E ADULTOS) 3190.04.00 599 CONTRATAÇÃO POR TEMPO DETERMINADO 1.540.70 Transferências do FUNDEB - Aplicação no Pagamento da Remuneração dos Profissionais da Educação Básica em Efetivo Exercício R$ 8.000,00 __________________________________________________________________ TOTAL R$ 8.000,00 02.05.03.12.367.0033.2.387 PAGAMENTO DE PESSOAL E ENCARGOS SOCIAIS (ENSINO ESPECIAL) 3190.04.00 603 CONTRATAÇÃO POR TEMPO DETERMINADO 1.540.70 Transferências do FUNDEB - Aplicação no Pagamento da Remuneração dos Profissionais da Educação Básica em Efetivo Exercício R$ 23.000,00 3190.11.00 604 VENCIMENTOS E VANTAGENS FIXAS - PESSOAL CIVIL 1.540.70 Transferências do FUNDEB - Aplicação no Pagamento da Remuneração dos Profissionais da Educação Básica em Efetivo Exercício R$ 82.000,00 __________________________________________________________________ TOTAL R$ 105.000,00 __________________________________________________________________ TOTAL GERAL R$ 5.000.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Para o atendimento do crédito transcrito no artigo anterior deste ato, utilizar-se-á como recurso proveniente de Excesso de Arrecadação, no valor de R$ 5.000.000,00 (cinco milhões de reais), no código da receita 1.7.5.1.50.00.01.00, conforme art. 43, § 1º, inciso II.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Os créditos das dotações constantes desta lei poderão ser anulados ou suplementados, caso necessário, no decorrer do exercício financeiro de 2024.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 09 de dezembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.161, de 9 de dezembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07156",
+   "short": "Lei 7156/2024",
+   "title": "Lei nº 7.156, de 9 de dezembro de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7958",
+   "first_law": "lei-2024-07156",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-12-10",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7958/lei_no_7.156_de_2024.pdf",
+     "sha256": "f8e4f95e96713697c43b24b8828abcd5c7e97cd4e20ce95b315d365cd4cdb671",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.156/ 2024 Declara de Utilidade Pública a Associação dos Moradores de Belisário.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica declarada de Utilidade Pública Municipal a Associação dos Moradores de Belisário, pessoa jurídica de direito privado, sem fins lucrativos, inscrita no Cadastro Nacional de Pessoa Jurídica, sob o nº 52.648.368/0001-64.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 09 de dezembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.156, de 9 de dezembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07152",
+   "short": "Lei 7152/2024",
+   "title": "Lei nº 7.152, de 6 de dezembro de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7954",
+   "first_law": "lei-2024-07152",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-12-10",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7954/lei_no_7.152_de_2024_-_reconhece_como_de_utilidade_publica_em_ambito_municipal_os_lions_clubes_de_muriae_helen_keller_e_barra.pdf",
+     "sha256": "e4d7c142ea59bf88572bac67c1c48862faf329b9d96b903318c2d1cb2e2ccab4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.152/ 2024 Reconhece como de utilidade pública, em Âmbito Municipal, os Lions Clubes de Muriaé HELEN KELLER e BARRA.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º- Fica reconhecida como de utilidade pública, em âmbito municipal, o Lions Clube de Muriaé HELEN KELLER e o Lions Clube de Muriaé BARRA, pessoas jurídicas de direito privado, sem fins lucrativos, inscritas no Cadastro Nacional das Pessoas Jurídicas sob o n° 28.825.745/0001 - 09 e nº 20.345.542/0001-03, respectivamente.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º- Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 06 de dezembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.152, de 6 de dezembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07151",
+   "short": "Lei 7151/2024",
+   "title": "Lei nº 7.151, de 6 de dezembro de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7952",
+   "first_law": "lei-2024-07151",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-12-09",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7952/lei_nao_7.151_de_2024_-_loa_exercicio_2025.pdf",
+     "sha256": "438651ae76e79cb5d231e3f19e692b22face62623f85b9e31d408b845866eeab",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.151 /2024 \"Dispõe sobre o Orçamento Anual do Município de Muriaé para o exercício financeiro de 2025\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## Título I DAS DISPOSIÇÕES COMUNS\nArt. 1º - Esta Lei estima a Receita e fixa a Despesa do Município de Muriaé, para o exercício financeiro de 2025, compreendendo:\nI - O Orçamento Fiscal, referente aos Poderes do Município, que abrange seus fundos, órgãos, entidades e Autarquia da Administração Pública Municipal direta e indireta, inclusive fundações instituídas e mantidas pelo Poder Público;\nII - O Orçamento da Seguridade Social, que abrange todas as entidades e órgãos da Administração direta e indireta a ele vinculado, bem como fundações instituídas e mantidas pelo Poder Público.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "## Título II DOS ORÇAMENTOS FISCAIS E DA SEGURIDADE SOCIAL Capítulo I DA ESTIMATIVA DA RECEITA Da Receita Total\nArt. 2º - A Receita Orçamentária, a preços correntes, conforme a legislação vigente é estimada em R$ 1.042.723.815,01 (um bilhão, quarenta e dois milhões, setecentos e vinte e três mil, oitocentos e quinze reais e um centavo), desdobradas nos seguintes agregados:\nI - Receita Corrente........................................................ R$ 998.811.011,15\nII - Receita de Capital ....................................................R$ 41.052.973,86\nIII - Receitas Intraorçamentárias.....................................R$ 43.448.330,00\nIV - Receitas Redutoras ..................................................R$ 40.588.500,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - As receitas são estimadas por Categoria Econômica, segundo a origem dos recursos, conforme o dispositivo nos Anexos desta Lei.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - A Receita será realizada com base no produto do que for arrecadado, na forma da legislação em vigor, de acordo com o desdobramento constante dos Anexos desta Lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "## Capítulo II DA FIXAÇÃO DA DESPESA Da Despesa Total\nArt. 5º - A Despesa orçamentária, no mesmo valor da Receita Orçamentária, é fixada em R$ 1.042.723.815,01 (um bilhão, quarenta e dois milhões, setecentos e vinte e três mil, oitocentos e quinze reais e um centavo), desdobrada nos seguintes orçamentos:\nI - Orçamento Fiscal..........................................................R$ 428.974.404,88\nII - Orçamento da Seguridade Social................................R$ 613.749.410,13\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - Estão plenamente assegurados os recursos para os investimentos em fase de execução, em conformidade com a Lei Municipal nº 7.007, - Lei de Diretrizes Orçamentárias, que dispõe sobre as diretrizes orçamentárias para o exercício de 2024/2025.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "## Capítulo III DA DISTRIBUIÇÃO DA DESPESA POR ÓRGÃO\nArt. 7º - A despesa total, fixada por Função, Poderes e Órgãos, está definida nos Anexos desta Lei.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "## Capítulo IV DA AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO\nArt. 8º - Fica o Poder Executivo, respeitadas as demais prescrições constitucionais e nos termos da Lei Federal nº 4.320/64, autorizado a abrir créditos adicionais suplementares, até o valor correspondente a 30% (trinta por cento) dos Orçamentos Fiscal e da Seguridade Social, com a finalidade de incorporar valores que excedam as previsões constantes desta Lei, mediante a utilização de recursos provenientes de:\nI - Anulação parcial ou total de dotações;\nII - Incorporação de superávit e/ou saldo financeiro disponível do exercício anterior, efetivamente apurados em balanço;\nIII - Excesso de arrecadação em bases constantes.\nParágrafo Único - Fica o Poder Executivo proibido de anular total ou parcialmente, sem autorização do Poder Legislativo, a dotação de Reserva de Contingência destinada ao pagamento das Emendas Impositivas.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "## Título V DAS DISPOSIÇÕES GERAIS\nArt. 9º - As dotações para pagamento de pessoal e encargos da administração direta, bem como os referentes a servidores colocados à disposição de outros órgãos e entidades, serão movimentadas pelos setores competentes da Secretaria Municipal de Administração.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10 - A utilização das dotações com origem de recursos em convênios ou operações de crédito fica condicionada à celebração dos respectivos instrumentos.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "## Título VI DAS DISPOSIÇÕES FINAIS\nArt. 11 - Fica o Poder Executivo autorizado, mediante prévia aprovação do Poder Legislativo, a contratar e oferecer garantias a empréstimos voltados para o saneamento e habitação em áreas de baixa renda, nos termos de lei específica para cada empréstimo.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12 - Fica o Poder Executivo, mediante prévia aprovação do Poder Legislativo, autorizado a contrair financiamentos com agências nacionais e internacionais oficiais de crédito para aplicação em investimentos fixados nesta Lei, bem como a oferecer as contragarantias necessárias à obtenção de garantia do Tesouro Nacional para a realização desses financiamentos, nos termos de lei específica para cada empréstimo.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13 - O Poder Executivo poderá adotar parâmetros para utilização das dotações, de forma a compatibilizar as despesas à efetiva realização das receitas, para garantir as metas de resultado primário, conforme a previsão da Lei Municipal nº 7.007 - Lei de Diretrizes Orçamentárias e suas alterações.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14 - Fica a administração pública municipal, direta e indireta, autorizada a firmar parcerias com organizações da sociedade civil, em regime de mútua cooperação, para a consecução de finalidades de interesse público e recíproco, mediante a execução de atividades ou de projetos previamente estabelecidos em planos de trabalho inseridos em termos de colaboração, em termos de fomento ou em acordos de cooperação, observadas as disposições estabelecidas na Lei 13.019/2014 e regulamentos.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15 - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 06 de dezembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.151, de 6 de dezembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07157",
+   "short": "Lei 7157/2024",
+   "title": "Lei nº 7.157, de 3 de dezembro de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7948",
+   "first_law": "lei-2024-07157",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-12-04",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7948/lei_no_7.157_de_2024_-_reabre_prazo_fique_em_dia_-_demsur_2.pdf",
+     "sha256": "20bc65088d6eb3bfdfdc99d07684e03a85611d1444ec0daecf646e2b38a4c58c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.157 /2024 Altera a Lei nº 7.147, de 12 de novembro de 2024, para permitir o pagamento de créditos devidos ao Departamento Municipal de Saneamento Urbano - DEMSUR em condições excepcionais.\nO PREFEITO MUNICIPAL DE MURIAÉ:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o: A Lei nº 7.147, de 12 de novembro de 2024, passa vigorar com a seguinte redação:\n\"\nArt. 1º (...) (...)\n§4º Os créditos devidos ao Departamento Municipal de Saneamento Urbano - DEMSUR também podem ser pagos nas condições excepcionais estabelecidas pela Lei nº 6.506, de 28 de setembro de 2022, excepcionalmente, até 27 de dezembro de 2024.\"\n(AC)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o: Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 03 de dezembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.157, de 3 de dezembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07153",
+   "short": "Lei 7153/2024",
+   "title": "Lei nº 7.153, de 3 de dezembro de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7955",
+   "first_law": "lei-2024-07153",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-12-10",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7955/lei_no_7.153_de_2024_1.pdf",
+     "sha256": "490655f1c685e915c4c706f4e0447730b1d1c3e658edde88034b772df6737b0c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.153/ 2024 Dá denominação de Rua Machado de Assis à logradouro público situado no Bairro Alto do Castelo 2 e dá outras providências.\"\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de Rua Machado de Assis o logradouro público anteriormente conhecido como \"Rua Projetada 01\", situado no Bairro Alto do Castelo 2, nesta cidade.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° O Poder Executivo fará a comunicação aos órgãos e concessionárias de serviços públicos, bem como mandará confeccionar e afixar no referido local placa indicativa\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 09 de dezembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.153, de 3 de dezembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07137",
+   "short": "Lei 7137/2024",
+   "title": "Lei nº 7.137, de 21 de novembro de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7939",
+   "first_law": "lei-2024-07137",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-11-22",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7939/lei_no_7.137-2024-_promulgada.pdf",
+     "sha256": "e4bf35c73dc83f068084231a2222b8adafe53a34638c82587731019857d89319",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 7.137 / 2024 Altera a Lei nº 6.964/2024 que dá denominação de Rua Ademar Acácio da Silva O Presidente da Câmara Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º Altera o Art.1º da Lei Municipal nº 6.964/2024, que passa a ter a seguinte redação:\nArt. 1º - Fica denominado de Rua Belém, a rua denominada Ademar Acácio da Silva, situada no bairro Marambaia, nesta cidade.\n"
+      },
+      "art-0002": {
+       "label": "Art.2º",
+       "kind": "article",
+       "text": "Art.2º O Poder Executivo fará a comunicação aos órgãos e concessionárias de serviços públicos, bem como, mandará confeccionar e afixar no referido local e placa indicativa.\n"
+      },
+      "art-0003": {
+       "label": "Art.3º",
+       "kind": "article",
+       "text": "Art.3º Esta lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 21 de novembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.137, de 21 de novembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07150",
+   "short": "Lei 7150/2024",
+   "title": "Lei nº 7.150, de 19 de novembro de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7936",
+   "first_law": "lei-2024-07150",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-11-19",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7936/lei_no_7.150_de_2024_-_abertura_de_credito_suplementar_excesso_-_r_1.320.00000.pdf",
+     "sha256": "437ad8e482453fbe3dd1490ffff078d9bdd576ed5bfb8c1ff47ab03a51b98771",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei nº 7.150 /2024 \"Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Suplementar na Lei Orçamentária nº 6.869, de 11 de janeiro de 2024\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal autorizado a proceder, por ato próprio, a abertura de Crédito Adicional Suplementar, conforme art. 41, inciso I, da Lei nº 4.320/64, na importância de R$ 1.320.000,00 (um milhão trezentos e vinte mil reais), conforme discriminado abaixo:\n02 - EXECUTIVO 05 - SECRETARIA MUNICIPAL DE EDUCAÇÃO 03 - FUNDEB 12.361.0035.2.103 PAGAMENTO PESSOAL E ENCARGOS SOCIAIS - 70% 3190.11.00 551 VENCIMENTOS E VANTAGENS FIXAS - PESSOAL CIVIL 1.540.70 Transferências do FUNDEB - Aplicação no Pagamento da Remuneração dos Profissionais da Educação Básica em Efetivo Exercício R$ 1.320.000,00 __________________________________________________________________ TOTAL R$ 1.320.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Para o atendimento do crédito transcrito no artigo anterior deste ato, utilizar-se-á como recurso proveniente de Excesso de Arrecadação, no valor de R$ 1.320.000,00 (um milhão trezentos e vinte mil reais), no código da receita 1.7.5.1.50.00.01.00, conforme art. 43, § 1º, inciso II.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Os créditos das dotações constantes desta lei poderão ser anulados ou suplementados, caso necessário, no decorrer do exercício financeiro de 2024.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todas as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam tão inteiramente como nela se contém.\nMuriaé, 19 de novembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.150, de 19 de novembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07148",
+   "short": "Lei 7148/2024",
+   "title": "Lei nº 7.148, de 19 de novembro de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7934",
+   "first_law": "lei-2024-07148",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-11-21",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7934/lei_no_7.148_de_2024_-_abertura_de_credito_suplementar_anulacao_-_r_4.000.00000_-_fundacao.pdf",
+     "sha256": "a99aa02b88b5eba76a6e8368ac5ab4188c5f3ae88da90ee74470ca341249db63",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei nº 7.148/2024 \"Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Suplementar na Lei Orçamentária nº 6.869, de 11 de janeiro de 2024 e inclusão de fonte\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal autorizado a proceder, por ato próprio, a abertura de Crédito Adicional Suplementar, conforme art. 41, inciso I, da Lei nº 4.320/64, na importância de R$ 4.000.000,00 (quatro milhões reais), conforme discriminado abaixo:\n02 - EXECUTIVO 06 - SECRETARIA MUNICIPAL DE SAÚDE 06 - GESTÃO PLENA 10.302.0040.2.520 MANUTENÇÃO DAS ATIVIDADES DO CONTROLE AVALIAÇÃO E REGULAÇÃO 3390.39.00 2312 OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA 1.600.99 - Transf Fundo a Fundo de Rec do SUS provenientes do Governo Federal - Bloco de Manut das Ações e Serviços Públicos de Saúde R$ 4.000.000,00 ___________________________________________________________________ TOTAL R$ 4.000.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Para o atendimento do crédito transcrito no artigo anterior deste ato, fica igualmente a Chefia do Poder Executivo Municipal, conforme art. 43, § 1º, inciso III, da Lei 4.320/64, autorizada a utilizar como recursos aqueles provenientes de anulação, parcial ou total, das seguintes dotações orçamentárias:\n02 - EXECUTIVO 06 - SECRETARIA MUNICIPAL DE SAÚDE 06 - GESTÃO PLENA 10.302.0040.2.521 INCREMENTO TEMPORÁRIO PARA ENTIDADES FILANTRÓPICAS 3390.39.00 2314 OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA 1.600.99 - Transf Fundo a Fundo de Rec do SUS provenientes do Governo Federal - Bloco de Manut das Ações e Serviços Públicos de Saúde R$ 4.000.000,00 ___________________________________________________________________ TOTAL R$ 4.000.000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Os créditos das dotações constantes desta lei poderão ser anulados ou suplementados, caso necessário, no decorrer do exercício financeiro de 2024.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todas as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam tão inteiramente como nela se contém.\nMuriaé, 19 de novembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.148, de 19 de novembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07145",
+   "short": "Lei 7145/2024",
+   "title": "Lei nº 7.145, de 19 de novembro de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7945",
+   "first_law": "lei-2024-07145",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-11-22",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7945/lei_no_7.145_de_2024_-declara_de_utilidade_publica_a_uniao_planetaria_amor_e_vida_-_upav.pdf",
+     "sha256": "003174d818b603da19eb4f7910f48f1f3f6efb6b45d50ea80e634f2c5a39a7f4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.145 /2024 \"Declara de Utilidade Pública a União Planetária Amor e Vida - UPAV.\"\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica Declarada de Utilidade Pública Municipal a União Planetária Amor e Vida - UPAV, pessoa jurídica de direito privado, sem fins lucrativos, inscrita no Cadastro Nacional de Pessoa Jurídica sob o nº 10.889.718/0001-34.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 19 de novembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.145, de 19 de novembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07144",
+   "short": "Lei 7144/2024",
+   "title": "Lei nº 7.144, de 19 de novembro de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7944",
+   "first_law": "lei-2024-07144",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-11-22",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7944/lei_no_7.144_de_2024_-declara_de_utilidade_publica_municipal_a_associacao_moralar_brasil__asmolar.pdf",
+     "sha256": "d629b07383115588f71b29ae624e00726265d0b2af3292cd553a1aa3bc6590ab",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.144 /2024 \"Declara de Utilidade Pública Municipal a Associação Moralar Brasil - Asmolar Brasil.\"\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica Declarada de Utilidade Pública Municipal a Associação Moralar Brasil - Asmolar Brasil, pessoa jurídica de direito privado, sem fins lucrativos, inscrita no Cadastro Nacional de Pessoa Jurídica sob o nº 22.659.564/0001-73.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 19 de novembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.144, de 19 de novembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07143",
+   "short": "Lei 7143/2024",
+   "title": "Lei nº 7.143, de 19 de novembro de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7943",
+   "first_law": "lei-2024-07143",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-11-22",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7943/lei_no_7.143_de_2024_-dispoe_sobre_a_doacao_de_livros_em_desuso_das_escolas_municipais_para_associacoes_de_catadores_de_materiais_reciclaveis.pdf",
+     "sha256": "1d498c14ef9b6123710afd2b21743ae84026f7c07b771449fdf7314cd1ae8538",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.143 /2024 \"Dispõe sobre a doação de livros em desuso das escolas municipais para associações de catadores de materiais recicláveis e dá outras providências\".\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1°. Esta lei tem como objetivo promover a doação de livros em desuso das escolas municipais às associações de catadores de materiais recicláveis, contribuindo para a educação, a sustentabilidade e a inclusão social.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2°. Para os efeitos desta lei, considera-se:\nI. Livros não utilizados: aqueles que não são mais utilizados nas atividades pedagógicas e estão em desuso;\nII. Associações de catadores: organizações ou grupos formalmente constituídos que atuam na coleta e reciclagem de materiais.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3°. As escolas municipais deverão realizar um levantamento anual dos livros em desuso e encaminhá-los para doação às associações de catadores cadastradas.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - A doação deverá ser feita com a autorização dos órgãos responsáveis pela gestão de bens públicos e após prévia avaliação dos livros.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - As associações de catadores de materiais recicláveis deverão ser cadastradas junto à Secretaria Municipal de Educação, que fará a gestão das doações.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 19 de novembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.143, de 19 de novembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07141",
+   "short": "Lei 7141/2024",
+   "title": "Lei nº 7.141, de 19 de novembro de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7942",
+   "first_law": "lei-2024-07141",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-11-22",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7942/lei_no_7.141_de_2024_-institui_o_programa_muriae_para_todos_de_espacos_de_lazer_e_convivencia_em_areas_urbanas_e_rurais.pdf",
+     "sha256": "0923bcb59d776bfe733d2034756d9c956192a3c40d2d0b5ea075d07536f32e20",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.141 /2024 \"Institui o Programa 'Muriaé para Todos' de Espaços de Lazer e Convivência em Áreas Urbanas e Rurais, e dá outras providências.\"\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1°. Fica instituído no município de Muriaé o Programa \"Muriaé para Todos\", que tem por objetivo a criação, revitalização e manutenção de espaços de lazer e convivência, promovendo atividades recreativas, culturais e esportivas para todas as idades, em áreas urbanas e rurais.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2°. O Programa \"Muriaé para Todos\" será pautado pelos seguintes princípios:\nI. Inclusão social e acesso igualitário ao lazer;\nII. Valorização da cultura local e das tradições comunitárias;\nIII. Incentivo à prática de atividades físicas e ao bem-estar;\nIV. Promoção da convivência intergeracional e do respeito às diversidades.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3°. O programa incluirá as seguintes ações:\nI. Revitalização de Praças e Parques: Recuperação de áreas de lazer existentes, com a instalação de brinquedos inclusivos, academias ao ar livre, espaços para piqueniques e pistas de caminhada.\nII. Criação de Espaços de Cultura e Lazer Itinerantes: Estrutura móvel que levará atividades culturais, oficinas de artes, jogos e apresentações artísticas para diferentes bairros, inclusive zonas rurais, promovendo a descentralização do lazer.\nIII. 'Domingo na Praça': Fechamento de ruas específicas aos domingos para criar espaços seguros para brincadeiras infantis, prática de esportes, feiras de artesanato, food trucks e apresentações culturais.\nIV. Cine na Comunidade: Cinema ao ar livre com exibições de filmes nacionais e regionais em praças e comunidades rurais, incentivando a cultura e a convivência.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - O Poder Executivo, por meio de parcerias com empresas privadas, ONGs e associações comunitárias, poderá firmar convênios para a implementação e manutenção do Programa \"Muriaé para Todos\", garantindo uma gestão colaborativa e sustentável dos espaços.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - Fica estabelecido que, para incentivar a participação das famílias, todas as atividades realizadas nos espaços de lazer serão gratuitas ou a preços simbólicos, com prioridade para eventos inclusivos e acessíveis a pessoas com deficiência.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - A Prefeitura Municipal deverá criar uma campanha de conscientização e divulgação para informar a população sobre as novas opções de lazer e estimular o uso responsável dos espaços públicos.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 19 de novembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.141, de 19 de novembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07140",
+   "short": "Lei 7140/2024",
+   "title": "Lei nº 7.140, de 19 de novembro de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7941",
+   "first_law": "lei-2024-07140",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-11-22",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7941/lei_no_7.140_de_2024_-institui_dia_municipal_do_servico_do_lions_clube.pdf",
+     "sha256": "f38d4d8f147de05795c542c470485f55289a81f5fdbc03032bfa1867475cad88",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.140 / 2024 \"Institui Dia Municipal do Serviço do Lions Clube e dá outras providências.\"\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica instituído o dia Municipal do Serviço do Lions Clube, a ser comemorado anualmente, a partir do ano de 2024, no dia 05 de dezembro.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 19 de novembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.140, de 19 de novembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07139",
+   "short": "Lei 7139/2024",
+   "title": "Lei nº 7.139, de 19 de novembro de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7940",
+   "first_law": "lei-2024-07139",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-11-22",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7940/lei_no_7.139_de_2024_-_institui_o_dia_municipal_de_valorizacao_da_familia.pdf",
+     "sha256": "36b714dd29666faca989c533f73130f7dcaca47db1329a3ec051c657882d63b0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.139 / 2024 \"Institui o Dia Municipal de Valorização da Família no município de Muriaé\".\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1°. Fica instituído o \"Dia Municipal de Valorização da Família\", a ser comemorado anualmente no dia 15 de maio (Dia Internacional da Família).\nParágrafo único. A presente lei tem o objetivo de conscientizar e refletir sobre a importância do núcleo familiar, mobilizando para isso o Poder Público com o objetivo de fortalecer o desenvolvimento de cidadãos em prol de uma sociedade mais justa e fraterna.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2°. O Poder Executivo poderá promover atividades e eventos voltados à conscientização sobre a importância da família, além de campanhas educativas e ações nas escolas públicas e privadas do município.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. O Poder Executivo Municipal regulamentará a presente Lei.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. Esta lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 19 de novembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.139, de 19 de novembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07146",
+   "short": "Lei 7146/2024",
+   "title": "Lei nº 7.146, de 13 de novembro de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7932",
+   "first_law": "lei-2024-07146",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-11-14",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7932/lei_no_7.146_de_2024-_convenio_-associacao_musical_lira_sao_tarcisio.pdf",
+     "sha256": "1b0c818dfced62ac5c02deab7db024be8bf778bf7570076a97b9c0064e7022ef",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.146 /2024 Autoriza o Município de Muriaé a firmar Convênio com a \"Associação Musical Lira São Tarcísio\".\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica o Chefe do Poder Executivo Municipal, através da Fundação de Cultura e Artes de Muriaé - FUNDARTE, autorizado a firmar convênio com a Associação Musical Lira São Tarcísio, associação sem fins lucrativos, filantrópica, de caráter assistencial e social, inscrita no CNPJ sob o n.º 20.350.500/0001-60 para transferência de recursos financeiros no valor de R$30.000,00 (trinta mil reais) como custeio para compra e reforma de instrumentos musicais, material didático e mobiliário.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. As despesas decorrentes da implementação deste convênio correrão por conta de dotação orçamentária consignada no orçamento vigente.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 13 de novembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.146, de 13 de novembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07147",
+   "short": "Lei 7147/2024",
+   "title": "Lei nº 7.147, de 12 de novembro de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7933",
+   "first_law": "lei-2024-07147",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-11-13",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7933/lei_no_7.147_de_2024_-_reabre_prazo_fique_em_dia_refis_-_refim.pdf",
+     "sha256": "62d4e4fca1682677c770c1808afc380eeda0f6fa626ae30338d80fdc3b71eab9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.147 /2024 Reabre, excepcionalmente, o prazo para adesão ao Programa de Regularização Extraordinária Fiscal, denominado \"FIQUE EM DIA\", instituído pela Lei nº 6.506, de 28 de setembro de 2022.\nO PREFEITO MUNICIPAL DE MURIAÉ:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica reaberto, excepcionalmente, o prazo para adesão ao Programa de Regularização Extraordinária Fiscal, denominado \"FIQUE EM DIA\", instituído pela Lei nº 6.506, de 28 de setembro de 2022.\n§1º Os interessados em realizar o pagamento de dívidas nas condições excepcionais estabelecidas pela Lei nº 6.506, de 28 de setembro de 2022, deverão requerer, no período de 02 à 27 de dezembro de 2024, a emissão do Documento de Arrecadação Municipal - DAM, ou equivalente, junto ao Setor de Dívida Ativa da Procuradoria-Geral do Município de Muriaé.\n§2º Poderão ser objeto do Programa \"FIQUE EM DIA\" todos créditos tributários ou não tributários inscritos em Dívida Ativa até a data de publicação desta Lei devidos à Fazenda Pública do Município de Muriaé, ajuizados ou a ajuizar, protestados ou não, com exigibilidade suspensa ou não, ainda que estejam sendo discutidos administrativa ou judicialmente, bem como eventuais saldos de parcelamentos em andamento, não integralmente quitados, ou parcelamentos rescindidos, desde que preenchidas as demais condições previstas na Lei nº 6.506, de 28 de setembro de 2022.\n§3º Os créditos tributários decorrentes de Denúncias Espontâneas poderão ser objeto do \"FIQUE EM DIA\" desde que referentes à fatos geradores anteriores à 07 de novembro de 2024.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 12 de novembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.147, de 12 de novembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07138",
+   "short": "Lei 7138/2024",
+   "title": "Lei nº 7.138, de 5 de novembro de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7938",
+   "first_law": "lei-2024-07138",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-11-06",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7938/lei_no_7.138_de_2024-_natal_-_convenio_fundarte_x_cdl.pdf",
+     "sha256": "35d24738130baac48501cb39c99e6d06b1f403d614e59b25208b90780138786e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.138 /2024 \"Autoriza o Município de Muriaé, através da FUNDARTE - Fundação de Cultura e Arte de Muriaé, a firmar Convênio com a Câmara dos Dirigentes Logistas - CDL Muriaé\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal, através da FUNDARTE - Fundação de Cultura e Arte de Muriaé, autorizado a firmar convênio com a Câmara dos Dirigentes Logistas - CDL Muriaé, para transferência de recursos financeiros da ordem de R$ 80.000,00 (oitenta mil reais), como ajuda de custeio para o desenvolvimento de programas culturais, instalação de decoração natalina e iluminação de logradouros públicos, manutenção dos equipamentos, para as comemorações do Natal e Ano Novo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o - As despesas decorrentes da implementação deste convênio correrão por conta das dotações próprias consignadas no orçamento.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o - Esta lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, MG, 05 de novembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.138, de 5 de novembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07136",
+   "short": "Lei 7136/2024",
+   "title": "Lei nº 7.136, de 5 de novembro de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7937",
+   "first_law": "lei-2024-07136",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-11-06",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7937/lei_no_7.136_de_2024_-_altercao_ldo_para_adequacao_loa_2025.pdf",
+     "sha256": "2bbc9cc88ba200447014ed4a4ee8e586c6f0ddb860fcb37b64db18dc223db3a6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.136 /2024 \"Altera a Lei de Diretrizes Orçamentárias nº 7.007, 26 junho de 2024, em seus Anexos I e III \" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Ficam alterados os seguintes anexos da Lei de Diretrizes Orçamentária.\nDemonstrativo I - Metas Anuais - Exercício 2025 Demonstrativo III - Metas Fiscais Atuais Comparadas com as Fixadas nos Três Exercícios Anteriores - 2025\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 05 de novembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.136, de 5 de novembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07135",
+   "short": "Lei 7135/2024",
+   "title": "Lei nº 7.135, de 5 de novembro de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7926",
+   "first_law": "lei-2024-07135",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-11-06",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7926/lei_no_7.135_de_2024_-_da_denominacao_de_quadra_poliesportiva_jose_pedrosa_neto.pdf",
+     "sha256": "6766aadee02c4dbc103c1fc404066045c0c79fc7de1bc73bbe8a7804e3473246",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.135/ 2024 Altera o Art.1º da Lei Municipal nº 3.736/2009, que \"Dá denominação de Quadra Poliesportiva José Pedrosa Neto\", e dá outras providências.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Altera o Artigo 1º da Lei Municipal nº 3.736/2009, que passa a vigorar com a seguinte redação:\nArt.1º - Fica denominado de Complexo Esportivo José Pedrosa Neto, a área de esportes construída na antiga quadra ao lado do Centro de Iniciação ao esporte Vereador José Gomes Corrêa, no Distrito de Vermelho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 05 de novembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.135, de 5 de novembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07132",
+   "short": "Lei 7132/2024",
+   "title": "Lei nº 7.132, de 23 de outubro de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7922",
+   "first_law": "lei-2024-07132",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-10-24",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7922/lei_no_7.132_de_2024_-_da_denominacao_a_logradouro_publico_de_rua_izalino_goncalves_monteiro.pdf",
+     "sha256": "47008a5fe75c4c12712d7e44d96af3a12a3c1a2983ae153bd858727288a8b7a4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.132/ 2024 Dá denominação a logradouro público de Rua Izalino Gonçalves Monteiro, e dá outras providências.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica denominado de Rua Izalino Gonçalves Monteiro, o trecho de continuidade à rua João de Souza, até o local denominado Cachoeira, localizado no distrito de Belisário, nesta cidade.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O Poder Executivo fará a devida comunicação aos órgãos e concessionárias de serviços públicos, bem como mandará confeccionar e afixar as placas indicativas no referido local.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação MANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 23 de outubro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.132, de 23 de outubro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07129",
+   "short": "Lei 7129/2024",
+   "title": "Lei nº 7.129, de 23 de outubro de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7919",
+   "first_law": "lei-2024-07129",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-10-24",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7919/lei_no_7.129_de_2024_-_abertura_de_credito_especial_excesso_-_r_2.109.98446.pdf",
+     "sha256": "1d7dc2c5d0eb222626d05c1d47221da258d56e9bbf9d628e2fd618e80ddd97ac",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei nº 7.129/2024 \"Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Especial na Lei Orçamentária nº 6.869, de 19 de dezembro de 2023\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal autorizado a proceder, por ato próprio, a abertura de Crédito Adicional Especial, conforme art. 41, inciso II, da Lei nº 4.320/64, na importância de R$ 2.109.984,46 (dois milhões, cento e nove mil, novecentos e oitenta e quatro reais e quarenta e seis centavos), conforme especificação abaixo.\n02 - EXECUTIVO 06 - SECRETARIA MUNICIPAL DE SAÚDE 01 - FMS - FUNDO MUNICIPAL DE SAÚDE - VINCULADOS 10.302.0040.2.565 MANUTENÇÃO DO CAPS III/CAPS AD - RES. 9502/24 3390.30.00 MATERIAL DE CONSUMO 1.621.99 Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual R$ 200.000,00 3390.39.00 OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA 1.621.99 Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual R$ 160.000,00 3393.39.00 OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA 1.621.99 Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual R$ 547.843,20 TOTAL R$ 907.843,20 02.06.01.10.301.0042.2.566 UNIDADE DE ACOLHIMENTO (UAA)/CONSULTÓRIO NA RUA - RES. 9410/24 3390.30.00 MATERIAL DE CONSUMO 1.621.99 Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual R$ 148.960,00 3390.39.00 OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA 1.621.99 Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual R$ 70.000,00 3393.39.00 OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA 1.621.99 Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual R$ 70.000,00 TOTAL R$ 288.960,00 02.06.01.10.302.0040.2.567 POLÍTICA DE ACESSO ELETIVO DE SERVIÇOS DA SAÚDE - RES. 9428/24 4490.52.00 EQUIPAMENTOS E MATERIAL PERMANENTE 1.621.83 Transferências Fundo a Fundo de Recursos do SUS - Estado - Emendas parlamentares individuais R$ 320.375,00 TOTAL R$ 320.375,00 02.06.01.10.302.0040.2.568 POLÍTICA DE ACESSO ELETIVO ATENÇÃO PSICOSSOCIAL CAPS - RES. 9332/24 4490.52.00 EQUIPAMENTOS E MATERIAL PERMANENTE 1.621.83 Transferências Fundo a Fundo de Recursos do SUS - Estado - Emendas parlamentares individuais R$ 304.800,00 TOTAL R$ 304.800,00 02.06.01.10.305.0041.2.569 PROJETO TRANSITÓRIO PARA ENFRENTAMENTO ARBOVIROSES - RES. 9435/24 3390.37.00 LOCAÇÃO DE MÃO DE OBRA 1.621.99 Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual R$ 45.000,00 3390.30.00 MATERIAL DE CONSUMO 1.621.99 Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual R$ 65.751,20 3390.39.00 OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA 1.621.99 Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual R$ 35.000,00 TOTAL R$ 145.751,20 02.06.01.10.305.0041.2.570 ESTRATÉGIA DE VACINAÇÃO NAS ESCOLAS - PORT. 3288/24 3390.30.00 MATERIAL DE CONSUMO 1.600.99 Transf Fundo a Fundo de Rec do SUS provenientes do Governo Federal - Bloco de Manut das Ações e Serviços Públicos de Saúde R$ 20.000,00 3390.39.00 OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA 1.600.99 Transf Fundo a Fundo de Rec do SUS provenientes do Governo Federal - Bloco de Manut das Ações e Serviços Públicos de Saúde R$ 24.945,06 TOTAL R$ 44.945,06 02.06.01.10.301.0037.2.571 AÇÕES DE SAÚDE BUCAL - APOIO PROGRAMA SAÚDE NA ESCOLA (PSE) - PORT. 4744/24 3390.30.00 MATERIAL DE CONSUMO 1.600.99 Transf Fundo a Fundo de Rec do SUS provenientes do Governo Federal - Bloco de Manut das Ações e Serviços Públicos de Saúde R$ 16.000,00 3390.39.00 OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA 1.600.99 Transf Fundo a Fundo de Rec do SUS provenientes do Governo Federal - Bloco de Manut das Ações e Serviços Públicos de Saúde R$ 18.000,00 4490.52.00 EQUIPAMENTOS E MATERIAL PERMANENTE 1.600.99 Transf Fundo a Fundo de Rec do SUS provenientes do Governo Federal - Bloco de Manut das Ações e Serviços Públicos de Saúde R$ 63.310,00 TOTAL R$ 97.310,00 TOTAL GERAL R$ 2.109.984,46\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Para o atendimento do crédito transcrito no artigo anterior deste ato, fica a Chefia do Poder Executivo Municipal, autorizada a utilizar como recursos aqueles provenientes de Excesso de Arrecadação, no valor de R$ 907.843,20 (novecentos e sete mil, oitocentos e quarenta e três reais e vinte centavos), código da receita 1.7.2.3.50.00.01.01.17, no valor de R$ 288.960,00 (duzentos e oitenta e oito mil, novecentos e sessenta reais), código da receita 1.7.2.3.50.00.01.01.16, no valor de R$ 320.375,00 (Trezentos e vinte mil, trezentos e setenta e cinco reais), código da receita 2.4.2.1.50.00.01.49, no valor de R$ 304.800,00 (trezentos e quatro mil e oitocentos reais), código da receita 2.4.2.1.50.00.01.44, no valor de R$ 145.751,20 (cento e quarenta e cinco mil, setecentos e cinquenta e um reais e vinte centavos), código da receita 1.7.2.3.50.00.01.01.15, no valor de R$ 44.945,06 (quarenta e quatro mil, novecentos e quarenta e cinco reais e seis centavos), código da receita 1.7.1.3.50.03.01.03, e no valor de R$ 97.310,00 (noventa e sete mil, trezentos e dez reais), código da receita 1.7.1.3.50.01.01.09, conforme art. 43, § 1º, inciso II.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Os créditos das dotações constantes desta lei poderão ser anulados ou suplementados, caso necessário, no decorrer do exercício financeiro de 2024.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todas as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam tão inteiramente como nela se contém.\nMuriaé, 23 de outubro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.129, de 23 de outubro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07127",
+   "short": "Lei 7127/2024",
+   "title": "Lei nº 7.127, de 23 de outubro de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7917",
+   "first_law": "lei-2024-07127",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-10-24",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7917/lei_no_7.127_de_2024_-_ppa_-_r_191._436.pdf",
+     "sha256": "9c0c8e22ed1c2fded4bc111a84a11550c3573a41fa0fcc1bf16ed5c54d255df4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei nº 7.127 de 2024 \"Acrescenta ação às Metas Físicas da Lei nº 6.290 de 09 de dezembro de 2021, Plano Plurianual do Município de Muriaé\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal, autorizado a acrescentar às Metas Físicas da Lei 6.290 os seguintes projetos:\nPROGRAMA: 0041 - VIGILÂNCIA EM SAÚDE\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todas as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam tão inteiramente como nela se contém.\nMuriaé, 23 de outubro de 2024\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.127, de 23 de outubro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07125",
+   "short": "Lei 7125/2024",
+   "title": "Lei nº 7.125, de 23 de outubro de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7916",
+   "first_law": "lei-2024-07125",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-10-24",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7916/lei_no_7.125_de_2024_-_da_denominacao_de_praca_sebastiao_canedo_zanco_a_praca_da_parte_alta_do_bairro_planalto_rua_12doze.pdf",
+     "sha256": "1fdb2f7909d3bfb0a8b59aa5f5b88ff87a32fd32374d6f87a8718b52b85cd904",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.125/ 2024 Dá denominação de Praça Sebastião Canêdo Zanco à Praça da Parte Alta do Bairro Planalto, rua 12(doze), e dá outras providências O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica oficializado e denominado, por força desta lei, de Praça Sebastião Canêdo Zanco localizada na rua 12(doze) na parte alta do Bairro Planalto.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O Poder Executivo deverá determinar a confecção de placa indicativa, afixando-a no referido local.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação MANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 23 de outubro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.125, de 23 de outubro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
