@@ -1,0 +1,2203 @@
+{
+ "country": {
+  "code": "BR-MG-MURIAE",
+  "name": "Muriaé",
+  "slug": "brazil-muriae-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Muriaé (SAPL)",
+   "email": "sapl@muriae.mg.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Muriaé, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.muriae.mg.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Muriaé, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.muriae.mg.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Câmara Municipal de Muriaé, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.muriae.mg.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "43 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2023-06780": {
+   "label": "Lei nº 6.780, de 29 de agosto de 2023",
+   "title": "Altera o inciso II do art. 9º da Lei Municipal n.º 6.295/2021",
+   "kind": "law",
+   "enacted": "2023-08-29",
+   "published": "2023-08-30",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7472",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06779": {
+   "label": "Lei nº 6.779, de 29 de agosto de 2023",
+   "title": "Dá denominação de Centro de Convivência Michelle Oliveira Garcia de Lacerda ao Centro de Convivência existente dentro do Condomínio Residencial Eduardo Alves Correa e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-08-29",
+   "published": "2023-08-30",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7471",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06778": {
+   "label": "Lei nº 6.778, de 29 de agosto de 2023",
+   "title": "Dá denominação de Doutor Paschoal Taranto Luz ao IML - Instituto Médico Legal e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-08-29",
+   "published": "2023-08-30",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7470",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06777": {
+   "label": "Lei nº 6.777, de 29 de agosto de 2023",
+   "title": "Acrescenta dispositivo à Lei Municipal nº 6.404 de 15 de Julho de 2022",
+   "kind": "law",
+   "enacted": "2023-08-29",
+   "published": "2023-08-30",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7469",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06776": {
+   "label": "Lei nº 6.776, de 29 de agosto de 2023",
+   "title": "Acrescenta ação às Metas Físicas da Lei nº 6.290 de 09 de dezembro de 2021, Plano Plurianual do Município de Muriaé",
+   "kind": "law",
+   "enacted": "2023-08-29",
+   "published": "2023-08-30",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7468",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06775": {
+   "label": "Lei nº 6.775, de 29 de agosto de 2023",
+   "title": "Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Especial na Lei Orçamentária nº 6.546, de 21 de dezembro de 2022",
+   "kind": "law",
+   "enacted": "2023-08-29",
+   "published": "2023-08-30",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7467",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06773": {
+   "label": "Lei nº 6.773, de 29 de agosto de 2023",
+   "title": "Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Especial na Lei Orçamentária nº 6.546, de 21 de dezembro de 2022.",
+   "kind": "law",
+   "enacted": "2023-08-29",
+   "published": "2023-08-30",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7466",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06756": {
+   "label": "Lei nº 6.756, de 24 de agosto de 2023",
+   "title": "INSTITUI, NORMAS E PROCEDIMENTOS PARA A COLETA, A RECICLAGEM, O GERENCIAMENTO E A DESTINAÇÃO FINAL DE LIXO TECNOLÓGICO E DÁ OUTRAS PROVIDÊNCIAS\"",
+   "kind": "law",
+   "enacted": "2023-08-24",
+   "published": "2023-08-25",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7462",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06769": {
+   "label": "Lei nº 6.769, de 23 de agosto de 2023",
+   "title": "Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Suplementar na Lei Orçamentária nº 6.546, de 21 de dezembro de 2022",
+   "kind": "law",
+   "enacted": "2023-08-23",
+   "published": "2023-08-24",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7459",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06767": {
+   "label": "Lei nº 6.767, de 23 de agosto de 2023",
+   "title": "Acrescenta dispositivo à Lei Municipal nº 6.404 de 15 de julho de 2022",
+   "kind": "law",
+   "enacted": "2023-08-23",
+   "published": "2023-08-24",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7458",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06766": {
+   "label": "Lei nº 6.766, de 23 de agosto de 2023",
+   "title": "Acrescenta ação às Metas Físicas da Lei nº 6.290 de 09 de dezembro de 2021, Plano Plurianual do Município de Muriaé",
+   "kind": "law",
+   "enacted": "2023-08-23",
+   "published": "2023-08-24",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7457",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06765": {
+   "label": "Lei nº 6.765, de 23 de agosto de 2023",
+   "title": "Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Especial na Lei Orçamentária nº 6.546, de 21 de dezembro de 2022.",
+   "kind": "law",
+   "enacted": "2023-08-23",
+   "published": "2023-08-24",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7456",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06759": {
+   "label": "Lei nº 6.759, de 16 de agosto de 2023",
+   "title": "ACRESCENTA DISPOSITIVO À LEI MUNICIPAL Nº 6.547/2022, QUE INSTITUI A MEDALHA PREFEITO JOSÉ BRAZ",
+   "kind": "law",
+   "enacted": "2023-08-16",
+   "published": "2023-08-17",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7451",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06758": {
+   "label": "Lei nº 6.758, de 16 de agosto de 2023",
+   "title": "INSTITUI NO ÂMBITO DO MUNICÍPIO DE MURIAÉ O TROFÉU MÉRITO DO TRABALHO, E DÁ OUTRAS PROVIDÊNCIAS",
+   "kind": "law",
+   "enacted": "2023-08-16",
+   "published": "2023-08-17",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7450",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06757": {
+   "label": "Lei nº 6.757, de 16 de agosto de 2023",
+   "title": "ESTABELECE DIRETRIZES PARA A PROMOÇÃO DE CONSCIENTIZAÇÃO SOBRE BONS TRATOS AOS ANIMAIS, NA REDE MUNICIPAL DE ENSINO E ADOTA OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2023-08-16",
+   "published": "2023-08-17",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7449",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06752": {
+   "label": "Lei nº 6.752, de 16 de agosto de 2023",
+   "title": "Dispõe sobre a política de transparência dos recursos provenientes do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação (FUNDEB), no âmbito do município de Muriaé e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-08-16",
+   "published": "2023-08-17",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7445",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06760": {
+   "label": "Lei nº 6.760, de 15 de agosto de 2023",
+   "title": "Reabre, excepcionalmente, o prazo para adesão ao Programa de Regularização Extraordinária Fiscal, denominado \"FIQUE EM DIA\", instituído pela Lei nº 6.506, de 28 de setembro de 2022.",
+   "kind": "law",
+   "enacted": "2023-08-15",
+   "published": "2023-08-16",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7444",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06711": {
+   "label": "Lei nº 6.711, de 14 de agosto de 2023",
+   "title": "ESTABELECE ESTAÇÕES DE EMBARQUE E DESEMBARQUE DE PASSAGEIROS EM ÁREAS DE GRANDE CIRCULAÇÃO DE PESSOAS E TRÂNSITO INTENSO, NA CIDADE DE MURIAÉ/MG",
+   "kind": "law",
+   "enacted": "2023-08-14",
+   "published": "2023-08-15",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7435",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06706": {
+   "label": "Lei nº 6.706, de 14 de agosto de 2023",
+   "title": "PROPÕE A LEITURA BÍBLICA NAS ESCOLAS PÚBLICAS E PRIVADAS DO MUNICÍPIO DE MURIAÉ, DE FORMA FACULTATIVA, VISANDO PROPORCIONAR CONHECIMENTO CULTURA, GEOGRÁFICO, CIENTÍFICO E HISTÓRICO DOS TEXTOS BÍBLICOS AS CRIANÇAS.",
+   "kind": "law",
+   "enacted": "2023-08-14",
+   "published": "2023-08-15",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7436",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06705": {
+   "label": "Lei nº 6.705, de 14 de agosto de 2023",
+   "title": "Dá denominação de Rua Everaldo Minarini Andrade a logradouro público denominado Rua Horizonte no Bairro São Pedro, e dá outras providências",
+   "kind": "law",
+   "enacted": "2023-08-14",
+   "published": "2023-08-15",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7437",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06704": {
+   "label": "Lei nº 6.704, de 14 de agosto de 2023",
+   "title": "INSTITUI NO ÂMBITO DA CÂMARA MUNICIPAL DE MURIAÉ A COMENDA DO MÉRITO DO PROFISSIONAL DE SAÚDE DR. MAURÍCIO DRUMMOND ALVES",
+   "kind": "law",
+   "enacted": "2023-08-14",
+   "published": "2023-08-15",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7438",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06683": {
+   "label": "Lei nº 6.683, de 14 de agosto de 2023",
+   "title": "ALTERA O INCISO III, DO ARTIGO 17, DA LEI N°6.626 DE 31 MARÇO DE 2023.",
+   "kind": "law",
+   "enacted": "2023-08-14",
+   "published": "2023-08-14",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7433",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06751": {
+   "label": "Lei nº 6.751, de 10 de agosto de 2023",
+   "title": "DISPÕE SOBRE OUTORGA DA COMENDA MARTINS DA COSTA A RENZO DO AMARAL BRAZ",
+   "kind": "law",
+   "enacted": "2023-08-10",
+   "published": "2023-08-11",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7432",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06750": {
+   "label": "Lei nº 6.750, de 10 de agosto de 2023",
+   "title": "DISPÕE SOBRE OUTORGA DA COMENDA MARTINS DA COSTA A IOANNIS KONSTANTINOS GRAMMATIKOPOULOS",
+   "kind": "law",
+   "enacted": "2023-08-10",
+   "published": "2023-08-11",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7431",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06749": {
+   "label": "Lei nº 6.749, de 10 de agosto de 2023",
+   "title": "DISPÕE SOBRE OUTORGA DA COMENDA MARTINS DA COSTA A DAVID LAMHA BRAZ",
+   "kind": "law",
+   "enacted": "2023-08-10",
+   "published": "2023-08-11",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7430",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06748": {
+   "label": "Lei nº 6.748, de 10 de agosto de 2023",
+   "title": "DISPÕE SOBRE OUTORGA DA COMENDA MARTINS DA COSTA A CAIO AUGUSTO CARVALHO",
+   "kind": "law",
+   "enacted": "2023-08-10",
+   "published": "2023-08-11",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7429",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06747": {
+   "label": "Lei nº 6.747, de 10 de agosto de 2023",
+   "title": "DISPÕE SOBRE OUTORGA DO TÍTULO DE CIDADANIA HONORÁRIA MURIAEENSE A JOSÉ PAULO DE PAIVA",
+   "kind": "law",
+   "enacted": "2023-08-10",
+   "published": "2023-08-11",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7428",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06746": {
+   "label": "Lei nº 6.746, de 10 de agosto de 2023",
+   "title": "DISPÕE SOBRE OUTORGA DO TÍTULO DE HONRA AO MÉRITO A HOMERO GOMES FONTAINE",
+   "kind": "law",
+   "enacted": "2023-08-10",
+   "published": "2023-08-11",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7427",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06745": {
+   "label": "Lei nº 6.745, de 10 de agosto de 2023",
+   "title": "DISPÕE SOBRE OUTORGA DO TÍTULO DE HONRA AO MÉRITO A ADRYAN BRUNO OLIVEIRA SILVA",
+   "kind": "law",
+   "enacted": "2023-08-10",
+   "published": "2023-08-11",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7426",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06744": {
+   "label": "Lei nº 6.744, de 10 de agosto de 2023",
+   "title": "DISPÕE SOBRE A OUTORGA DO TÍTULO DE CIDADANIA HONORÁRIA MURIAEENSE MARINÉDIA RODRIGUES FERNANDES SOARES",
+   "kind": "law",
+   "enacted": "2023-08-10",
+   "published": "2023-08-11",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7425",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06743": {
+   "label": "Lei nº 6.743, de 10 de agosto de 2023",
+   "title": "DISPÕE SOBRE A OUTORGA DO TÍTULO DE HONRA AO MÉRITO ZÉLIA MARIA MARQUES",
+   "kind": "law",
+   "enacted": "2023-08-10",
+   "published": "2023-08-11",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7424",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06742": {
+   "label": "Lei nº 6.742, de 10 de agosto de 2023",
+   "title": "DISPÕE SOBRE A OUTORGA DO TÍTULO DE CIDADANIA HONORÁRIA MURIAEENSE JORGE LUIZ PERIM",
+   "kind": "law",
+   "enacted": "2023-08-10",
+   "published": "2023-08-11",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7423",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06741": {
+   "label": "Lei nº 6.741, de 10 de agosto de 2023",
+   "title": "DISPÕE SOBRE A OUTORGA DO TÍTULO DE HONRA AO MÉRITO A HENRIQUE LOURENÇO PENA",
+   "kind": "law",
+   "enacted": "2023-08-10",
+   "published": "2023-08-11",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7422",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06740": {
+   "label": "Lei nº 6.740, de 10 de agosto de 2023",
+   "title": "DISPÕE SOBRE A OUTORGA DO TÍTULO DE CIDADANIA HONORÁRIA MURIAEENSE HELIO CONSTANTINO BELLINI",
+   "kind": "law",
+   "enacted": "2023-08-10",
+   "published": "2023-08-11",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7421",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06739": {
+   "label": "Lei nº 6.739, de 10 de agosto de 2023",
+   "title": "DISPÕE SOBRE A OUTORGA DO TÍTULO DE HONRA AO MÉRITO CYNTHIA MOREIRA DA SILVA",
+   "kind": "law",
+   "enacted": "2023-08-10",
+   "published": "2023-08-11",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7420",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06738": {
+   "label": "Lei nº 6.738, de 10 de agosto de 2023",
+   "title": "DISPÕE SOBRE A OUTORGA DO TÍTULO DE HONRA AO MÉRITO GEORGE ARDSON SILVA ANDRADE",
+   "kind": "law",
+   "enacted": "2023-08-10",
+   "published": "2023-08-11",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7419",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06737": {
+   "label": "Lei nº 6.737, de 10 de agosto de 2023",
+   "title": "DISPÕE SOBRE A OUTORGA DO TÍTULO DE HONRA AO MÉRITO ERIKA DAIANA DA SILVA PAULA",
+   "kind": "law",
+   "enacted": "2023-08-10",
+   "published": "2023-08-11",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7418",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06736": {
+   "label": "Lei nº 6.736, de 10 de agosto de 2023",
+   "title": "DISPÕE SOBRE A OUTORGA DO TÍTULO DE CIDADANIA HONORÁRIA MURIAEENSE A ANTÔNIO AUGUSTO DE MELO DA SILVA",
+   "kind": "law",
+   "enacted": "2023-08-10",
+   "published": "2023-08-11",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7417",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06735": {
+   "label": "Lei nº 6.735, de 10 de agosto de 2023",
+   "title": "DISPÕE SOBRE A OUTORGA DO TÍTULO DE CIDADANIA HONORÁRIA MURIAEENSE A ROGÉRIO GREGO",
+   "kind": "law",
+   "enacted": "2023-08-10",
+   "published": "2023-08-11",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7416",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06734": {
+   "label": "Lei nº 6.734, de 10 de agosto de 2023",
+   "title": "DISPÕE SOBRE A OUTORGA DO TÍTULO DE HONRA AO MÉRITO A PHILIPE SOUZA BALDANZA",
+   "kind": "law",
+   "enacted": "2023-08-10",
+   "published": "2023-08-11",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7415",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06733": {
+   "label": "Lei nº 6.733, de 10 de agosto de 2023",
+   "title": "DISPÕE SOBRE A OUTORGA DO TÍTULO DE CIDADANIA HONORÁRIA MURIAEENSE A JORGE DORNELLAS DOS SANTOS JÚNIOR",
+   "kind": "law",
+   "enacted": "2023-08-10",
+   "published": "2023-08-11",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7414",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06732": {
+   "label": "Lei nº 6.732, de 10 de agosto de 2023",
+   "title": "DISPÕE SOBRE A OUTORGA DO TÍTULO DE CIDADANIA HONORÁRIA MURIAEENSE A MAURO LÚCIO DA SILVA JÚNIOR",
+   "kind": "law",
+   "enacted": "2023-08-10",
+   "published": "2023-08-11",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7413",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06731": {
+   "label": "Lei nº 6.731, de 10 de agosto de 2023",
+   "title": "DISPÕE SOBRE A OUTORGA DO TÍTULO DE CIDADANIA HONORÁRIA MURIAEENSE A MARIA DE FÁTIMA LOPES BRAGA",
+   "kind": "law",
+   "enacted": "2023-08-10",
+   "published": "2023-08-11",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7412",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2023-06780",
+   "short": "Lei 6780/2023",
+   "title": "Lei nº 6.780, de 29 de agosto de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7472",
+   "first_law": "lei-2023-06780",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-08-30",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7472/lei_no_6.780_de_2023_-_altera_a_lei_n.o_6.295_que_cria_o_conselho_municipal__de_promocao_da_igualdade_racial.pdf",
+     "sha256": "2c1195337f54894931b729c05576b7fa228f02c5b7f2d2ddda0cedc163dea352",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.780 /2023 \"Altera o inciso II do art. 9º da Lei Municipal n.º 6.295/2021.\"\nO Prefeito de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica alterado o inciso II do art. 9º da Lei Municipal n.º 6.295/2021 que passa a ter a seguinte redação:\n\"II- 08 (oito) representantes de entidades da sociedade civil organizada, que tenham como objetivo e/ou estejam comprometidas com a promoção da igualdade racial.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 29 de agosto de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.780, de 29 de agosto de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06779",
+   "short": "Lei 6779/2023",
+   "title": "Lei nº 6.779, de 29 de agosto de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7471",
+   "first_law": "lei-2023-06779",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-08-30",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7471/lei_no_6.779_de_2023-_centro_de_convivencia_do__vermelho_ii_-_michelle_oliveira_garcia.pdf",
+     "sha256": "700fd373ba973457fb21aa19dfc58799cb6c991a8d6140040818e65c0b209e87",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.779 /2023 \"Dá denominação de Centro de Convivência Michelle Oliveira Garcia de Lacerda ao Centro de Convivência existente dentro do Condomínio Residencial Eduardo Alves Correa e dá outras providências.\"\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica oficializado e denominado, por força desta Lei, de Centro de Convivência Michelle Oliveira Garcia de Lacerda ao Centro de Convivência localizado no Condomínio Residencial Eduardo Alves Correa, nesta cidade.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. O Poder Executivo deverá comunicar aos órgãos e concessionárias de serviços públicos, bem como determinar a confecção de placa indicativa, afixando-a no referido local.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 29 de agosto de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.779, de 29 de agosto de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06778",
+   "short": "Lei 6778/2023",
+   "title": "Lei nº 6.778, de 29 de agosto de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7470",
+   "first_law": "lei-2023-06778",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-08-30",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7470/lei_no_6.778_de_2023-_da_denominacao_para_o_iml_-_paschoal_taranto_luz.pdf",
+     "sha256": "3eb446af649b7cf793834322c8ad49ebeade705b8840d9257f9374c5aab7115e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.778 / 2023 \"Dá denominação de Doutor Paschoal Taranto Luz ao IML - Instituto Médico Legal e dá outras providências.\"\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica oficializado e denominado, por força desta Lei de Doutor Paschoal Taranto Luz ao novo prédio sede do IML - Instituto Médico Legal, localizado no Bairro Santa Laura, nesta cidade.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. O Poder Executivo deverá comunicar aos órgãos e concessionárias de serviços públicos, bem como determinar a confecção de placa indicativa, afixando-a no referido local.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 29 de agosto de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.778, de 29 de agosto de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06777",
+   "short": "Lei 6777/2023",
+   "title": "Lei nº 6.777, de 29 de agosto de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7469",
+   "first_law": "lei-2023-06777",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-08-30",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7469/lei_no_6.777_de_2023_-_ldo_saude_-_r_130.91815.pdf",
+     "sha256": "eb282f671559f844b7404222f3db70d08b48a292a663a0f6a538db5e4fee09a2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.777 / 2023 \"Acrescenta dispositivo à Lei Municipal nº 6.404 de 15 de Julho de 2022\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - O Anexo III da Lei nº 6.404/2022, fica acrescido da seguinte alteração SAÚDE Projeto Atividade: 2.471 - ESTRUTURAÇÃO DOS SERVIÇOS DE VIGILÂNCIA SANITÁRIA - RES. 6286/18\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 29 de agosto de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.777, de 29 de agosto de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06776",
+   "short": "Lei 6776/2023",
+   "title": "Lei nº 6.776, de 29 de agosto de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7468",
+   "first_law": "lei-2023-06776",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-08-30",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7468/lei_no_6.776_de_2023_-_ppa_saude_-_r_130.91815.pdf",
+     "sha256": "d0e3178965dc3c2bd67cbcd33d6f7686b8c5bbc85f94bd2de7b7a4146438fe2f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.776 /2023 \"Acrescenta ação às Metas Físicas da Lei nº 6.290 de 09 de dezembro de 2021, Plano Plurianual do Município de Muriaé\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal, autorizado a acrescentar às Metas Físicas da Lei 6.290 os seguintes projetos:\nPROGRAMA: 0041 - VIGILÂNCIA EM SAÚDE\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 29 de agosto de 2023\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.776, de 29 de agosto de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06775",
+   "short": "Lei 6775/2023",
+   "title": "Lei nº 6.775, de 29 de agosto de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7467",
+   "first_law": "lei-2023-06775",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-08-30",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7467/lei_no_6.775_de_2023_-_credito_especial_anulacao_-_r_130.91815.pdf",
+     "sha256": "d6374831125d8e81a889fad8779fa17e582330b4678f41cf4c4f45c809cd370b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.775 /2023 \"Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Especial na Lei Orçamentária nº 6.546, de 21 de dezembro de 2022\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal autorizado a proceder, por ato próprio, a abertura de Crédito Adicional Especial, conforme art. 41, inciso II, da Lei nº 4.320/64, na importância de R$ 130.918,15 (cento e trinta mil, novecentos e dezoito reais e quinze centavos), conforme discriminado abaixo:\n02 - EXECUTIVO 06 - SECRETARIA MUNICIPAL DE SAÚDE 01 - FMS - FUNDO MUNICIPAL DE SAÚDE - VINCULADOS 10.304.0041.2.471 - ESTRUTURAÇÃO DOS SERVIÇOS DE VIGILÂNCIA SANITÁRIA - RES. 6286/18 4490.52.00 - EQUIPAMENTOS E MATERIAL PERMANENTE 1.621.99 Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual R$ 130.918,15 __________________________________________________________________ TOTAL R$ 130.918,15\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Para o atendimento do crédito transcrito no artigo anterior deste ato, fica igualmente a Chefia do Poder Executivo Municipal, conforme art. 43, § 1º, inciso III, da Lei 4.320/64, autorizada a utilizar como recursos aqueles provenientes de anulação, parcial ou total, das seguintes dotações orçamentárias:\n02 - EXECUTIVO 06 - SECRETARIA MUNICIPAL DE SAÚDE 01 - FMS - FUNDO MUNICIPAL DE SAÚDE - VINCULADOS 10.305.0041.2.722 MANUTENÇÃO DAS ATIVIDADES DO SAE AMPLIADO 3390.39.00 739 OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA 1.621.99 Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual R$ 130.918,15 __________________________________________________________________ TOTAL R$ 130.918,15\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Os créditos das dotações constantes desta lei poderão ser anulados ou suplementados, caso necessário, no decorrer do exercício financeiro de 2023.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 29 de agosto de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.775, de 29 de agosto de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06773",
+   "short": "Lei 6773/2023",
+   "title": "Lei nº 6.773, de 29 de agosto de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7466",
+   "first_law": "lei-2023-06773",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-08-30",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7466/lei_no_6.773_de_2023-_credito_especial_anulacao-_r_362.99155.pdf",
+     "sha256": "b59bf4a73292bb284620bd98e36322c3c08690ef345c71bb76b342b1728d40a9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.773 /2023 \"Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Especial na Lei Orçamentária nº 6.546, de 21 de dezembro de 2022\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal autorizado a proceder, por ato próprio, a abertura de Crédito Adicional Especial, conforme art. 41, inciso II, da Lei nº 4.320/64, na importância de R$ 362.991,55 (trezentos e sessenta e dois mil, novecentos e noventa e um reais e cinquenta e cinco centavos), conforme discriminado abaixo:\n02 - EXECUTIVO 06 - SECRETARIA MUNICIPAL DE SAÚDE 01 - FMS - FUNDO MUNICIPAL DE SAÚDE - VINCULADOS 10.302.0040.2.463 REPROGRAMAÇÃO DOS SALDOS REMANESCENTES FNS - MAC 3390.39.00 - OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA 2.600.99 Transf Fundo a Fundo de Rec SUS provenientes do Governo Federal - Bloco de Manut das Ações e Serviços Públicos de Saúde R$ 289.489,72 2.600.35 Outros Programas Financ Transf Fundo a Fundo - MAC R$ 1,83 3393.39.00 - OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA 2.600.99 Transf Fundo a Fundo de Rec SUS provenientes do Governo Federal - Bloco de Manut das Ações e Serviços Públicos de Saúde R$ 56.000,00 3390.36.00 - OUTROS SERVIÇOS DE TERCEIROS - PESSOA FÍSICA 2.600.99 Transf Fundo a Fundo de Rec SUS provenientes do Governo Federal - Bloco de Manut das Ações e Serviços Públicos de Saúde R$ 17.500,00 __________________________________________________________________ TOTAL R$ 362.991,55\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Para o atendimento do crédito transcrito no artigo anterior deste ato, fica igualmente a Chefia do Poder Executivo Municipal, conforme art. 43, § 1º, inciso III, da Lei 4.320/64, autorizada a utilizar como recursos aqueles provenientes de anulação, parcial ou total, das seguintes dotações orçamentárias:\n02 - EXECUTIVO Unidade: 06 - SECRETARIA MUNICIPAL DE SAÚDE Sub-Unidade: 01 - FMS - FUNDO MUNICIPAL DE SAÚDE - VINCULADOS 10.302.0040.2.457 SUBVENÇÕES A ENTIDADES - PORTARIA 96/23 3350.43.00 2185 SUBVENÇÕES SOCIAIS 2.600.99 Transf Fundo a Fundo de Rec SUS provenientes do Governo Federal - Bloco de Manut das Ações e Serviços Públicos de Saúde R$ 362.989,72 2.600.35 Outros Programas Financ Transf Fundo a Fundo - MAC R$ 1,83 __________________________________________________________________ TOTAL R$ 362.991,55\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Os créditos das dotações constantes desta lei poderão ser anulados ou suplementados, caso necessário, no decorrer do exercício financeiro de 2023.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 29 de agosto de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.773, de 29 de agosto de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06756",
+   "short": "Lei 6756/2023",
+   "title": "Lei nº 6.756, de 24 de agosto de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7462",
+   "first_law": "lei-2023-06756",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-08-25",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7462/lei_no_6.756_de_2023_-_normas_para_coleta_reciclagem_e_gerenciamento_final_para_o_lixo_tecnologico.pdf",
+     "sha256": "d1663b162a28aa5f3feba63beceae3335441bc17ee2e44609f5c7cc438349704",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.756 / 2023 \"Institui, normas e procedimentos para a coleta, a reciclagem, o gerenciamento e a destinação final de lixo tecnológico e dá outras providências\"\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - Os produtos e os componentes eletroeletrônicos, considerados como lixos tecnológicos, devem receber uma destinação final adequada que não provoque danos ou impactos negativos ao meio ambiente e à sociedade.\nParágrafo único - A coleta, a reciclagem, o gerenciamento e a destinação final do lixo tecnológico são de responsabilidade compartilhada entre as empresas que produzem, comercializem ou importem produtos e componentes eletroeletrônicos.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º - Para efeito desta lei, os lixos tecnológicos são aparelhos eletrodomésticos, equipamentos e componentes eletroeletrônicos de uso doméstico, industrial, comercial e de serviços, que estejam em desuso e sujeitos à disposição final, como:\nI- Componentes e periféricos de computadores;\nII- Monitores e televisores;\nIII- acumuladores de energia (baterias e pilhas); e\nIV- Produtos magnetizados.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º - A destinação final ambientalmente adequada dar-se-á com:\nI- Processos de reciclagem e aproveitamento do produto e ou componentes para a finalidade original ou diversa;\nII- Práticas de reutilização total ou parcial de produtos e componentes tecnológicos; e\nIII-neutralização e disposição final apropriada dos componentes tecnológicos equiparados a lixo químico.\n§ 1º- A destinação final do lixo tecnológico deve ser feita em consonância com a legislação ambiental e as normas de saúde e segurança pública, respeitando-se as vedações e restrições estabelecidas pelos órgãos públicos competentes.\n§ 2º- No caso de componentes e equipamentos eletroeletrônicos que contenham metais pesados e ou substâncias tóxicas, a destinação final deve ser feita mediante a obtenção de licença ambiental expedida pela Secretaria M.de Urbanismo e Meio Ambiente, que poderá exigir a realização de estudos de impacto ambiental para a autorização.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "Artigo 4º - As empresas que fabricam, importam e comercializam os aparelhos, equipamentos e componentes a que se refere o art 2º devem:\nI - manter pontos de coleta para receber o lixo tecnológico a ser descartado pelo consumidor;\nII - dar destinação final ao lixo tecnológico de forma a não provocar danos ou impactos negativos ao meio ambiente e à saúde pública.\n§1º- Considera-se destinação final ambientalmente adequada:\nI - os processos de reciclagem e aproveitamento do aparelho ou equipamento ou de seus componentes para a finalidade original ou diversa;\nII - as práticas de reutilização total ou parcial de aparelho, equipamento ou seus componentes.\nIII - a entrega a entidades, públicas ou privadas, devidamente licenciadas para coleta, separação e comercialização de resíduos sólidos.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5º",
+       "kind": "article",
+       "text": "Artigo 5º - A Secretaria Municipal de Urbanismo e Meio Ambiente e o DEMSUR estabelecerão normas e procedimentos para o gerenciamento e destinação final do lixo tecnológico produzido priorizando as ações que estimulem a reciclagem, a reutilização e o comércio de produtos fabricados com materiais não-tóxicos e de baixo impacto no meio ambiente.\n"
+      },
+      "art-0006": {
+       "label": "Artigo 6º",
+       "kind": "article",
+       "text": "Artigo 6º - Para o cumprimento das normas e diretrizes estabelecidas nesta lei, fica autorizada a celebração de convênios com cooperativas ou associações de catadores, instituições educacionais e de ensino superior e demais entidades organizadas da sociedade civil.\n"
+      },
+      "art-0007": {
+       "label": "Artigo 7º",
+       "kind": "article",
+       "text": "Artigo 7º - As despesas decorrentes da presente lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0008": {
+       "label": "Artigo 8º",
+       "kind": "article",
+       "text": "Artigo 8º - Esta lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 24 de agosto de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.756, de 24 de agosto de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06769",
+   "short": "Lei 6769/2023",
+   "title": "Lei nº 6.769, de 23 de agosto de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7459",
+   "first_law": "lei-2023-06769",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-08-24",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7459/lei_no_6.769__de_2023_-_abertura_de_credito_suplementar_-_superavit_-_r_28.40800.pdf",
+     "sha256": "5c6f5df1ecc87b3ff0852c0e67662b24598f2162dd574daa4b21ee81643f04b6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.769 /2023 \"Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Suplementar na Lei Orçamentária nº 6.546, de 21 de dezembro de 2022\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal autorizado a proceder, por ato próprio, a abertura de Crédito Adicional Suplementar, conforme art. 41, inciso I, da Lei nº 4.320/64, na importância de R$ 28.408,00 (vinte e oito mil, quatrocentos e oito reais), conforme discriminado abaixo:\n02 - EXECUTIVO 06 - SECRETARIA MUNICIPAL DE SAÚDE 01 - FMS - FUNDO MUNICIPAL DE SAÚDE - VINCULADOS 10.304.0041.2.154 MANUTENÇÃO DAS ATIVIDADES DO PROGRAMA CONTROLE E VIGILÂNCIA SANITÁRIA 3390.30.00 709 MATERIAL DE CONSUMO 2.600.99 Transf Fundo a Fundo de Rec SUS provenientes do Governo Federal - Bloco de Manut Ações e Serviços Públicos de Saúde R$ 28.408,00 ___________________________________________________________________ TOTAL R$ 28.408,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Para o atendimento do crédito transcrito no artigo anterior deste ato, utilizar-se-á como recurso o proveniente de Superávit Financeiro, no valor de R$ 28.408,00 (vinte e oito mil, quatrocentos e oito reais) na conta Caixa Econômica Federal 0133-006-00624071-5, receita 1.7.1.3.50.03.01.01, reduzido 438, conforme art. 43, § 1º, inciso II da Lei 4.320/64.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Os créditos das dotações constantes desta lei poderão ser anulados ou suplementados, caso necessário, no decorrer do exercício financeiro de 2023.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 23 de agosto de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.769, de 23 de agosto de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06767",
+   "short": "Lei 6767/2023",
+   "title": "Lei nº 6.767, de 23 de agosto de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7458",
+   "first_law": "lei-2023-06767",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-08-24",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7458/lei_no_6.767_de_2023_-_ldo_-_r_247.74294.pdf",
+     "sha256": "fa63ced27d6484cad1c5a36614ff43d6568f943c8fe1887a228cc3ca9f49ba0f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.767 /2023 \"Acrescenta dispositivo à Lei Municipal nº 6.404 de 15 de julho de 2022\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - O Anexo III da Lei nº 6.404/2022, fica acrescido da seguinte alteração SAÚDE Projeto Atividade: 2.475 - TRANSPOSIÇÃO DE SALDOS REMANESCENTES MAC ESTADO - LC 171\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 23 de agosto de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.767, de 23 de agosto de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06766",
+   "short": "Lei 6766/2023",
+   "title": "Lei nº 6.766, de 23 de agosto de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7457",
+   "first_law": "lei-2023-06766",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-08-24",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7457/lei_no_6.766_de_2023_-_ppa_-_r_247.74294.pdf",
+     "sha256": "8f8191ab01562499d24ac55feb3f110bc00541102a311e1108957146c74570cd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.766 /2023 \"Acrescenta ação às Metas Físicas da Lei nº 6.290 de 09 de dezembro de 2021, Plano Plurianual do Município de Muriaé\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal, autorizado a acrescentar às Metas Físicas da Lei 6.290 os seguintes projetos:\nPROGRAMA: 0040 - MÉDIA E ALTA COMPLEXIDADE HOSPITALAR E AMBULATORIAL\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 23 de agosto de 2023\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.766, de 23 de agosto de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06765",
+   "short": "Lei 6765/2023",
+   "title": "Lei nº 6.765, de 23 de agosto de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7456",
+   "first_law": "lei-2023-06765",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-08-24",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7456/lei_no_6.765_de_2023_-_credito_especial_superavit_r_247.74294.pdf",
+     "sha256": "7ab535eb93bc408597cea2915fe0269594b3ec8d4993c1a0a4257e0efbee2704",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.765 /2023 \"Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Especial na Lei Orçamentária nº 6.546, de 21 de dezembro de 2022\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal autorizado a proceder, por ato próprio, a abertura de Crédito Adicional Especial, conforme art. 41, inciso II, da Lei nº 4.320/64, na importância de R$ 247.742,94 (duzentos e quarenta e sete mil, setecentos e quarenta e dois reais e noventa e quatro centavos), conforme especificação abaixo.\n02 - EXECUTIVO 06 - SECRETARIA MUNICIPAL DE SAÚDE 01 - FMS - FUNDO MUNICIPAL DE SAÚDE - VINCULADOS 10.302.0040.2.475 - TRANSPOSIÇÃO DE SALDOS REMANESCENTES MAC ESTADO - LC 171 3390.30.00 MATERIAL DE CONSUMO 2.621.99 Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual R$ 2.742,94 4490.52.00 EQUIPAMENTOS E MATERIAL PERMANENTE 2.621.99 Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual R$ 245.000,00 __________________________________________________________________ TOTAL R$ 247.742,94\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Para o atendimento do crédito transcrito no artigo anterior deste ato, utilizar-se-á como recurso o proveniente de Superávit Financeiro, no valor R$ 247.742,94 (duzentos e quarenta e sete mil, setecentos e quarenta e dois reais e noventa e quatro centavos) nas diversas contas do Banco do Brasil, conforme art. 43, § 1º, inciso II da Lei 4.320/64.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Os créditos das dotações constantes desta lei poderão ser anulados ou suplementados, caso necessário, no decorrer do exercício financeiro de 2023.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 23 de agosto de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.765, de 23 de agosto de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06759",
+   "short": "Lei 6759/2023",
+   "title": "Lei nº 6.759, de 16 de agosto de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7451",
+   "first_law": "lei-2023-06759",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-08-17",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7451/lei_no_6.759_de_2023_-__medalha_prefeito_jose_braz.pdf",
+     "sha256": "77a2d97e11b78254162113d515849d5907b7fe03a8633a81594160bf14d946d1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.759 / 2023 \"Acrescenta dispositivo à Lei Municipal nº 6.547/2022, que instituiu a Medalha Prefeito José Braz\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1 °",
+       "kind": "article",
+       "text": "Art. 1 ° - Fica acrescido à Lei Municipal nº 6.547/2022, o artigo 5°, o qual contará com a seguinte redação:\n\"Artigo 5º - Excepcional, no primeiro ano de vigência da presente lei, o Poder Executivo e cada um dos Vereadores poderão indicar, além dos agraciados descritos no artigo 1º e parágrafo único dessa lei, um membro da família Braz, que tenha parentesco até o terceiro grau, em linha reta, com o saudoso Ex-prefeito José Braz.\nParágrafo Único: Poderá a indicação de que trata o caput desse artigo recair sobre a viúva do saudoso Ex-prefeito José Braz.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 16 de agosto de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.759, de 16 de agosto de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06758",
+   "short": "Lei 6758/2023",
+   "title": "Lei nº 6.758, de 16 de agosto de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7450",
+   "first_law": "lei-2023-06758",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-08-17",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7450/lei_no_6.758__de_2023_-__trofeu_merito_do_trabalho.pdf",
+     "sha256": "baad641c2b8775f688ebd26801f4dc1ddf88355ab710bac10214efe220b652cb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.758 / 2023 Institui no âmbito do município de Muriaé o \"troféu Mérito do Trabalho e dá outras providências.\"\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica Instituído no âmbito do município de Muriaé, o \"Troféu Mérito do Trabalho\", que será concedido em homenagem aos servidores públicos e da iniciativa privada, nascidos ou não neste município que mais se destacaram em suas áreas de atuação, em prol do desenvolvimento do município de Muriaé.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - A Outorga do Troféu Mérito do Trabalho, dar- se, da seguinte forma:\nI- 0 Poder Executivo, representado pelo Prefeito e Vice-Prefeito e cada um dos vereadores poderão indicar um servidor (a) para receber a honraria, nos termos do art. 1º;\nII- As indicações deverão ocorrer com antecedência de 90 dias, da data a ser concedida a honraria, mediante comunicação do Poder Legislativo.\nIII- Não será possível a concessão da honraria a um mesmo agraciado em anos subsequentes.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - O Troféu Mérito do Trabalho será entregue pela Edilidade Muriaeense e pelo executivo no dia em que se comemora o dia do trabalho (1º de Maio) na tradicional festa do Trabalhador no Bairro Santa Terezinha.\nParágrafo-Único.\nOs homenageados deverão receber, com antecedência, comunicação oficial acerca da solenidade.\n"
+      },
+      "art-0004": {
+       "label": "Art.4º",
+       "kind": "article",
+       "text": "Art.4º - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 16 de agosto de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.758, de 16 de agosto de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06757",
+   "short": "Lei 6757/2023",
+   "title": "Lei nº 6.757, de 16 de agosto de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7449",
+   "first_law": "lei-2023-06757",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-08-17",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7449/lei_no_6.757__de_2023_-__promocao_de_conscientizacao_sobre_bons_tratos_aos_animais.pdf",
+     "sha256": "48586fc70e63e9b3d76064fc549f8196c14de7df8a3fa0d67bd7333403bf2157",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.757 / 2023 Estabelece diretrizes para a promoção de conscientização sobre bons tratos aos animais, na rede municipal de ensino e adota outras providências.\n"
+      },
+      "art-0001": {
+       "label": "Artigo 1º",
+       "kind": "article",
+       "text": "Artigo 1º - A promoção de conscientização sobre bons tratos aos animais deve estar presente na rede municipal de ensino da cidade de Muriaé e terá como diretrizes:\nI - incutir senso de respeito e proteção aos animais, como seres vivos sensíveis que formam parte da natureza em conjunto e em condição de paridade em relação aos seres humanos;\nII - oferecer informações para o exercício da tutela responsável sobre animais, esclarecendo que é obrigação do tutor garantir todas as condições necessárias ao bem-estar e reforçando os compromissos das pessoas com eles;\nIII - incentivar a esterilização dos animais de estimação, explicando a importância do controle da fertilidade para fins de redução do abandono e de maus-tratos;\nIV - estimular a adoção de animais domésticos e desestimular a compra, esclarecendo que a comercialização contribui para a superpopulação de animais sem tutores;\nV - tratar da importância da vacinação e da vermifugação de animais domésticos para prevenção de doenças;\nVI - abordar a legislação que trata dos direitos dos animais, encorajando denunciar atos de maus-tratos e abusos;\nVII - explicitar a ilegalidade e/ou inadequação da manutenção de animais silvestres como animais de estimação.\nParágrafo único - As diretrizes enumeradas no caput são exemplificativas e não limitam a promoção de outros conteúdos que tenham a finalidade de educar sobre bons tratos aos animais.\n"
+      },
+      "art-0002": {
+       "label": "Artigo 2º",
+       "kind": "article",
+       "text": "Artigo 2º- Na execução das diretrizes de que trata esta lei, o poder público poderá realizar parcerias visando:\nI - estimular a realização de palestras para divulgar informações a respeito dos bons tratos aos animais;\nII - organizar e aplicar os conteúdos de bons tratos aos animais, tendo por base os regramentos estabelecidos na Base Nacional Comum Curricular;\nIII - possibilitar a atuação conjunta dos sistemas estadual e municipal de ensino para planejamento, monitoramento, execução e avaliação da aplicação das diretrizes nas respectivas unidades de ensino.\n"
+      },
+      "art-0003": {
+       "label": "Artigo 3º",
+       "kind": "article",
+       "text": "Artigo 3º- Os estabelecimentos da rede municipal de ensino poderão celebrar parcerias com entidades de proteção animal e outras organizações não governamentais ou governamentais, universidades, empresas públicas e privadas, entidades de classe ligadas ao exercício da Medicina Veterinária, entre outras instituições públicas e privadas para a promoção das diretrizes previstas nesta Lei.\n"
+      },
+      "art-0004": {
+       "label": "Artigo 4º",
+       "kind": "article",
+       "text": "Artigo 4º- O Poder Executivo regulamentará a presente lei.\n"
+      },
+      "art-0005": {
+       "label": "Artigo 5º",
+       "kind": "article",
+       "text": "Artigo 5º- Esta lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 16 de agosto de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.757, de 16 de agosto de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06752",
+   "short": "Lei 6752/2023",
+   "title": "Lei nº 6.752, de 16 de agosto de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7445",
+   "first_law": "lei-2023-06752",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-08-17",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7445/lei_no_6.752__de_2023_-__transparencia_dos_recursos_fundeb.pdf",
+     "sha256": "ead88dc0a3ec174d873b72a69cc3cfbc2d8dc1edfd8faec36586989e21971cad",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I Nº 6.752 / 2 0 2 3 \"Dispõe sobre a política de transparência dos recursos provenientes do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação (FUNDEB), no âmbito do município de Muriaé e dá outras providências.\"\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. - O Poder Executivo e o Poder Legislativo, no sítio da Prefeitura Municipal e da Câmara Municipal de Muriaé, na rede mundial de computadores, em seu campo \"Portal da Transparência\", deverão criar um ícone denominado \"FUNDEB transparente\", onde serão disponibilizadas as informações relativas à execução orçamentária e financeira dos recursos do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação (FUNDEB), para fins de transparência e controle social.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2°. - O sítio eletrônico da Prefeitura Municipal e da Câmara Municipal de Muriaé, na rede mundial de computadores, em seu campo \"Portal da Transparência\", no ícone denominado \"FUNDEB transparente'', deverá conter informações detalhadas, atualizadas mensalmente, acerca da receita e da efetiva aplicação dos recursos do Fundo, garantindo-se entre outras:\nI - a demonstração da receita total do Fundo, detalhando a composição das transferências, inclusive da complementação da União, caso haja, subdividida em:\na) saldo remanescente do mês/ano anterior;\nb) repasse mensal;\nc) rendimentos de aplicação financeira.;\nII - a relação de todos os favorecidos dos pagamentos e transferências com os recursos do FUNDEB, com respectivos valores;\nIII - a demonstração dos valores gastos em remuneração dos Profissionais da Educação em efetivo exercício na rede pública municipal, observados os percentuais mínimos;\nIV - os demonstrativos de todas as despesas realizadas com vistas à Manutenção e Desenvolvimento do Ensino (MDE);\nV - os levantamentos estatísticos, estudos e pesquisas visando prioritariamente ao aprimoramento da qualidade e à extensão do ensino.\nVI - Após a demonstração das informações relativas à execução orçamentária e financeira (entradas e saídas), de cada mês, será apresentado em forma de porcentagem:\na) a porcentagem utilizada, até o fechamento do mês, dos chamados \"70%\", previstos no inciso XI, do artigo 212-A, da Constituição da Repúblicas Federativa do Brasil de 1988; e no artigo 26, da Lei Federal nº 14.113, de 25 de dezembro de 2021;\nb) a porcentagem utilizada, até o fechamento do mês, dos chamados \"30%\", previstos no artigo 26-A, da Lei Federal nº 14.113, de 25 de dezembro de 2021;\nc) a porcentagem utilizada, até o fechamento do mês, dos chamados \"15%\", previstos no artigo 27, da Lei Federal nº 14.113, de 25 de dezembro de 2021, caso o município receba complementação-VAAT (valor anual total por aluno);\nd) a porcentagem a ser reprogramada, até o fechamento do mês, dos chamados \"10%\", previstos no § 3º, do artigo 25, da Lei Federal nº 14.113, de 25 de dezembro de 2021, bem como demonstrar sua utilização no primeiro quadrimestre do exercício imediatamente subsequente, mediante abertura de crédito adicional.\nParágrafo Único. As informações de que trata este artigo, serão apresentadas de forma detalhada, clara e objetiva, pelos Órgãos detentores dos dados inerentes à aplicação desta lei, com vistas a facilitar o controle e monitoramento da execução dos recursos por qualquer cidadã(o).\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3°. - O Poder Executivo e o Poder Legislativo regulamentarão as normas, procedimentos e demais ações necessárias à aplicação desta Lei.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. - As despesas decorrentes desta Lei correrão por conta de dotação própria, suplementadas se necessário.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5°. - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 16 de agosto de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.752, de 16 de agosto de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06760",
+   "short": "Lei 6760/2023",
+   "title": "Lei nº 6.760, de 15 de agosto de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7444",
+   "first_law": "lei-2023-06760",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-08-16",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7444/lei_no_6.760-2023_correta.pdf",
+     "sha256": "fb0e40e8d91c538250cd36c460d4e4861007e99c54763bd21c91481502838009",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.760 /2023 Reabre, excepcionalmente, o prazo para adesão ao Programa de Regularização Extraordinária Fiscal, denominado \"FIQUE EM DIA\", instituído pela Lei nº 6.506, de 28 de setembro de 2022.\nO PREFEITO MUNICIPAL DE MURIAÉ:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica reaberto, excepcionalmente, o prazo para adesão ao Programa de Regularização Extraordinária Fiscal, denominado \"FIQUE EM DIA\", instituído pela Lei nº 6.506, de 28 de setembro de 2022.\n§1º Os interessados em realizar o pagamento de dívidas nas condições excepcionais estab elecidas pela Lei nº 6.506, de 28 de setembro de 2022, deverão requerer, até 31 de outubro de 2023, a emissão do Documento de Arrecadação Municipal - DAM, ou equivalente, junto ao Setor de Dívida Ativa da Procuradoria-Geral do Município de Muriaé, do DEMSUR ou da FUNDARTE.\n§2º O Chefe do Poder Executivo poderá, por meio de decreto, prorrogar o prazo de adesão ao programa dentro do exercício financeiro de 2023.\n§3º Poderão ser objeto do Programa \"FIQUE EM DIA\" todos créditos tributários ou não tributários inscritos em Dívida Ativa até a data de publicação desta Lei devidos à Fazenda Pública do Município de Muriaé, ao DEMSUR ou à FUNDARTE, ajuizados ou a ajuizar, protestados ou não, com exigibilidade suspensa ou não, ainda que estejam sendo discutidos administrativa ou judicialmente, bem como eventuais saldos de parcelamentos em andamento, não integralmente quitados, ou parcelamentos rescindidos, desde que preenchidas as demais condições previstas na Lei nº 6.506, de 28 de setembro de 2022.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 15 de agosto de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.760, de 15 de agosto de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06711",
+   "short": "Lei 6711/2023",
+   "title": "Lei nº 6.711, de 14 de agosto de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7435",
+   "first_law": "lei-2023-06711",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-08-15",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7435/lei_no_6.711_de_2023_-_estacoes_de_embarque_e_desembarque_de_passageiros_em_areas_de_grande_circulacao.pdf",
+     "sha256": "69580766f135c72534a4509f912b24068c8d322c3caf546a54df514180eea6ed",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I Nº 6.711 / 2 0 2 3 \"Estabelece estações de embarque e desembarque de passageiros em áreas de grande circulação de pessoas e trânsito intenso, na cidade de Muriaé/MG.\"\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica o Poder Executivo obrigado a estabelecer, inclusive em áreas de serviço de estacionamento rotativo, estações de embarque e desembarque de passageiros, para uso de condutores de veículos em geral, inclusive motoristas que realizam o transporte individual remunerado de passageiros oferecido e solicitado por aplicativos, sítios ou plataformas tecnológicas, ligados à rede mundial de computadores, disponibilizados por Empresas Operadoras na cidade de Muriaé/MG, em dias e horários a serem definidos em ato próprio.\nParágrafo único. As estações de que trata o caput deste artigo serão estabelecidas, preferencialmente, em áreas de grande circulação de pessoas e trânsito intenso, sendo vedada a permanência de veículos por tempo superior ao necessário para embarque e desembarque de passageiros.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. O Poder Executivo regulamentará, no que couber, a presente lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 14 de agosto de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.711, de 14 de agosto de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06706",
+   "short": "Lei 6706/2023",
+   "title": "Lei nº 6.706, de 14 de agosto de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7436",
+   "first_law": "lei-2023-06706",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-08-15",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7436/lei_no_6.706_-_propoe_a_leitura_biblica_nas_escolas.pdf",
+     "sha256": "331690198a35e412df0260868b266272836988e1e3afd04a28151e96cc58ec1a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I Nº 6.706 / 2 0 2 3 \"Propõe a leitura bíblica nas escolas públicas e privadas no Município de Muriaé, de forma facultativa, visando proporcionar conhecimento, cultura geográfica, científica e histórica dos textos bíblicos às crianças\".\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica autorizado os estabelecimentos de ensino da rede pública e privada do Município de Muriaé, de forma facultativa, a leitura de um versículo da Bíblia Sagrada, todos os dias no início das aulas em todos os turnos e séries, no qual poderá ser escolhido previamente pelo professor ou aluno aleatoriamente.\nParagrafo Único: A presente leitura da Bíblia Sagrada busca proporcionar conhecimento dos textos bíblicos as crianças, visando ensinar valores da família.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O Poder Executivo regulamentará a presente Lei, no que couber, no prazo máximo de 60 (sessenta) dias, contados de sua publicação.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - A Secretaria Municipal de Educação deverá disponibilizar os meios necessários para a divulgação desta presente lei, junto aos estabelecimentos de ensino.\n"
+      },
+      "art-0004": {
+       "label": "Art 4º",
+       "kind": "article",
+       "text": "Art 4º - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 14 de agosto de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.706, de 14 de agosto de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06705",
+   "short": "Lei 6705/2023",
+   "title": "Lei nº 6.705, de 14 de agosto de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7437",
+   "first_law": "lei-2023-06705",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-08-15",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7437/lei_no_6.705_-_da_denominacao_a_logradoura_publico_de_everaldo_manhanini.pdf",
+     "sha256": "40f9961e42f7b036167ff8ad42a8c3abafbffade9335b8e95dc29337c8866a40",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# L E I Nº 6.705 / 2 0 2 3 \"Dá denominação de Rua Everaldo Minarini Andrade a logradouro público denominado Rua Horizonte e dá outras providências\".\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica oficializado e denominado, por força desta lei, de Rua Everaldo Minarini Andrade o logradouro público denominado \"Rua Horizonte\", no Bairro São Pedro, nesse município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O Poder Executivo deverá comunicar aos órgãos e concessionárias de serviços públicos, bem como determinar a confecção de placa indicativa, afixando-a no referido local.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 14 de agosto de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.705, de 14 de agosto de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06704",
+   "short": "Lei 6704/2023",
+   "title": "Lei nº 6.704, de 14 de agosto de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7438",
+   "first_law": "lei-2023-06704",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-08-15",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7438/lei_no_6.704_de_2023_-_institui_a_comenda_do_merito_profisisonal_de_saude-_mauricio_drummond_alves..pdf",
+     "sha256": "82e5ddc66f68883f72c5fb9bf1eb73a9262633ae5f213974f24a6ccb277c1213",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.704 / 2023 \"INSTITUI NO ÂMBITO DA CÂMARA MUNICIPAL DE MURIAÉ A COMENDA DO MÉRITO DO PROFISSIONAL DE SAÚDE, DR. MAURÍCIO DRUMMOND ALVES\" O Prefeito Municipal de Muriaé Faço saber que a Câmara Municipal aprovou, e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica instituído no âmbito da Câmara Municipal de Muriaé, a Comenda do Mérito do Profissional de Saúde, Dr. Mauricio Drummond Alves.\nParágrafo único. A comenda Dr. Maurício Drummond Alves, será outorgada anualmente em Sessão Especial na Câmara Municipal, na semana do dia 02 ao dia 07 de abril, semana da saúde no Brasil.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - São objetivos da honraria:\nI - reconhecer o trabalho dos profissionais de saúde em âmbito municipal.\nII - reconhecer a relevância da atuação destes profissionais na promoção em saúde.\nIII - dar merecida ênfase aos profissionais pela atuação no período de pandemia.\nIV - manifestar respeito e gratidão pela categoria.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º- A comenda será destinada aos profissionais de enfermagem e médicos que tenham se destacado nos serviços de saúde do município, considerando:\nI-sua reputação pessoal e ética profissional.\nII-sua atuação humana, destemida e, acima de tudo honesta na nobre missão do cuidar e promover saúde.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º- As indicações para a Outorga da Comenda Dr. Mauricio Drummond Alves serão feitas pelo Poder Legislativo Municipal e pelo Prefeito Municipal de Muriaé, e encaminhada à Câmara Municipal no mês de fevereiro, em até seu último dia útil, respeitando os critérios a seguir:\nI-pelo Prefeito Municipal a profissional da saúde atuante no município de Muriaé;\nII-pela Mesa Diretora da Câmara Municipal a profissional de saúde atuante no município de Muriaé;\nIII-pela Comissão de Saúde da Câmara Municipal ao \"jovem profissional de saúde\", assim considerando aquele com menos de 5 (cinco) anos de inscrição no respectivo Conselho Profissional; e\nIV- por comissão especial nomeada pelo Presidente da Câmara Municipal, para a indicação da honraria in memoriam a profissional da saúde que tenha atuado e contribuído para melhoria da saúde da população no município de Muriaé.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º- A Comenda do Mérito do profissional de saúde Dr. Maurício Drummond Alves será acompanhada de Diploma e Medalha correspondente à honraria.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º- As atividades inerentes a esta Lei farão parte do Calendário Oficial de Eventos do Município de Muriaé.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º- Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 14 de agosto de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.704, de 14 de agosto de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06683",
+   "short": "Lei 6683/2023",
+   "title": "Lei nº 6.683, de 14 de agosto de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7433",
+   "first_law": "lei-2023-06683",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-08-14",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7433/lei_no_6.683-2023-_promulgada.pdf",
+     "sha256": "699b5dba35b9ba0bed4fe31cf60fe6be0c2275727cf7da626ae1142d1a8aae88",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.683 / 2023 Altera o inciso III, do Artigo 17, da Lei nº 6.626 de 31 de Março de 2023.\nO Presidente da Câmara Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica alterada a redação do inciso III, do artigo 17, da Lei nº 6.626 de 31 de março de 2023, que passa a vigorar com a seguinte redação:\n"
+      },
+      "art-0017": {
+       "label": "Art.17",
+       "kind": "article",
+       "text": "Art.17 ................................\nIII - Residência comprovada de no mínimo dois anos na Região Administrativa do respectivo conselho tutelar, na data de publicação do edital da eleição do Conselho.\nArt. 2º - Esta lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 14 de agosto de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.683, de 14 de agosto de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06751",
+   "short": "Lei 6751/2023",
+   "title": "Lei nº 6.751, de 10 de agosto de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7432",
+   "first_law": "lei-2023-06751",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-08-11",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7432/lei_6751_de_2023_-_renzo_braz.pdf",
+     "sha256": "719b98db2edabd6572f4d940501b6f71859d0311312e91008856f3670517afe6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.751 / 2023 \"Dispõe sobre outorga da Comenda Martins da Costa\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgada a Comenda Martins da Costa a RENZO DO AMARAL BRAZ.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - A medalha alusiva ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 31 de agosto do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 10 de agosto de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.751, de 10 de agosto de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06750",
+   "short": "Lei 6750/2023",
+   "title": "Lei nº 6.750, de 10 de agosto de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7431",
+   "first_law": "lei-2023-06750",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-08-11",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7431/lei_6750_de_2023-_grego.pdf",
+     "sha256": "6220c54c6fc221d6246af73e7cf8171ee3009fe4aa00e15a207f54d83d2711bb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.750 / 2023 \"Dispõe sobre outorga da Comenda Martins da Costa\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgada a Comenda Martins da Costa a IOANNIS KONSTANTINOS GRAMMATIKOPOULOS.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - A medalha alusiva ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 31 de agosto do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 10 de agosto de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.750, de 10 de agosto de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06749",
+   "short": "Lei 6749/2023",
+   "title": "Lei nº 6.749, de 10 de agosto de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7430",
+   "first_law": "lei-2023-06749",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-08-11",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7430/lei_6749_de_2023_-_david_braz.pdf",
+     "sha256": "f23f8999e92854d80f8fd33f25f8a56f6281d7f0c7befa6ae47b7884220d62bb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.749 / 2023 \"Dispõe sobre outorga da Comenda Martins da Costa\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgada a Comenda Martins da Costa a DAVID LAMHA BRAZ.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - A medalha alusiva ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 31 de agosto do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 10 de agosto de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.749, de 10 de agosto de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06748",
+   "short": "Lei 6748/2023",
+   "title": "Lei nº 6.748, de 10 de agosto de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7429",
+   "first_law": "lei-2023-06748",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-08-11",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7429/lei_6748_correta_-_caio_augusto.pdf",
+     "sha256": "387c3f13d4639411dc8e4aa96cc2889c2c1d8e04fc258606fe52b6907096d5a0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.748 / 2023 \"Dispõe sobre outorga da Comenda Martins da Costa\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgada a Comenda Martins da Costa a CAIO AUGUSTO CARVALHO.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - A medalha alusiva ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 31 de agosto do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 10 de agosto de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.748, de 10 de agosto de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06747",
+   "short": "Lei 6747/2023",
+   "title": "Lei nº 6.747, de 10 de agosto de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7428",
+   "first_law": "lei-2023-06747",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-08-11",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7428/lei_6747_de_2023-_jose_paulo.pdf",
+     "sha256": "70fcfe6ac51775f097347601bffd6baf28549c8648807950c432f391e0577108",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.747 / 2023 \"Dispõe sobre outorga do Título de Cidadania Honorária Muriaeense\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgado o Título de Cidadão Honorário Muriaeense a JOSÉ PAULO DE PAIVA.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 31 de agosto do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 10 de agosto de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.747, de 10 de agosto de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06746",
+   "short": "Lei 6746/2023",
+   "title": "Lei nº 6.746, de 10 de agosto de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7427",
+   "first_law": "lei-2023-06746",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-08-11",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7427/lei_6746_de_2023_-_homero_fontaine.pdf",
+     "sha256": "242b261095285600e2eeeda7f8d84d14a09d1af941999c7987cfd46ffcf5c0ae",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.746 / 2023 \"Dispõe sobre outorga do Título de Honra ao Mérito\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgado o Título de Honra ao Mérito a HOMERO GOMES FONTAINE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 31 de agosto do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 10 de agosto de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.746, de 10 de agosto de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06745",
+   "short": "Lei 6745/2023",
+   "title": "Lei nº 6.745, de 10 de agosto de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7426",
+   "first_law": "lei-2023-06745",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-08-11",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7426/lei_6745_de_2023-_adryan_bruno.pdf",
+     "sha256": "9a9bae7078a3821bae3ca845da5b5d4bb121561a1468aecfc7ef17dd62575349",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.745 / 2023 \"Dispõe sobre outorga do Título de Honra ao Mérito\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgado o Título de Honra ao Mérito a ADRYAN BRUNO OLIVEIRA SILVA.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 31 de agosto do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 10 de agosto de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.745, de 10 de agosto de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06744",
+   "short": "Lei 6744/2023",
+   "title": "Lei nº 6.744, de 10 de agosto de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7425",
+   "first_law": "lei-2023-06744",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-08-11",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7425/lei_6744_de_2023_-_marinedia_rodrigues.pdf",
+     "sha256": "33cbc8538286319705e2238b007e5b5a60e26580a450ab2575746ec76a4455a7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.744 / 2023 \"Dispõe sobre outorga do Título de Cidadania Honorária Muriaeense\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgado o Título de Cidadão Honorário Muriaeense a MARINÉDIA RODRIGUES FERNANDES SOARES.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 31 de agosto do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 10 de agosto de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.744, de 10 de agosto de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06743",
+   "short": "Lei 6743/2023",
+   "title": "Lei nº 6.743, de 10 de agosto de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7424",
+   "first_law": "lei-2023-06743",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-08-11",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7424/lei_6743_de_2023-_zelia_marques.pdf",
+     "sha256": "0426e6572c02a0cfd331c6715d37a16ed98af476bc05131cc707810a82047b62",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.743 / 2023 \"Dispõe sobre outorga do Título de Honra ao Mérito\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgado o Título de Honra ao Mérito a ZÉLIA MARIA MARQUES.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 31 de agosto do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 10 de agosto de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.743, de 10 de agosto de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06742",
+   "short": "Lei 6742/2023",
+   "title": "Lei nº 6.742, de 10 de agosto de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7423",
+   "first_law": "lei-2023-06742",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-08-11",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7423/lei_6742_de_2023_-_jorge_perim.pdf",
+     "sha256": "7b0c653b51313044045b6f141969310ccf8de88ea25bf146de773cce9289618e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.742 / 2023 \"Dispõe sobre outorga do Título de Cidadania Honorária Muriaeense\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgado o Título de Cidadão Honorário Muriaeense a JORGE LUIZ PERIM.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 31 de agosto do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 10 de agosto de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.742, de 10 de agosto de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06741",
+   "short": "Lei 6741/2023",
+   "title": "Lei nº 6.741, de 10 de agosto de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7422",
+   "first_law": "lei-2023-06741",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-08-11",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7422/lei_6741_de_2023_-_henrique_lourenco.pdf",
+     "sha256": "c3e2ee602d8569c8487fba0d5980301b1e11203682989d0d440d559c5b7b5de5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.741 / 2023 \"Dispõe sobre outorga do Título de Honra ao Mérito\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgado o Título de Honra ao Mérito a HENRIQUE LOURENÇO PENA.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 31 de agosto do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 10 de agosto de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.741, de 10 de agosto de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06740",
+   "short": "Lei 6740/2023",
+   "title": "Lei nº 6.740, de 10 de agosto de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7421",
+   "first_law": "lei-2023-06740",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-08-11",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7421/lei_6740_de_2023_-_heliio_constantino.pdf",
+     "sha256": "8c3c241f8f922af9a7bf536270074eb1ffdbcb5a38c81fbf0459634590783dbe",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.740 / 2023 \"Dispõe sobre outorga do Título de Cidadania Honorária Muriaeense\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgado o Título de Cidadão Honorário Muriaeense a HELIO CONSTANTINO BELLINI.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 31 de agosto do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 10 de agosto de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.740, de 10 de agosto de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06739",
+   "short": "Lei 6739/2023",
+   "title": "Lei nº 6.739, de 10 de agosto de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7420",
+   "first_law": "lei-2023-06739",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-08-11",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7420/lei_6739_de_2023_-_cynthia_moreira.pdf",
+     "sha256": "941d31e7e84c43cb05bbc7d7486f43a45a68a7540a78d2bb0517b4ae0f457e4b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.739 / 2023 \"Dispõe sobre outorga do Título de Honra ao Mérito\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgado o Título de Honra ao Mérito a CYNTHIA MOREIRA DA SILVA.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 31 de agosto do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 10 de agosto de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.739, de 10 de agosto de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06738",
+   "short": "Lei 6738/2023",
+   "title": "Lei nº 6.738, de 10 de agosto de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7419",
+   "first_law": "lei-2023-06738",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-08-11",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7419/lei_6738_de_2023-_george_ardson.pdf",
+     "sha256": "61cd8b007812bc1ccbe54ffdbbb8a462437ace09f39ce013a2454dba9d3f9e93",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.738 / 2023 \"Dispõe sobre outorga do Título de Honra ao Mérito\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgado o Título de Honra ao Mérito a GEORGE ARDSON SILVA ANDRADE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 31 de agosto do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 10 de agosto de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.738, de 10 de agosto de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06737",
+   "short": "Lei 6737/2023",
+   "title": "Lei nº 6.737, de 10 de agosto de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7418",
+   "first_law": "lei-2023-06737",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-08-11",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7418/lei_6737_de_2023_-_erika_daiana.pdf",
+     "sha256": "00a1c98fe5fdd578e9588fd5f234bed3b531a51a71449821e94171e4f36c5a6d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.737 / 2023 \"Dispõe sobre outorga do Título de Honra ao Mérito\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgado o Título de Honra ao Mérito a ERIKA DAIANA DA SILVA PAULA.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 31 de agosto do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 10 de agosto de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.737, de 10 de agosto de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06736",
+   "short": "Lei 6736/2023",
+   "title": "Lei nº 6.736, de 10 de agosto de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7417",
+   "first_law": "lei-2023-06736",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-08-11",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7417/lei_6736_de_2023-_antonio_augusto.pdf",
+     "sha256": "ec983890525877c635f0798d43bafda38ebc53c55f45e2b9a5868d8137d9c2f2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.736 / 2023 \"Dispõe sobre outorga do Título de Cidadania Honorária Muriaeense\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgado o Título de Cidadão Honorário Muriaeense a ANTÔNIO AUGUSTO DE MELO DA SILVA.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 31 de agosto do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé,10 de agosto de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.736, de 10 de agosto de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06735",
+   "short": "Lei 6735/2023",
+   "title": "Lei nº 6.735, de 10 de agosto de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7416",
+   "first_law": "lei-2023-06735",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-08-11",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7416/lei_6735_de_2023_-_rogerio_grecco.pdf",
+     "sha256": "3c8f10262273b9762006b98dbb920a77042cd3cb64dc010dd3f5cb04838f2253",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.735 / 2023 \"Dispõe sobre outorga do Título de Cidadania Honorária Muriaeense\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgado o Título de Cidadão Honorário Muriaeense a ROGÉRIO GRECO.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 31 de agosto do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 10 de agosto de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.735, de 10 de agosto de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06734",
+   "short": "Lei 6734/2023",
+   "title": "Lei nº 6.734, de 10 de agosto de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7415",
+   "first_law": "lei-2023-06734",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-08-11",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7415/lei_6734_de_2023-_philipe_baldanza.pdf",
+     "sha256": "51f6ae80d696b42dfc6e38e80ddd137c2421285f7f8d32a0ad40866795d85e15",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.734 / 2023 \"Dispõe sobre outorga do Título de Honra ao Mérito\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgado o Título de Honra ao Mérito a PHILIPE SOUZA BALDANZA.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 31 de agosto do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 10 de agosto de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.734, de 10 de agosto de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06733",
+   "short": "Lei 6733/2023",
+   "title": "Lei nº 6.733, de 10 de agosto de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7414",
+   "first_law": "lei-2023-06733",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-08-11",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7414/lei_6733_de_2023-_jorge_dornelas.pdf",
+     "sha256": "78ccd8afc2632df74d1bfe8c1551edfa1b745561663a9efeb67ca44bd0dea853",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.733 / 2023 \"Dispõe sobre outorga do Título de Cidadania Honorária Muriaeense\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgado o Título de Cidadão Honorário Muriaeense a JORGE DORNELLAS DOS SANTOS JÚNIOR.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 31 de agosto do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 10 de agosto de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.733, de 10 de agosto de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06732",
+   "short": "Lei 6732/2023",
+   "title": "Lei nº 6.732, de 10 de agosto de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7413",
+   "first_law": "lei-2023-06732",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-08-11",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7413/lei_6732_de_2023_-_mauro_lucio.pdf",
+     "sha256": "5f09a4a2ecb6a9dfda51d633e56028cfc1da7aa3d8efe927a4ad1411b2e633ea",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.732 / 2023 \"Dispõe sobre outorga do Título de Cidadania Honorária Muriaeense\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgado o Título de Cidadão Honorário Muriaeense a MAURO LÚCIO DA SILVA JUNIOR.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 31 de agosto do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 10 de agosto de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.732, de 10 de agosto de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06731",
+   "short": "Lei 6731/2023",
+   "title": "Lei nº 6.731, de 10 de agosto de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7412",
+   "first_law": "lei-2023-06731",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-08-11",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7412/lei_6731_de_2023-_maria_de_fatima.pdf",
+     "sha256": "112029db93abbc6889e32416a538c6d547a3bc7c11df413f4449ba61262af6c6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.731 / 2023 \"Dispõe sobre outorga do Título de Cidadania Honorária Muriaeense\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgado o Título de Cidadão Honorário Muriaeense a MARIA DE FÁTIMA LOPES BRAGA.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 31 de agosto do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé,10 de agosto de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.731, de 10 de agosto de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
