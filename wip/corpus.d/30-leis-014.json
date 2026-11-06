@@ -1,0 +1,2326 @@
+{
+ "country": {
+  "code": "BR-MG-MURIAE",
+  "name": "Muriaé",
+  "slug": "brazil-muriae-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Muriaé (SAPL)",
+   "email": "sapl@muriae.mg.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Muriaé, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.muriae.mg.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Muriaé, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.muriae.mg.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Câmara Municipal de Muriaé, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.muriae.mg.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "45 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2024-07124": {
+   "label": "Lei nº 7.124, de 23 de outubro de 2024",
+   "title": "DÁ DENOMINAÇÃO DE RUA JOAQUINA DE PAULA VILELA A LOGRADOURO PÚBLICO E DÁ OUTRAS PROVIDÊNCIAS. (CONHECIDA POR RUA LADEIRA SANTO ANTÔNIO - BAIRRO SANTO ANTÔNIO)",
+   "kind": "law",
+   "enacted": "2024-10-23",
+   "published": "2024-10-24",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7915",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07128": {
+   "label": "Lei nº 7.128, de 18 de outubro de 2024",
+   "title": "Acrescenta dispositivo à Lei Municipal nº 6.691 de 27 de junho de 2023",
+   "kind": "law",
+   "enacted": "2024-10-18",
+   "published": "2024-10-24",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7918",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07126": {
+   "label": "Lei nº 7.126, de 18 de outubro de 2024",
+   "title": "Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Especial na Lei Orçamentária nº 6.869, de 19 de dezembro de 2023",
+   "kind": "law",
+   "enacted": "2024-10-18",
+   "published": "2024-10-21",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7911",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07133": {
+   "label": "Lei nº 7.133, de 17 de outubro de 2024",
+   "title": "Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Suplementar na Lei Orçamentária nº 6.869, de 19 de dezembro de 2023 e inclusão de fonte.",
+   "kind": "law",
+   "enacted": "2024-10-17",
+   "published": "2024-10-21",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7912",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07119": {
+   "label": "Lei nº 7.119, de 8 de outubro de 2024",
+   "title": "Dispõe sobre o Plano Municipal pela Primeira Infância de Muriaé-MG e dá outras providências",
+   "kind": "law",
+   "enacted": "2024-10-08",
+   "published": "2024-10-09",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7908",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07123": {
+   "label": "Lei nº 7.123, de 4 de outubro de 2024",
+   "title": "Autoriza o Município de Muriaé a firmar convênio com a Associação de Pais e Amigos dos Excepcionais de Muriaé - APAE.",
+   "kind": "law",
+   "enacted": "2024-10-04",
+   "published": "2024-10-07",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7906",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07122": {
+   "label": "Lei nº 7.122, de 4 de outubro de 2024",
+   "title": "Dá denominação de Avenida Ana Maria da Silva Gonçalves (Aninha) a logradouro público e dá outras providências",
+   "kind": "law",
+   "enacted": "2024-10-04",
+   "published": "2024-10-07",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7905",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07121": {
+   "label": "Lei nº 7.121, de 4 de outubro de 2024",
+   "title": "Institui o prêmio \"Mérito Musical Rosane Campos\" no âmbito do município de Muriaé, e dá outras providencias",
+   "kind": "law",
+   "enacted": "2024-10-04",
+   "published": "2024-10-07",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7904",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07120": {
+   "label": "Lei nº 7.120, de 4 de outubro de 2024",
+   "title": "Dá denominação de Rua Sebastião Melato e dá outras providências",
+   "kind": "law",
+   "enacted": "2024-10-04",
+   "published": "2024-10-08",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7903",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07115": {
+   "label": "Lei nº 7.115, de 10 de setembro de 2024",
+   "title": "Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Suplementar na Lei Orçamentária nº 6.869, de 19 de dezembro de 2023 e inclusão de fonte",
+   "kind": "law",
+   "enacted": "2024-09-10",
+   "published": "2024-09-11",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7893",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07114": {
+   "label": "Lei nº 7.114, de 10 de setembro de 2024",
+   "title": "Dá denominação a logradouro público de Rua José Alves de Moura",
+   "kind": "law",
+   "enacted": "2024-09-10",
+   "published": "2024-09-11",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7892",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07113": {
+   "label": "Lei nº 7.113, de 10 de setembro de 2024",
+   "title": "Dá denominação a logradouro público de Rua Jair Rodrigues de Oliveira",
+   "kind": "law",
+   "enacted": "2024-09-10",
+   "published": "2024-09-11",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7891",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07112": {
+   "label": "Lei nº 7.112, de 10 de setembro de 2024",
+   "title": "Dá denominação de Yolanda Cerqueira Gonçalves ao Pórtico de entrada no distrito de Belisário e dá outras providências",
+   "kind": "law",
+   "enacted": "2024-09-10",
+   "published": "2024-09-11",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7890",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07099": {
+   "label": "Lei nº 7.099, de 9 de setembro de 2024",
+   "title": "Inclui o inciso VII no §2º do Art.1º da Lei nº 3.229 de 12 de abril de 2006, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2024-09-09",
+   "published": "2024-09-10",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7889",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07109": {
+   "label": "Lei nº 7.109, de 4 de setembro de 2024",
+   "title": "Dá denominação a logradouro público de Rua RITA DE CÁSSIA APOLINÁRIO VELOSO",
+   "kind": "law",
+   "enacted": "2024-09-04",
+   "published": "2024-09-09",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7887",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07108": {
+   "label": "Lei nº 7.108, de 4 de setembro de 2024",
+   "title": "Dá denominação a logradouro público de Rua DELMIRO DE SOUZA COELHO",
+   "kind": "law",
+   "enacted": "2024-09-04",
+   "published": "2024-09-09",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7886",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07106": {
+   "label": "Lei nº 7.106, de 4 de setembro de 2024",
+   "title": "Dá denominação a logradouro público de Rua IENE MARIA DA SILVA GUIMARÃES",
+   "kind": "law",
+   "enacted": "2024-09-04",
+   "published": "2024-09-09",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7885",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07111": {
+   "label": "Lei nº 7.111, de 3 de setembro de 2024",
+   "title": "Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Suplementar na Lei Orçamentária nº 6.869, de 19 de dezembro de 2023.",
+   "kind": "law",
+   "enacted": "2024-09-03",
+   "published": "2024-09-04",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7884",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07110": {
+   "label": "Lei nº 7.110, de 3 de setembro de 2024",
+   "title": "Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Suplementar na Lei Orçamentária nº 6.869, de 11 de janeiro de 2024",
+   "kind": "law",
+   "enacted": "2024-09-03",
+   "published": "2024-09-04",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7883",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07105": {
+   "label": "Lei nº 7.105, de 2 de setembro de 2024",
+   "title": "Institui diretrizes, estratégias e ações do programa \"Cuidando de Quem Cuida\", visando promover ações de orientação e atenção às mães atípicas no Município de Muriaé/MG.",
+   "kind": "law",
+   "enacted": "2024-09-02",
+   "published": "2024-09-03",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7882",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07104": {
+   "label": "Lei nº 7.104, de 2 de setembro de 2024",
+   "title": "Autoriza o Município de Muriaé a firmar Convênio com a Associação Muriaé dos Autistas - AMA Muriaé.",
+   "kind": "law",
+   "enacted": "2024-09-02",
+   "published": "2024-09-03",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7881",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07100": {
+   "label": "Lei nº 7.100, de 2 de setembro de 2024",
+   "title": "Dá denominação de Ponte Flávia Pereira Dias Levate a ponte localizada nas proximidades da Fazenda Pedaço do Céu localizada no Distrito de Macuco e dá outras providências.",
+   "kind": "law",
+   "enacted": "2024-09-02",
+   "published": "2024-09-03",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7880",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07103": {
+   "label": "Lei nº 7.103, de 30 de agosto de 2024",
+   "title": "Da denominação a logradouro público de Rua Dr. Izá Freitas da Silva",
+   "kind": "law",
+   "enacted": "2024-08-30",
+   "published": "2024-09-02",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7878",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07102": {
+   "label": "Lei nº 7.102, de 30 de agosto de 2024",
+   "title": "Da denominação a logradouro público de Rua Dr. Mário Freitas da Silva",
+   "kind": "law",
+   "enacted": "2024-08-30",
+   "published": "2024-08-30",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7877",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07101": {
+   "label": "Lei nº 7.101, de 30 de agosto de 2024",
+   "title": "Dá denominação de JOSÉ AMÉRICO DOS SANTOS ao Pórtico de Entrada do Distrito de Boa Família, zona rural de Muriaé, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2024-08-30",
+   "published": "2024-09-02",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7876",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07098": {
+   "label": "Lei nº 7.098, de 21 de agosto de 2024",
+   "title": "Dispõe sobre outorga da Comenda Martins da Costa a Vítor Dias Vasconcelos de Almeida",
+   "kind": "law",
+   "enacted": "2024-08-21",
+   "published": null,
+   "url": "https://sapl.muriae.mg.leg.br/norma/7869",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07097": {
+   "label": "Lei nº 7.097, de 21 de agosto de 2024",
+   "title": "Dispõe sobre outorga da Comenda Martins da Costa a José Gustavo Guimarães da Silva",
+   "kind": "law",
+   "enacted": "2024-08-21",
+   "published": "2024-08-22",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7868",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07096": {
+   "label": "Lei nº 7.096, de 21 de agosto de 2024",
+   "title": "Dispõe sobre outorga da Comenda Martins da Costa a Eduardo Goulart Gomes",
+   "kind": "law",
+   "enacted": "2024-08-21",
+   "published": "2024-08-22",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7867",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07095": {
+   "label": "Lei nº 7.095, de 21 de agosto de 2024",
+   "title": "Dispõe sobre outorga da Comenda Martins da Costa a Claudio Cesar Gusman Matias de Oliveira",
+   "kind": "law",
+   "enacted": "2024-08-21",
+   "published": "2024-08-22",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7866",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07094": {
+   "label": "Lei nº 7.094, de 21 de agosto de 2024",
+   "title": "\"Dispõe sobre outorga da Comenda Martins da Costa a Carlos Eduardo Pereira Orácio",
+   "kind": "law",
+   "enacted": "2024-08-21",
+   "published": "2024-08-22",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7865",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07093": {
+   "label": "Lei nº 7.093, de 21 de agosto de 2024",
+   "title": "Dispõe sobre outorga da Comenda Martins da Costa a Artenisio Gomes Ribeiro Junior",
+   "kind": "law",
+   "enacted": "2024-08-21",
+   "published": "2024-08-22",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7864",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07092": {
+   "label": "Lei nº 7.092, de 21 de agosto de 2024",
+   "title": "Dispõe sobre outorga do Título de Honra ao Mérito a Nilza Maria Araújo Saling",
+   "kind": "law",
+   "enacted": "2024-08-21",
+   "published": "2024-08-22",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7863",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07091": {
+   "label": "Lei nº 7.091, de 21 de agosto de 2024",
+   "title": "Dispõe sobre outorga do Título de Cidadania Honorária Muriaeense a Francisco de Assis Freitas",
+   "kind": "law",
+   "enacted": "2024-08-21",
+   "published": "2024-08-22",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7862",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07090": {
+   "label": "Lei nº 7.090, de 21 de agosto de 2024",
+   "title": "\"Dispõe sobre outorga do Título de Honra ao Mérito a José Severino Pereira\".",
+   "kind": "law",
+   "enacted": "2024-08-21",
+   "published": "2024-08-22",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7861",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07089": {
+   "label": "Lei nº 7.089, de 21 de agosto de 2024",
+   "title": "Dispõe sobre outorga do Título deHonra ao Mérito a Arlete Nazareth Vicente",
+   "kind": "law",
+   "enacted": "2024-08-21",
+   "published": "2024-08-22",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7860",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07088": {
+   "label": "Lei nº 7.088, de 21 de agosto de 2024",
+   "title": "Dispõe sobre outorga do Título de Cidadania Honorária Muriaeense a Maria Angelina Neres Coelho",
+   "kind": "law",
+   "enacted": "2024-08-21",
+   "published": "2024-08-22",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7859",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07087": {
+   "label": "Lei nº 7.087, de 21 de agosto de 2024",
+   "title": "Dispõe sobre outorga do Título de Honra ao Mérito a Aloísio Rogério de Castro",
+   "kind": "law",
+   "enacted": "2024-08-21",
+   "published": "2024-08-22",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7858",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07086": {
+   "label": "Lei nº 7.086, de 21 de agosto de 2024",
+   "title": "\"Dispõe sobre outorga do Título de Cidadania Honorária Muriaeense a Valtenir de Lima e Silva\".",
+   "kind": "law",
+   "enacted": "2024-08-21",
+   "published": "2024-08-22",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7857",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07085": {
+   "label": "Lei nº 7.085, de 21 de agosto de 2024",
+   "title": "Dispõe sobre outorga do Título de Honra ao Mérito a Pedro Duvanel Carneiro",
+   "kind": "law",
+   "enacted": "2024-08-21",
+   "published": "2024-08-22",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7856",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07084": {
+   "label": "Lei nº 7.084, de 21 de agosto de 2024",
+   "title": "Dispõe sobre outorga do Título de Honra ao Mérito a Olindo Vital Filho",
+   "kind": "law",
+   "enacted": "2024-08-21",
+   "published": "2024-08-22",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7855",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07083": {
+   "label": "Lei nº 7.083, de 21 de agosto de 2024",
+   "title": "Dispõe sobre outorga do Título de Honra ao Mérito a Karla Filó Mazzini Mota",
+   "kind": "law",
+   "enacted": "2024-08-21",
+   "published": "2024-08-22",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7854",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07082": {
+   "label": "Lei nº 7.082, de 21 de agosto de 2024",
+   "title": "Dispõe sobre outorga do Título de Cidadania Honorária Muriaeense a Fábio Correa do Nascimento",
+   "kind": "law",
+   "enacted": "2024-08-21",
+   "published": "2024-08-22",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7853",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07081": {
+   "label": "Lei nº 7.081, de 21 de agosto de 2024",
+   "title": "Dispõe sobre outorga do Título de Honra ao Mérito a Ana Paula Pedrosa",
+   "kind": "law",
+   "enacted": "2024-08-21",
+   "published": "2024-08-22",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7852",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07080": {
+   "label": "Lei nº 7.080, de 21 de agosto de 2024",
+   "title": "Dispõe sobre outorga do Título de Honra ao Mérito a Maria de Fátima Catta Preta Padilha",
+   "kind": "law",
+   "enacted": "2024-08-21",
+   "published": "2024-08-22",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7851",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07079": {
+   "label": "Lei nº 7.079, de 21 de agosto de 2024",
+   "title": "Dispõe sobre outorga do Título de Cidadania Honorária Muriaeense a Jairo Mazzini Teixeira",
+   "kind": "law",
+   "enacted": "2024-08-21",
+   "published": "2024-08-22",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7850",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2024-07124",
+   "short": "Lei 7124/2024",
+   "title": "Lei nº 7.124, de 23 de outubro de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7915",
+   "first_law": "lei-2024-07124",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-10-24",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7915/lei_no_7.124_de_2024_-_da_denominacao_de_rua_joaquina_de_paula_vilela_a_logradouro_publico.pdf",
+     "sha256": "3c2ad9cf2bca12c607f642e28e17f97afbeea8b00d1502adf0115f395d1d9d67",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.124/ 2024 Dá denominação de Rua Joaquina de Paula Vilela a logradouro público e dá outras providências O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica oficializado e denominado, por força desta lei, de Rua Joaquina de Paula Vilela o logradouro público conhecido por Rua Ladeira Santo Antônio, que inicia no número 14(quatroze) e termina no 71(setenta em um) no Bairro Santo Antônio, nesta cidade.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O Poder Executivo fará a devida comunicação aos órgãos e concessionárias de serviços públicos, bem como mandará confeccionar e afixar as placas indicativas no referido local.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação MANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 23 de outubro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.124, de 23 de outubro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07128",
+   "short": "Lei 7128/2024",
+   "title": "Lei nº 7.128, de 18 de outubro de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7918",
+   "first_law": "lei-2024-07128",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-10-24",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7918/lei_no_7.128_de_2024_-_ldo-_r_191.43600.pdf",
+     "sha256": "1ce3298e6a1416a4f35b4bb66076b25d8ebac3e06f2fbb7160d30186a5c6ff4e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei nº 7.128 /2024 \"Acrescenta dispositivo à Lei Municipal nº 6.691 de 27 de junho de 2023\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - O Anexo III da Lei nº 6.691/2023, fica acrescido da seguinte alteração SAÚDE Projeto Atividade: 2.564 - VIGIMINAS - PROGRAMA DE FORTALECIMENTO DO SISTEMA DE VIGILÂNCIA EM SAÚDE - RES.\n7734/8844\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todas as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam tão inteiramente como nela se contém Muriaé, 18 de outubro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.128, de 18 de outubro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07126",
+   "short": "Lei 7126/2024",
+   "title": "Lei nº 7.126, de 18 de outubro de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7911",
+   "first_law": "lei-2024-07126",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-10-21",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7911/lei_no_7.126__de_2024_-_abertura_de_credito_especial_superavit_-_r_191.43600.pdf",
+     "sha256": "76f8d36b97784a22af318be432248443962d7d8af46d928dc5fea80c4b2cd0aa",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei nº 7.126 /2024 \"Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Especial na Lei Orçamentária nº 6.869, de 19 de dezembro de 2023\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal autorizado a proceder, por ato próprio, a abertura de Crédito Adicional Especial, conforme art. 41, inciso II, da Lei nº 4.320/64, na importância de R$ 191.436,00 (cento e noventa e um mil, quatrocentos e trinta e seis reais), conforme especificação abaixo.\n02 - EXECUTIVO 06 - SECRETARIA MUNICIPAL DE SAÚDE 01 - FMS - FUNDO MUNICIPAL DE SAÚDE - VINCULADOS 10.305.0041.2.564 VIGIMINAS - PROGRAMA DE FORTALECIMENTO DO SISTEMA DE VIGILÂNCIA EM SAÚDE - RES. 7734/8844 3390.39.00 OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA 2.621.99 Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual R$ 76.574,40 4450.52.00 EQUIPAMENTOS E MATERIAL PERMANENTE 2.621.99 Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual R$ 114.861,60 __________________________________________________________________ TOTAL R$ 191.436,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Para o atendimento do crédito transcrito no artigo anterior deste ato, utilizar-se-á como recurso o proveniente de Superávit Financeiro, no valor de R$ 191.436,00 (cento e noventa e um mil, quatrocentos e trinta e seis reais) na conta Banco do brasil 001.0286-0.73.205-2, conforme art. 43, § 1º, inciso II da Lei 4.320/64.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Os créditos das dotações constantes desta lei poderão ser anulados ou suplementados, caso necessário, no decorrer do exercício financeiro de 2024.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todas as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam tão inteiramente como nela se contém.\nMuriaé, 18 de outubro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.126, de 18 de outubro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07133",
+   "short": "Lei 7133/2024",
+   "title": "Lei nº 7.133, de 17 de outubro de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7912",
+   "first_law": "lei-2024-07133",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-10-21",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7912/lei_no_7.133_de_2024-_abertura_de_credito_suplementar_-_r_12.000.00000__-_saude.pdf",
+     "sha256": "a9e5ccd2fa6bcaada3356270256eac0d5b94a173c62f9e273bc88ae51597a4f3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei nº 7.133 /2024 \"Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Suplementar na Lei Orçamentária nº 6.869, de 19 de dezembro de 2023 e inclusão de fonte\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal autorizado a proceder, por ato próprio, a abertura de Crédito Adicional Suplementar, conforme art. 41, inciso I, da Lei nº 4.320/64, na importância de R$ 12.000.000,00 (doze milhões de reais), conforme discriminado abaixo:\n02 - EXECUTIVO 06 - SECRETARIA MUNICIPAL DE SAÚDE 06 - GESTÃO PLENA 10.302.0040.2.520 MANUTENÇÃO DAS ATIVIDADES DO CONTROLE AVALIAÇÃO E REGULAÇÃO 3390.39.00 2312 OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA 1.621.99 Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual R$ 12.000.000,00 __________________________________________________________________ TOTAL R$ 12.000.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Para o atendimento do crédito transcrito no artigo anterior deste ato, utilizar-se-á como recurso proveniente de Excesso de Arrecadação, no valor de R$ 12.000.000,00 (doze milhões de reais), na conta do Banco do Brasil 0286-0.79482-1, código da receita 1.7.2.3.50.00.01.97.00, conforme art. 43, § 1º, inciso II.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Os créditos das dotações constantes desta lei poderão ser anulados ou suplementados, caso necessário, no decorrer do exercício financeiro de 2024.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 17 de outubro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.133, de 17 de outubro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07119",
+   "short": "Lei 7119/2024",
+   "title": "Lei nº 7.119, de 8 de outubro de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7908",
+   "first_law": "lei-2024-07119",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-10-09",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7908/lei_no_7.119_de_2024_-_pl_primeira_infancia_-_assinado_1.pdf",
+     "sha256": "5d28ce91ae51405e62b0b6fd53012b520aeb91c7ab780dc8a67cc5f445ac8100",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.119 /2024 \"Dispõe sobre o Plano Municipal pela Primeira Infância de Muriaé-MG e dá outras providências.\"\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica instituído o Primeiro Plano para a Primeira Infância de Muriaé, na forma do Anexo Único desta Lei, instrumento multissetorial que consolida as Políticas Públicas no âmbito municipal voltadas a crianças de 0 (zero) a 6 (seis) anos completos ou até 72 (setenta e dois) meses de vida, com vistas a garantir o seu desenvolvimento integral e assegurar uma Primeira Infância plena, estimulante e saudável, mediante a definição de metas e estratégias, em cumprimento ao disposto no art. 3º da Lei Federal nº 13.257, de 8 de março de 2016.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. O Primeiro Plano para a Primeira Infância de Muriaé terá vigência até 2034, a contar da data da publicação desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. São diretrizes para a elaboração do Primeiro Plano para a Primeira Infância de Muriaé:\nI - duração decenal;\nII - abrangência de todos os direitos da criança nessa faixa etária;\nIII - concepção integral da criança como pessoa, sujeito de direitos e cidadã;\nIV - inclusão de todas as crianças, com prioridade absoluta às que se encontram em situação de vulnerabilidade e risco;\nV - elaboração conjunta e participativa de todos os setores e órgãos municipais que atuam em áreas que têm competências diretas ou relacionadas à vida e desenvolvimento das crianças;\nVI - participação da sociedade, por meio de organizações representativas, das famílias e crianças na sua elaboração;\nVII - articulação e complementaridade com as ações da União e do Estado na área da primeira infância; e\nVIII - monitoramento contínuo do processo, incluindo os elementos que compõem a oferta dos serviços, e avaliação dos resultados.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. As metas e estratégias previstas no Anexo Único integrante desta Lei deverão ser cumpridas no prazo de vigência do Plano, desde que não haja prazo inferior definido para metas e estratégias específicas.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º. A execução do Primeiro Plano para a Primeira Infância de Muriaé e o cumprimento de suas metas serão objeto de monitoramento e de avaliações periódicas.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º. A Prefeitura de Muriaé deverá elaborar relatórios anuais de monitoramento e avaliação sobre os investimentos e gastos com a Primeira Infância, o progresso das ações previstas para o período em avaliação e o avanço dos resultados das ações previstas no Plano Municipal.\n§ 1º. As Secretarias com ações direcionadas à Primeira Infância deverão submeter os relatórios anuais de monitoramento e avaliação ao Conselho Municipal de Direito da Criança e do Adolescente de Muriaé (CMDCA), órgão responsável e representativo pelo controle de políticas públicas para crianças e adolescentes.\n§ 2º. O Primeiro Plano para a Primeira Infância e os relatórios de monitoramento e avaliação deverão ser divulgados anualmente nos sítios institucionais da Prefeitura de Muriaé, estimulando a transparência e o controle social de sua execução.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º. Para fins de execução das metas e implementação das estratégias delineadas neste Primeiro Plano para a Primeira Infância, o Poder Executivo Municipal poderá firmar convênios com órgãos da Administração Direta ou Indireta, com outras esferas de governo, bem como celebrar parcerias com o setor privado e termos de fomento e colaboração, na forma da Lei.\nParágrafo único. A opção por parcerias com a iniciativa privada ou com entidades sem fins lucrativos para execução do previsto no \"caput\" deste artigo não substituirá o dever do poder público de manter a rede de atenção direta.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º. Até o final do primeiro semestre do nono ano de vigência deste Primeiro Plano Decenal para a Primeira Infância, o Poder Executivo encaminhará à Câmara Municipal de Muriaé, sem prejuízo das prerrogativas deste Poder, o projeto de lei referente ao Plano Municipal da Primeira Infância a vigorar no período subsequente, que incluirá diagnóstico, diretrizes, metas e estratégias para o próximo decênio.\nParágrafo único. O processo de elaboração do projeto de lei disposto no caput deverá ser precedido de ampla participação de representantes do poder público, setor privado, organizações não governamentais e sociedade civil, crianças e família.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º. Ficam incorporadas ao Plano Plurianual do Município, as ações constantes do Primeiro Plano para a Primeira Infância de Muriaé, a fim de viabilizar sua plena execução.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. As despesas decorrentes da execução do disposto nesta Lei correrão por conta das dotações orçamentárias próprias.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. Esta lei entra em vigor na data da sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 08 de outubro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.119, de 8 de outubro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07123",
+   "short": "Lei 7123/2024",
+   "title": "Lei nº 7.123, de 4 de outubro de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7906",
+   "first_law": "lei-2024-07123",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-10-07",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7906/lei_no_7.123_de_2024_-_convenio_-_muriae_x_apae_-_70.00000_3_-_assinado.pdf",
+     "sha256": "311d809ed821958d11e5b8141c484680f4c84d5a3d3bd48948fa18b6c3337ce4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.123 /2024 Autoriza o Município de Muriaé a firmar convênio com a Associação de Pais e Amigos dos Excepcionais de Muriaé - APAE.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica o Chefe do Poder Executivo Municipal autorizado a firmar convênio com a Associação de Pais e Amigos dos Excepcionais de Muriaé - APAE, associação privada, inscrita no Cadastro Nacional de Pessoa Jurídica sob o n. 18.990.499/0001-97, o valor de R$70.000,00 (setenta mil reais), visando o custeio e apoio para o incremento financeiro temporário para pagamento da folha salarial referente ao 13° salário e encargos provenientes do mesmo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todas as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam tão inteiramente como nela se contém.\nMuriaé/MG, 04 de outubro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.123, de 4 de outubro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07122",
+   "short": "Lei 7122/2024",
+   "title": "Lei nº 7.122, de 4 de outubro de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7905",
+   "first_law": "lei-2024-07122",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-10-07",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7905/lei_no_7.122_de_2024_-_da_denominacao_de_avenida_ana_maria_da_silva_goncalves_aninha_a_logradouro_publico_-_assinado_1.pdf",
+     "sha256": "ae215926b6eb993b9d62fb41bf3ab1fc1847079b568c1f9fadbefe370ea4ed88",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.122 /2024 \"Dá denominação de Avenida Ana Maria da Silva Gonçalves (Aninha) a logradouro público e dá outras providências\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica oficializado e denominado, por força desta lei, de Avenida Ana Maria da Silva Gonçalves (Aninha) o logradouro público que se inicia no entroncamento da Rua Rafael Stanzani Da Silva, rumo ao lixão de Muriaé, e termina na usina hidrelétrica da encoberta (PCH Ormeo Junqueira Botelho) nesta cidade.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O Poder Executivo fará a devida comunicação aos órgãos e concessionárias de serviços públicos, bem como mandará confeccionar e afixar as placas indicativas no referido local.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 04 de outubro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.122, de 4 de outubro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07121",
+   "short": "Lei 7121/2024",
+   "title": "Lei nº 7.121, de 4 de outubro de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7904",
+   "first_law": "lei-2024-07121",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-10-07",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7904/lei_no_7.121_de_2024_-_merito_musical_rosane_campos_-_assinado_1.pdf",
+     "sha256": "12483db3ebca7b1a75c8ddc36e322c363d7177f57d19703ce86e93dac9aaa77b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.121 /2024 Institui o prêmio \"Mérito Musical Rosane Campos\" no âmbito do município de Muriaé, e dá outras providencias.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º- Fica instituído no âmbito do Município de Muriaé o prêmio denominado \"MÉRITO MUSICAL ROSANE CAMPOS\", que será outorgado pela Câmara Municipal, anualmente, ao reconhecimento de pessoas físicas e/ou jurídicas, que se destacam na área musical.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º- O prêmio instituído pela presente Lei será destinado a reconhecer Grupos e/ou personalidades que, no passado ou no presente, se destacaram no mundo musical, elevando o nome de Muriaé.\n§ 1º - A homenagem de que trata a presente lei será em forma de diploma a ser entregue em Sessão Solene, preferencialmente no mês de dezembro, preferencialmente em local apropriado onde os homenageados possam mostrar suas músicas.\n§ 2º - Poderá ainda ser concedida a homenagem àqueles que por outras formas fizeram ou fazem com que a música do município de Muriaé seja reconhecida no Estado ou no Brasil, tendo prestado relevantes serviços ao município e nele tenham se destacado pela sua atuação exemplar (compositores).\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Os nomes serão indicados em número de um por Vereador e pelo Prefeito Municipal, devendo conter a biografia e justificativa que comprove o mérito do homenageado.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - A Câmara de Vereadores de Muriaé regulamentará o procedimento para a entrega do prêmio instituído nesta Lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nMANDO, PORTANTO, a todas as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam tão inteiramente como nela se contém.\nMuriaé/MG, 04 de outubro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.121, de 4 de outubro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07120",
+   "short": "Lei 7120/2024",
+   "title": "Lei nº 7.120, de 4 de outubro de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7903",
+   "first_law": "lei-2024-07120",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-10-08",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7903/lei_no_7.120_de_2024_-_da_denominacao_de_rua_sebastiao_melato_-_assinado_1.pdf",
+     "sha256": "95d2561494fece902e251f8e72ed84d8b224c3e94d05d67002976f78e60fa4b0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.120 /2024 \"Dá denominação de Rua Sebastião Melato e dá outras providências\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica denominado Rua Sebastião Melato, o logradouro público localizado na rua 02, situado no Loteamento José Braz II, no bairro Franco Suíço, nesta cidade.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O Poder Executivo deverá determinar a confecção de placa indicativa, afixando-a no referido local.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todas as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam tão inteiramente como nela se contém.\nMuriaé/MG, 04 de outubro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.120, de 4 de outubro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07115",
+   "short": "Lei 7115/2024",
+   "title": "Lei nº 7.115, de 10 de setembro de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7893",
+   "first_law": "lei-2024-07115",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-09-11",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7893/lei_no_7.115_de_2024_-_credito_suplementar_excesso_156_000_-_assinada.pdf",
+     "sha256": "816dd1e3881b29724dbd88c7d72ef3b164a6452ee4ba89fd030b98aba9162dae",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei n. 7.115/2024 \"Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Suplementar na Lei Orçamentária nº 6.869, de 19 de dezembro de 2023 e inclusão de fonte\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal autorizado a proceder, por ato próprio, a abertura de Crédito Adicional Suplementar, conforme art. 41, inciso I, da Lei nº 4.320/64, na importância de R$ 156.000,00 (cento e cinquenta e seis mil reais), conforme discriminado abaixo:\n02 - EXECUTIVO 06 - SECRETARIA MUNICIPAL DE SAÚDE 01 - FMS - FUNDO MUNICIPAL DE SAÚDE - VINCULADOS 10.302.0040.2.718 SERVIÇO DE ATENÇÃO DOMICILIAR - SAD/EMAP 3390.30.00 769 MATERIAL DE CONSUMO 1.621.99 Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual R$ 141.000,00 3390.39.00 770 OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA 1.621.99 Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual R$ 15.000,00 __________________________________________________________________ TOTAL R$ 156.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Para o atendimento do crédito transcrito no artigo anterior deste ato, utilizar-se-á como recurso proveniente de Excesso de Arrecadação, no valor de R$ 156.000,00 (cento e cinquenta e seis mil reais), na conta do Banco do Brasil 0286-0.75637-7, código da receita 1.7.2.3.50.00.01.01.11.00, conforme art. 43, § 1º, inciso II.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Os créditos das dotações constantes desta lei poderão ser anulados ou suplementados, caso necessário, no decorrer do exercício financeiro de 2024.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 10 de setembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.115, de 10 de setembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07114",
+   "short": "Lei 7114/2024",
+   "title": "Lei nº 7.114, de 10 de setembro de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7892",
+   "first_law": "lei-2024-07114",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-09-11",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7892/lei_no_7.114_de_2024_-_rua_jose_alves_de_moura_-_assinada.pdf",
+     "sha256": "b5c69b1527e840577ef4ad5e255514dc0d9a42602c6d01b5892fbbd607ea7c5e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N.º 7.114/2024 \"Dá denominação a logradouro público de Rua JOSÉ ALVES DE MOURA.\"\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica oficializado e denominado, por força desta Lei, de Rua JOSÉ ALVES DE MOURA o logradouro público denominado \"Rua A\", localizado no Loteamento Cerâmica, Bairro Cerâmica, nesta urbe.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. O Poder Executivo deverá comunicar aos órgãos e concessionárias de serviços públicos, bem como determinar a confecção de placa indicativa, afixando-a no referido local.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 10 de setembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.114, de 10 de setembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07113",
+   "short": "Lei 7113/2024",
+   "title": "Lei nº 7.113, de 10 de setembro de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7891",
+   "first_law": "lei-2024-07113",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-09-11",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7891/lei_no_7.113_de_2024_-_rua_jair_rodrigues_de_oliveira_-_assinada.pdf",
+     "sha256": "93d5c83bea604671d0cf3051699b06a1cff3c8ddb2fe5301810e577f09bbd8c4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N.º 7.113/2024 \"Dá denominação a logradouro público de Rua JAIR RODRIGUES DE OLIVEIRA.\"\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica oficializado e denominado, por força desta Lei, de Rua JAIR RODRIGUES DE OLIVEIRA o logradouro público denominado \"Rua D\", localizado no Loteamento Cerâmica, Bairro Cerâmica, nesta urbe.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. O Poder Executivo deverá comunicar aos órgãos e concessionárias de serviços públicos, bem como determinar a confecção de placa indicativa, afixando-a no referido local.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 10 de setembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.113, de 10 de setembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07112",
+   "short": "Lei 7112/2024",
+   "title": "Lei nº 7.112, de 10 de setembro de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7890",
+   "first_law": "lei-2024-07112",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-09-11",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7890/lei_no_7.112_de_2024_-_portico_yolanda_cerqueira_goncalves_-_assinada.pdf",
+     "sha256": "6181a8060fe3db56902142a46df24819dc5ddb585f4da176579d31c17a057b10",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N.º 7.112/2024 \"Dá denominação de Yolanda Cerqueira Gonçalves ao Pórtico de entrada no distrito de Belisário e dá outras providências.\"\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica oficializado e denominado, por força desta Lei, de Pórtico Yolanda Cerqueira Gonçalves, o pórtico de entrada do distrito de Belisário.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. O Poder Executivo deverá comunicar aos órgãos e concessionárias de serviços públicos, bem como determinar a confecção de placa indicativa, afixando-a no referido local.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 10 de setembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.112, de 10 de setembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07099",
+   "short": "Lei 7099/2024",
+   "title": "Lei nº 7.099, de 9 de setembro de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7889",
+   "first_law": "lei-2024-07099",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-09-10",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7889/lei_no_7.099_-_inclui_o_inciso_vii_-_assinada.pdf",
+     "sha256": "06f511d83c1405e8cda4e226095e716d49bf0c7ab410407cd248754f9028a9e2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N.º 7.099/2024 \"Inclui o inciso VII no § 2º do Art. 1º da Lei nº 3.229 de 12 de abril de 2006, e dá outras providências\".\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica incluído o inciso VII, no §2º do Art. 1º, da Lei Municipal nº 3.229, de 12 de abril de 2006, com a seguinte redação:\nArt. 1º - omissis ...\n§ 1º omissis ...\n§ 2º omissis …\nI - Correção de solo para evitar erosão;\nII - Preparação de solo para plantio;\nIII - Aterro e desaterro;\nIV - Transporte de produção agrícola até os pontos mais próximos;\nV - Transporte de calcário para os produtores;\nVI - Análise de solo;\nVII - Transporte de silagem.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entra em vigor na data de sua publicação, revogando disposições em contrário.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 09 de setembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.099, de 9 de setembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07109",
+   "short": "Lei 7109/2024",
+   "title": "Lei nº 7.109, de 4 de setembro de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7887",
+   "first_law": "lei-2024-07109",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-09-09",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7887/lei_no_7.109_de_2024_-_rua_rita_de_cassia__apolinario_veloso.pdf",
+     "sha256": "592c0ad0df1337f5067e1b69db6deef9424a6886dabbfed855611164315fe1c6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N.º 7.109/2024 \"Dá denominação a logradouro público de Rua RITA DE CÁSSIA APOLINÁRIO VELOSO.\"\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica oficializado e denominado, por força desta Lei, de Rua RITA DE CÁSSIA APOLINÁRIO VELOSO o logradouro público denominado \"Rua 07\", localizado no Loteamento Parque dos Ipês, nesta urbe.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. O Poder Executivo deverá comunicar aos órgãos e concessionárias de serviços públicos, bem como determinar a confecção de placa indicativa, afixando-a no referido local.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 04 de setembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.109, de 4 de setembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07108",
+   "short": "Lei 7108/2024",
+   "title": "Lei nº 7.108, de 4 de setembro de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7886",
+   "first_law": "lei-2024-07108",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-09-09",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7886/lei_no_7.108_de_2024_-_rua_delmiro_de_souza_coelho.pdf",
+     "sha256": "8cdd970e2a76bd10ed6f04d9e395505e83eb9a88dcbe38ad5322d265216e47b3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N.º 7.108/2024 \"Dá denominação a logradouro público de Rua DELMIRO DE SOUZA COELHO.\"\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica oficializado e denominado, por força desta Lei, de Rua DELMIRO DE SOUZA COELHO o logradouro público denominado \"Rua C\", localizado no Loteamento Cerâmica, Bairro Cerâmica, nesta urbe.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. O Poder Executivo deverá comunicar aos órgãos e concessionárias de serviços públicos, bem como determinar a confecção de placa indicativa, afixando-a no referido local.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 04 de setembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.108, de 4 de setembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07106",
+   "short": "Lei 7106/2024",
+   "title": "Lei nº 7.106, de 4 de setembro de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7885",
+   "first_law": "lei-2024-07106",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-09-09",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7885/lei_no_7.106_de_2024_-_rua_iene_maria_da_silva_guimaraes.pdf",
+     "sha256": "2e66232670e544c70dd3f8106ae89f0e9933a92ee518072a9a1ed04baa0c4115",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N.º 7.106/2024 \"Dá denominação a logradouro público de Rua IENE MARIA DA SILVA GUIMARÃES.\"\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica oficializado e denominado, por força desta Lei, de Rua IENE MARIA DA SILVA GUIMARÃES o logradouro público denominado \"Rua B\", localizado no Loteamento Cerâmica, Bairro Cerâmica, nesta urbe.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. O Poder Executivo deverá comunicar aos órgãos e concessionárias de serviços públicos, bem como determinar a confecção de placa indicativa, afixando-a no referido local.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 04 de setembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.106, de 4 de setembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07111",
+   "short": "Lei 7111/2024",
+   "title": "Lei nº 7.111, de 3 de setembro de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7884",
+   "first_law": "lei-2024-07111",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-09-04",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7884/lei_no_7.111_de_2024_-_credito_suplementar_superavit_7_024_829.pdf",
+     "sha256": "7d4eb657ed6d0577ece355e45a71adb30a0ee50783c065f533c6d7ee8f1f5683",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei nº 7.111/2024 \"Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Suplementar na Lei Orçamentária nº 6.869, de 19 de dezembro de 2023\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal autorizado a proceder, por ato próprio, a abertura de Crédito Adicional Suplementar, conforme art. 41, inciso I, da Lei nº 4.320/64, na importância de R$ 7.024.739,65 (sete milhões, vinte e quatro mil, setecentos e trinta e nove reais e sessenta e cinco centavos), conforme discriminado abaixo:\n02 - EXECUTIVO 06 - SECRETARIA MUNICIPAL DE SAÚDE 01 - FMS - FUNDO MUNICIPAL DE SAÚDE - VINCULADOS 10.304.0041.2.418 PROGRAMA DE DESCENTRALIZAÇÃO DA VIGILÂNCIA SANITÁRIA 3390.14.00 788 DIÁRIAS - PESSOAL CIVIL 2.621.99 Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual R$ 2.000,00 3390.30.00 789 MATERIAL DE CONSUMO 2.621.99 Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual R$ 145.900,00 3390.39.00 790 OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA 2.621.99 Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual R$ 137.000,00 TOTAL R$ 284.900,00 02.06.01. 10.302.0040.2.336 MANUTENÇÃO DO CENTRO ESTADUAL DE ATENÇÃO ESPECIALIZADA (CEAE) 4490.51.00 747 OBRAS E INSTALAÇÕES 2.621.99 Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual R$ 739.839,65 TOTAL R$ 739.839,65 02 - EXECUTIVO 06 - SECRETARIA MUNICIPAL DE SAÚDE 06 - GESTÃO PLENA 10.122.0001.2.519 REPASSE PISO DE ENFERMAGEM ÀS ENTIDADES FILANTRÓPICAS 3350.41.00 2310 CONTRIBUIÇÕES 2.605.00 - Assist. financeira da União destinada à complementação ao pagamento dos pisos salariais para profissionais da enfermagem R$ 6.000.000,00 TOTAL R$ 6.000.000,00 TOTAL GERAL R$ 7.024.739,65\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Para o atendimento do crédito transcrito no artigo anterior deste ato, utilizar-se-á como recurso o proveniente de Superávit Financeiro, no valor de R$ 284.900,00 (duzentos e oitenta e quatro mil e novecentos reais), na conta do Banco do Brasil 001-0286-0.73160-9, no valor de R$ 739.839,65 (setecentos e trinta e nove mil, oitocentos e trinta e nove reais e sessenta e cinco centavos) na conta da Caixa Econômica Federal 104.0133.71072-8, no valor de R$ 6.000.000,00 (seis milhões de reais) na conta Banco do Brasil 001.0286-0.624080-4, conforme art. 43, § 1º, inciso II da Lei 4.320/64.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Os créditos das dotações constantes desta lei poderão ser anulados ou suplementados, caso necessário, no decorrer do exercício financeiro de 2024.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 03 de setembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.111, de 3 de setembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07110",
+   "short": "Lei 7110/2024",
+   "title": "Lei nº 7.110, de 3 de setembro de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7883",
+   "first_law": "lei-2024-07110",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-09-04",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7883/lei_no_7.110_de_2024_-_credito_suplementar__r_2.374.05944.pdf",
+     "sha256": "6cecf9a824ec33f375c3c018f1554c41918e7b3703c07369292b883b49c0730f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei nº 7.110/2024 \"Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Suplementar na Lei Orçamentária nº 6.869, de 11 de janeiro de 2024\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal autorizado a proceder, por ato próprio, a abertura de Crédito Adicional Suplementar, conforme art. 41, inciso I, da Lei nº 4.320/64, na importância de R$ 2.374.059,44 (dois milhões, trezentos e setenta e quatro mil, cinquenta e nove reais e quarenta e quatro centavos), conforme discriminado abaixo:\n02 - EXECUTIVO 05 - SECRETARIA MUNICIPAL DE EDUCAÇÃO 04 - PROGRAMAS E CONVENIOS 12.306.0032.2.096 AMPLIAÇÃO E MANUTENÇÃO DA MERENDA ESCOLAR FNDE/PNAE 3390.30.00 608 MATERIAL DE CONSUMO 1.552.99 Transferências de Recursos do FNDE referentes ao Programa Nacional de Alimentação Escolar (PNAE) R$ 421.303,30 __________________________________________________________________ TOTAL R$ 421.303,30 02.05.04.12.306.0032.2.097 MERENDA ESCOLAR EDUCAÇÃO INFANTIL / ENSINO FUNDAMENTAL - QMSE 3390.30.00 609 MATERIAL DE CONSUMO 1.550.99 Transferência do Salário-Educação R$ 1.364.804,99 __________________________________________________________________ TOTAL R$ 1.364.804,99 02.05.04. 12.361.0027.2.082 MANUTENÇÃO DO PROGRAMA TRANSPORTE ESCOLAR (SEE) 3390.39.00 615 OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA 1.576.01 Transferências de Recursos para o Programa Estadual de Transporte Escolar (PTE) R$ 587.951,15 __________________________________________________________________ TOTAL R$ 587.951,15 __________________________________________________________________ TOTAL GERAL R$ 2.374.059,44\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Para o atendimento do crédito transcrito no artigo anterior deste ato, utilizar-se-á como recurso proveniente de Excesso de Arrecadação, no valor de R$ 421.303,30 (quatrocentos e vinte e um mil, trezentos e três reais e trinta centavos) no código da receita 1.7.1.4.52.00.01.00, no valor de R$ 1.364.804,99 (um milhão, trezentos e sessenta e quatro mil, oitocentos e quatro reais e noventa e nove centavos) no código 1.7.1.4.50.00.01.00, no valor de R$ 587.951,15 (quinhentos e oitenta e sete mil, novecentos e cinquenta e um reais e quinze centavos, conforme art. 43, § 1º, inciso II.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Os créditos das dotações constantes desta lei poderão ser anulados ou suplementados, caso necessário, no decorrer do exercício financeiro de 2024.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 03 de setembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.110, de 3 de setembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07105",
+   "short": "Lei 7105/2024",
+   "title": "Lei nº 7.105, de 2 de setembro de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7882",
+   "first_law": "lei-2024-07105",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-09-03",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7882/lei_no_7.105_de_2024_-_programa_cuidando_de_quem_cuida.pdf",
+     "sha256": "0aceec34e0ffb4f2bbdfdebc3e7667f71b843d726105f8c7ce1f1ea35cb2b29c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N.º 7.105/2024 Institui diretrizes, estratégias e ações do programa \"Cuidando de Quem Cuida\", visando promover ações de orientação e atenção às mães atípicas no município de Muriaé-MG.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Esta lei institui diretrizes, estratégias e ações para a implantação do programa de atenção e orientação às mães atípicas, dispondo medidas para reconhecimento e conscientização sobre as condições peculiares da maternidade atípica incluindo a oferta de orientação psicossocial e apoio por meio de serviços, proteção, acompanhamento psicológico e terapêutico, com atenção à saúde integral, informação e formação para fins de fortalecimento e valorização dessas mulheres na sociedade.\n§1º. Para os fins desta lei, considera-se mãe atípica a mãe ou cuidadora, tutora ou curadora que é responsável pela criação de filhos que necessitam de cuidados específicos para pessoas com deficiência, síndromes e doenças raras, e transtornos como Transtorno do Espectro Autista (TEA), Síndrome de Down, Transtorno do Déficit de Atenção (TDA), Transtorno do Déficit de Atenção com Hiperatividade (TDAH) e Dislexia, dentre outros.\n§2º. O programa municipal \"Cuidando de Quem Cuida\" tem a finalidade de oferecer às mães atípicas serviços de acompanhamento psicológico e terapêutico com atenção à saúde integral, e através da difusão de informações e oferta de formação para fins de fortalecimento e de valorização dessas mulheres na sociedade.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. Constituem objetivos do programa:\nI.\nElevar e melhorar a qualidade de vida das mães, cuidadoras, tutoras ou curadoras de filhos que necessitem de cuidado especial dos quais trata esta lei, considerando as suas dimensões emocionais, físicas, culturais, sociais e familiares;\nII.\nDesenvolver competências socioeconômicas, por meio de ações que façam sentir-se valorizadas sem comprometer os cuidados que devem despender a seus filhos;\nIII.\nPromover o apoio, orientação e disponibilidade ao acesso das mães atípicas aos serviços psicológicos, terapêuticos e assistenciais;\nIV.\nEstimular a ampliação de políticas públicas adequadas na Rede de Atenção Primária de Saúde, com vistas a manter um atendimento eficaz e de qualidade, para preservar a integridade da saúde mental materna;\nV.\nDesenvolver ações de bem estar e de autocuidado, com vistas a prevenir e/ou reduzir sintomas de transtornos psíquicos, como ansiedade, depressão e outras doenças e transtornos comuns a esta condição;\nVI.\nEstimular os demais membros da família quanto ao cuidado e proteção, visando aumentar o nível de bem-estar e melhorar a função e as interações familiares;\nVII.\nPromover intervenção dos profissionais da saúde, educação, assistência social e assistência jurídica, no que diz respeito a compreender as necessidades das mães atípicas, e prover informações e indicar serviços de uma maneira coordenada visando produzir resultados positivos na família.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Constituem diretrizes gerais para a implementação do programa de que trata esta Lei:\nI.\nOferecer apoio e incentivo psicossocial e relacional a mães atípicas, visando à promoção de políticas públicas de proteção e fortalecimento da rede de apoio local;\nII.\nFortalecer as redes de apoio e de trocas de experiências sobre os desafios da jornada da mãe atípica, especialmente nas áreas de saúde, educação e assistência social;\nIII.\nIncentivar a realização de debates, encontros e rodas de conversa sobre a maternidade atípica;\nIV.\nEstimular a criação de políticas públicas de acolhimento para as mães atípicas ou com filhos com deficiência;\nV.\nIncentivar a criação de espaços para informar e sensibilizar a sociedade sobre as dificuldades enfrentadas na maternidade atípica;\nVI.\nIncentivar a realização de oficinas temáticas, cursos e encontros tendo como foco central a maternidade atípica;\nVII.\nEstimular estudos e divulgação de informações sobre prevenção de doenças emocionais que podem surgir em decorrência da maternidade atípica ou com filhos com deficiência;\nVIII.\nProteger integralmente a dignidade de mães atípicas, a fim de ampará-las no exercício da maternidade, desde a concepção até o cuidado com os filhos.\nParágrafo único. Entende-se por apoio relacional a troca de experiências entre mães atípicas no contexto dos encontros realizados periodicamente com profissionais e especialistas para tratar de questões voltadas à aplicação do programa instituído por esta Lei.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. Para o cumprimento dos objetivos estabelecidos nesta Lei o Programa deve observar as seguintes ações, dentre outras que se compatibilizarem com os objetivos almejados:\nI.\nApoio pós-parto às mães e cuidadoras destinatárias desta lei, com as seguintes medidas:\na) acolhimento e inclusão no pós-parto;\nb) esclarecimentos imediatos após o nascimento e orientações necessárias sobre a condição da criança e suas especificidades.\nII.\nInformações educacionais à sociedade a respeito das principais questões envolvidas na convivência e no trato com as crianças, adolescentes e adultos sob tutela de mães atípicas;\nIII.\nPromover a interação entre profissionais da saúde, assistência social, educação e familiares com vistas à melhoria da qualidade de vida da condição da criança, adolescente e adulto sob tutela de mães atípicas;\nIV.\nImplantação de ações que integrem as mães atípicas com os educadores, profissionais das áreas da assistência social, saúde e direitos humanos, e familiares;\nV.\nAplicar estratégias de intervenção para o fortalecimento do vínculo da mãe e/ou cuidadora em programas com a rede socioassistencial e para o acesso às políticas setoriais voltadas às mulheres;\nVI.\nVeiculação de campanhas de comunicação social que visem conscientizar a sociedade e dar visibilidade as políticas públicas instituídas por esta lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º. Para o cumprimento desta Lei podem ser celebrados acordos de cooperação, convênios, acordos, ajustes ou termos de parcerias entre os diversos setores do poder público e organizações da sociedade para a prestação de informações ao público.\nArt. .6º. As mães que se dedicam integralmente ao cuidado de filhos com transtorno do espectro autista e filhos com deficiência moderada, grave ou profunda receberão atendimento psicossocial na rede do Sistema Único de Saúde no âmbito deste Município.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º. Os projetos e ações decorrentes do cumprimento desta lei serão amplamente divulgados, de forma a propiciar a efetiva participação da sociedade e o efetivo alcance do público- alvo.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 02 de setembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.105, de 2 de setembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07104",
+   "short": "Lei 7104/2024",
+   "title": "Lei nº 7.104, de 2 de setembro de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7881",
+   "first_law": "lei-2024-07104",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-09-03",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7881/lei_no_7.104_de_2024_-_convenio_ama.pdf",
+     "sha256": "42edcefe66c00ae6a2be543a5a84574f8eddd9fd194dc1e1dd1a2814a7c5590b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N.º 7.104/2024 Autoriza o Município de Muriaé a firmar Convênio com a Associação Muriaé dos Autistas - AMA Muriaé.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica o Chefe do Poder Executivo Municipal autorizado a firmar convênio com a ASSOCIAÇÃO MURIAÉ DOS AUTISTAS - AMA MURIAÉ, associação privada, inscrita no CNPJ sob o n. 23.409.942/0001-23, com sede à Rua Davi Vieira da Silva, n.º 35, Bairro São Gotardo, Muriaé/MG, CEP: 36.880-222, para transferência de recursos financeiros no valor de R$20.000,00 (vinte mil reais) para auxílio no funcionamento da associação e atendimento às crianças com Transtorno do Espectro Autista - TEA.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. As despesas decorrentes da implementação deste convênio correrão por conta de dotação orçamentária consignada no orçamento vigente.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 02 de setembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.104, de 2 de setembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07100",
+   "short": "Lei 7100/2024",
+   "title": "Lei nº 7.100, de 2 de setembro de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7880",
+   "first_law": "lei-2024-07100",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-09-03",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7880/lei_n._7.100-2024_-_ponte_flavia_pereira_dias_levate.pdf",
+     "sha256": "49e226806a5405ba80d0915649d02ecaf9b48f6db87434db22c5269c6944cc50",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N.º 7.100/2024 \"Dá denominação de Ponte Flávia Pereira Dias Levate a ponte localizada nas proximidades da Fazenda Pedaço do Céu localizada no Distrito de Macuco e dá outras providências.\"\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica oficializado e denominado, por força desta Lei de Ponte Flávia Pereira Dias Levate a Ponte localizada nas proximidades da Fazenda Pedaço do Céu, localizada no Distrito de Macuco.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. O Poder Executivo deverá comunicar aos órgãos e concessionárias de serviços públicos, bem como determinar a confecção de placa indicativa, afixando-a no referido local.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 02 de setembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.100, de 2 de setembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07103",
+   "short": "Lei 7103/2024",
+   "title": "Lei nº 7.103, de 30 de agosto de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7878",
+   "first_law": "lei-2024-07103",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-09-02",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7878/lei_no_7.103_de_2024_-_da_denominacao_a_logradouro_publico_de_rua_dr._iza_freitas_da_silva.pdf",
+     "sha256": "64cb41478fd4c96377219a8efd67b9ed43fbacc246660c96813640a8d71e8a57",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.103/2024 \"Dá denominação a logradouro público de Rua Dr. Izá Freitas da Silva\".\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica oficializado e denominado, por força desta lei, de Rua Dr. Izá Freitas da Silva o logradouro público denominado \"Rua 01\", localizado no Loteamento Parque dos Ipês, nesta urbe.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O Poder Executivo deverá comunicar aos órgãos e concessionárias de serviços públicos, bem como determinar a confecção de placa indicativa, afixando-a no referido local.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 30 de agosto de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.103, de 30 de agosto de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07102",
+   "short": "Lei 7102/2024",
+   "title": "Lei nº 7.102, de 30 de agosto de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7877",
+   "first_law": "lei-2024-07102",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-08-30",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7877/lei_no_7.102_de_2024_-_da_denominacao_a_logradouro_publico_de_rua_dr._mario_freitas_da_silva.pdf",
+     "sha256": "fe658e8d03faa974fb3900b7d7bd3920ced60e05d62ef5c7bc161ac29847440a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.102/2024 \"Dá denominação a logradouro público de Rua Dr. Mário Freitas da Silva\".\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica oficializado e denominado, por força desta lei, de Rua Dr.\nMário Freitas da Silva o logradouro público denominado \"Rua 03\", localizado no Loteamento Parque dos Ipês, nesta urbe.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O Poder Executivo deverá comunicar aos órgãos e concessionárias de serviços públicos, bem como determinar a confecção de placa indicativa, afixando-a no referido local.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 30 de agosto de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.102, de 30 de agosto de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07101",
+   "short": "Lei 7101/2024",
+   "title": "Lei nº 7.101, de 30 de agosto de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7876",
+   "first_law": "lei-2024-07101",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-09-02",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7876/lei_no_7.101_de_2024_-_denominacao_de_jose_americo_dos_santos_ao_portico_de_entrada_do_distrito_de_boa_familia.pdf",
+     "sha256": "23f2742afb55456a01b90b0270c883b9f9afd89733a4d60389583b18c0a1703e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.101/2024 \"Dá denominação de JOSÉ AMÉRICO DOS SANTOS ao Pórtico de entrada do Distrito de Boa Família, Zona Rural de Muriaé, e dá outras providências\".\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica oficializado e denominado, por força desta lei, de \"Pórtico JOSÉ AMÉRICO DOS SANTOS\" o pórtico de entrada do Distrito de Boa Família, localizado na zona rural desta urbe.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O Poder Executivo deverá comunicar aos órgãos e concessionárias de serviços públicos, bem como determinar a confecção de placa indicativa, afixando-a no referido local.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 30 de agosto de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.101, de 30 de agosto de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07098",
+   "short": "Lei 7098/2024",
+   "title": "Lei nº 7.098, de 21 de agosto de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7869",
+   "first_law": "lei-2024-07098",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-08-21",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7869/lei_no_7.098_de_2024_-vitor_dias_vasconcelos_de_almeida-_honra_ao_merito.pdf",
+     "sha256": "4757a322d8b4c2fcc8f81f7b6c2ff22f633091fe2c98adb791c3ac38b86ca351",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.098 / 2024 \"Dispõe sobre outorga da Comenda Martins da Costa\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgada a Comenda Martins da Costa a VÍTOR DIAS VASCONCELOS DE ALMEIDA.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 04 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 21 de agosto de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.098, de 21 de agosto de 2024; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07097",
+   "short": "Lei 7097/2024",
+   "title": "Lei nº 7.097, de 21 de agosto de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7868",
+   "first_law": "lei-2024-07097",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-08-22",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7868/lei_no_7.097_de_2024_-jose_gustavo_guimaraes_da_silva-_honra_ao_merito.pdf",
+     "sha256": "1735c7f05045d359bde90c01e1dbf384b6097dabb5f0f468fd3782307c2fdcc5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.097 / 2024 \"Dispõe sobre outorga da Comenda Martins da Costa\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgada a Comenda Martins da Costa a JOSÉ GUSTAVO GUIMARÃES DA SILVA.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 04 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 21 de agosto de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.097, de 21 de agosto de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07096",
+   "short": "Lei 7096/2024",
+   "title": "Lei nº 7.096, de 21 de agosto de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7867",
+   "first_law": "lei-2024-07096",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-08-22",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7867/lei_no_7.096_de_2024_-eduardo_goulart_gomes-_honra_ao_merito.pdf",
+     "sha256": "ad1314947a9c46bf2b92e84dc7aee821018dca5a66dc2ecd913ecdaac90c2d8b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.096 / 2024 \"Dispõe sobre outorga da Comenda Martins da Costa\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgada a Comenda Martins da Costa a EDUARDO GOULART GOMES.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 04 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 21 de agosto de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.096, de 21 de agosto de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07095",
+   "short": "Lei 7095/2024",
+   "title": "Lei nº 7.095, de 21 de agosto de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7866",
+   "first_law": "lei-2024-07095",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-08-22",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7866/lei_no_7.095_de_2024_-claudio_cesar_gusman_matias_de_oliveira-_honra_ao_merito.pdf",
+     "sha256": "bae5221c3a6a0000140d6bbba2b133a8dc608a4e6dbcf4216316aebbb864dafe",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.095 / 2024 \"Dispõe sobre outorga da Comenda Martins da Costa\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgada a Comenda Martins da Costa a CLAUDIO CESAR GUSMAN MATIAS DE OLIVEIRA.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 04 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 21 de agosto de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.095, de 21 de agosto de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07094",
+   "short": "Lei 7094/2024",
+   "title": "Lei nº 7.094, de 21 de agosto de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7865",
+   "first_law": "lei-2024-07094",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-08-22",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7865/lei_no_7.094_de_2024_-carlos_eduardo_pereira_oracio-_honra_ao_merito.pdf",
+     "sha256": "012afccfa0ee4147b2d2611d48e99c710a647c3e72654410679d89407c9e8171",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.094 / 2024 \"Dispõe sobre outorga da Comenda Martins da Costa\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgada a Comenda Martins da Costa a CARLOS EDUARDO PEREIRA ORÁCIO.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 04 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 21 de agosto de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.094, de 21 de agosto de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07093",
+   "short": "Lei 7093/2024",
+   "title": "Lei nº 7.093, de 21 de agosto de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7864",
+   "first_law": "lei-2024-07093",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-08-22",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7864/lei_no_7.093_de_2024_-artenisio_gomes_ribeiro_junior.-_honra_ao_merito.pdf",
+     "sha256": "9fb93f00c6cd4d4bbdcda81455bc7418b95400bd2d4c9ce54ba02e3771619eba",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.093 / 2024 \"Dispõe sobre outorga da Comenda Martins da Costa\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgada a Comenda Martins da Costa a ARTENISIO GOMES RIBEIRO JUNIOR.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 04 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 21 de agosto de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.093, de 21 de agosto de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07092",
+   "short": "Lei 7092/2024",
+   "title": "Lei nº 7.092, de 21 de agosto de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7863",
+   "first_law": "lei-2024-07092",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-08-22",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7863/lei_no_7.092_de_2024_-nilza_maria_araujo_saling.-_honra_ao_merito.pdf",
+     "sha256": "ec92d2756e2c726a3b1417d36a90cef8968d31b37fc0062ed6c187bcba2c7a7a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.092 / 2024 \"Dispõe sobre outorga do Título de Honra ao Mérito\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgado o Título de Honra ao Mérito a NILZA MARIA ARAÚJO SALING.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 04 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 21 de agosto de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.092, de 21 de agosto de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07091",
+   "short": "Lei 7091/2024",
+   "title": "Lei nº 7.091, de 21 de agosto de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7862",
+   "first_law": "lei-2024-07091",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-08-22",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7862/lei_no_7.091_de_2024_-francisco_de_assis_freitas._-_honra_ao_merito.pdf",
+     "sha256": "a7ad2f4b710fed27e996ce3a7e7529b95072ec93eca57323d32a2290a599d94a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.091 / 2024 \"Dispõe sobre outorga do Título de Cidadania Honorária Muriaeense\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgado o Título de Cidadão Honorário Muriaeense a FRANCISCO DE ASSIS FREITAS.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 04 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 21 de agosto de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.091, de 21 de agosto de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07090",
+   "short": "Lei 7090/2024",
+   "title": "Lei nº 7.090, de 21 de agosto de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7861",
+   "first_law": "lei-2024-07090",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-08-22",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7861/lei_no_7.090_de_2024_-jose_severino_pereira._-_honra_ao_merito.pdf",
+     "sha256": "4f06155006ed25d6cc662cd48b5219f21c18e57b911b8f409e8522838c4e98c0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.090 / 2024 \"Dispõe sobre outorga do Título de Honra ao Mérito\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgado o Título de Honra ao Mérito a JOSÉ SEVERINO PEREIRA.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 04 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 21 de agosto de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.090, de 21 de agosto de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07089",
+   "short": "Lei 7089/2024",
+   "title": "Lei nº 7.089, de 21 de agosto de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7860",
+   "first_law": "lei-2024-07089",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-08-22",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7860/lei_no_7.089_de_2024_-arlete_nazareth_vicente._-_honra_ao_merito.pdf",
+     "sha256": "1a841c4a25e40d96e25edf1954062b296792de179bcf8c24272bf1cb20f22a6e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.089 / 2024 \"Dispõe sobre outorga do Título de Honra ao Mérito\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgado o Título de Honra ao Mérito a ARLETE NAZARETH VICENTE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 04 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 21 de agosto de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.089, de 21 de agosto de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07088",
+   "short": "Lei 7088/2024",
+   "title": "Lei nº 7.088, de 21 de agosto de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7859",
+   "first_law": "lei-2024-07088",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-08-22",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7859/lei_no_7.088_de_2024_-maria_angelina_neres_coelho._-_honra_ao_merito.pdf",
+     "sha256": "166402fb55c31e8a7d783a8684964b733dcfa2d10ce0e6cdea5741b3b8e71f7a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.088 / 2024 \"Dispõe sobre outorga do Título de Cidadania Honorária Muriaeense\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgado o Título de Cidadão Honorário Muriaeense a MARIA ANGELINA NERES COELHO.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 04 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 21 de agosto de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.088, de 21 de agosto de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07087",
+   "short": "Lei 7087/2024",
+   "title": "Lei nº 7.087, de 21 de agosto de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7858",
+   "first_law": "lei-2024-07087",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-08-22",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7858/lei_no_7.087_de_2024_-aloisio_rogerio_de_castro_-_honra_ao_merito.pdf",
+     "sha256": "fb916d91ef626cfd4a9c82e52d2ab93263c71deb3e4b000f36c45726418ba9d2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.087 / 2024 \"Dispõe sobre outorga do Título de Honra ao Mérito\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgado o Título de Honra ao Mérito a ALOÍSIO ROGÉRIO DE CASTRO.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 04 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 21 de agosto de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.087, de 21 de agosto de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07086",
+   "short": "Lei 7086/2024",
+   "title": "Lei nº 7.086, de 21 de agosto de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7857",
+   "first_law": "lei-2024-07086",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-08-22",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7857/lei_no_7.086_de_2024_-valtenir_de_lima_e_silva_-_honra_ao_merito.pdf",
+     "sha256": "321aa5753b6a7286988bf5a70dfbb8d8193afc059738fb845d157cc7ee61d3bb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.086 / 2024 \"Dispõe sobre outorga do Título de Cidadania Honorária Muriaeense\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgado o Título de Cidadão Honorário Muriaeense a VALTENIR DE LIMA E SILVA.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 04 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 21 de agosto de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.086, de 21 de agosto de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07085",
+   "short": "Lei 7085/2024",
+   "title": "Lei nº 7.085, de 21 de agosto de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7856",
+   "first_law": "lei-2024-07085",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-08-22",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7856/lei_no_7.085_de_2024_-pedro_duvanel_carneiro.__-_honra_ao_merito.pdf",
+     "sha256": "45dd13635d45720add6e93477b9a9c2ab9f225d7181599c9eb21b748defea07c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.085 / 2024 \"Dispõe sobre outorga do Título de Honra ao Mérito\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgado o Título de Honra ao Mérito a PEDRO DUVANEL CARNEIRO.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 04 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 21 de agosto de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.085, de 21 de agosto de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07084",
+   "short": "Lei 7084/2024",
+   "title": "Lei nº 7.084, de 21 de agosto de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7855",
+   "first_law": "lei-2024-07084",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-08-22",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7855/lei_no_7.084_de_2024_-olindo_vital_filho__-_honra_ao_merito.pdf",
+     "sha256": "67ffb2820ce225130e370b8e437e74006236761a7e4c6bbe6040542c373c3d43",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.084 / 2024 \"Dispõe sobre outorga do Título de Honra ao Mérito\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgado o Título de Honra ao Mérito a OLINDO VITAL FILHO.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 04 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 21 de agosto de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.084, de 21 de agosto de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07083",
+   "short": "Lei 7083/2024",
+   "title": "Lei nº 7.083, de 21 de agosto de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7854",
+   "first_law": "lei-2024-07083",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-08-22",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7854/lei_no_7.083_de_2024_-karla_filo_mazzini_mota.__-_honra_ao_merito.pdf",
+     "sha256": "1561b247ff099bd3393dce137f36da95ab7552cc717ea05d8112847d5bb389c0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.083 / 2024 \"Dispõe sobre outorga do Título de Honra ao Mérito\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgado o Título de Honra ao Mérito a KARLA FILÓ MAZZINI MOTA.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 04 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 21 de agosto de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.083, de 21 de agosto de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07082",
+   "short": "Lei 7082/2024",
+   "title": "Lei nº 7.082, de 21 de agosto de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7853",
+   "first_law": "lei-2024-07082",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-08-22",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7853/lei_no_7.082_de_2024_-fabio_correa_do_nascimento.__-_honra_ao_merito.pdf",
+     "sha256": "5c0afc003363100452ae2795b39a1d70e45042811bd3c9f3d127119fb36ef3e2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.082 / 2024 \"Dispõe sobre outorga do Título de Cidadania Honorária Muriaeense\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgado o Título de Cidadão Honorário Muriaeense a FÁBIO CORREA DO NASCIMENTO.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 04 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 21 de agosto de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.082, de 21 de agosto de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07081",
+   "short": "Lei 7081/2024",
+   "title": "Lei nº 7.081, de 21 de agosto de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7852",
+   "first_law": "lei-2024-07081",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-08-22",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7852/lei_no_7.081_de_2024_-ana_paula_pedrosa._-_honra_ao_merito.pdf",
+     "sha256": "f3465f42ad21098a390c2420074111b4f551c8c6eec949b24395cc85ff195298",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.081 / 2024 \"Dispõe sobre outorga do Título de Honra ao Mérito\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgado o Título de Honra ao Mérito a ANA PAULA PEDROSA.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 04 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 21 de agosto de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.081, de 21 de agosto de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07080",
+   "short": "Lei 7080/2024",
+   "title": "Lei nº 7.080, de 21 de agosto de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7851",
+   "first_law": "lei-2024-07080",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-08-22",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7851/lei_no_7.080_de_2024_-maria_de_fatima_catta_preta_padilha___-_honra_ao_merito.pdf",
+     "sha256": "00849264cf548a447ae0a3348b7d72d2e0bd31d39a8af5037f62bb9d0ca72eef",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.080 / 2024 \"Dispõe sobre outorga do Título de Honra ao Mérito\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgado o Título de Honra ao Mérito a MARIA DE FÁTIMA CATTA PRETA PADILHA.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 04 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 21 de agosto de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.080, de 21 de agosto de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07079",
+   "short": "Lei 7079/2024",
+   "title": "Lei nº 7.079, de 21 de agosto de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7850",
+   "first_law": "lei-2024-07079",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-08-22",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7850/lei_no_7.079_de_2024_-jairo_mazzini_teixeira.__-_honra_ao_merito.pdf",
+     "sha256": "97015fa6c47d7b471750dadd70fb11a9dc3b9c312aa7a8c746a682a4673523cb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.079 / 2024 \"Dispõe sobre outorga do Título de Cidadania Honorária Muriaeense\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica outorgado o Título de Cidadão Honorário Muriaeense a JAIRO MAZZINI TEIXEIRA.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O diploma alusivo ao título de que trata esta lei será entregue ao agraciado em sessão solene do Poder Legislativo Municipal, no Dia 04 de setembro do corrente ano, em Comemoração ao Dia do Muriaeense.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 21 de agosto de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.079, de 21 de agosto de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
