@@ -1,0 +1,2219 @@
+{
+ "country": {
+  "code": "BR-MG-MURIAE",
+  "name": "Muriaé",
+  "slug": "brazil-muriae-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Muriaé (SAPL)",
+   "email": "sapl@muriae.mg.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Muriaé, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.muriae.mg.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Muriaé, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.muriae.mg.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Câmara Municipal de Muriaé, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.muriae.mg.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "37 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2024-06877": {
+   "label": "Lei nº 6.877, de 20 de fevereiro de 2024",
+   "title": "Autoriza o Município de Muriaé a transferir a Associação de Pais e Amigos dos Excepcionais de Muriaé - APAE o valor de R$155.000,00 (cento e cinquenta e cinco mil reais), referentes aos recursos oriundos de Emenda Parlamentar.",
+   "kind": "law",
+   "enacted": "2024-02-20",
+   "published": "2024-02-21",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7597",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-06876": {
+   "label": "Lei nº 6.876, de 20 de fevereiro de 2024",
+   "title": "Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Suplementar na Lei Orçamentária nº 6.869, de 19 de dezembro de 2023 e inclusão de fonte",
+   "kind": "law",
+   "enacted": "2024-02-20",
+   "published": "2024-02-21",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7596",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-06873": {
+   "label": "Lei nº 6.873, de 6 de fevereiro de 2024",
+   "title": "Dá denominação de Centro de Atenção Psicossocial Hilda Guarino Gomes ao Centro de Atenção Psicossocial - CAPSi e dá outras providências.",
+   "kind": "law",
+   "enacted": "2024-02-06",
+   "published": "2024-02-07",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7592",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-06872": {
+   "label": "Lei nº 6.872, de 6 de fevereiro de 2024",
+   "title": "Dispõe sobre a coparticipação do \"Programa Mais Médicos\" instituído pela Lei Federal nº 12.871, de 22 de outubro de 2013 e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2024-02-06",
+   "published": "2024-02-07",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7591",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06870": {
+   "label": "Lei nº 6.870, de 13 de dezembro de 2023",
+   "title": "Dispõe sobre a proteção de crença nas Instituições Religiosas e da outras providências",
+   "kind": "law",
+   "enacted": "2023-12-13",
+   "published": "2023-12-14",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7575",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06852": {
+   "label": "Lei nº 6.852, de 7 de dezembro de 2023",
+   "title": "Institui prioridade na marcação de cirurgias/procedimento com solicitação de biópsia em pacientes com suspeita de neoplasias nos estabelecimentos de saúde público do Município de Muriaé",
+   "kind": "law",
+   "enacted": "2023-12-07",
+   "published": "2023-12-07",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7573",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06850": {
+   "label": "Lei nº 6.850, de 7 de dezembro de 2023",
+   "title": "Dispõe sobre o pagamento do incentivo adicional aos Agentes Comunitários de Saúde - ACS e Agentes de Combate a Endemias - ACE, e dá outras providencias",
+   "kind": "law",
+   "enacted": "2023-12-07",
+   "published": "2023-12-07",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7572",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06868": {
+   "label": "Lei nº 6.868, de 4 de dezembro de 2023",
+   "title": "Dispõe sobre a divulgação de informações dos horários e itinerários dos veículos de transportes coletivos no Município de Muriaé",
+   "kind": "law",
+   "enacted": "2023-12-04",
+   "published": "2023-12-05",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7571",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06865": {
+   "label": "Lei nº 6.865, de 4 de dezembro de 2023",
+   "title": "Dá denominação de Estrada Afonso Cardoso de Melo Júnior",
+   "kind": "law",
+   "enacted": "2023-12-04",
+   "published": "2023-12-05",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7568",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06863": {
+   "label": "Lei nº 6.863, de 29 de novembro de 2023",
+   "title": "Altera a Lei n.º 5.766, de 5 de dezembro de 2018, que institui o Programa Municipal de Incentivo ao Esporte no Município de Muriaé, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-11-29",
+   "published": "2023-11-30",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7566",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06849": {
+   "label": "Lei nº 6.849, de 23 de novembro de 2023",
+   "title": "Institui a Semana de Segurança e Saúde nas Escolas da Rede Municipal de Ensino",
+   "kind": "law",
+   "enacted": "2023-11-23",
+   "published": "2023-11-24",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7603",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06861": {
+   "label": "Lei nº 6.861, de 21 de novembro de 2023",
+   "title": "Institui a Semana da Consciência Negra no Município de Muriaé e reconhece 20 de Novembro como o Dia da Consciência Negra.",
+   "kind": "law",
+   "enacted": "2023-11-21",
+   "published": "2023-11-22",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7558",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06857": {
+   "label": "Lei nº 6.857, de 21 de novembro de 2023",
+   "title": "Altera a Lei n.º 3.275/2006 que dispõe sobre sobre a Política Municipal de Atendimento dos Direitos da Criança e do Adolescente.",
+   "kind": "law",
+   "enacted": "2023-11-21",
+   "published": "2023-11-22",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7556",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06856": {
+   "label": "Lei nº 6.856, de 21 de novembro de 2023",
+   "title": "Dá denominação de Dr. Antônio Rogério de Castro a Ponto de Apoio a Saúde da Comunidade Santa Lúcia e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-11-21",
+   "published": "2023-11-27",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7560",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06854": {
+   "label": "Lei nº 6.854, de 17 de novembro de 2023",
+   "title": "Inclui no Calendário de Eventos da Cidade de Muriaé, o \"Mês Novembro Dourado\"",
+   "kind": "law",
+   "enacted": "2023-11-17",
+   "published": "2023-11-20",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7555",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06853": {
+   "label": "Lei nº 6.853, de 17 de novembro de 2023",
+   "title": "Dispõe sobre o estatuto da mulher parlamentar e ocupante de cargo público no Município de Muriaé e dá outras providências",
+   "kind": "law",
+   "enacted": "2023-11-17",
+   "published": "2023-11-20",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7554",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06851": {
+   "label": "Lei nº 6.851, de 17 de novembro de 2023",
+   "title": "Institui a Semana da Pessoa com Visão Monocular",
+   "kind": "law",
+   "enacted": "2023-11-17",
+   "published": "2023-11-20",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7553",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06845": {
+   "label": "Lei nº 6.845, de 17 de novembro de 2023",
+   "title": "Declara de utilidade pública a Associação dos Artistas e Produtores de Muriaé - ASSOCIARTE",
+   "kind": "law",
+   "enacted": "2023-11-17",
+   "published": "2023-11-20",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7552",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06844": {
+   "label": "Lei nº 6.844, de 17 de novembro de 2023",
+   "title": "Altera a redação do inciso I do art.3º da Lei Municipal 6.795/2023",
+   "kind": "law",
+   "enacted": "2023-11-17",
+   "published": "2023-11-20",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7551",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06842": {
+   "label": "Lei nº 6.842, de 16 de novembro de 2023",
+   "title": "Institui a Semana Municipal de Cuidados com o Coração e Prevenção às Doenças Cardíacas na cidade de Muriaé e dá outras providências",
+   "kind": "law",
+   "enacted": "2023-11-16",
+   "published": null,
+   "url": "https://sapl.muriae.mg.leg.br/norma/7559",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06848": {
+   "label": "Lei nº 6.848, de 14 de novembro de 2023",
+   "title": "Acrescenta dispositivo à Lei Municipal nº 6.404 de 15 de Julho de 2022",
+   "kind": "law",
+   "enacted": "2023-11-14",
+   "published": "2023-11-16",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7550",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06847": {
+   "label": "Lei nº 6.847, de 14 de novembro de 2023",
+   "title": "Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Especial na Lei Orçamentária nº 6.546, de 21 de dezembro de 2022.",
+   "kind": "law",
+   "enacted": "2023-11-14",
+   "published": "2023-11-16",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7549",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06846": {
+   "label": "Lei nº 6.846, de 14 de novembro de 2023",
+   "title": "Acrescenta ação às Metas Físicas da Lei nº 6.290 de 09 de dezembro de 2021, Plano Plurianual do Município de Muriaé.",
+   "kind": "law",
+   "enacted": "2023-11-14",
+   "published": "2023-11-16",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7548",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06843": {
+   "label": "Lei nº 6.843, de 7 de novembro de 2023",
+   "title": "Dá denominação às Unidades Básicas de Saúde nos Bairros que especifica e dá outras providências .",
+   "kind": "law",
+   "enacted": "2023-11-07",
+   "published": "2023-11-08",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7546",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06840": {
+   "label": "Lei nº 6.840, de 26 de outubro de 2023",
+   "title": "Cria o troféu aluno nota 10 no âmbito da Câmara Municipal de Muriaé - MG e dá outras providências",
+   "kind": "law",
+   "enacted": "2023-10-26",
+   "published": "2023-10-30",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7543",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06839": {
+   "label": "Lei nº 6.839, de 26 de outubro de 2023",
+   "title": "Declara de Utilidade Pública o Instituto Kelly Valentim",
+   "kind": "law",
+   "enacted": "2023-10-26",
+   "published": "2023-10-30",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7542",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06837": {
+   "label": "Lei nº 6.837, de 26 de outubro de 2023",
+   "title": "Dá denominação de ARTUR ALVES VIEIRA a estrada principal da Comunidade de São João do Glória, zona rural de Muriaé, e dá outras providências",
+   "kind": "law",
+   "enacted": "2023-10-26",
+   "published": "2023-10-30",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7541",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06835": {
+   "label": "Lei nº 6.835, de 26 de outubro de 2023",
+   "title": "Cria o Selo Empresa Parceira da Mulher",
+   "kind": "law",
+   "enacted": "2023-10-26",
+   "published": "2023-10-26",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7539",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06834": {
+   "label": "Lei nº 6.834, de 26 de outubro de 2023",
+   "title": "Dá denominação de Rua Marina Caloy Silva a logradouro público, no Bairro Interlagos",
+   "kind": "law",
+   "enacted": "2023-10-26",
+   "published": "2023-10-30",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7538",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06833": {
+   "label": "Lei nº 6.833, de 26 de outubro de 2023",
+   "title": "Dá denominação de Estrada Calipes Trotta, Logradouro público que liga o Distrito de São Fernando à Boa Família",
+   "kind": "law",
+   "enacted": "2023-10-26",
+   "published": "2023-10-30",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7537",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06841": {
+   "label": "Lei nº 6.841, de 24 de outubro de 2023",
+   "title": "Autoriza o Município de Muriaé a firmar Convênio com o Obras Sociais Pró-Moradia.",
+   "kind": "law",
+   "enacted": "2023-10-24",
+   "published": "2023-10-25",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7535",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06838": {
+   "label": "Lei nº 6.838, de 24 de outubro de 2023",
+   "title": "Dá denominação de Paulo Anchieta Goulart Filho ao Complexo Esportivo localizado no Bairro Joanópolis e dá outras providências",
+   "kind": "law",
+   "enacted": "2023-10-24",
+   "published": "2023-10-25",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7534",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06832": {
+   "label": "Lei nº 6.832, de 24 de outubro de 2023",
+   "title": "Dá denominação de Jorge Féres ao Mercado Municipal de Muriaé e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-10-24",
+   "published": "2023-10-25",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7533",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06830": {
+   "label": "Lei nº 6.830, de 24 de outubro de 2023",
+   "title": "Altera a redação das Leis que especifica.",
+   "kind": "law",
+   "enacted": "2023-10-24",
+   "published": "2023-10-25",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7531",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06829": {
+   "label": "Lei nº 6.829, de 24 de outubro de 2023",
+   "title": "Acrescenta dispositivo à Lei Municipal nº 6.404 de 15 de Julho de 2022",
+   "kind": "law",
+   "enacted": "2023-10-24",
+   "published": "2023-10-25",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7530",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06828": {
+   "label": "Lei nº 6.828, de 24 de outubro de 2023",
+   "title": "Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Especial na Lei Orçamentária nº 6.546, de 21 de dezembro de 2022",
+   "kind": "law",
+   "enacted": "2023-10-24",
+   "published": "2023-10-25",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7529",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06827": {
+   "label": "Lei nº 6.827, de 24 de outubro de 2023",
+   "title": "Acrescenta ação às Metas Físicas da Lei nº 6.290 de 09 de dezembro de 2021, Plano Plurianual do Município de Muriaé",
+   "kind": "law",
+   "enacted": "2023-10-24",
+   "published": "2023-10-25",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7528",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2024-06877",
+   "short": "Lei 6877/2024",
+   "title": "Lei nº 6.877, de 20 de fevereiro de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7597",
+   "first_law": "lei-2024-06877",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-02-21",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7597/lei_no_6.877_de_2024-_emenda_parlamentar_convenio-_muriae_x_apae_.....pdf",
+     "sha256": "09264f968bae3d6cc77a6dd21b9b488f1f39f6b945470e0cac95e0cc2dc68fc2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.877/ 2024 Autoriza o Município de Muriaé a transferir a Associação de Pais e Amigos dos Excepcionais de Muriaé - APAE o valor de R$155.000,00 (cento e cinquenta e cinco mil reais), referentes aos recursos oriundos de Emenda Parlamentar.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica o Chefe do Poder Executivo Municipal autorizado a transferir a Associação de Pais e Amigos dos Excepcionais de Muriaé - APAE, associação privada, inscrita no Cadastro Nacional de Pessoa Jurídica sob o n. 18.990.499/0001-97, o valor de R$155.000,00 (cento e cinquenta e cinco mil reais), referente aos recursos oriundos de Emenda Parlamentar do Deputado Federal Reginaldo Lopes, visando o custeio e apoio na execução de Serviço de Proteção Social de Média Complexidade para pessoas com deficiência intelectual e/ou múltiplas sendo crianças, adolescentes, jovens e suas famílias.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 20 de fevereiro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.877, de 20 de fevereiro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-06876",
+   "short": "Lei 6876/2024",
+   "title": "Lei nº 6.876, de 20 de fevereiro de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7596",
+   "first_law": "lei-2024-06876",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-02-21",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7596/lei_no_6.876_de_2024-_abertura_de_credito_suplementar_superav_-_r_150_000_-_apae.pdf",
+     "sha256": "cc026c756270c9a1309a462414c334ed4248c386bcae2413456729aaeb007aa1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei nº 6.876/ 2024 \"Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Suplementar na Lei Orçamentária nº 6.869, de 19 de dezembro de 2023 e inclusão de fonte\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal autorizado a proceder, por ato próprio, a abertura de Crédito Adicional Suplementar, conforme art. 41, inciso I, da Lei nº 4.320/64, na importância de R$ 155.000,00 (cento e cinquenta e cinco mil reais), conforme discriminado abaixo:\n02 - EXECUTIVO 07 - SECRETARIA MUNICIPAL DESENVOLVIMENTO SOCIAL 01 - ADMINISTRATIVO 08.244.0001.0.018 CONCESSÃO DE SUBVENÇÕES 3350.43.00 1095 SUBVENÇÕES SOCIAIS 2.660.99 Transf Rec do Fundo Nac de Assistência Social - FNAS R$ 155.000,00 __________________________________________________________________ TOTAL R$ 155.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Para o atendimento do crédito transcrito no artigo anterior deste ato, utilizar-se-á como recurso proveniente de Superávit, no valor de R$ 155.000,00 (cento e cinquenta e cinco mil reais) na conta Banco do Brasil 0286-0.78.098-7, código da receita 17.16.50.00.01.22.00, em acordo com o art. 43, § 1º, inciso I, da Lei 4.320/64.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Os créditos das dotações constantes desta lei poderão ser anulados ou suplementados, caso necessário, no decorrer do exercício financeiro de 2024.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 20 de fevereiro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.876, de 20 de fevereiro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-06873",
+   "short": "Lei 6873/2024",
+   "title": "Lei nº 6.873, de 6 de fevereiro de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7592",
+   "first_law": "lei-2024-06873",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-02-07",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7592/lei_no_6.873_de_2024_-_da_denominacao_capsi_-_hilda_guarino_gomes_-_certa.pdf",
+     "sha256": "20107dd78e5d364b3e95a04c80a061b220021369c5ebfcd0868d4b40df804c3c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.873 DE 2024 \"Dá denominação de Centro de Atenção Psicossocial Hilda Guarino Gomes ao Centro de Atenção Psicossocial - CAPSi e dá outras providências.\"\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica oficializado e denominado, por força desta Lei de \"Centro de Atenção Psicossocial Hilda Guarino Gomes\" ao Centro de Atenção Psicossocial - CAPSi (Infantojuvenil), localizado na BR 356, Km n.º 269, n.º 4.555 Bairro Leblon, Muriaé/MG, CEP:\n36.889-457.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. O Poder Executivo deverá comunicar aos órgãos e concessionárias de serviços públicos, bem como determinar a confecção de placa indicativa, afixando-a no referido local.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 06 de fevereiro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.873, de 6 de fevereiro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-06872",
+   "short": "Lei 6872/2024",
+   "title": "Lei nº 6.872, de 6 de fevereiro de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7591",
+   "first_law": "lei-2024-06872",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-02-07",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7591/lei_no_6.872_de_2024-_mais_medicos.pdf",
+     "sha256": "79a267201b2cd586cde1ecb6357054b232f420874fa62a552729d42aae5fca84",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.872 DE 2024 Dispõe sobre a coparticipação do \"Programa Mais Médicos\" instituído pela Lei Federal nº 12.871, de 22 de outubro de 2013 e dá outras providências.\"\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica o Poder Executivo autorizado a repassar recursos a título de auxílio financeiro aos médicos em atuação no Município de Muriaé, participantes do Projeto Mais Médico para o Brasil, instituído pela Lei Federal nº 12.871, de 22 de outubro de 2013, segundo as diretrizes de implementação estabelecidas na Portaria Interministerial nº 1.369 - MS/MEC de 2013 e execução disciplinada pela Portaria Interministerial MS/MEC Nº 604, de 16 de maio de 2023, destinadas à concessão de auxílio moradia e auxílio alimentação.\nParágrafo único. Compete à Secretaria Municipal de Saúde a coordenação do \"Programa Mais Médicos para o Brasil\" no âmbito do Município de Muriaé.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. A despesa do Programa Mais Médicos, designada como bolsa-formação, será para cobertura de número de vagas disponibilizadas, conforme estabelecido no Edital SAPS nº 11, de 16 de junho de 2023 ou em editais futuros, na forma de coparticipação com o Ministério da Saúde.\n§1º. O Ministério da Saúde descontará o valor referente às bolsas-formação, do valor do teto federal mensal referente ao piso de Atenção Primária, ficando sob a responsabilidade do Ministério da Saúde as demais despesas, exceto o pagamento do auxílio-moradia e auxílio-alimentação, os quais integram a contrapartida do Município de Muriaé, conforme disposto no Art. 3º, da Portaria n.º 30, de 12 de fevereiro de 2014 e Item 02, do Edital nº 11, de 16 de junho de 2023.\n§2º. Os médicos referidos no Edital SAPS n.º 11, de 16 de junho de 2023 farão jus aos recursos desde que efetivamente cumpram seus deveres e compromissos assumidos junto ao Município e ao Ministério da Saúde.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Fica fixado o valor a título de auxílio financeiro destinado ao custeio de despesas com moradia de R$1.500,00 (um mil e quinhentos reais) mensais, conforme Parecer Técnico de Avaliação Mercadológica de Imóvel emitido por profissional habilitado.\n§1º. Os médicos participantes deverão realizar a comprovação de que o recurso pecuniário está sendo utilizado tão somente para a finalidade de despesa com moradia, nos termos do §4º, do Art. 3º, da Portaria n.º 30, de 12 de fevereiro de 2014.\n§2º. Os médicos residentes em imóvel próprio e/ou de familiar, localizado neste Município não terão direito ao auxílio moradia.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. Fica fixado o valor a título de auxílio financeiro mensal para o custeio de despesas com alimentação de R$770,00 (setecentos e setenta reais).\nParágrafo único. O médico participante terá descontado, proporcionalmente aos dias que não comparecer ao serviço, sem motivo justificado, o auxílio previsto no caput deste artigo.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º. Os auxílios aqui descritos serão pagos mensalmente juntamente com a bolsa-formação, até o 5º dia útil do mês subsequente aos serviços prestados e mediante aceitação pela Secretaria Municipal da Saúde do Termo de Compromisso firmado entre o profissional médico e o Ministério da Saúde.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º. Os repasses dos valores se darão no prazo máximo de até 48 (quarenta e oito) meses, para o médico participante, de acordo com o estabelecido para execução do Projeto Mais Médicos para o Brasil, conforme Portaria Interministerial MS/MEC Nº 604, de 16 de maio de 2023.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º. Em caso de afastamento do Projeto, por qualquer motivação, o médico participante deverá comunicar à Secretaria Municipal de Saúde, que suspenderá de imediato os repasses dos recursos concedidos nos termos da presente Lei.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º. A Secretaria Municipal da Saúde deverá informar ao médico participante a possibilidade de concessão dos auxílios financeiros estabelecidos nesta Lei e ao Ministério da Saúde a modalidade ofertada, bem como o valor, o prazo e a forma de repasse, nos termos da Portaria n.º 30, de 12 de fevereiro de 2014.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º. O profissional médico participante do Programa Mais Médicos para o Brasil deverá assinar Termo de Compromisso com o Município de Muriaé para efetivação do repasse dos auxílios.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. Nos termos do Art. 17 da Lei n.º 12.871/2013 e termo de adesão de compromisso celebrado entre o Ministério da Saúde e o Município de Muriaé, as atividades desempenhadas pelos profissionais no âmbito do \"Programa Mais Médicos para o Brasil\" não criam vínculo empregatício de qualquer natureza com o Município.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 06 de fevereiro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.872, de 6 de fevereiro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06870",
+   "short": "Lei 6870/2023",
+   "title": "Lei nº 6.870, de 13 de dezembro de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7575",
+   "first_law": "lei-2023-06870",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-12-14",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7575/lei_no_6.870_de_2023.pdf",
+     "sha256": "aae0575f70586ed20c21b45676a41de981715f398e8c3407f0574bcc2c2777c5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.870 /2023 \"Dispõe sobre a proteção de consciência e de crença nas instituições religiosas e dá outras providências. Garante a templos, escolas confessionais e instituições mantidas por entidades religiosas a atribuição do uso de seus banheiros de acordo com a definição biológica de sexo.\"\nO Prefeito Municipal de Muriaé Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Os templos de qualquer culto terão garantida a liberdade para atribuir o uso dos banheiros de suas dependências de acordo com a definição biológica de sexo, pela denominação \"masculino\" e \"feminino\", e não por identidade de gênero.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O disposto nesta lei também se aplica a escolas confessionais e instituições mantidas por entidades religiosas, bem como a eventos e atividades por elas realizados, ainda que fora de suas dependências.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 13 de dezembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.870, de 13 de dezembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06852",
+   "short": "Lei 6852/2023",
+   "title": "Lei nº 6.852, de 7 de dezembro de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7573",
+   "first_law": "lei-2023-06852",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-12-07",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7573/lei_no_6.852-2023-_promulgada.pdf",
+     "sha256": "ec6a0031a72b9808ca1d8941d99b37b475523738b07e6c52632adb5ae7f670b5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 6.852 / 2023 Institui prioridade na marcação de cirurgias/procedimento com solicitação de biópsia em pacientes com suspeita de neoplasias nos estabelecimentos de saúde público do Município de Muriaé.\nO Presidente da Câmara Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º Fica instituída a prioridade na marcação de cirurgias ou procedimentos com solicitação de biópsia em pacientes com suspeita de neoplasias, que deverá ser realizada no prazo de até15 (quinze) dias, nos estabelecimentos de saúde pública do município de Muriaé.\n§ 1º Os resultados dos exames deverão ser disponibilizados no prazo máximo de 30 (trinta) dias, a contar da data da realização da biópsia.\n§ 2º A indicação para a realização da biópsia e a justificativa da suspeita de neoplasia deverão constar expressamente na solicitação.\n§ 3º Na solicitação deverá constar assinatura e número do Conselho Regional de Medicina.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º As consultas para os pacientes com suspeita de neoplasia deverão ser agendadas no prazo máximo de 15 (quinze) dias.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os demais exames de diagnóstico deverão ser agendados no prazo máximo de 15(quinze) dias e o resultado deverá sair no prazo máximo de 30 (trinta) dias.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Poder Executivo poderá regulamentar a presente Lei no que couber.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 07 de dezembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.852, de 7 de dezembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06850",
+   "short": "Lei 6850/2023",
+   "title": "Lei nº 6.850, de 7 de dezembro de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7572",
+   "first_law": "lei-2023-06850",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-12-07",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7572/lei_no_6.850-2023-_promulgada.pdf",
+     "sha256": "8c65927e08cdf90dde769fbd802074fc89e20c8498f8a074fcfbedb5d7838394",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 6.850 / 2023 Dispõe sobre o pagamento do incentivo adicional aos Agentes Comunitários de Saúde - ACS e Agentes de Combate a Endemias - ACE, e dá outras providências.\nO Presidente da Câmara Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O Município deverá adotar todas as medidas previstas na legislação federal - Lei nº 11.350/2006, tendentes a efetuar o pagamento aos Agentes Comunitários de Saúde - ACS e aos Agentes de Combate às Endemias - ACE da parcela denominada Incentivo Financeiro Adicional - IFA, recebida anualmente, por meio de repasse financeiro, do Ministério da Saúde, na forma do artigo 5º do Decreto Federal nº 8.474 de 22 de junho de 2015 e nos artigos 9º-C e 9º-D, da Lei nº 11.350/2006, na redação conferida pela Lei nº 12.994/2014, visando estimular os profissionais que trabalham nos programas estratégicos da Política Nacional de Atenção Básica e fortalecer a autuação dos Agentes Comunitários de Saúde e dos Agentes Comunitários de Combate às Endemias.\n§ 1º O repasse do Incentivo Financeiro Adicional - IFA será efetuado uma vez por ano, de forma integral, no mês subsequente ao crédito em conta, por parcela única e individualizada, através de divisão justa e igualitária entre os Agentes Comunitários de Saúde - ACS e Agentes de Combate às Endemias - ACE.\n§ 2º Farão jus ao Incentivo Financeiro Adicional - IFA, previsto no caput desse artigo, todos os profissionais que se encontrarem em pleno exercício de suas funções, inclusive em casos de licença maternidade e licença médica.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O pagamento da parcela do adicional de incentivo, regulado por essa lei aos Agentes Comunitários de Saúde e aos Agentes Comunitários de Combate às Endemias do município de Muriaé, estará estritamente vinculado e persistirá enquanto houver o repasse do Governo Federal, específicos para esse fim - Programa de Saúde a Família.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As despesas decorrentes da execução dessa Lei correrão por conta dos Orçamentos vigentes de cada exercício financeiro em que a parcela for efetivamente paga.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 07 de dezembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.850, de 7 de dezembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06868",
+   "short": "Lei 6868/2023",
+   "title": "Lei nº 6.868, de 4 de dezembro de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7571",
+   "first_law": "lei-2023-06868",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-12-05",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7571/lei_no_6.868_de_2023_-_dispoe_sobre_a_divulgacao_de_informacoes_dos_horarios_e_itinerarios_dos_veiculos_de_transportes_coletivos_no_municipio.pdf",
+     "sha256": "493d9cff87263e2c0760d4ee6763ef3c700cba198c4f5075ce078aad46f0ecf5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº. 6.868 / 2023 \"Dispõe sobre a divulgação de informações dos horários e itinerários dos veículos de transportes coletivos no Município de Muriaé e dá outras providências\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica assegurado no âmbito do Município de Muriaé a divulgação dos horários e itinerários de ônibus coletivos.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Deverá ser afixado nos pontos de ônibus e espaços públicos os horários e itinerários dos veículos de transp01ies coletivos (ônibus), em todos seus horários noturnos, diurnos, diários e finais de semana.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Os gastos provenientes desta lei poderão ser por dotações próprias ou suplementadas se necessário.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 04 de dezembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.868, de 4 de dezembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06865",
+   "short": "Lei 6865/2023",
+   "title": "Lei nº 6.865, de 4 de dezembro de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7568",
+   "first_law": "lei-2023-06865",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-12-05",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7568/lei_no_6.865_de_2023_-_da_denominacao_a_logradouro_publico_de_estrada_afonso_cardoso_de_melo_junior.pdf",
+     "sha256": "b81d8830f15a07dc2b576673563b7a622177b84818779fe2692ed545f665df29",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº. 6.865 / 2023 \"Dá denominação a logradouro público de Estrada Afonso Cardoso de Melo Junior\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica oficializado e denominado de Estrada Afonso Cardoso de Melo Júnior, o logradouro público que tem início na Fazenda Divisório e finaliza no Distrito de São Fernando, nesta Cidade de Muriaé, conforme mapa anexo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O Poder Executivo fará a devida comunicação aos órgãos e concessionárias de serviços públicos, bem como mandará confeccionar e a afixar as placas indicativas no referido local.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 04 de dezembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.865, de 4 de dezembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06863",
+   "short": "Lei 6863/2023",
+   "title": "Lei nº 6.863, de 29 de novembro de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7566",
+   "first_law": "lei-2023-06863",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-30",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7566/lei_no_6.863_de_2023_-_bolsa_atleta.pdf",
+     "sha256": "7aaabff5ada877ea8ccb97c7f631d3e63d5863efac3b152f862f570284006ad8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N. 6.863 / 2023 Altera a Lei n.º 5.766, de 5 de dezembro de 2018, que institui o Programa Municipal de Incentivo ao Esporte no Município de Muriaé, e dá outras providências.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A Lei n.º 5.766, de 5 de dezembro de 2018, passa a contar com as seguintes alterações:\n\"\nArt. 1º. Fica instituído, no âmbito do Município de Muriaé, o Programa Municipal de Incentivo ao Esporte, vinculado à Fundarte, ou a outra que suceder.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. Poderá concorrer a recursos do Programa Municipal de Incentivo ao Esporte toda pessoa, física ou jurídica, sem fins lucrativos, que apresentar propostas visando atingir os objetivos apresentados nesta Lei.\nParágrafo único - Não poderão concorrer aos recursos do Programa Municipal de Incentivo ao Esporte os funcionários públicos municipais ativos, os membros da Comissão de Avaliação, seus parentes, consanguíneos ou afins, até segundo grau, e cônjuges.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3°. (...) (...)\nVII - financiamento de despesas relacionadas a competições esportivas de atletas praticantes do desporto, nas condições estabelecidas por esta lei. (NR)\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. (...)\nI - apresentação de projeto à Fundarte, explicitando objetivos, recursos financeiros e humanos envolvidos, para o fim de fixação do valor do incentivo e fiscalização posterior;\nII - os projetos serão encaminhados, pela Fundarte, à Comissão de Avaliação responsável pela seleção dos projetos a serem financiados.\n"
+      },
+      "art-0004-a": {
+       "label": "Art. 4º-A",
+       "kind": "article",
+       "text": "Art. 4º-A. O Programa Bolsa-Atleta se destina a custear treinamentos, equipamentos, viagens e despesas relacionadas a competições esportivas de atletas praticantes do desporto e com rendimento reconhecido em modalidades esportivas olímpicas e paraolímpicas, bem como naquelas modalidades vinculadas ao Comitê Olímpico Brasileiro - COB e ao Comitê Paraolímpico Brasileiro - CPB.\nParágrafo único. São elegíveis ao recebimento da Bolsa Atleta:\nI - os residentes em Muriaé, há no mínimo 2 (dois) anos;\nII - os não residentes em Muriaé, conforme se dispuser em regulamento, que:\na. comprovem possuir vínculo com agremiações desportivas sediadas em Muriaé, há no mínimo 2 (dois) anos, com participação efetiva, na qualidade de atleta da respectiva entidade em competições oficiais promovidas em outros municípios e/ estados da federação; ou b. seja natural de Muriaé e que comprove sua identificação e qualificação para fins de competições desportivas, de âmbito nacional ou internacional, como atleta muriaeense.\n"
+      },
+      "art-0004-b": {
+       "label": "Art.4º-B",
+       "kind": "article",
+       "text": "Art.4º-B. A Bolsa-Atleta garantirá ao atleta beneficiado valores mensais correspondentes a:\nI - 70% (setenta por cento) do salário mínimo para atleta classificado no ranking nacional até a 5ª (quinta) posição na modalidade que pratica, individual ou coletiva;\nII - 40% (quarenta por cento) do salário mínimo para o atleta classificado no ranking estadual até a 3ª posição na modalidade que pratica;\nIII - 40% (quarenta por cento) do salário mínimo para atleta integrante de Seleções Mineiras de Desportos Coletivos.\nIV - 70% (setenta por cento) do salário mínimo para atleta classificado no ranking internacional até a 5ª (quinta) posição na modalidade que pratica, individual ou coletiva;\nV - 40% (quarenta por cento) do salário mínimo para atleta paraolímpico, classificado no ranking estadual até a 5ª (quinta) posição na modalidade que pratica, individual ou coletiva;\nVI - 40% (quarenta por cento) do salário mínimo para atleta da terceira idade, classificado no ranking estadual até a 5ª (quinta) posição na modalidade que pratica, individual ou coletiva.\n"
+      },
+      "art-0004-c": {
+       "label": "Art.4º-C",
+       "kind": "article",
+       "text": "Art.4º-C. Para pleitear a concessão da Bolsa-Atleta, o atleta deverá protocolar Pedido de Concessão, dentro dos períodos estabelecidos pela Fundarte, e preencher, cumulativamente, os seguintes requisitos:\nI - possuir idade mínima de 14 (quatorze) anos, completados até 31 de dezembro do ano em curso;\nII - estar vinculado a alguma entidade devidamente regularizada junto ao Município de Muriaé e/ou ao órgão estadual ou federal de sua categoria;\nIII - comprovar residência no Município de Muriaé ou o cumprimento das exigências do inciso II, do parágrafo único, do art. 4º-A desta Lei;\nIV - comprovar que se encontra em plena atividade esportiva, mediante declaração e apresentação de documentos das atividades exercidas;\nV - não estar recebendo de pessoas jurídicas, públicas ou privadas, e de maneira contínua, valor pecuniário a título de patrocínio para o exercício de sua atividade desportiva, em valor superior ao da Bolsa-Atleta, nem possuir renda individual superior a 3 (três) salários mínimos;\nVI - não receber salário de entidade de prática desportiva;\nVII - apresentar planejamento esportivo anual, com plano de treinamento, objetivos, metas e calendário das participações previstas para o ano de recebimento do benefício, conforme critérios e modelos estabelecidos pela Entidade;\nVIII - ter participado de competição esportiva em âmbito nacional e/ou estadual no ano imediatamente anterior àquele em que tiver sido pleiteada a concessão da Bolsa-Atleta;\nIX - estar regularmente matriculado em instituição de ensino público ou privado ou apresentar conclusão do ensino médio ou superior, com exceção dos atletas descritos nos incisos V e VI do art. 4º-B, devendo estes serem alfabetizados, com a devida comprovação pela Comissão de Avaliação do Programa Bolsa-Atleta;\nX - portar o uniforme correspondente e alusivo ao projeto nos treinamentos e competições;\nXI - comparecer aos treinamentos nos horários determinados e de acordo com o calendário de competição, salvo para os atletas não residentes em Muriaé, que poderão comprovar as atividades de treinamento conforme exigências da Entidade;\nXII - colaborar quando for solicitado e dentro de sua capacidade com os eventos esportivos da Entidade;\nXIII - não estar cumprindo qualquer tipo de punição imposta por Tribunais de Justiça Desportiva de Entidade Regional ou Nacional de Administração do Desporto (Federação ou Confederação) da respectiva modalidade;\nXIV - no caso dos atletas proponentes que não tenham capacidade de exercer pessoalmente os atos da vida civil, contar com a anuência de seus pais ou representantes legais.\n§ 1º O atleta que conquistar bolsa do Governo Federal deverá optar por este benefício, cessando imediatamente a bolsa de nível municipal.\n§ 2º O atleta inscrito no Programa Bolsa-Atleta deverá participar obrigatoriamente de todas as competições oficiais indicadas pela entidade a que está vinculada sua prática esportiva e pela Fundarte, a não ser por motivo de caso fortuito ou força maior, comprovadamente.\n"
+      },
+      "art-0004-d": {
+       "label": "Art.4º-D",
+       "kind": "article",
+       "text": "Art.4º-D.Caso não haja recursos orçamentários suficientes para atender todos os pedidos de concessão de Bolsa-Atleta, serão considerados os seguintes critérios, por ordem:\nI - atleta com melhor ranking internacional;\nII - atleta com melhor ranking nacional;\nIII - atleta com melhor ranking estadual;\nIV - atleta convocado para a Seleção Brasileira nos esportes coletivos no ano anterior ao período de concessão;\nIV - atleta convocado para a Seleção Brasileira nos esportes coletivos e individuais no ano anterior ao período de concessão;\nV - atleta convocado para Seleção Mineira nos esportes coletivos no ano anterior ao período de concessão.\nV - atleta convocado para Seleção Mineira nos esportes coletivos e individuais no ano anterior ao período de concessão.\n"
+      },
+      "art-0004-e": {
+       "label": "Art.4º-E",
+       "kind": "article",
+       "text": "Art.4º-E. O Poder Executivo editará normas complementares e regulamentos do Programa Bolsa-Atleta, bem como definirá as regras para prestação de contas dos recursos recebidos por seus beneficiários.\n"
+      },
+      "art-0004-f": {
+       "label": "Art.4º-F",
+       "kind": "article",
+       "text": "Art.4º-F. No caso de o evento máximo da modalidade ser disputado em etapas, o resultado considerado para efeito de concessão da Bolsa-Atleta será apurado quando, na última etapa da temporada, o atleta ou a equipe estiver classificado nas posições previstas no art. 4°-B, não sendo considerados os títulos e medalhas obtidos em etapas isoladas, classificatórias ou preliminares.\n"
+      },
+      "art-0004-g": {
+       "label": "Art.4º-G",
+       "kind": "article",
+       "text": "Art.4º-G. Os recursos financeiros da Bolsa-Atleta serão liberados mensalmente mediante depósito em conta bancária do atleta requerente ou de seu representante legal, no caso de atleta com idade inferior a 18 (dezoito) anos.\n§ 1º A Bolsa-Atleta será concedida pelo prazo de 1 (um) ano, configurando 12 (doze) recebimentos mensais.\n§ 2º O atleta que já receber o benefício e conquistar medalhas em competições oficiais das Federações ou Confederações, de caráter estadual e/ou nacional, poderá ser indicado para renovação da sua respectiva bolsa.\n§ 3º Será suspenso o pagamento do benefício ao atleta que:\nI - esteja em cumprimento de punição imposta por tribunais de justiça desportiva ou pela respectiva entidade regional ou nacional de administração do desporto, ressalvado o disposto no § 4º deste artigo; ou\nII - esteja impedido, por prazo superior a 30 (trinta) dias da prática desportiva, até a retomada da atividade.\n§ 4º Será cancelado o benefício concedido ao atleta que:\nI - sofrer punição de banimento imposta por tribunais de justiça desportiva ou pela respectiva entidade regional ou nacional de administração do desporto;\nII - praticar ato que atente contra os princípios da administração pública ou deixe de observar as exigências e os regulamentos do programa impostos pelo Município, apurado mediante procedimento administrativo em que lhe seja garantido o direito ao contraditório e à ampla defesa;\nIII - esteja impedido, por prazo superior a 60 (sessenta) dias, de praticar atividade desportiva ou participar de competições oficiais.\n"
+      },
+      "art-0004-h": {
+       "label": "Art.4º-H",
+       "kind": "article",
+       "text": "Art.4º-H. O atleta poderá solicitar financiamento para custeio de despesas de transporte e/ou apoio.\n§ 1º O atleta deverá apresentar projeto explicativo, detalhando a sua participação na competição almejada, com antecedência mínima de 20 (vinte) dias.\n§ 2º Constitui requisito para a obtenção do financiamento de que trata o caput a existência de histórico de ranking em destaque no esporte em que almeja o incentivo.\n§ 3 º O atleta que obtiver o financiamento deve realizar a prestação de contas no prazo de 10 (dez) dias, sob pena de devolução dos valores recebidos.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º. Salvo previsões específicas relativas à bolsa-atleta, é defeso a concessão dos benefícios de que trata essa Lei Municipal nas seguintes hipóteses:\nI - não comprovação de experiência na área de atuação, através de declaração emitida por federações, associações, clubes ou órgão público;\nII - ao candidato que não comprovar residência no Município de Muriaé há, no mínimo 2 anos;\nIII- efetivar inscrição fora do prazo estabelecido no edital e apresentar documentação necessária incompleta ou ao proponente em débito com a Fazenda Pública Municipal;\nIV- estar participando de outros programas de capitação de recursos do município de Muriaé.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º. Os atletas, equipes, competições e demais projetos beneficiados por esta Lei deverão divulgar o apoio institucional propiciado pela Prefeitura de Muriaé, cedendo os direitos que lhes sejam próprios quanto à sua imagem, voz, nome e/ou apelidos, os quais poderão ser utilizados em anúncios oficiais do Município de Muriaé, na forma do regulamento.\nParágrafo único. O beneficiário deverá utilizar, em seu uniforme de treinamento e/ou competição, o brasão do Município de Muriaé, bem como a logomarca da Fundarte, ou outra que a suceder na gestão do Programa.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º. (...)\nParágrafo único. (...):\na) 02 (dois) membros da Fundarte, ou outra que a suceder;\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º. A Fundarte atuará como órgão gestor do Programa Municipal de Incentivo ao Esporte.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. (...)\n§ 1º Trimestralmente, o responsável pelo projeto financeiro deverá apresentar, junto à Fundarte, relatório de prestação de contas respeitante à aplicação dos recursos que lhe foram repassados, que, após emitir parecer prévio, encaminhará os documentos à Secretaria de Planejamento e Controle, que emitirá parecer conclusivo sobre as contas apresentadas.\"\nArt. 2º Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 29 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.863, de 29 de novembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06849",
+   "short": "Lei 6849/2023",
+   "title": "Lei nº 6.849, de 23 de novembro de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7603",
+   "first_law": "lei-2023-06849",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-24",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7603/lei_no_6.849_de_2023_-_institui_a_semana_de_seguranca_e_saude_nas_escolas.pdf",
+     "sha256": "af3ac3930e47e924da4776417d0601c0b17b0168a6d40fa18c32cd3ac256fb33",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 6.849 /2023 \"Institui a Semana de Segurança e Saúde nas Escolas da Rede Municipal de ensino.\"\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica instituída a \"SEMANA DE SEGURANÇA E SAÚDE\" nas Escolas da Rede Pública Municipal.\nParágrafo Único - A semana aqui referida ocorrerá, anualmente, na primeira semana do mês de outubro, mês que se comemora dia das crianças e dia dos professores.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - A \"SEMANA DA SEGURANÇA E SAÚDE\" nas Escolas visa atender os seguintes objetivos:\nI - educar os cidadãos para o conhecimento e acesso pleno aos seus direitos referentes à Segurança e Saúde, no âmbito doméstico e no ambiente de trabalho;\nII - reduzir o alto índice estatístico de acidentes envolvendo menores, tanto em seu ambiente doméstico e escolar, quanto no trabalho.\nIII - conscientizar os pais e alunos, transmitindo-lhes noções de prevenção contra acidentes e cuidados com a saúde;\nIV - integrar escola e comunidade para que, com a colaboração das Secretarias Municipais de Saúde e Educação, para que possam implementar no âmbito escolar, políticas de prevenção de acidentes domésticos e acidentes do trabalho.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Na \"SEMANA DE SEGURANÇA E SAÚDE\" as escolas municipais desenvolverão atividades de natureza pedagógica, voltadas a segurança e saúde, com participação das instituições governamentais.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - O Poder Executivo poderá celebrar convênios e parcerias com as entidades devidamente inscritas nos Conselhos Municipais de Saúde, Educação, Crianças e Adolescentes, Pessoas com Deficiência e outros que apresentarem em seus estatutos, estarem em conformidade com o público, atividades e objetivos a que se destinam, além de mobilizar e envolver a comunidade escolar.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - Esta Lei entrará em vigor na data de sua publicação MANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 23 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.849, de 23 de novembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06861",
+   "short": "Lei 6861/2023",
+   "title": "Lei nº 6.861, de 21 de novembro de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7558",
+   "first_law": "lei-2023-06861",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-22",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7558/lei_no_6.861_de_2023-_consciencia_negra.pdf",
+     "sha256": "a6cb8eea77c64834d238547db75f819ee9765bc3a41579ab4d38f0b076674ea9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N. 6.861 / 2023 Institui a Semana da Consciência Negra no Município de Muriaé e reconhece 20 de Novembro como o Dia da Consciência Negra.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Fica instituída a \"Semana da Consciência Negra\", no Município de Muriaé, a realizar-se no mês de novembro de cada ano.\nParágrafo Único. A Semana de que trata o caput deste artigo deverá ser realizada na semana em que ocorrer o dia 20 de novembro.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° Fica reconhecido a data de 20 de Novembro como o \"Dia da Consciência Negra\" no Município de Muriaé.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o A programação da \"Semana da Consciência Negra\" será organizada pelo conjunto de entidades representativas do movimento negro, podendo ocorrer em parceira com os órgãos públicos municipais, inserida no contexto das políticas públicas afirmativas de igualdade racial.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As ações desenvolvidas para a efetividade da \"Semana da Consciência Negra\", devem envolver debates, palestras, ações culturais e outras atividades com acesso ao público, visando aprofundar o conhecimento relativo ao estudo da história da formação da comunidade negra no Brasil, bem como o combate à discriminação e o fortalecendo a igualdade racial.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º A \"Semana da Consciência Negra\" e o dia 20 de novembro, comemorativa da comunidade negra, poderão constar no calendário oficial de eventos do Município.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 21 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.861, de 21 de novembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06857",
+   "short": "Lei 6857/2023",
+   "title": "Lei nº 6.857, de 21 de novembro de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7556",
+   "first_law": "lei-2023-06857",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-22",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7556/lei_no_6.857_de_2023-_altera_conselho_da_crianca_e_adolescente_-_cmdca.pdf",
+     "sha256": "d2905d9d507923822572a798c042ad6fc0d651130f507b464b5159001c252de8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.857 / 2023 \"Altera a Lei n.º 3.275/2006 que dispõe sobre sobre a Política Municipal de Atendimento dos Direitos da Criança e do Adolescente.\"\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica alterado o Art. 6º, da Lei Municipal n.º 3.275/2006, que passa a vigorar com a seguinte redação:\n\"Art. 6º - O Conselho Municipal dos Direitos da Criança e do Adolescente, de composição paritária entre os representantes governamentais e não governamentais, é constituído de 14 (quatorze) membros titulares e 14 (quatorze) membros suplentes, sendo:\nI - 7 (sete) representantes do Poder Público;\nII - 7 (sete) representantes de entidades da sociedade civil, cujos objetivos sejam:\na) O atendimento social à criança, ao adolescente, seus respectivos pais ou responsáveis;\nb) A defesa dos direitos da criança e do adolescente;\nc) a defesa da melhoria de condições de vida da população ou atuação em setores sociais estratégicos da economia e do comércio local cuja incidência político-social propicie o fortalecimento, direto ou indireto, do posicionamento do segundo setor na defesa dos direitos da criança e do adolescente.\n§1º. O representante da sociedade civil deverá comprovar sua participação à entidade ou movimento, bem como sua legitimidade juntos aos membros do grupo.\n§2º. Os Conselheiros representantes do Poder Público serão de livre escolha do Chefe do Poder Executivo.\n§3º. Os representantes das entidades da sociedade civil serão escolhidos em assembléia convocada pelo Conselho Municipal dos Direitos da Criança e do Adolescente que estiver terminando seu mandato, com no mínimo 30 (trinta) dias de antecedência, por meio de edital publicado em Diário Oficial e em pelo menos um jornal de grande circulação no Município.\n§4º. Da assembléia referida no parágrafo anterior somente poderão participar as entidades que:\nI - tenham em seu estatuto social, de forma expressa e induvidosa, a defesa dos direitos da criança e do adolescente;\nII - Estejam funcionando, sem interrupção, nos 2 (dois) anos imediatamente anteriores à data marcada para sua realização, devidamente comprovado;\nIII - Tenham sede no Município de Muriaé;\nIV - Estejam inscritas ao Conselho Municipal dos Direitos da Criança e do Adolescente.\n§5º. Serão escolhidos os candidatos que obtiverem 2/3 (dois terços) dos votos das entidades, no primeiro turno, ou maioria simples no segundo escrutínio.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. Esta Lei entra em vigor na data de sua publicação, revogando, expressamente, a Lei Municipal n.º 4.034, de 10 de dezembro 2010.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 21 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.857, de 21 de novembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06856",
+   "short": "Lei 6856/2023",
+   "title": "Lei nº 6.856, de 21 de novembro de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7560",
+   "first_law": "lei-2023-06856",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-27",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7560/lei_no_6.856_de_2023-_da_denominacao_de_abtonio_rogerio_ao_ponto_de_apoio_da_comunidade_santa_lucia.pdf",
+     "sha256": "67458f164af70cd29997c9e5d1ea3e78a5c3ae13df8e3196a1f3080cd5a79b98",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.856 /2023 \"Dá denominação de Dr. Antônio Rogério de Castro a Ponto de Apoio a Saúde da Comunidade Santa Lúcia e dá outras providências.\"\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica oficializado e denominado, por força desta Lei de \"Dr. Antônio Rogério de Castro\" ao Ponto de Apoio a Saúde, localizado na Comunidade Santa Lúcia, pertencente ao Ponto de Apoio a Unidade Básica de Saúde do Distrito de Belisário.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. O Poder Executivo deverá comunicar aos órgãos e concessionárias de serviços públicos, bem como determinar a confecção de placa indicativa, afixando-a no referido local.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 21 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.856, de 21 de novembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06854",
+   "short": "Lei 6854/2023",
+   "title": "Lei nº 6.854, de 17 de novembro de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7555",
+   "first_law": "lei-2023-06854",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-20",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7555/lei_no_6.854_de_2023_-novembro_dourado_-_mes_da_prevencao_do_cancer_infanto-juvenil.pdf",
+     "sha256": "2a43bafc6be98725cb37132af5fc1aa3b0e93b7f9c13ac7344f02da2b82a4dec",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 6.854 /2023 \"Inclui no calendário de eventos da cidade de Muriaé, o mês Novembro Dourado\".\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica Incluído no calendário oficial de eventos no Município de Muriaé, o mês \"Novembro Dourado - mês da Prevenção do Câncer Infanto-Juvenil.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 17 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.854, de 17 de novembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06853",
+   "short": "Lei 6853/2023",
+   "title": "Lei nº 6.853, de 17 de novembro de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7554",
+   "first_law": "lei-2023-06853",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-20",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7554/lei_no_6.853_de_2023_-estatuto_da_mulher_parlamentar_e_ocupante_de_cargo_publico.pdf",
+     "sha256": "901cf9087d4679506fdee70d65b613f2199ded60fb6a5f4e0edf1f10f9b9e514",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 6.853 /2023 \"Dispõe sobre o estatuto da mulher parlamentar e ocupante de cargo público no Município de Muriaé e dá outras providências\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° - Fica instituído o Estatuto da Mulher Parlamentar e Ocupante de Cargo Público no âmbito do Município de Muriaé, que dispõe sobre mecanismos de prevenção, conscientização e responsabilização contra a violência política contra mulheres.\nParágrafo único. São destinatárias deste Estatuto as mulheres candidatas, parlamentares ou ocupantes de cargo público, investidas por meio de eleição, nomeação ou designação, em exercício no Município do Muriaé.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Para os fins deste Estatuto, considera-se violência política contra a mulher toda ação, conduta ou omissão praticada com a finalidade de impedir, obstaculizar ou restringir os seus direitos políticos.\nParágrafo único. Constituem igualmente atos de violência política contra a mulher qualquer distinção, exclusão ou restrição no reconhecimento, gozo ou exercício de seus direitos e de suas liberdades políticas fundamentais, em virtude do sexo.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° - São objetivos deste Estatuto:\nI - eliminar atos, comportamentos e manifestações de violência política, perseguição e/ou qualquer prática de assédio que, direta ou indiretamente, afetam mulheres no exercício de atividade parlamentar e de funções públicas;\nII - assegurar integralmente o exercício dos direitos políticos das mulheres filiadas a partidos políticos, candidatas, eleitas ou nomeadas a cargos públicos;\nIII - orientar o desenvolvimento e implementação de políticas e estratégias públicas, fundando-as na intersetorialidade, para a erradicação de todas as formas de assédio e violência política contra as mulheres;\nIV - promover o aumento da representatividade feminina em espaços políticos e cargos públicos, estimulando uma maior participação de mulheres nas esferas de poder e de decisão âmbito do Município, através da formulação contínua de políticas públicas e ações afirmativas; e\nV - estabelecer mecanismos que ampliem a gestão de informação e produção de dados e conhecimento sobre participação política da mulher.\nVI - fortalecimento dos instrumentos democráticos participativos, representativos e comunitários, através dos próprios mecanismos da sociedade civil organizada para alcançar os objetivos deste Estatuto.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Este Estatuto rege-se pelos seguintes princípios:\nI - garantia às mulheres do pleno exercício dos seus direitos políticos, de modo a proporcionar condições, oportunidades e recursos que contribuam para a sua plena participação como agentes políticos no âmbito do Município;\nII - valorização da representatividade feminina e busca constante pela paridade entre homens e mulheres em todos os órgãos e instituições públicas municipais;\nIII - repúdio e prevenção à qualquer forma de discriminação, entendida como distinção, exclusão, desvalorização, recusa ou restrição que tenha a finalidade ou resultado de anular ou prejudicar o reconhecimento, gozo e exercício dos direitos políticos de mulheres; e\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - A consecução da participação política da mulher abrange as seguintes medidas:\nI - a inclusão da mulher nos espaços públicos e comunitários a partir da sua concepção como pessoa ativa, livre, responsável e digna de ocupar uma posição central nos processos políticos e sociais;\nII - o envolvimento ativo das mulheres em ações de políticas públicas que tenham por objetivo a valorização da mulher;\nIII - a participação individual e coletiva da mulher em ações que contemplem a defesa dos seus direitos ou de temas afetos; e\nIV - a efetiva inclusão de mulheres nos espaços públicos de decisão com direito a voz e voto.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - Além daqueles previstos na Lei Federal nº 14.192, de 4 de agosto de 2021, serão considerados atos de violência política contra mulheres candidatas, eleitas ou ocupantes de cargo público no âmbito do Município Muriaé, aqueles que:\nI - imponham por estereótipos a realização de atividades e tarefas não relacionadas com as funções e competências do cargo que ocupam ou pretendem ocupar;\nII - atribuam responsabilidades que tenham como resultado a limitação do exercício da função pública ou parlamentar da mulher;\nIII - impeçam, por qualquer meio, que as mulheres eleitas, titulares ou suplentes, durante sessões plenárias ordinárias ou extraordinárias, ou qualquer outra atividade que envolva a tomada de decisões, exerçam o direito de falar e votar em igualdade de condições com os homens;\nIV - restrinjam indevidamente o uso da palavra em sessões ou reuniões de comissões, solenidades e outras instâncias inerentes ao exercício de cargo público;\nV - depreciem a condição de mulher ou estimulem sua discriminação em razão do sexo feminino, ou em relação à sua cor, raça, etnia, ou religião;\nVI - discriminem a mulher mãe, gestante, puérpera ou lactante, impedindo ou negando o exercício de suas funções públicas e o gozo dos seus direitos políticos;\nVII- divulguem ou revelem informações pessoais e privadas de mulheres, com o objetivo de ofender a sua dignidade ou, contra a sua vontade, obter a renúncia ou licença de cargo exercido ou postulado; e\nVIII - pressionem ou induzam as mulheres eleitas, designadas ou nomeadas a renunciarem ao cargo exercido.\nParágrafo único. Caberá aos órgãos públicos competentes municipais, com absoluta prioridade, a fiscalização das práticas previstas neste artigo e a aplicação das sanções cabíveis, na forma da legislação aplicável.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7°",
+       "kind": "article",
+       "text": "Art. 7° - Será objeto de investigação dos órgãos competentes e jurisdicionais qualquer ato realizado por mulheres candidatas, eleitas, nomeadas ou designadas para o exercício de função pública quando houver indícios de que foi praticado mediante ameaça ou prática de violência política.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8°",
+       "kind": "article",
+       "text": "Art. 8° - Poderão ser criados mecanismos de implementação, monitoramento e avaliação das políticas, estratégias e meios de prevenção contra violência política contra as mulheres, através de parcerias e convênio com órgãos públicos, centros de pesquisa, universidades e outras instituições privadas.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º - Poderão os entes públicos governamentais e não governamentais, no âmbito do Município de Muriaé, realizar ações internas de informação e conscientização sobre as normas previstas neste Estatuto.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10- O Poder Público Municipal poderá criar grupos de trabalho, que busquem instituir, dar efetividade e fiscalizar o presente Estatuto, através da promoção de discussões, palestras e debates que envolvam a participação feminina na esfera política, fornecendo subsídios para o desenvolvimento de ações práticas, programas e projetos.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11- Os dispositivos deste Estatuto devem ser observados e nortear todas as instâncias da esfera política e dos entes públicos em âmbito municipal, tendo como foco a proteção das mulheres candidatas, parlamentares e ocupantes de cargos públicos.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12- O Poder Público Municipal poderá destinar recursos financeiros para o fomento e execução das normas previstas neste Estatuto.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13- O Poder Executivo regulamentará esta Lei.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14- Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 17 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.853, de 17 de novembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06851",
+   "short": "Lei 6851/2023",
+   "title": "Lei nº 6.851, de 17 de novembro de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7553",
+   "first_law": "lei-2023-06851",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-20",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7553/lei_no_6.851_de_2023_-_institui_a_semana_da_pessoa_com_visao_monocular.pdf",
+     "sha256": "d97410162f0ca68b5889f070d8be0bc057f36b825081e3602ec17815b7d1eae6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 6.851 /2023 \"Institui a Semana da Pessoa com Visão Monocular.\"\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° - Fica instituído a Semana da Pessoa com Visão Monocular, a ser celebrado, anualmente, na primeira semana que antecede o dia 5 de maio, que o Dia Nacional da Pessoa com Visão Monocular.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Na \"SEMANA DA PESSOA COM VISÃO MONOCULAR\" as escolas municipais poderão desenvolver atividades de natureza pedagógica, cultural, educativa de conscientização das necessidades e direitos das PESSOAS COM VISÃO MONOCULAR com a participação das instituições públicas e privada e afins, entidades da sociedade civil organizada.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° - O Poder Executivo poderá celebrar convênios e parcerias com as entidades devidamente inscritas nos Conselhos Municipais das Pessoas com Deficiência e outros que apresentarem em seus estatutos, estarem em conformidade com o público, atividades e objetivos a que se destinam este projeto de lei, além de mobilizar e envolver a comunidade como um todo com atividades supracitadas em todo município de Muriaé.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° - Esta Lei entrará em vigor na data de sua publicação MANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 17 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.851, de 17 de novembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06845",
+   "short": "Lei 6845/2023",
+   "title": "Lei nº 6.845, de 17 de novembro de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7552",
+   "first_law": "lei-2023-06845",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-20",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7552/lei_no_6.845_de_2023_-_torna_de_utilidade_publica_a_associarte.pdf",
+     "sha256": "23adefecde8ebbac9de6d46517d84f0b39b00cd0c6fbbdf9c308d2690de2f9c7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº. 6.845 / 2023 \"Declara de utilidade pública a Associação dos Artistas e Produtores de Muriaé ASSOCIARTE\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o - Fica declarada de utilidade pública a Associação dos Artistas e Produtores de Muriaé, pessoa jurídica de direito privado, sem fins lucrativos, inscrita no Cadastro Nacional de Pessoa Jurídica sob o nº 11.083.554/0001-16.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 17 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.845, de 17 de novembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06844",
+   "short": "Lei 6844/2023",
+   "title": "Lei nº 6.844, de 17 de novembro de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7551",
+   "first_law": "lei-2023-06844",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-20",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7551/lei_no_6.844_de_2023_-_altera_a_velocidade_maxima_de_60km_nas_vias_parklet..pdf",
+     "sha256": "455bd22b49dc93d27b17eee85fbf2f87d98f7f368075b8f5fbe102631167e19a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.844 /2023 \"Altera a redação do inciso I do art.\n3º da Lei Municipal 6.795/2023\" O Prefeito Municipal de Muriaé;\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º- O inciso I do art. 3º da Lei Municipal 6.795/2023 passa a vigorar com a seguinte redação:\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3°. (...)\nI - Vias com baixa circulação de veículos e velocidade máxima de 60 km/h;\n(...)\nArt. 2º- Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 17 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.844, de 17 de novembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06842",
+   "short": "Lei 6842/2023",
+   "title": "Lei nº 6.842, de 16 de novembro de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7559",
+   "first_law": "lei-2023-06842",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-16",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7559/lei_no_6.842_de_2023_-_cuidados_com_o_coracao_e_prevencao_as_doencas_cardiacas.pdf",
+     "sha256": "0661862d98a5f08334ba0a61e99415f456d8292cce4f2521970b2f6e8e2ae3ad",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.842 /2023 \"Institui a Semana Municipal de Cuidados com o Coração e Prevenção às Doenças Cardíacas na cidade de Muriaé e dá outras providências\" O Prefeito Municipal de Muriaé;\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Cria a Semana Municipal de Cuidados com o Coração e Prevenção às Doenças Cardíacas na cidade de Muriaé PARÁGRAFO ÚNICO. A data será comemorada na última semana do mês de setembro de cada ano, concomitante à data do Dia Mundial do Coração, 29 de setembro.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O Poder Executivo, por meio da Secretaria Municipal de Saúde, fará campanhas educativas sobre a importância dos cuidados preventivos à saúde do coração.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° - Profissionais com conhecimentos específicos em áreas relativas à questão, poderão ser convidados a participar da definição dos procedimentos informativos, educativos e organizativos relativos à Semana, podendo ser celebradas parcerias com universidades e/ou entidades da sociedade civil, para organização de debates e palestras sobre as doenças cardiovasculares e o aprimoramento do atendimento em situações de emergência.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° - As despesas decorrentes desta Lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 16 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.842, de 16 de novembro de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06848",
+   "short": "Lei 6848/2023",
+   "title": "Lei nº 6.848, de 14 de novembro de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7550",
+   "first_law": "lei-2023-06848",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-16",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7550/lei_no_6.848_de_2023_-_ldo_convenio_cau_-_r_20.86000.pdf",
+     "sha256": "6abd33e9591e901ae37b8fe094d2731569b5bd27db5174ae8182470b2bbe67cb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.848 /2023 \"Acrescenta dispositivo à Lei Municipal nº 6.404 de 15 de Julho de 2022\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - O Anexo III da Lei nº 6.404/2022, fica acrescido da seguinte alteração FUNDARTE Projeto Atividade: 1.252 - PROJETO MURIAÉ NA MEMÓRIA\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todas as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam tão inteiramente como nela se contém.\nMuriaé, 14 de setembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.848, de 14 de novembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06847",
+   "short": "Lei 6847/2023",
+   "title": "Lei nº 6.847, de 14 de novembro de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7549",
+   "first_law": "lei-2023-06847",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-16",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7549/lei_no_6.847_de_2023_-_abertura_de_credito_especial_excesso_anulacao_-_r20.86000_-__convenio_cau.pdf",
+     "sha256": "950f1af685554936b360766c9a7512f70db9ade7f3a8dc9362fe8a24ed0fd82a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.847 /2023 \"Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Especial na Lei Orçamentária nº 6.546, de 21 de dezembro de 2022\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal autorizado a proceder, por ato próprio, a abertura de Crédito Adicional Especial, conforme art. 41, inciso II, da Lei nº 4.320/64, na importância de R$20.860,00 (Vinte mil, oitocentos e sessenta reais), conforme especificação abaixo.\n04 - Fundarte 01 - Fundarte 01 - FUMPAC - FUNDO MUNICIPAL DO PATRIMÔNIO CULTURAL 13.391.0012.1.252 - Projeto Muriaé na Memória 33.90.35.00 - Serviços de Consultoria 1.700.99 - Outras Transferências de Convênios ou Instrumentos Congêneres da União R$ 300,00 33.90.36.00 - Outros Serv. de Terceiros - Pessoa Física 1.700.99 - Outras Transferências de Convênios ou Instrumentos Congêneres da União R$ 3.000,00 33.90.39.00 - Outros Serv. de Terceiros - Pessoa Jurídica 1.500.99 - Recursos não Vinculados de Impostos R$ 860,00 33.90.39.00 - Outros Serv. de Terceiros - Pessoa Jurídica 1.700.99 - Outras Transferências de Convênios ou Instrumentos Congêneres da União R$ 15.700,00 33.90.47.00 - Obrigações Contributivas 1.700.99 - Outras Transferências de Convênios ou Instrumentos Congêneres da União R$ 1.000,00 __________________________________________________________________ TOTAL R$ 20.860,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Para o atendimento do crédito transcrito no artigo anterior deste ato, utilizar-se-á como recurso o proveniente de Excesso de Arrecadação, no valor de R$ 20.000,00 (vinte mil reais), apurado na Receita (1.7.1.9.99.0.1 - Outras Transferências de Recursos da União e de suas Entidades - Principal), conforme art. 43, § 1º, inciso II.\nParágrafo Único - Fica igualmente a Chefia do Poder Executivo Municipal, conforme art. 43, § 1º, inciso III, da Lei 4.320/64, autorizada a utilizar como recursos aqueles provenientes de anulação, parcial ou total, das seguintes dotações orçamentárias:\n04 - Fundarte 01 - Fundarte 01 - FUMPAC - FUNDO MUNICIPAL DO PATRIMÔNIO CULTURAL 13.391.0012.2.642 - Manutenção dos Bens Tombados, Registrados e Inventariados de Propriedade do Município 33.90.30.00 - Material de Consumo 1.500.99 - Recursos não Vinculados de Impostos R$ 860,00 __________________________________________________________________ TOTAL R$ 860,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Os créditos das dotações constantes desta lei poderão ser anulados ou suplementados, caso necessário, no decorrer do exercício financeiro de 2023.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todas as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam tão inteiramente como nela se contém.\nMuriaé, 14 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.847, de 14 de novembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06846",
+   "short": "Lei 6846/2023",
+   "title": "Lei nº 6.846, de 14 de novembro de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7548",
+   "first_law": "lei-2023-06846",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-16",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7548/lei_no_6.846_de_2023_-_ppa_convenio__cau_-_r20.86000.pdf",
+     "sha256": "f1c7835cab3de52de821034cf431328e98c08bfb1d324a064c71395d6e999b61",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.846 /2023 \"Acrescenta ação às Metas Físicas da Lei nº 6.290 de 09 de dezembro de 2021, Plano Plurianual do Município de Muriaé\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal, autorizado a acrescentar às Metas Físicas da Lei 6.290 os seguintes projetos:\nPROGRAMA: 0012 - PRESERVAÇÃO DO PATRIMÔNIO HISTÓRICO E CULTURAL DO MUNICÍPIO\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todas as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam tão inteiramente como nela se contém.\nMuriaé, 14 de novembro de 2023\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.846, de 14 de novembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06843",
+   "short": "Lei 6843/2023",
+   "title": "Lei nº 6.843, de 7 de novembro de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7546",
+   "first_law": "lei-2023-06843",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-08",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7546/lei_no_6.843_de_2023_-_denominacao_das_ubs_-_substitutivo_p.l._318.pdf",
+     "sha256": "d74179f7681239468ece6cebcd6b5cac0960590d608761054f005f5c642dd605",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.843 /2023 \"Dá denominação às Unidades Básicas de Saúde que especifica e dá outras providências.\"\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica oficializado e denominado, por força desta Lei de Unidade Básica de Saúde Nildéia José Rangel Viana à Unidade Básica de Saúde do Bairro João XXIII.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. Fica oficializado e denominado, por força desta Lei de Unidade Básica de Saúde Renato Roriz à Unidade Básica de Saúde do Distrito de Vermelho II.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Fica oficializado e denominado, por força desta Lei de Unidade Básica de Saúde Ormeu Luz de Souza à Unidade Básica de Saúde do Bairro Dornelas II.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. O Poder Executivo deverá comunicar aos órgãos e concessionárias de serviços públicos, bem como determinar a confecção de placa indicativa, afixando-a no referido local.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 07 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.843, de 7 de novembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06840",
+   "short": "Lei 6840/2023",
+   "title": "Lei nº 6.840, de 26 de outubro de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7543",
+   "first_law": "lei-2023-06840",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-10-30",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7543/lei_no__6.840_de_2023_-_cria_o_trofeu_aluno_nota_10.pdf",
+     "sha256": "c55340c6de0b8b403385a81ac97abc5ff09616c4971ef2882e69550943d6080f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 6840 /2023 \"Cria o troféu aluno nota 10 no âmbito da Câmara Municipal de Muriaé - MG e dá outras providências\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica criado, no âmbito da Câmara Municipal de Muriaé - MG, o Troféu Aluno Nota 10, com o objetivo de reconhecer e incentivar a qualidade do ensino municipal e de estimular nos alunos a busca pela excelência nos estudos.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. Será homenageado, ao final do ano letivo, 01 (um) aluno de cada turma de 5º e 9º ano do Ensino Fundamental e do 3° ano do Ensino Médio de todas as instituições de ensino do Município, públicas e privadas, que obtiverem a melhor avaliação no ano da premiação.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Para que o aluno seja premiado com o Troféu Aluno Nota 10, a avaliação deverá ocorrer na sua Escola, obedecendo os seguintes critérios:\nI - Rendimento escolar: maior número de pontuação máxima em suas médias;\nII - Frequência;\nIII - Disciplina;\nIV - Participação ativa nas atividades sociais, culturais e esportivas promovidas na Escola;\nV - Não ter sido reprovado no ano letivo anterior.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. Cada escola indicará à Câmara Municipal de Muriaé - MG, na primeira semana do mês de dezembro, os nomes dos alunos avaliados a serem premiados, bem como o nome de seus pais e o endereço para correspondência.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º. O reconhecimento do Aluno Nota 10 será por meio da entrega de Troféu, em Sessão Solene da Câmara Municipal, previamente agendada e comunicada aos alunos e seus pais, professores e diretores das escolas.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º. A Câmara Municipal de Muriaé - MG, buscando incentivar os Alunos Nota 10, poderá firmar parcerias para angariar prêmios que serão entregues ou sorteados entre eles.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º. A Câmara Municipal de Muriaé - MG dará visibilidade aos alunos que receberem o Troféu Aluno Nota 10, que poderá ser por meio de divulgação dos vencedores em outdoors e mídias locais, além dos veículos de comunicação utilizados pela Câmara Municipal.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º. As despesas decorrentes desta Lei correrão à conta das dotações orçamentárias próprias.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 26 de outubro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.840, de 26 de outubro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06839",
+   "short": "Lei 6839/2023",
+   "title": "Lei nº 6.839, de 26 de outubro de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7542",
+   "first_law": "lei-2023-06839",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-10-30",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7542/lei_no_6.839_de_2023_-_declara_de_utilidade_publica_o_instituto_kelly_valentim.pdf",
+     "sha256": "e7c03c5a5204a503c0c2933f8f39193ca1fb4fa21f170ac8701d53571b46d2d0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 6839 /2023 \"Declara de Utilidade Pública o Instituto Kelly Valentim\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica declarado de Utilidade Pública o Instituto Kelly Valentim, pessoa jurídica de direito privado, sem fins lucrativos, inscrita no Cadastro Nacional da Pessoa Jurídica sob o nº 48.174.423/0001-54.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. Esta lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 26 de outubro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.839, de 26 de outubro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06837",
+   "short": "Lei 6837/2023",
+   "title": "Lei nº 6.837, de 26 de outubro de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7541",
+   "first_law": "lei-2023-06837",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-10-30",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7541/lei_no_6.837_de_2023_-_da_denominacao_de_artur_alves_vieira_a_estrada_principal_da_comunidade_de_sao_joao_do_gloria.pdf",
+     "sha256": "604c369c6f09221e7ac331be43704ab0ac24e00d8da683edf56342ce9ddd9a63",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 6837/2023 \"Dá denominação de ARTUR ALVES VIEIRA a estrada principal da Comunidade de São João do Glória, zona rural de Muriaé, e dá outras providências\".\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica oficializada e denominada, por força desta lei, de \"ARTUR ALVES VIEIRA\" a estrada principal da Comunidade de São João do Glória, zona rural desta urbe (com início no trecho concretado a partir da Penitenciária Dr.\nManoel Martins Lisboa Jr., finalizando na Fazenda Boa Vista, divisa com o município de Eugenópolis).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O Poder Executivo deverá comunicar aos órgãos e concessionárias de serviços públicos, bem como determinar a confecção de placa indicativa, afixando-a no referido local.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na ·data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 26 de outubro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.837, de 26 de outubro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06835",
+   "short": "Lei 6835/2023",
+   "title": "Lei nº 6.835, de 26 de outubro de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7539",
+   "first_law": "lei-2023-06835",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-10-26",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7539/lei_no_6.835_de_2023_-_cria_o_selo_empresa_parceira_da_mulher.pdf",
+     "sha256": "afe233f5819a33bbcd102c63719bfe550f75984f6ed708c26a2f3780a38dfb98",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 6835/2023 \"Cria o Selo Empresa Parceira da Mulher\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica criado o Selo Empresa Parceira da Mulher, a ser concedido às empresas localizadas no Município que contribuam com ações e projetos relacionados à promoção e à garantia dos direitos da mulher e que cumpram regularmente suas obrigações fiscais e responsabilidades sociais.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. Para a obtenção do Selo Empresa Parceira da Mulher, caberá à empresa interessada:\nI- Desenvolver programas de incentivo, auxílio, apoio e capacitação profissional voltados à mulher;\nII- Apresentar carta de compromisso em que conste o planejamento de ações, projetos, programas, convênios ou parcerias com órgãos ou empresas públicas ou privadas, entidades filantrópicas e associações que visem à qualificação profissional, à inclusão, ao bem-estar e ao desenvolvimento da mulher no mercado de trabalho;\nIII- divulgar políticas públicas ou campanhas adotadas no âmbito do Município em defesa dos direitos da mulher;\nIV- Promover ações informativas e afirmativas sobre temas voltados à saúde da mulher, à qualidade de vida, ao empreendedorismo e ao mercado de trabalho;\nV- Incentivar o pré-natal de funcionárias gestantes;\nVI- Manter local e condições adequadas para amamentação ou coleta de leite materno pelas lactantes;\nVII- promover campanhas, projetos ou programas de promoção da saúde da mulher.\nParágrafo único - A forma e os critérios de concessão do Selo Empresa Parceira da Mulher e os casos de sua revogação serão estabelecidos pelo Poder Executivo, na forma de regulamento.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. O Selo Empresa Parceira da Mulher terá validade de dois anos, podendo ser renovado por igual período, desde que atendidos, no ato da renovação, os requisitos previstos nesta lei.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. A empresa detentora do Selo Empresa Parceira da Mulher poderá utilizá-lo em suas peças publicitárias.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º. Esta lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 26 de outubro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.835, de 26 de outubro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06834",
+   "short": "Lei 6834/2023",
+   "title": "Lei nº 6.834, de 26 de outubro de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7538",
+   "first_law": "lei-2023-06834",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-10-30",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7538/lei_no_6.834_de_2023_-_da_denominacao_de_rua_marina_caloy_silva.pdf",
+     "sha256": "13235b8c0018daf691a218730c5a9a0cc58558583b796e836a3cdd8155ba2387",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 6834 /2023 \"Dá denominação de Rua Marina Caloy Silva a logradouro público\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica denominado e oficializado, por força desta Lei, de Rua Marina Caloy Silva, o logradouro público identificado como Rua 01, no Bairro Interlagos, nesta cidade de Muriaé.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O Poder Executivo fará a devida comunicação aos órgãos e concessionárias de serviços públicos, bem como mandará confeccionar e afixar as placas indicativas no referido local.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data da sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 26 de outubro de 2023\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.834, de 26 de outubro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06833",
+   "short": "Lei 6833/2023",
+   "title": "Lei nº 6.833, de 26 de outubro de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7537",
+   "first_law": "lei-2023-06833",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-10-30",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7537/lei_no_6.833_de_2023_-_da_denominacao_de_estrada_calipes_trotta.pdf",
+     "sha256": "6721951f1b0ee824b773e937ca3b03f474154af51d01eb22c5dad743c4ffd5aa",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 6833/2023 \"Dá denominação de Estrada Calipes Trotta\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica denominado e oficializado de Estrada Calipes Trotta, o logradouro público que liga o Distrito de São Fernando à Boa Família, nesta cidade de Muriaé.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O Poder Executivo fará a devida comunicação aos órgãos e concessionárias de serviços públicos, bem como mandará confeccionar e afixar as placas indicativas no referido local.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° - Esta Lei entra em vigor na data da sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 26 de outubro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.833, de 26 de outubro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06841",
+   "short": "Lei 6841/2023",
+   "title": "Lei nº 6.841, de 24 de outubro de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7535",
+   "first_law": "lei-2023-06841",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-10-25",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7535/lei_no._6.841_de_2023_-_convenio_-_muriae_x_pro-moradia.pdf",
+     "sha256": "d73d4bf09faaa85e1d76441d3c909c625a271846dd7879197d934453912d8f03",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº. 6.841 /2023 Autoriza o Município de Muriaé a firmar Convênio com o Obras Sociais Pró-Moradia.\"\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica o Chefe do Poder Executivo Municipal, através da Secretaria Municipal de Desenvolvimento Social, autorizado a firmar convênio com o OBRAS SOCIAIS PRÓ-MORADIA, associação privada, inscrita no CNPJ sob o n. 26.117.713/0001-23, com sede à Rua Jericó, n.º 100, Marambaia, Muriaé/MG, CEP: 36.889-240, para transferência de recursos financeiros no valor de R$300.000,00 (trezentos mil reais) para continuidade do programa social de moradias para famílias em vulnerabilidade social.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. As despesas decorrentes da implementação deste convênio correrão por conta de dotação orçamentária consignada no orçamento vigente.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 24 de outubro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.841, de 24 de outubro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06838",
+   "short": "Lei 6838/2023",
+   "title": "Lei nº 6.838, de 24 de outubro de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7534",
+   "first_law": "lei-2023-06838",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-10-25",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7534/lei_no_6.838_de_2023_-da_denominacao_ao_complexo_esportivo_paulo_goulart.pdf",
+     "sha256": "28b6b065606375ca23ef63cc94c74edfa7afda18d2126d002d30974b4cbaa58a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.838 /2023 \"Dá denominação de Paulo Anchieta Goulart Filho ao Complexo Esportivo localizado no Bairro Joanópolis e dá outras providências.\"\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica oficializado e denominado, por força desta Lei de Complexo Esportivo Paulo Anchieta Goulart Filho o complexo esportivo localizado no Bairro Joanópolis.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. O Poder Executivo deverá comunicar aos órgãos e concessionárias de serviços públicos, bem como determinar a confecção de placa indicativa, afixando-a no referido local.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 24 de outubro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.838, de 24 de outubro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06832",
+   "short": "Lei 6832/2023",
+   "title": "Lei nº 6.832, de 24 de outubro de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7533",
+   "first_law": "lei-2023-06832",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-10-25",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7533/lei_no_6.832_de_2023_-_da_denominacao_ao_mercado_municipal_-_jorge_feres.pdf",
+     "sha256": "0a7df4972612505b53ff76ef249672f2f87a89950ac58641eeea404116b9f86c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.832 /2023 \"Dá denominação de Jorge Féres ao Mercado Municipal de Muriaé e dá outras providências.\"\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica oficializado e denominado, por força desta Lei de Mercado Municipal Jorge Féres ao Mercado Municipal localizado no Município de Muriaé.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. O Poder Executivo deverá comunicar aos órgãos e concessionárias de serviços públicos, bem como determinar a confecção de placa indicativa, afixando-a no referido local.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 24 de outubro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.832, de 24 de outubro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06830",
+   "short": "Lei 6830/2023",
+   "title": "Lei nº 6.830, de 24 de outubro de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7531",
+   "first_law": "lei-2023-06830",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-10-25",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7531/lei_no_6.830_de_2023_-_conselhos_substitutivo.pdf",
+     "sha256": "c319486aa04e6e6d5009415fdecc40e729a231f0967863f572998646810d9a3b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº.6.830 /2023 Altera a redação das Leis que especifica.\nO Prefeito de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica revogada a alínea \"b\", do inciso II, do Art. 3º, da Lei Municipal n.º\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. Ficam alteradas as alíneas \"c\" e \"f\", do inciso II, do Art. 3º, da Lei Municipal n.º 5.532/2017, que passam a vigorar com a seguinte redação:\n\"Art. 3º - omissis:\n(...)\nII - omissis:\n(...)\nc) 2 (dois) representantes da Secretaria Municipal de Desenvolvimento Social;\n(...)\nf) 2 (dois) representantes da Secretaria Municipal de Administração.\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Fica revogado o inciso III, do Art. 7º, da Lei Municipal n.º 5.023/2015.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. Fica alterado o inciso VI, do Art. 7º, da Lei Municipal n.º 5.023/2015, que passa a vigorar com a seguinte redação:\n\"Art. 7º - omissis:\n(...)\nVI - 05 (cinco) representantes da Câmara de Dirigentes Lojistas de Muriaé - CDL\"\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º. Fica revogado o inciso V, do Art. 4º, da Lei Municipal n.º 5.579/2017.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º. Fica alterado o inciso I, do Art. 4º, da Lei Municipal n.º 5.579/2017, que passa a vigorar com a seguinte redação:\n\"Art. 4º - omissis:\n(...)\nVI - 2 (dois) representantes do Departamento Municipal de Trânsito e Transportes\"\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º. Fica revogada a alínea \"i\", do inciso I, do Art. 5º, da Lei Municipal n.º\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º. Fica alterada a alínea \"j\", do inciso I, do Art. 5º, da Lei Municipal n.º 4.247/2012, que passa a vigorar com a seguinte redação:\n\"Art. 5º - omissis:\nI - omissis:\n(…)\nj) - Três representantes de órgãos da administração pública estadual e federal, tais como:\nPolícia Ambiental de Minas Gerais, Emater, IEF, IMA, IBAMA, Superintendência Regional de Ensino e outros que tenham em suas atribuições a proteção ambiental e que possuam representação no município.\"\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º. Fica revogada a alínea \"i\", do inciso I, do Art. 3º, da Lei Municipal n.º\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. Fica revogado o inciso VII, do §1º, do Art. 2º, da Lei Municipal n.º\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. Fica alterado inciso I, do §1º, do Art. 2º, da Lei Municipal n.º 3.983/2010, que passa a vigorar com a seguinte redação:\n\"Art. 2º - omissis:\n§1º - omissis:\n(…)\nI - (04) quatro representantes indicados pela Fundação de Cultura e Artes de Muriaé - Fundarte, sendo o Diretor da Fundarte membro nato e presidente do CMPC.\"\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. Fica revogada a alínea \"b\", do Art. 7º, da Lei Municipal n.º 3.885/2010.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. Fica alterada a alínea \"a\" do Art. 7º, da Lei Municipal n.º 3.885/2010, que passa a vigorar com a seguinte redação:\n\"Art. 7º - omissis:\na) 5 (cinco) membros titulares e 5 (cinco) membros suplentes, representantes do Poder Executivo Municipal;\n(...)\"\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. Fica alterado o Art. 4º, da Lei Municipal n.º 3.749/2009, que passa a vigorar com a seguinte redação:\n\"Art. 4º. O Conselho Municipal de Direitos da Mulher, de composição paritária entre os representantes governamentais e não governamentais, é constituído de 14 (quatorze) membros titulares e 14 (quatorze) membros suplentes, sendo:\nI - 7 (sete) representantes do Poder Público; e\nII - 7 (sete) representantes de entidades da sociedade civil.\n§1º. omissis.\n§2º. omissis.\n§3º. omissis.\n§4º. omissis.\n§5º. omissis.\n§6º. omissis.\"\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15. Fica alterado o Art. 5º, da Lei Municipal n.º 3.613/2008, que passa a vigorar com a seguinte redação:\n\"Art. 5º - O Conselho Municipal dos Direitos das Pessoas com Deficiência, de composição paritária entre os representantes governamentais e não governamentais, é constituído de 12 (doze) membros titulares e 12 (doze) membros suplentes, sendo:\nI - 6 (seis) representantes do Poder Público; e\nII - 6 (seis) representantes de entidades da sociedade civil.\nParágrafo único. O representante da sociedade civil deverá comprovar sua participação na entidade ou movimento, bem como sua legitimidade junto aos membros do grupo.\"\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16. Fica alterado o Art. 3º, da Lei Municipal n.º 3.748/2009, que passa a vigorar com a seguinte redação:\n\"Art. 3º - Conselho Municipal de Políticas Antidrogas de Muriaé - COMAD, de composição paritária entre os representantes governamentais e não governamentais, é constituído de 14 (quatorze) membros titulares e 14 (quatorze) membros suplentes, sendo:\nI - 7 (sete) representantes do Poder Público; e\nII - 7 (sete) representantes da sociedade civil.\n§1º. O representante da sociedade civil deverá comprovar sua participação à entidade ou movimento, bem como sua legitimidade junto aos membros do grupo.\n§2º. Os membros da Diretoria do Conselho terão mandato de 2 (dois) anos, permitida uma (uma) recondução\"\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "Art. 17. Fica revogada a alínea \"c\", do inciso I, do Art. 5º, da Lei Municipal n.º\n"
+      },
+      "art-0018": {
+       "label": "Art. 18",
+       "kind": "article",
+       "text": "Art. 18. Fica alterada a alínea \"b\", do inciso I, do Art. 5º, da Lei Municipal n.º 3.395/2006, que passa a vigorar com a seguinte redação:\n\"Art. 5º - omissis:\nI - omissis:\n(...)\nb) 2 (dois) representantes da Secretaria Municipal de Desenvolvimento Econômico.\n(...)\"\n"
+      },
+      "art-0019": {
+       "label": "Art. 19",
+       "kind": "article",
+       "text": "Art. 19. Fica alterada a redação do §5º, do Art. 6º, da Lei Municipal n.º 3.395/2006, que passa a vigorar com a seguinte redação:\n\"Art. 6º - omissis:\n(...)\n§5º. Além dos integrantes previstos no parágrafo anterior, o Ministério Público Estadual em Muriaé, a OAB - Ordem dos Advogados do Brasil Subseção Muriaé e a Polícia Militar em Muriaé indicarão 1 (um) membro efetivo e 1 (um) membro suplente cada um, sem poder de veto pelo Prefeito.\"\n"
+      },
+      "art-0020": {
+       "label": "Art. 20",
+       "kind": "article",
+       "text": "Art. 20. Fica alterado o Art. 4º, da Lei Municipal n.º 3.069/2005, que passa a vigorar com a seguinte redação:\n\"Art. 4º. O Conselho Municipal do Idoso, de composição paritária entre os representantes governamentais e não governamentais, é constituído de 14 (quatorze) membros titulares e 14 (quatorze) membros suplentes, sendo:\nI - 7 (sete) representantes do Poder Público; e\nII - 7 (sete) representantes da sociedade civil.\n§1º. O representante da sociedade civil deverá comprovar sua participação à entidade ou movimento, bem como sua legitimidade junto aos membros do grupo.\n§2º. Os Conselheiros representantes do Poder Público Municipal serão de livre escolha do Chefe do Executivo.\n§3º. Os membros do Conselho terão mandato de 2 (dois) anos, permitida uma (uma) recondução.\"\n"
+      },
+      "art-0021": {
+       "label": "Art. 21",
+       "kind": "article",
+       "text": "Art. 21. Fica revogado o inciso II, do Art. 2º, da Lei Municipal n.º 2.508/2001.\n"
+      },
+      "art-0022": {
+       "label": "Art. 22",
+       "kind": "article",
+       "text": "Art. 22. Fica revogada a alínea \"b\", do Art. 3º, da Lei Municipal n.º 2.131/1997.\n"
+      },
+      "art-0023": {
+       "label": "Art. 23",
+       "kind": "article",
+       "text": "Art. 23. Fica revogada a alínea \"j\", do inciso I, do Art. 80, da Lei Municipal n.º\n"
+      },
+      "art-0024": {
+       "label": "Art. 24",
+       "kind": "article",
+       "text": "Art. 24. Fica alterada a redação da alínea \"d\", do inciso I, do Art. 80, da Lei Municipal n.º 4.491/2013, que passa a vigorar com a seguinte redação:\n\"Art. 80 - omissis:\nI - omissis:\n(...)\nd) dois membros representantes da Secretaria Municipal de Administração;\n(...)\"\n"
+      },
+      "art-0025": {
+       "label": "Art. 25",
+       "kind": "article",
+       "text": "Art. 25. Fica revogada a alínea \"b\", do Art. 5º, da Lei Municipal n.º 2.165/1997.\n"
+      },
+      "art-0026": {
+       "label": "Art. 26",
+       "kind": "article",
+       "text": "Art. 26. Fica revogado o §3º, do Art. 5º, da Lei Municipal n.º 2.165/1997.\n"
+      },
+      "art-0027": {
+       "label": "Art. 27",
+       "kind": "article",
+       "text": "Art. 27. Fica revogado o inciso II, do Art. 15, da Lei Municipal n.º 3.432/2007.\n"
+      },
+      "art-0028": {
+       "label": "Art. 28",
+       "kind": "article",
+       "text": "Art. 28. Esta lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 24 de outubro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.830, de 24 de outubro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06829",
+   "short": "Lei 6829/2023",
+   "title": "Lei nº 6.829, de 24 de outubro de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7530",
+   "first_law": "lei-2023-06829",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-10-25",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7530/lei_no_6.829_de_2023__-_ldo_saude_-_r_10.00000.pdf",
+     "sha256": "d88683ec406ecceee6c4ab5528092a46e3763261bb68c742637b334c14eb1acd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.829 /2023 \"Acrescenta dispositivo à Lei Municipal nº 6.404 de 15 de Julho de 2022\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - O Anexo III da Lei nº 6.404/2022, fica acrescido da seguinte alteração SAÚDE Projeto Atividade: 2.479 - PROGRAMA NACIONAL DE GESTÃO DE CUSTOS (PNGC) - CEAE\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todas as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam tão inteiramente como nela se contém.\nMuriaé, 24 de outubro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.829, de 24 de outubro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06828",
+   "short": "Lei 6828/2023",
+   "title": "Lei nº 6.828, de 24 de outubro de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7529",
+   "first_law": "lei-2023-06828",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-10-25",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7529/lei_no_6.828_de_2023.-_abertura_de_credito_especial_superavit_-_r_10.00000.pdf",
+     "sha256": "223f4f07d3f004ae71d16b89b21e1ac2a9ebcb4e0bdc09e9ea220fc5b462c733",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.828 /2023 \"Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Especial na Lei Orçamentária nº 6.546, de 21 de dezembro de 2022\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal autorizado a proceder, por ato próprio, a abertura de Crédito Adicional Especial, conforme art. 41, inciso II, da Lei nº 4.320/64, na importância de R$ 10.000,00 (dez mil reais), conforme especificação abaixo.\n02 - EXECUTIVO 06 - SECRETARIA MUNICIPAL DE SAÚDE 01 - FMS - FUNDO MUNICIPAL DE SAÚDE - VINCULADOS 10.302.0040.2.479 PROGRAMA NACIONAL DE GESTÃO DE CUSTOS (PNGC) - CEAE 3390.30.00 MATERIAL DE CONSUMO 2.621.99 Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual R$ 2.000,00 3393.39.00 OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA 2.621.99 Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual R$ 8.000,00 __________________________________________________________________ TOTAL R$ 10.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Para o atendimento do crédito transcrito no artigo anterior deste ato, utilizar-se-á como recurso o proveniente de Superávit Financeiro, no valor de R$ 10.000,00 (dez mil reais) na conta Banco do Brasil 001.0286-0.74505-7, conforme art. 43, § 1º, inciso I da Lei 4.320/64.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Os créditos das dotações constantes desta lei poderão ser anulados ou suplementados, caso necessário, no decorrer do exercício financeiro de 2023.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todas as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam tão inteiramente como nela se contém.\nMuriaé, 24 de outubro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.828, de 24 de outubro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06827",
+   "short": "Lei 6827/2023",
+   "title": "Lei nº 6.827, de 24 de outubro de 2023",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7528",
+   "first_law": "lei-2023-06827",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-10-25",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2023/7528/lei_no_6.827_de_2023-_ppa_-__r_10.00000.pdf",
+     "sha256": "17a8d2f77b75ac0927ffc97d36edba9135d8f2001ce88c17bb510aa305a9413b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.827/2023 \"Acrescenta ação às Metas Físicas da Lei nº 6.290 de 09 de dezembro de 2021, Plano Plurianual do Município de Muriaé\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal, autorizado a acrescentar às Metas Físicas da Lei 6.290 os seguintes projetos:\nPROGRAMA: 0040 - MÉDIA E ALTA COMPLEXIDADE HOSPITALAR E AMBULATORIAL\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todas as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam tão inteiramente como nela se contém.\nMuriaé, 24 de outubro de 2023\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.827, de 24 de outubro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
