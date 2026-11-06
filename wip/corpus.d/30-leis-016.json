@@ -1,0 +1,2315 @@
+{
+ "country": {
+  "code": "BR-MG-MURIAE",
+  "name": "Muriaé",
+  "slug": "brazil-muriae-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Muriaé (SAPL)",
+   "email": "sapl@muriae.mg.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Muriaé, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.muriae.mg.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Muriaé, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.muriae.mg.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Câmara Municipal de Muriaé, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.muriae.mg.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "41 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2024-07019": {
+   "label": "Lei nº 7.019, de 1 de julho de 2024",
+   "title": "Dispõe sobre a instituição do PROGRAMA MUNICIPAL TODOS CONTRA A DENGUE, a adoção de medidas de vigilância em saúde para controle do mosquito Aedes aegypti, e estabelece outras providências",
+   "kind": "law",
+   "enacted": "2024-07-01",
+   "published": "2024-07-02",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7798",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07018": {
+   "label": "Lei nº 7.018, de 1 de julho de 2024",
+   "title": "Dá denominação de Centro de Convivência José Antônio da Silveira",
+   "kind": "law",
+   "enacted": "2024-07-01",
+   "published": "2024-07-02",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7797",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07031": {
+   "label": "Lei nº 7.031, de 28 de junho de 2024",
+   "title": "Autoriza o Município de Muriaé a firmar Convênio com o São Cristóvão Futebol Clube",
+   "kind": "law",
+   "enacted": "2024-06-28",
+   "published": "2024-06-28",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7796",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07030": {
+   "label": "Lei nº 7.030, de 27 de junho de 2024",
+   "title": "Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Suplementar na Lei Orçamentária nº 6.869, de 19 de dezembro de 2023",
+   "kind": "law",
+   "enacted": "2024-06-27",
+   "published": "2024-06-28",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7795",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07029": {
+   "label": "Lei nº 7.029, de 27 de junho de 2024",
+   "title": "Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Especial na Lei Orçamentária nº 6.869, de 19 de dezembro de 2023",
+   "kind": "law",
+   "enacted": "2024-06-27",
+   "published": "2024-06-28",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7794",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-06984": {
+   "label": "Lei nº 6.984, de 27 de junho de 2024",
+   "title": "Institui o Programa UBS: Resolve no Município de Muriaé para coleta de Exames Laboratoriais nas unidades de saúde, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2024-06-27",
+   "published": "2024-06-27",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7793",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07028": {
+   "label": "Lei nº 7.028, de 25 de junho de 2024",
+   "title": "Autoriza o Município de Muriaé a firmar Convênio com o SEBRAE/MG.",
+   "kind": "law",
+   "enacted": "2024-06-25",
+   "published": "2024-06-26",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7791",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07026": {
+   "label": "Lei nº 7.026, de 25 de junho de 2024",
+   "title": "Dá denominação de Praça Wagner Miranda de Andrade à Praça da Parte Alta do Bairro João XXIII e dá outras providências.",
+   "kind": "law",
+   "enacted": "2024-06-25",
+   "published": "2024-06-26",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7789",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07025": {
+   "label": "Lei nº 7.025, de 25 de junho de 2024",
+   "title": "Autoriza o Município de Muriaé a firmar Convênio com a Obra Unida Lar Ozanam.",
+   "kind": "law",
+   "enacted": "2024-06-25",
+   "published": "2024-06-26",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7788",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07008": {
+   "label": "Lei nº 7.008, de 21 de junho de 2024",
+   "title": "Dá denominação de Centro de Convivência Antônio Silveira Brum",
+   "kind": "law",
+   "enacted": "2024-06-21",
+   "published": "2024-06-24",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7787",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07017": {
+   "label": "Lei nº 7.017, de 18 de junho de 2024",
+   "title": "Autoriza o Município de Muriaé a firmar convênio com a Associação de Pais e Amigos dos Excepcionais de Muriaé - APAE.",
+   "kind": "law",
+   "enacted": "2024-06-18",
+   "published": "2024-06-19",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7785",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07016": {
+   "label": "Lei nº 7.016, de 18 de junho de 2024",
+   "title": "Acrescenta dispositivo à Lei Municipal nº 6.691 de 27 de junho de 2023",
+   "kind": "law",
+   "enacted": "2024-06-18",
+   "published": "2024-06-19",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7784",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07015": {
+   "label": "Lei nº 7.015, de 18 de junho de 2024",
+   "title": "Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Especial na Lei Orçamentária nº 6.869, de 19 de dezembro de 2023",
+   "kind": "law",
+   "enacted": "2024-06-18",
+   "published": "2024-06-19",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7783",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07014": {
+   "label": "Lei nº 7.014, de 18 de junho de 2024",
+   "title": "Acrescenta ação às Metas Físicas da Lei nº 6.290 de 09 de dezembro de 2021, Plano Plurianual do Município de Muriaé",
+   "kind": "law",
+   "enacted": "2024-06-18",
+   "published": "2024-06-19",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7782",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07011": {
+   "label": "Lei nº 7.011, de 18 de junho de 2024",
+   "title": "Acrescenta dispositivo à Lei Municipal nº 6.691 de 27 de junho de 2023",
+   "kind": "law",
+   "enacted": "2024-06-18",
+   "published": "2024-06-19",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7779",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07009": {
+   "label": "Lei nº 7.009, de 18 de junho de 2024",
+   "title": "Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Especial na Lei Orçamentária nº 6.869, de 19 de dezembro de 2023",
+   "kind": "law",
+   "enacted": "2024-06-18",
+   "published": "2024-06-19",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7777",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-06956": {
+   "label": "Lei nº 6.956, de 17 de junho de 2024",
+   "title": "Dispõe sobre o Programa Morar Melhor no Município de Muriaé-MG, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2024-06-17",
+   "published": "2024-06-17",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7776",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07005": {
+   "label": "Lei nº 7.005, de 13 de junho de 2024",
+   "title": "Dá denominação de Avenida WEBSTER FREITAS DA SILVA, a logradouro público e dá outras providências",
+   "kind": "law",
+   "enacted": "2024-06-13",
+   "published": "2024-06-14",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7774",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07003": {
+   "label": "Lei nº 7.003, de 10 de junho de 2024",
+   "title": "Altera a Lei nº 4.959 de 15 de abril de 2015, que \"Institui Título de Mérito Educacional e dá outras providências\".",
+   "kind": "law",
+   "enacted": "2024-06-10",
+   "published": "2024-06-11",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7771",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07001": {
+   "label": "Lei nº 7.001, de 10 de junho de 2024",
+   "title": "Institui a Semana Municipal de Combate à Iniciação e ao Vício de Crianças e Adolescentes em Drogas e dá outras providências.",
+   "kind": "law",
+   "enacted": "2024-06-10",
+   "published": "2024-06-11",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7770",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07000": {
+   "label": "Lei nº 7.000, de 10 de junho de 2024",
+   "title": "Institui a Semana do Livro e da Leitura nas Escolas Municipais e dá outras providências",
+   "kind": "law",
+   "enacted": "2024-06-10",
+   "published": "2024-06-11",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7769",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-06993": {
+   "label": "Lei nº 6.993, de 10 de junho de 2024",
+   "title": "Dá Denominação de Estrada Antônio Soares da Fonseca",
+   "kind": "law",
+   "enacted": "2024-06-10",
+   "published": "2024-06-11",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7768",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-06991": {
+   "label": "Lei nº 6.991, de 10 de junho de 2024",
+   "title": "Dispõe sobre atendimento preferencial a pessoas com fibromialgia e dá outras providências",
+   "kind": "law",
+   "enacted": "2024-06-10",
+   "published": "2024-06-11",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7767",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-06996": {
+   "label": "Lei nº 6.996, de 5 de junho de 2024",
+   "title": "Acrescenta ação às Metas Físicas da Lei nº 6.290 de 09 de dezembro de 2021, Plano Plurianual do Município de Muriaé",
+   "kind": "law",
+   "enacted": "2024-06-05",
+   "published": null,
+   "url": "https://sapl.muriae.mg.leg.br/norma/7758",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-06995": {
+   "label": "Lei nº 6.995, de 5 de junho de 2024",
+   "title": "Acrescenta dispositivo à Lei Municipal nº 6.691 de 27 de junho de 2023",
+   "kind": "law",
+   "enacted": "2024-06-05",
+   "published": "2024-06-06",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7757",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-06994": {
+   "label": "Lei nº 6.994, de 5 de junho de 2024",
+   "title": "\"Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Especial na Lei Orçamentária nº 6.869, de 19 de dezembro de 2023\"",
+   "kind": "law",
+   "enacted": "2024-06-05",
+   "published": "2024-06-06",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7764",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07004": {
+   "label": "Lei nº 7.004, de 4 de junho de 2024",
+   "title": "Autoriza o Município de Muriaé a transferir ao Obras Sociais Pró-Moradia o valor de R$100.000,00 (cem mil reais), referentes aos recursos oriundos de Emenda Parlamentar.",
+   "kind": "law",
+   "enacted": "2024-06-04",
+   "published": "2024-06-05",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7762",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07002": {
+   "label": "Lei nº 7.002, de 4 de junho de 2024",
+   "title": "Dá denominação de Centro de Atendimento Educacional Especializado Maria Vitória Soares Souza o Centro de Atendimento Educacional Especializado do Município de Muriaé e dá outras providências",
+   "kind": "law",
+   "enacted": "2024-06-04",
+   "published": "2024-06-05",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7761",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-06999": {
+   "label": "Lei nº 6.999, de 4 de junho de 2024",
+   "title": "Acrescenta dispositivo à Lei Municipal nº 6.691 de 27 de junho de 2023",
+   "kind": "law",
+   "enacted": "2024-06-04",
+   "published": "2024-06-05",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7760",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-06998": {
+   "label": "Lei nº 6.998, de 4 de junho de 2024",
+   "title": "Acrescenta ação às Metas Físicas da Lei nº 6.290 de 09 de dezembro de 2021, Plano Plurianual do Município de Muriaé",
+   "kind": "law",
+   "enacted": "2024-06-04",
+   "published": "2024-06-05",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7759",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-06990": {
+   "label": "Lei nº 6.990, de 4 de junho de 2024",
+   "title": "Institui no calendário oficial do município o 'Dia do Muriaeense Ausente' e dá outras providências",
+   "kind": "law",
+   "enacted": "2024-06-04",
+   "published": "2024-06-05",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7763",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-06989": {
+   "label": "Lei nº 6.989, de 4 de junho de 2024",
+   "title": "Declara de Utilidade Pública o Instituto Nacional de Pesquisa e Gestão em Saúde-INSAUDE",
+   "kind": "law",
+   "enacted": "2024-06-04",
+   "published": "2024-06-05",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7756",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-06986": {
+   "label": "Lei nº 6.986, de 4 de junho de 2024",
+   "title": "Institui o Dia Municipal do Patrimônio Cultural",
+   "kind": "law",
+   "enacted": "2024-06-04",
+   "published": "2024-06-05",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7755",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-06985": {
+   "label": "Lei nº 6.985, de 4 de junho de 2024",
+   "title": "Declara de utilidade pública o Instituto Nascer de Novo Muriaé",
+   "kind": "law",
+   "enacted": "2024-06-04",
+   "published": "2024-06-05",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7754",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-06983": {
+   "label": "Lei nº 6.983, de 3 de junho de 2024",
+   "title": "DÁ DENOMINAÇÃO DE POSTO DE SAÚDE GERALDA GOMES DA SILVEIRA",
+   "kind": "law",
+   "enacted": "2024-06-03",
+   "published": "2024-06-05",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7753",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-06992": {
+   "label": "Lei nº 6.992, de 28 de maio de 2024",
+   "title": "Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Especial na Lei Orçamentária nº 6.869, de 19 de dezembro de 2023",
+   "kind": "law",
+   "enacted": "2024-05-28",
+   "published": "2024-05-29",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7752",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-06987": {
+   "label": "Lei nº 6.987, de 28 de maio de 2024",
+   "title": "Autoriza o Município de Muriaé a firmar Termo de Cooperação Técnica com Municípios limítrofes para a manutenção de estradas municipais e dá outras providências.",
+   "kind": "law",
+   "enacted": "2024-05-28",
+   "published": "2024-05-29",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7751",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-06968": {
+   "label": "Lei nº 6.968, de 27 de maio de 2024",
+   "title": "Dá denominação a ponte na Fazenda Monteiro, em Belisário de Geraldo José de Oliveira.",
+   "kind": "law",
+   "enacted": "2024-05-27",
+   "published": "2024-05-28",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7750",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-06967": {
+   "label": "Lei nº 6.967, de 27 de maio de 2024",
+   "title": "Dá denominação a ponte José de Paula Maximiano, a ponte localizada na Fazenda Bom Sucesso, em Belisário.",
+   "kind": "law",
+   "enacted": "2024-05-27",
+   "published": "2024-05-28",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7749",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-06966": {
+   "label": "Lei nº 6.966, de 27 de maio de 2024",
+   "title": "Dá denominação a ponte localizada na Fazenda da Onça, em Belisário, de Ponte Antônio Paulino Cerqueira.",
+   "kind": "law",
+   "enacted": "2024-05-27",
+   "published": "2024-05-28",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7748",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-06982": {
+   "label": "Lei nº 6.982, de 22 de maio de 2024",
+   "title": "Dá denominação de Pedro Afonso Felix Figueiredo à quadra poliesportiva existente na Praça do Rosário, nesta cidade e dá outras providências.",
+   "kind": "law",
+   "enacted": "2024-05-22",
+   "published": "2024-05-23",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7746",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2024-07019",
+   "short": "Lei 7019/2024",
+   "title": "Lei nº 7.019, de 1 de julho de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7798",
+   "first_law": "lei-2024-07019",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-07-02",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7798/lei_no_7.019_de_2024_-_dispoe_sobre_a_instituicao_do_programa_municipal_todos_contra_a_dengue.pdf",
+     "sha256": "11f95619d360b47d640a0bc9909f88a3a4f01bc1b52e0aceaac98859bf5a0d89",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.019 / 2024 \"Dispõe sobre a instituição do PROGRAMA MUNICIPAL TODOS CONTRA A DENGUE, a adoção de medidas de vigilância em saúde para controle do mosquito Aedes aegypti, e estabelece outras providências\".\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º- Fica instituído o \"Programa Municipal Todos Contra a Dengue\", com o objetivo de coordenar e intensificar as ações de prevenção, controle e combate ao vetor Aedes aegypti no Município de Muriaé.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º- O \"Programa Municipal Todos Contra a Dengue\" atuará em conformidade com as diretrizes nacionais e estaduais sobre Saúde Pública e controle de endemias, respeitando os princípios e as normativas do Sistema Único de Saúde (SUS).\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º- O \"Programa Municipal Todos Contra a Dengue\" será estruturado em torno de 4 (quatro) pilares principais: prevenção, controle vetorial, educação e mobilização comunitária, além de vigilância epidemiológica.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º- Serão implementadas campanhas anuais de limpeza urbana focadas na remoção de potenciais criadouros do Aedes aegypti, envolvendo parcerias com empresas de gestão de resíduos e serviços urbanos.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º- Ações educativas serão promovidas nas escolas, centros comunitários e meios de comunicação, visando à conscientização sobre a prevenção das doenças transmitidas pelo Aedes aegypti e a importância da eliminação de criadouros.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º- Programas de formação e capacitação serão oferecidos aos profissionais de saúde, agentes de endemias e voluntários, focando no reconhecimento e manejo clínico das doenças, bem como nas técnicas de controle vetorial.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º- O Município implementará sistemas de monitoramento e mapeamento das áreas de maior risco de proliferação do vetor, utilizando tecnologia de informação e comunicação para otimizar as ações de controle.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º- Serão estabelecidas parcerias com universidades e centros de pesquisa para o desenvolvimento e a aplicação de novas tecnologias no combate ao vetor, incluindo controle biológico e métodos não tóxicos.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º- Haverá integração das ações do \"Programa Municipal Todos Contra a Dengue\" com programas estaduais e federais, buscando sinergia e otimização de recursos.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10- Iniciativas de sucesso no controle do vetor e na redução da incidência das doenças serão sistematicamente documentadas e compartilhadas, visando à replicação das melhores práticas.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11- Serão realizadas inspeções regulares em todas as áreas urbanas e rurais do Município para identificar e eliminar criadouros do mosquito Aedes aegypti, com especial atenção às áreas de maior risco de proliferação.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12- Será implementado um sistema de notificação e monitoramento de casos suspeitos e confirmados de Dengue, Chikungunya e Zika, visando ao rápido diagnóstico e tratamento.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13- Campanhas de educação pública serão lançadas, anualmente, antes do início da estação chuvosa para informar sobre medidas preventivas, sinais e sintomas das doenças, e a importância da eliminação de criadouros do vetor.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14- O Município promoverá o desenvolvimento e a distribuição de materiais educativos em escolas, unidades de saúde e através de plataformas digitais, incluindo informações sobre métodos eficazes de controle de mosquitos.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15- Compõe as estratégias de combate ao mosquito Aedes aegypti a estratégia \"Aedes do Bem\", que consiste na liberação de mosquitos machos estéreis ou geneticamente modificados para reduzir a população do vetor, observado o disposto na Lei Federal nº 11.105, de 24 de março de 2005.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16- Também será adotado o método \"Wolbachia\", que consiste em infectar o mosquito Aedes aegypti com uma bactéria chamada Wolbachia, que reduz a capacidade de o mosquito transmitir Dengue, Zika e Chikungunya.\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "Art. 17- O Município incentivará a participação comunitária ativa no controle do Aedes aegypti, incluindo mutirões de limpeza, campanhas de descarte adequado de resíduos e ações de educação ambiental.\n"
+      },
+      "art-0018": {
+       "label": "Art. 18",
+       "kind": "article",
+       "text": "Art. 18- Será promovida a adoção de tecnologias sustentáveis e ambientalmente seguras para o controle do mosquito, como armadilhas, repelentes naturais e o manejo ecológico de criadouros.\n"
+      },
+      "art-0019": {
+       "label": "Art. 19",
+       "kind": "article",
+       "text": "Art. 19- O Município desenvolverá e implementará planos de ação emergenciais para surtos das doenças transmitidas pelo Aedes aegypti, garantindo a rápida mobilização de recursos e a implementação de medidas de controle.\n"
+      },
+      "art-0020": {
+       "label": "Art. 20",
+       "kind": "article",
+       "text": "Art. 20 - Para facilitar a identificação de áreas com alta densidade de vetores e surtos de doenças, será implementado o uso de sistemas de informação geográfica (GIS) e outras ferramentas tecnológicas para mapeamento e análise de dados.\n"
+      },
+      "art-0021": {
+       "label": "Art. 21",
+       "kind": "article",
+       "text": "Art. 21 - Fica criado o fundo especial de financiamento das ações do \"Programa Municipal Todos Contra a Dengue\".\n"
+      },
+      "art-0022": {
+       "label": "Art. 22",
+       "kind": "article",
+       "text": "Art. 22 - O fundo especial de financiamento das ações do \"Programa Municipal Todos Contra a Dengue\" será composto por recursos orçamentários municipais, doações, contribuições de parcerias público-privadas e outras fontes de financiamento.\n"
+      },
+      "art-0023": {
+       "label": "Art. 23",
+       "kind": "article",
+       "text": "Art. 23- Incentivos fiscais serão oferecidos a empresas que participarem ativamente das campanhas de prevenção e controle, seja por meio de apoio financeiro, serviços ou doação de produtos.\n"
+      },
+      "art-0024": {
+       "label": "Art. 24",
+       "kind": "article",
+       "text": "Art. 24- A Administração Municipal buscará acordos de cooperação técnica com instituições de ensino e pesquisa para fortalecer as capacidades locais de resposta às emergências de saúde pública.\n"
+      },
+      "art-0025": {
+       "label": "Art. 25",
+       "kind": "article",
+       "text": "Art. 25- O Município promoverá concursos e premiações para projetos inovadores de tecnologia, educação e comunicação focados no combate ao Aedes aegypti, engajando a comunidade científica e startups locais.\n"
+      },
+      "art-0026": {
+       "label": "Art. 26",
+       "kind": "article",
+       "text": "Art. 26- Fica instituída, como parte integrante do Programa Municipal Integrado de Prevenção e Controle da Dengue, Chikungunya e Zika, a estratégia de vacinação contra as doenças transmitidas pelo Aedes aegypti, conforme disponibilidade de vacinas aprovadas pelos órgãos de regulamentação sanitária competentes.\n"
+      },
+      "art-0027": {
+       "label": "Art. 27",
+       "kind": "article",
+       "text": "Art. 27- As campanhas de vacinação, definindo os grupos prioritários conforme critérios epidemiológicos e de vulnerabilidade, garantirão a máxima cobertura vacinal da população.\n"
+      },
+      "art-0028": {
+       "label": "Art. 28",
+       "kind": "article",
+       "text": "Art. 28- Serão desenvolvidas ações de informação, educação e comunicação para promover a conscientização sobre a importância da vacinação contra Dengue, Chikungunya e Zika, visando aumentar a adesão da população às campanhas de vacinação.\n"
+      },
+      "art-0029": {
+       "label": "Art. 29",
+       "kind": "article",
+       "text": "Art. 29- A implementação da estratégia de vacinação deverá ser integrada às demais ações do \"Programa Municipal Todos Contra a Dengue\", otimizando recursos e esforços para o controle do vetor e prevenção das doenças.\n"
+      },
+      "art-0030": {
+       "label": "Art. 30",
+       "kind": "article",
+       "text": "Art. 30- O Município buscará a disponibilidade de vacinas, insumos e pessoal qualificado para a realização das campanhas de vacinação, em conformidade com as diretrizes nacionais de imunização.\n"
+      },
+      "art-0031": {
+       "label": "Art. 31",
+       "kind": "article",
+       "text": "Art. 31- Será incentivada a colaboração de entidades privadas, organizações não governamentais e instituições de ensino e pesquisa para o apoio às campanhas de vacinação, seja por meio de recursos financeiros, logísticos ou de comunicação.\n"
+      },
+      "art-0032": {
+       "label": "Art. 32",
+       "kind": "article",
+       "text": "Art. 32- A efetividade das campanhas de vacinação, incluindo a cobertura vacinal alcançada e o impacto na incidência das doenças, serão monitoradas, a fim de possibilitar o ajuste das estratégias adotadas.\n"
+      },
+      "art-0033": {
+       "label": "Art. 33",
+       "kind": "article",
+       "text": "Art. 33- Casos adversos relacionados à vacinação deverão ser notificados conforme protocolos de vigilância sanitária, garantindo o acompanhamento e a assistência necessária aos indivíduos afetados.\n"
+      },
+      "art-0034": {
+       "label": "Art. 34",
+       "kind": "article",
+       "text": "Art. 34- Esta Lei será atualizada conforme o avanço científico e a disponibilidade de novas vacinas, garantindo a adoção de estratégias de prevenção e controle baseadas em evidências.\n"
+      },
+      "art-0035": {
+       "label": "Art. 35",
+       "kind": "article",
+       "text": "Art. 35- O Poder Executivo poderá estabelecer regulamentos adicionais para a execução efetiva das disposições relativas à vacinação, assegurando sua consonância com as políticas de saúde pública vigentes.\n"
+      },
+      "art-0036": {
+       "label": "Art. 36",
+       "kind": "article",
+       "text": "Art. 36- Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 01 de julho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.019, de 1 de julho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07018",
+   "short": "Lei 7018/2024",
+   "title": "Lei nº 7.018, de 1 de julho de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7797",
+   "first_law": "lei-2024-07018",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-07-02",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7797/lei_no_7.018_de_2024_-_da_denominacao_de_centro_de_convivencia_jose_antonio_da_silveira.pdf",
+     "sha256": "5e7a28d1d8d0eb26288173738218b4349c6e03a850f534cba21437967c0fcc05",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.018 / 2024 \"Dá denominação de Centro de Convivência José Antônio da Silveira\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica denominado e oficializado de José Antônio da Silveira, o Centro de Convivência localizado na Praça Principal, Bom Jardim, Zona Rural desta cidade de Muriaé.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o - O Poder Executivo fará a devida comunicação aos órgãos e concessionárias de serviços públicos, bem como mandará confeccionar e afixar as placas indicativas no referido local.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data da sua publicação.\nla MANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 01 de julho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.018, de 1 de julho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07031",
+   "short": "Lei 7031/2024",
+   "title": "Lei nº 7.031, de 28 de junho de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7796",
+   "first_law": "lei-2024-07031",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-28",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7796/lei_no_7.031_de_2024-_convenio_-_sao_cristovao_futebol_clube.pdf",
+     "sha256": "d8dadf5f777d0f92d53581d30193185fd29a6019552bf87a2180ff00e90e8d62",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.031 /2024 Autoriza o Município de Muriaé a firmar Convênio com o São Cristóvão Futebol Clube\".\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica o Chefe do Poder Executivo Municipal, através da Secretaria Municipal de Planejamento e Controle, autorizado a firmar convênio com o São Cristóvão Futebol Clube, associação privada, inscrita no CNPJ sob o n.º 20.343.513/0001-02, para transferência de recursos financeiros no valor de R$34.783,70 (trinta e quatro mil, setecentos e oitenta e três reais e setenta centavos) como apoio no recomeço da prática esportiva de futebol infantil, juvenil, amador e veterano no bairro.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. As despesas decorrentes da implementação deste convênio correrão por conta de dotação orçamentária consignada no orçamento vigente.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todas as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam tão inteiramente como nela se contém.\nMuriaé/MG, 27 de junho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.031, de 28 de junho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07030",
+   "short": "Lei 7030/2024",
+   "title": "Lei nº 7.030, de 27 de junho de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7795",
+   "first_law": "lei-2024-07030",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-28",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7795/lei_no_7.030_de_2024_-_abertura_de_credito_suplementar_excesso_-r_3.603.81321.pdf",
+     "sha256": "66864a8d51a5e1357431206552f77a989b41975b46d51d3a10c4fbb01aa30fd4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.030 /2024 \"Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Suplementar na Lei Orçamentária nº 6.869, de 11 de janeiro de 2024\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal autorizado a proceder, por ato próprio, a abertura de Crédito Adicional Suplementar, conforme art. 41, inciso I, da Lei nº 4.320/64, na importância de R$ 3.603.813,21 (três milhões, seiscentos e três mil, oitocentos e treze reais e vinte e um centavos), conforme discriminado abaixo:\n02 - EXECUTIVO 05 - SECRETARIA MUNICIPAL DE EDUCAÇÃO 04 - PROGRAMAS E CONVENIOS 12.361.0028.1.097 FNDE - TRANSFERÊNCIA 4490.52.00 635 EQUIPAMENTOS E MATERIAL PERMANENTE 1.569.99 Outras Transferências de Recursos do FNDE R$ 398.500,00 __________________________________________________________________ TOTAL R$ 398.500,00 02.05.04.12.365.0029.1.101 FNDE - PROINFÂNCIA - PAR - TC 4490.51.00 651 OBRAS E INSTALAÇÕES 1.569.99 Outras Transferências de Recursos do FNDE R$ 3.205.313,21 __________________________________________________________________ TOTAL R$ 3.205.313,21 __________________________________________________________________ TOTAL GERAL R$ 3.603.813,21\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Para o atendimento do crédito transcrito no artigo anterior deste ato, utilizar-se-á como recurso proveniente de Excesso de Arrecadação, no valor de R$ 3.603.813,21 (três milhões, seiscentos e três mil, oitocentos e treze reais e vinte e um centavos), no código da receita 2.4.1.2.50.02.01.00, reduzido 853, conforme art. 43, § 1º, inciso II.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Os créditos das dotações constantes desta lei poderão ser anulados ou suplementados, caso necessário, no decorrer do exercício financeiro de 2024.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 27 de junho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.030, de 27 de junho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07029",
+   "short": "Lei 7029/2024",
+   "title": "Lei nº 7.029, de 27 de junho de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7794",
+   "first_law": "lei-2024-07029",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-28",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7794/lei_no_7.029_de_2024_-_abertura_de_credito_especial__anulacao-_r_45.00000.pdf",
+     "sha256": "857671aeff9308decc4ad750614f3abf14492a53b614842e8c82d0dd1c978476",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.029 /2024 \"Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Especial na Lei Orçamentária nº 6.869, de 11 de janeiro de 2024\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal autorizado a proceder, por ato próprio, a abertura de Crédito Adicional Especial, conforme art. 41, inciso II, da Lei nº 4.320/64, na importância de R$ 45.000,00 (quarenta e cinco mil reais), conforme especificação abaixo.\n02 - EXECUTIVO 02 - SECRETARIA MUNICIPAL DE DESENVOLVIMENTO ECONÔMICO E RELAÇÕES INSTITUCIONAIS 01 - MANUTENÇÃO DAS ATIVIDADES DO DESENVOLVIMENTO ECONÔMICO 04.122.0001.2.012 MANUTENÇÃO DAS ATIVIDADES DA SECRETARIA DE DESENVOLVIMENTO ECONOMICO 3390.32.00 MATERIAL, BEM OU SERVIÇO PARA DISTRIBUIÇÃO GRATUITA 2.706.00 Transferência Especial da União R$ 45.000,00 __________________________________________________________________ TOTAL R$ 45.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Para o atendimento do crédito transcrito no artigo anterior deste ato, fica igualmente a Chefia do Poder Executivo Municipal, conforme art. 43, § 1º, inciso III, da Lei 4.320/64, autorizada a utilizar como recursos aqueles provenientes de anulação, parcial ou total, das seguintes dotações orçamentárias:\n02 - EXECUTIVO 02 - SECRETARIA MUNICIPAL DE DESENVOLVIMENTO ECONÔMICO E RELAÇÕES INSTITUCIONAIS 01 - MANUTENÇÃO DAS ATIVIDADES DO DESENVOLVIMENTO ECONÔMICO 04.122.0001.2.012 MANUTENÇÃO DAS ATIVIDADES DA SECRETARIA DE DESENVOLVIMENTO ECONOMICO 4490.52.00 168 EQUIPAMENTOS E MATERIAL PERMANENTE 2.706.00 Transferência Especial da União R$ 45.000,00 __________________________________________________________________ TOTAL R$ 45.000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Os créditos das dotações constantes desta lei poderão ser anulados ou suplementados, caso necessário, no decorrer do exercício financeiro de 2024.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 27 de junho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.029, de 27 de junho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-06984",
+   "short": "Lei 6984/2024",
+   "title": "Lei nº 6.984, de 27 de junho de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7793",
+   "first_law": "lei-2024-06984",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-27",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7793/lei_no_6.984-2024-_promulgada.pdf",
+     "sha256": "4d40c475e3bdb49576801604bb06e4a3a90ec69670a424dea2b372b201d896c4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 6.984 / 2024 Institui o Programa UBS Resolve no Município de Muriaé para coleta de Exames laboratoriais nas unidades de saúde, e dá outras providências O Presidente da Câmara Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º Institui o Programa UBS Resolve no Município de Muriaé para coleta de Exames laboratoriais nas unidades de saúde.\n"
+      },
+      "art-0002": {
+       "label": "Art.2º",
+       "kind": "article",
+       "text": "Art.2º Fica a Secretaria Municipal de saúde, responsável pela logística para implementar a referida prestação de serviço a população nas unidades de saúde.\n"
+      },
+      "art-0003": {
+       "label": "Art.3º",
+       "kind": "article",
+       "text": "Art.3º As unidades de saúde, passarão a fazer as coletas de exames receitadas pelos médicos das unidades.\n"
+      },
+      "art-0004": {
+       "label": "Art.4º",
+       "kind": "article",
+       "text": "Art.4º Fica a unidade de saúde responsável, de receber os pedidos de exames após as consultas médicas, de segunda a sexta e realizar sempre no 1° dia útil da semana seguinte.\nParágrafo único. O laboratório municipal ficará responsável por receber as coletas das unidades de saúde, realizar os exames e encaminhar os referidos resultados a cada unidade solicitante.\n"
+      },
+      "art-0005": {
+       "label": "Art.5º",
+       "kind": "article",
+       "text": "Art.5º Esta lei entra em vigor na data de sua publicação, mantidas inalteradas as demais disposições e revogadas as disposições em contrário.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 27 de junho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.984, de 27 de junho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07028",
+   "short": "Lei 7028/2024",
+   "title": "Lei nº 7.028, de 25 de junho de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7791",
+   "first_law": "lei-2024-07028",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-26",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7791/lei_no_7.028_de_2024_-_convenio_-_muriae_x_sebrae_-_4.pdf",
+     "sha256": "90f268ba64ba97867a7ac2bdb649f8172e0c1641feb28cc9aa05b1c2475abae6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.028 /2024 Autoriza o Município de Muriaé a firmar Convênio com o SEBRAE/MG.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal autorizado a firmar convênio com o SERVICO DE APOIO AS MICRO E PEQUENAS EMPRESAS DE MINAS GERAIS - SEBRAE/MG, serviço social autônomo, inscrito no Cadastro Nacional de Pessoa Jurídica sob o n. 16.589.137/0001-63, para transferência de recursos financeiros no valor de R$10.000,00 (dez mil reais) para proporcionar a capacitação aos profissionais de atividades ligadas à educação empreendedora de Muriaé e região.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - As despesas decorrentes da implementação deste convênio correrão por conta de dotação orçamentária consignada no orçamento vigente.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todas as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam tão inteiramente como nela se contém.\nMuriaé/MG, 25 de junho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.028, de 25 de junho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07026",
+   "short": "Lei 7026/2024",
+   "title": "Lei nº 7.026, de 25 de junho de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7789",
+   "first_law": "lei-2024-07026",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-26",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7789/lei_no_7.026_de_2024-_praca_no_bairro_joao_xxiii_-_wagner_miranda_de_andrade.pdf",
+     "sha256": "0eae6d8d73140281953cfdc1d72a7318204d3c0960adbb3970949890543e2bfe",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.026 /2024 \"Dá denominação de Praça Wagner Miranda de Andrade à Praça da Parte Alta do Bairro Jõao XXIII e dá outras providências.\"\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica oficializado e denominado, por força desta Lei, de Praça Wagner Miranda de Andrade à Praça da Parte Alta do Bairro João XXIII, localizada à Rua Astrogildo Figueiredo de Barros.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. O Poder Executivo deverá comunicar aos órgãos e concessionárias de serviços públicos, bem como determinar a confecção de placa indicativa, afixando-a no referido local.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 25 de junho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.026, de 25 de junho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07025",
+   "short": "Lei 7025/2024",
+   "title": "Lei nº 7.025, de 25 de junho de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7788",
+   "first_law": "lei-2024-07025",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-26",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7788/lei_no_7.025_de_2024_-_convenio_-_muriae_x_lar_ozanam.pdf",
+     "sha256": "7571d1c214aba039b6188c31ade3f9c31fc8c547c050985e292a1730857bb37b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.025 /2024 Autoriza o Município de Muriaé a firmar Convênio com a Obra Unida Lar Ozanam.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica o Chefe do Poder Executivo Municipal autorizado a firmar convênio com a OBRA UNIDA LAR OZANAM, associação privada, inscrita no CNPJ sob o n. 26.142.455/0001-35, com sede à Rua Zeno Luiz Mazzoco, n.º 100, Bairro São Vicente de Paulo, Muriaé/MG, CEP:\n36.883-089, para transferência de recursos financeiros no valor de R$20.000,00 (vinte mil reais) para assegurar a continuidade dos cuidados e proteção da pessoa idosa.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. As despesas decorrentes da implementação deste convênio correrão por conta de dotação orçamentária consignada no orçamento vigente.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 25 de junho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.025, de 25 de junho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07008",
+   "short": "Lei 7008/2024",
+   "title": "Lei nº 7.008, de 21 de junho de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7787",
+   "first_law": "lei-2024-07008",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-24",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7787/lei_no_7.008_de_2024_-_da_denominacao_de_centro_de_convivencia_antonio_silveira_brum.pdf",
+     "sha256": "7a42a563265bd95a9913e59f180a3272f24d7fb08d75c34694d1da5972894768",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.008 / 2024 \"Dá denominação de Centro de Convivência Antônio Silveira Brum\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica denominado e oficializado de Antônio Silveira Brum, o Centro de Convivência localizado na Praça Aramiza Cândida Couto, no Distrito de São Fernando, nesta cidade de Muriaé.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O Poder Executivo fará a devida comunicação aos órgãos e concessionárias de serviços públicos, bem como mandará confeccionar e afixar as placas indicativas no referido local.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data da sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 21 de junho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.008, de 21 de junho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07017",
+   "short": "Lei 7017/2024",
+   "title": "Lei nº 7.017, de 18 de junho de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7785",
+   "first_law": "lei-2024-07017",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-19",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7785/lei_no_7.017_de_2024_-convenio-_emenda_parlamentar_-_muriae_x_apae_-_34.192.2024_3_.....pdf",
+     "sha256": "5d0dde3594468ddd74c2a039eb87b7b45614b0667292fc901cc2063751388c01",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.017 /2024 Autoriza o Município de Muriaé a firmar convênio com a Associação de Pais e Amigos dos Excepcionais de Muriaé - APAE.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica o Chefe do Poder Executivo Municipal autorizado a firmar convênio com a Associação de Pais e Amigos dos Excepcionais de Muriaé - APAE, associação privada, inscrita no Cadastro Nacional de Pessoa Jurídica sob o n. 18.990.499/0001-97, o valor de R$30.000,00 (trinta mil reais), visando o custeio e apoio na execução de Serviço de Proteção Social de Média Complexidade para pessoas com deficiência intelectual e/ou múltiplas sendo crianças, adolescentes, jovens e suas famílias.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 18 de junho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.017, de 18 de junho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07016",
+   "short": "Lei 7016/2024",
+   "title": "Lei nº 7.016, de 18 de junho de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7784",
+   "first_law": "lei-2024-07016",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-19",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7784/lei_no_7.016_de_2024-_ldo_-_r_1.426.17720.pdf",
+     "sha256": "bcb83353d2d18cb450462ab3ceb761ea04595e654663edb6e6949db2e2d49be5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.016 /2024 \"Acrescenta dispositivo à Lei Municipal nº 6.691 de 27 de junho de 2023\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - O Anexo III da Lei nº 6.691/2023, fica acrescido da seguinte alteração SAÚDE Projeto Atividade: 2.554 - ASSESSORAMENTO E GERENCIAMENTO DE POLÍTICAS PÚBLICAS - RES. 9254/23 Projeto Atividade: 2.555 - FORTALECIMENTO À ATENÇÃO ESPECIALIZADA - RES.\n9227/23\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 18 de junho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.016, de 18 de junho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07015",
+   "short": "Lei 7015/2024",
+   "title": "Lei nº 7.015, de 18 de junho de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7783",
+   "first_law": "lei-2024-07015",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-19",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7783/lei_no_7.015_de_2024-_especial_superavit__anulacao_-_r_1.426.17720.pdf",
+     "sha256": "4d1fe8ca4b354bcc6baaa0c4733ce1e0431c928619b5be7ecdc3475d0c238372",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.015 /2024 \"Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Especial na Lei Orçamentária nº 6.869, de 19 de dezembro de 2023\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal autorizado a proceder, por ato próprio, a abertura de Crédito Adicional Especial, conforme art. 41, inciso II, da Lei nº 4.320/64, na importância de R$ 1.426.177,20 (um milhão, quatrocentos e vinte e seis mil, cento e setenta e sete reais e vinte centavos), conforme especificação abaixo.\n02 - EXECUTIVO 06 - SECRETARIA MUNICIPAL DE SAÚDE 01 - FMS - FUNDO MUNICIPAL DE SAÚDE - VINCULADOS 10.305.0041.2.533 PROJETO PROVISÓRIO PARA ENFRENTAMENTO ARBOVIROSES - RES. 9316/24 339030.00.00 MATERIAL DE CONSUMO 1.621.99 Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual R$ 110.751,20 3390.39.00 OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA 1.621.99 Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual R$ 35.000,00 __________________________________________________________________ TOTAL R$ 145.751,20 02.06.01.10.122.0038.2.554 ASSESSORAMENTO E GERENCIAMENTO DE POLÍTICAS PÚBLICAS - RES. 9254/23 4490.52.00 EQUIPAMENTOS E MATERIAL PERMANENTE 2.621.99 Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual R$ 259.600,00 __________________________________________________________________ TOTAL R$ 259.600,00 02.06.01.10.302.0040.2.555 FORTALECIMENTO À ATENÇÃO ESPECIALIZADA - RES. 9227/23 4490.52.00 EQUIPAMENTOS E MATERIAL PERMANENTE 2.621.99 Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual R$ 1.020.826,00 __________________________________________________________________ TOTAL R$ 1.020.826,00 __________________________________________________________________ TOTAL GERAL R$ 1.426.177,20\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Para o atendimento do crédito transcrito no artigo anterior deste ato, fica igualmente a Chefia do Poder Executivo Municipal, conforme art. 43, § 1º, inciso III, da Lei 4.320/64, autorizada a utilizar como recursos aqueles provenientes de anulação, parcial ou total, das seguintes dotações orçamentárias:\n02 - EXECUTIVO 06 - SECRETARIA MUNICIPAL DE SAÚDE 01 - FMS - FUNDO MUNICIPAL DE SAÚDE - VINCULADOS 10.305.0041.2.533 PROJETO PROVISÓRIO PARA ENFRENTAMENTO ARBOVIROSES - RES. 9316/24 3190.04.00 CONTRATAÇÃO POR TEMPO DETERMINADO 1.621.99 Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual R$ 145.751,20 __________________________________________________________________ TOTAL R$ 145.751,20\nParágrafo Único - Fica igualmente a Chefia do Poder Executivo Municipal, autorizada a utilizar como recursos aqueles provenientes de Superávit Financeiro, no valor de R$ 259.600,00 (duzentos e cinquenta e nove mil e seiscentos reais), na conta do Banco do Brasil 0286-0.78.608-X; no valor de R$ 1.020.826,00 (um milhão, vinte mil, oitocentos e vinte e seis reais) na conta Banco do Brasil 0286-0.78.587-3, conforme art. 43, § 1º, inciso II da Lei 4.320/64.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Os créditos das dotações constantes desta lei poderão ser anulados ou suplementados, caso necessário, no decorrer do exercício financeiro de 2024.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 18 de junho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.015, de 18 de junho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07014",
+   "short": "Lei 7014/2024",
+   "title": "Lei nº 7.014, de 18 de junho de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7782",
+   "first_law": "lei-2024-07014",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-19",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7782/lei_no_7.014_de_2024-_ppa-_r_1.426.17720.pdf",
+     "sha256": "8f71494c48a8a4c48e853e0bf3a2cb313f46c844daf78392d0685dd2f6ed3ce9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.014 /2024 \"Acrescenta ação às Metas Físicas da Lei nº 6.290 de 09 de dezembro de 2021, Plano Plurianual do Município de Muriaé\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal, autorizado a acrescentar às Metas Físicas da Lei 6.290 os seguintes projetos:\nPROGRAMA: 0038 - GESTÃO MUNICIPAL DO SUS PROGRAMA: 0040 - MÉDIA E ALTA COMPLEXIDADE HOSPITALAR E AMBULATORIAL\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 18 de junho de 2024\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.014, de 18 de junho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07011",
+   "short": "Lei 7011/2024",
+   "title": "Lei nº 7.011, de 18 de junho de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7779",
+   "first_law": "lei-2024-07011",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-19",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7779/lei_no_7.011_de_2024-_ldo_-__r_3.260.53588.pdf",
+     "sha256": "d872867438e7e24fc2bbdeab943817ce7f3d8ba658a5b48a54e088f4292d726f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.011 /2024 \"Acrescenta dispositivo à Lei Municipal nº 6.691 de 27 de junho de 2023\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - O Anexo III da Lei nº 6.691/2023, fica acrescido da seguinte alteração SAÚDE Projeto Atividade: 2.553 - REPRIORIZAÇÃO DE SALDOS FINANCEIROS COVID-19 ESTADUAL - LC 132/23 Projeto Atividade: 2.549 - POLÍTICA DE ESTRUTURAÇÃO DA ATENÇÃO PRIMÁRIA - RES. 9470/24 Projeto Atividade:\n2.550 - SERVIÇOS DE ASSISTÊNCIA HOSPITALAR E AMBULATORIAL - PORT. 3636/24 Projeto Atividade: 2.551 - MANUTENÇÃO DE UNIDADES INCREMENTO ATENÇÃO PRIMÁRIA - PORT. 3603/24 Projeto Atividade: 2.552 - MANUTENÇÃO DE UNIDADES INCREMENTO ATENÇÃO PRIMÁRIA - PORT. 3519/24\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 18 de junho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.011, de 18 de junho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07009",
+   "short": "Lei 7009/2024",
+   "title": "Lei nº 7.009, de 18 de junho de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7777",
+   "first_law": "lei-2024-07009",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-19",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7777/lei_no_7.009_de_2024_-_abertura_de_credito_adicional_especial_excesso_superavit_-_r_3.260.53588.pdf",
+     "sha256": "a6c095635d71e3b260ab03fecd130f8903380116f6c65f53135dc5391edc7c44",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.009 /2024 \"Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Especial na Lei Orçamentária nº 6.869, de 19 de dezembro de 2023\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal autorizado a proceder, por ato próprio, a abertura de Crédito Adicional Especial, conforme art. 41, inciso II, da Lei nº 4.320/64, na importância de R$ 3.260.535,88 (três milhões, duzentos e sessenta mil, quinhentos e trinta e cinco reais e oitenta e oito centavos), conforme especificação abaixo.\n02 - EXECUTIVO 06 - SECRETARIA MUNICIPAL DE SAÚDE 01 - FMS - FUNDO MUNICIPAL DE SAÚDE - VINCULADOS 10.122.0001.2.553 REPRIORIZAÇÃO DE SALDOS FINANCEIROS COVID-19 ESTADUAL - LC 132/23 3393.39.00 OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA 2.621.99 Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual R$ 80.535,88 __________________________________________________________________ TOTAL R$ 80.535,88 02.06.01.10.301.0037.2.549 POLÍTICA DE ESTRUTURAÇÃO DA ATENÇÃO PRIMÁRIA - RES. 9470/24 339030.00.00 MATERIAL DE CONSUMO 1.621.83 Transferências Fundo a Fundo de Recursos do SUS - Estado - Emendas parlamentares individuais R$ 672.000,00 3390.39.00 OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA 1.621.83 Transferências Fundo a Fundo de Recursos do SUS - Estado - Emendas parlamentares individuais R$ 158.000,00 3390.32.00 MATERIAL, BEM OU SERVIÇO PARA DISTRIBUIÇÃO GRATUITA 1.621.83 Transferências Fundo a Fundo de Recursos do SUS - Estado - Emendas parlamentares individuais R$ 300.000,00 __________________________________________________________________ TOTAL R$ 1.130.000,00 02.06.01.10.302.0042.2.550 SERVIÇOS DE ASSISTÊNCIA HOSPITALAR E AMBULATORIAL - PORT. 3636/24 3390.39.00 OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA 1.600.80 Transferências Fundo a Fundo de Recursos do SUS - Bloco de Manutenção - União - Emendas parlamentares individuais R$ 200.000,00 __________________________________________________________________ TOTAL R$ 200.000,00 02.06.01.10.301.0037.2.551 MANUTENÇÃO DE UNIDADES INCREMENTO ATENÇÃO PRIMÁRIA - PORT. 3603/24 3390.32.00 MATERIAL, BEM OU SERVIÇO PARA DISTRIBUIÇÃO GRATUITA 1.600.80 Transferências Fundo a Fundo de Recursos do SUS - Bloco de Manutenção - União - Emendas parlamentares individuais R$ 900.000,00 __________________________________________________________________ TOTAL R$ 900.000,00 02.06.01.10.301.0037.2.552 MANUTENÇÃO DE UNIDADES INCREMENTO ATENÇÃO PRIMÁRIA - PORT. 3519/24 3390.39.00 OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA 1.600.80 Transferências Fundo a Fundo de Recursos do SUS - Bloco de Manutenção - União - Emendas parlamentares individuais R$ 950.000,00 __________________________________________________________________ TOTAL R$ 950.000,00 __________________________________________________________________ TOTAL GERAL R$ 3.260.535,88\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Para o atendimento do crédito transcrito no artigo anterior deste ato, utilizar-se-á como recurso o proveniente de Superávit Financeiro, no valor de R$ 80.535,88 (oitenta mil, quinhentos e trinta e cinco mil e oitenta e oito centavos), nas diversas contas vinculadas do Fundo Municipal de Saúde, conforme art. 43, § 1º, inciso II da Lei 4.320/64.\nParágrafo Único - Fica igualmente a Chefia do Poder Executivo Municipal, autorizada a utilizar como recursos aqueles provenientes de Excesso de Arrecadação, no valor de R$ 1.130.000,00 (um milhão, cento e trinta mil reais) no código da receita 1.7.2.3.50.00.01.01.19; no valor de R$ 200.000,00 (duzentos mil reais) no código da receita 1.7.1.3.50.02.01.11; no valor de R$ 900.000,00 (novecentos mil reais) no código da receita 1.7.1.3.50.01.01.64; no valor de R$ 950.000,00 (novecentos e cinquenta mil reais) no código da receita 1.7.1.3.50.01.01.62, conforme art. 43, § 1º, inciso II.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Os créditos das dotações constantes desta lei poderão ser anulados ou suplementados, caso necessário, no decorrer do exercício financeiro de 2024.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 18 de junho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.009, de 18 de junho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-06956",
+   "short": "Lei 6956/2024",
+   "title": "Lei nº 6.956, de 17 de junho de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7776",
+   "first_law": "lei-2024-06956",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-17",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7776/lei_no_6.956-2024-_promulgada.pdf",
+     "sha256": "e6eb0def503b34640678934f993ddda684947124071a959efc8f5db3b765a1ac",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 6.956 / 2024 Dispõe sobre o Programa Morar Melhor no Município de Muriaé-MG, e dá outras providências.\nO Presidente da Câmara Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu promulgo a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º Fica criado, no âmbito do Município de Muriaé, o programa Morar Melhor de revitalização de núcleos e conjuntos habitacionais de interesse social, de loteamentos, apartamentos e residências oriundos de projetos habitacionais implementados por entidades sem fins lucrativos ou pela Secretaria Municipal de desenvolvimento Social (Setor de Habitação), nos termos desta Lei.\n"
+      },
+      "art-0002": {
+       "label": "Art.2º",
+       "kind": "article",
+       "text": "Art.2º O Programa Morar Melhor tem como objetivo recuperar, através da participação do Poder Público ou da própria comunidade, recuperar residências, apartamentos, loteamentos, núcleos e conjuntos habitacionais de interesse social, regulares ou passíveis de regularização fundiária, oriundos de projetos habitacionais implementados por entidades sem fins lucrativos, visando à melhoria das condições de habitabilidade da população de baixa renda e à integração dessas áreas ao restante do Munícipio.\n§1º As ações referentes ao Programa Morar Melhor contarão com assessoria técnica de prestadora de serviços, a ser contratada para desenvolver trabalhos de apoio à revitalização de moradias e melhoria do espaço urbano.\n§2º A contratação de assessoria técnica será realizada pelas associações de moradores dos núcleos ou conjuntos habitacionais, por meio de convênios com o Município ou pela própria Administração Municipal, mediante procedimento licitatório.\n§3º A assessoria técnica prestará os seguintes serviços:\nI- elaboração de pesquisa e diagnóstico, caracterizado por:\na) aplicação de pesquisa com conteúdo mínimo a ser devido pela Secretaria Municipal de Desenvolvimento Social;\nb) elaboração de estudo de viabilidade de implementação do projeto;\nc) elaboração de plano de trabalho e cronograma de atividades, com previsão de utilização dos recursos financeiros;\nd) elaboração de planilha de custo para cada fachada, bem como de termo de adesão para os moradores interessados.\nII- assessoria, caracterizada por:\na) capacitação e organização da comunidade;\nb) fiscalização e orientação técnica;\nc) planejamento e elaboração de projetos.\n"
+      },
+      "art-0003": {
+       "label": "Art.3º",
+       "kind": "article",
+       "text": "Art.3º São objetivos específicos do Programa Morar Melhor:\nI- melhorar a qualidade de construção das edificações, através da orientação técnica quanto a:\na) utilização de materiais de construção e tecnologias adequadas para ações de manutenção corretiva, reparos, adaptações e modificações em moradias existentes;\nb) racionalização da construção;\nc) adequada utilização do lote (uso do espaço);\nd) boas condições de conforto ambiental, evitando-se a inadequação habitacional;\ne) eliminação de situações insalubres nas edificações;\nf) eliminação de situação de risco;\ng) revitalização dos espaços de uso coletivos existentes nos núcleos habitacionais com conservação e ou melhorias de acessos, áreas comuns e infraestrutura de água, esgoto e energia elétrica;\nh) recuperação externa das unidades habitacionais, visando a melhorias das condições de habitabilidade e salubridade;\nII- orientar os moradores para recuperação interna dos respectivos domicílios;\nIII- promover a organização social da comunidade, visando à sua inclusão em cursos de capacitação profissional, geração de trabalho e renda e desenvolvimento social;\nIV- desenvolver ações para regularização e integração das áreas restantes do Município.\n"
+      },
+      "art-0004": {
+       "label": "Art.4º",
+       "kind": "article",
+       "text": "Art.4º Poderão fazer parte do Programa Morar melhor os núcleos e conjuntos habitacionais de interesse social, os loteamentos, os apartamentos e as residências oriundos de projetos habitacionais implementados por entidades sociais sem fins lucrativos, pela Secretaria de Desenvolvimento Social (Setor de Habitação) que atendam aos seguintes critérios:\nI- área consolidada, passível de regularização fundiária e com infraestrutura implantada;\nII- área preponderantemente residencial, habitada por famílias de baixa renda, conforme disposto no regulamento.\n§1º terão prioridade de atendimento:\nI- os núcleos ou conjuntos habitacionais preponderantemente residenciais;\nII- os núcleos ou conjuntos habitacionais com infraestrutura implementada ou em fase de execução;\nIII- os núcleos habitacionais cujas comunidades possuam maior nível de organização;\nIV- os núcleos ou conjuntos habitacionais caracterizados por número elevado de construções erigidas pelos próprios moradores;\nV- as residências que tenham mulheres como chefe de família, com filhos ou não;\nVI- as residências com grupos familiares de que façam parte, pessoas com deficiência ou idosos.\n"
+      },
+      "art-0005": {
+       "label": "Art.5º",
+       "kind": "article",
+       "text": "Art.5º A implantação do Programa Melhor abrangerá as seguintes etapas:\nI- recuperação externa das unidades habitacionais, visando as melhorias das condições de habitabilidade e salubre;\nII- orientação para recuperação interna dos domicílios pelos próprios moradores;\nIII- recuperação ou manutenção das áreas comuns dos núcleos e conjuntos habitacionais;\nIV- organização social da comunidade, visando à sua inclusão em cursos de capacitação profissional, geração de trabalho e renda e desenvolvimento social;\nV- desenvolvimento de ações para a regularização e integração das áreas ao Município.\n"
+      },
+      "art-0006": {
+       "label": "Art.6º",
+       "kind": "article",
+       "text": "Art.6º O Programa Morar Melhor terá a participação de todas as secretarias Municipais, no que couber, e será coordenado pela Secretaria Municipal de Desenvolvimento Social (Setor de Habitação).\n"
+      },
+      "art-0007": {
+       "label": "Art.7º",
+       "kind": "article",
+       "text": "Art.7º O Poder Executivo poderá criar um Conselho Consultivo do Programa Morar melhor, para acompanhar a execução e sugerir alterações ao programa.\n"
+      },
+      "art-0008": {
+       "label": "Art.8º",
+       "kind": "article",
+       "text": "Art.8º A execução das obras objeto do Programa Morar Melhor, dar-se á através de:\nI- regime de autogestão, por meio de celebração de convênio entre o Município e associações de moradores dos núcleos ou conjunto habitacionais;\nII- regime de execução direta, com obras e serviços executados diretamente pelo Município, incluindo o fornecimento de mão de obra e material;\nIII- regime de execução indireta, com contratação de terceiros para execução das obras e serviços;\nIV- estabelecimento de parcerias com a iniciativa privada.\nParágrafo único. Cada modalidade de execução descrita nos incisos deste artigo será regulamentada por decreto próprio.\n"
+      },
+      "art-0009": {
+       "label": "Art.9º",
+       "kind": "article",
+       "text": "Art.9º A Secretaria Municipal de Desenvolvimento Social (Setor de Habitação) promoverá o cadastramento de organizações técnicas aptas a realizar as obras objeto do Programa Morar melhor, priorizando as organizações que empreguem moradores das áreas envolvidas na realização das obras.\n"
+      },
+      "art-0010": {
+       "label": "Art.10º",
+       "kind": "article",
+       "text": "Art.10º O planejamento, o orçamento e a fiscalização das obras ficarão a cargo da Secretaria Municipal de Desenvolvimento Social (Setor de Habitação).\n"
+      },
+      "art-0011": {
+       "label": "Art.11º",
+       "kind": "article",
+       "text": "Art.11º O Programa Morar Melhor será custeado com recursos provenientes de:\nI- dotação orçamentária do Município e ou captação externa;\nII- créditos suplementares a ele destinados;\nIII- contribuição ou doação de outras origens;\nIV- dotações orçamentárias da União e do Estado, destinadas a programas habitacionais;\nV- contribuição de melhoria ou participação comunitária na forma prevista em lei própria;\nVI- outros recursos destinados a programas habitacionais.\n§1º Os recursos do Programa Morar Melhor serão encaminhados para dotação orçamentária própria, a ser criada no âmbito da Secretaria Municipal de Desenvolvimento Social (Setor de Habitação).\n§2º As ações de recuperação e ou manutenção das áreas comuns, bem como as de capacitação profissional e desenvolvimento social, quando desenvolvidas diretamente pelas demais Secretarias integrantes do Programa Morar melhor, onerarão orçamento próprio das respectivas Secretarias.\n"
+      },
+      "art-0012": {
+       "label": "Art.12º",
+       "kind": "article",
+       "text": "Art.12º A participação da sociedade, através da doação de materiais, equipamentos e serviços para o desenvolvimento do Programa Morar melhor, será incentivada mediante a vinculação do nome do doador ao programa, nos termos do regulamento.\n"
+      },
+      "art-0013": {
+       "label": "Art.13º",
+       "kind": "article",
+       "text": "Art.13º O Poder Executivo regulamentará a presente Lei no prazo máximo de 60 (sessenta) dias da data de sua publicação.\n"
+      },
+      "art-0014": {
+       "label": "Art.14º",
+       "kind": "article",
+       "text": "Art.14º As despesas com a execução desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0015": {
+       "label": "Art.15º",
+       "kind": "article",
+       "text": "Art.15º Esta Lei entrará em vigor na data da sua publicação, revogadas as disposições em contrário.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 17 de junho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.956, de 17 de junho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07005",
+   "short": "Lei 7005/2024",
+   "title": "Lei nº 7.005, de 13 de junho de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7774",
+   "first_law": "lei-2024-07005",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-14",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7774/lei_no_7.005_de_2024_-_da_denominacao_de_avenida_webster_freitas_da_silva_a_logradouro_publico.pdf",
+     "sha256": "b8b4859a43bc1a1ee4e10b80b61b4e3a0dd003ea40d2021af5e272afcd7fb7af",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 7.005 / 2024 \"Dá denominação de Avenida Webster Freitas da Silva, a logradouro público e dá outras providências\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica oficializado e denominado, por força desta lei, de Avenida Webster Freitas da Silva, o logradouro público identificado como Rua 02, bairro Parque dos Ipês, na planta geométrica do Loteamento Parque dos Ipês.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O Poder Executivo deverá fazer a comunicação aos órgãos e concessionárias de serviços públicos, bem como mandará confeccionar e afixar placas indicativas no referido local.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data da sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 13 de junho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.005, de 13 de junho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07003",
+   "short": "Lei 7003/2024",
+   "title": "Lei nº 7.003, de 10 de junho de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7771",
+   "first_law": "lei-2024-07003",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-11",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7771/lei_no_7.003_de_2024_-altera_a_lei_que_institui_titulo_de_merito_educacional.pdf",
+     "sha256": "3db4c9769fd05f1a3e9f1215903350d9f8afc4598501a276d9bb09fd83bf85d1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.003 /2024 \"Altera a lei que institui título de mérito educacional e dá outras providências\" O Presidente da Câmara Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Altera o art. 1º, e parágrafo primeiro que passam a ter a seguinte redação:\n\"Art. 1º - Fica instituída no Município de Muriaé o título de Mérito Educacional Professora Wanda Maria de Carvalho Corrêa, com o escopo de agraciar educadores que se destacarem na rede de Ensino de Muriaé.\nParágrafo único - Poderão ser indicados para receber a honraria instituições de ensino, gestores da educação (diretores, vice-diretores, coordenadores, entre outros), supervisores pedagógicos, orientadores educacionais e professores, de atuação na educação infantil, ensino fundamental e ensino médio da rede de ensino de Muriaé.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Altera o art. 2, suprimindo o inciso I e alterando os demais, passando a seguinte redação:\n\"Art. 2º - São objetivos da honraria:\nI - reconhecer o trabalho de profissionais e escolas no exercício de suas atividades educativas que contribuem ou contribuíram de forma relevante para a qualidade do ensino municipal em Muriaé.\nII - estimular a participação de membros da educação municipal como sujeitos ativos na implementação de políticas educacionais.\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Altera o art. 3, suprimindo o inciso I e alterando os demais e seus parágrafos, passando a seguinte redação:\n\"Art. 3º - A outorga do Mérito Educacional dar-se-á, considerando o ano anterior ao da honraria da seguinte forma:\nI - o Poder Executivo e cada um dos vereadores poderão indicar uma pessoa da rede de ensino para receber a honraria, nos termos do art. 2.\n§1º - As indicações deverão ocorrer com antecedência de 30 (trinta) dias, da data a ser concedida a honraria, mediante comunicação do Poder Legislativo.\n§2º - A concessão da honraria a um mesmo agraciado será possível somente em seguimentos diferentes e anos distintos.\"\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Altera o art. 4º, passando a seguinte redação:\n\"Art. 4º - As distinções previstas nesta lei far-se-á em sessão especial promovida pela Câmara Municipal preferencialmente no mês de abril, quando será comemorado o dia nacional da educação.\"\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 10 de junho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.003, de 10 de junho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07001",
+   "short": "Lei 7001/2024",
+   "title": "Lei nº 7.001, de 10 de junho de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7770",
+   "first_law": "lei-2024-07001",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-11",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7770/lei_no_7.001_de_2024_-institui_a_semana_municipal_de_combate_a_iniciacao_e_ao_vicio_de_criancas_e_adolescentes_em_drogas.pdf",
+     "sha256": "4838555adba86b99741ab98ea3436a3c6f8dff5d27ec11d866f64768c2a80b44",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.001 /2024 Institui a \"Semana Municipal de Combate à Iniciação e ao Vício de Crianças e Adolescentes em Drogas\" e dá outras providências.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º- Fica instituída a \"Semana Municipal de Combate à Iniciação e ao Vício de Crianças e Adolescentes em Drogas\" no Calendário Oficial de Eventos do Município de Muriaé.\nParágrafo único: A Semana de que trata o caput ocorrerá, anualmente, na semana do mês de junho que compreender o dia 26 (vinte e seis).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º- A Semana de que trata o art. 1º é uma ação educativa e de acolhimento a crianças e adolescentes em curso escolar, que tem por objetivo conscientizar e esclarecer a sociedade Muriaeense sobre:\nI - os males provocados pelo consumo de bebidas alcoólicas e outras substâncias capazes de causar dependência física e/ou psíquica;\nII - o uso de drogas medicamentosas e ilícitas; e\nIII - o impacto e os danos causados pelas drogas no desenvolvimento e no bem-estar dos estudantes.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º- As medidas de que trata esta Lei devem ser aplicadas prioritariamente nas escolas da rede municipal de Muriaé e fomentadas nas redes estadual e particular de ensino.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º- A Semana de que trata o art. 1º deverá contar com a participação do(a):\nI - Secretaria Municipal de Educação;\nII - Secretaria Municipal de Saúde;\nIII - Secretaria Municipal de Desenvolvimento Social;\nIV - Secretaria Municipal de Direitos Humanos; e\nIV - Conselho Municipal dos Direitos da Criança e do Adolescente.\n§ 1º- Os Órgãos de que trata o caput deverão atuar na realização de ações socioeducativas preventivas ao uso de drogas por crianças e adolescentes da Rede Pública Municipal de Educação, na forma de:\nI - fomento à realização de atividades especiais ou dinâmicas em salas de aula;\nII - palestras;\nIII - workshops;\nIV - exposições;\nV - audiovisual;\nVI - encontros escolares;\nVII - intercâmbios escolares; ou\nVIII - outros meios, conforme avaliação da Secretaria Municipal de Educação.\n§ 2º- A Secretaria Municipal de Educação ficará responsável por prover o fomento de que trata o art. 3º relativo ao engajamento e à participação das escolas das redes estadual e privada de ensino.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º- A semana de que trata o art. 1º deverá contar com a participação da Secretaria Municipal de Saúde para auxiliar, orientar e acolher crianças e adolescentes na forma de:\nI - fornecimento de dados e estatísticas sobre iniciação e vício de crianças e adolescentes em drogas;\nII - cessão de material educativo sobre prevenção à iniciação e ao vício de crianças e adolescentes em drogas;\nIII - cessão, quando necessário e disponível, de profissionais da saúde para atividades nas escolas;\nIV - suporte médico, ambulatorial e hospitalar, quando necessário, para o acolhimento de crianças e adolescentes em processo de iniciação e vício em drogas;\nV - suporte psicopedagógico para crianças e adolescentes em processo ou sob risco de ingresso na iniciação e no vício em drogas; e\nVI - apoio psicoterapêutico para pais ou responsáveis, quando necessário ou solicitado.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º- O Poder Executivo deverá divulgar a \"Semana Municipal de Combate à Iniciação e ao Vício de Crianças e Adolescentes em Drogas\":\nI - na Rede Municipal de Educação;\nII - na Rede Municipal de Saúde;\nIII - na Rede Municipal de Direitos Humanos e Cidadania; e\nIV - nos demais setores e segmentos em que identificar viabilidade e pertinência.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º- A Semana de que trata o art. 1º fará parte de campanhas e matérias publicitárias do Município, desenvolvidas pelos órgãos elencados nos incisos I ao IV do art. 4º, integrando:\nI - publicações;\nII - cartilhas;\nIII - informes;\nIV - editoriais;\nV - redes sociais; e\nVI - demais produtos ou meios em que identificar viabilidade e pertinência.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º- Esta Lei entra em vigor na data de sua publicação oficial.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 10 de junho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.001, de 10 de junho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07000",
+   "short": "Lei 7000/2024",
+   "title": "Lei nº 7.000, de 10 de junho de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7769",
+   "first_law": "lei-2024-07000",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-11",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7769/lei_no_7.000_de_2024_-_institui_a_semana_do_livro_e_da_leitura_nas_escolas_municipais.pdf",
+     "sha256": "c799f048b90ab870fb8118d6693f8547920833e67d64cac261c555876492d575",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.000 /2024 \"Institui a 'Semana do Livro e da Leitura nas Escolas Municipais' e dá outras providências.\"\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1°. Fica instituída no Município a \"Semana do Livro e da Leitura nas Escolas Municipais\", a ser comemorada anualmente na semana que compreende o dia 29 de outubro - Dia Nacional do Livro.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2°. A realização e divulgação da \"Semana do Livro e da Leitura nas Escolas Municipais\" ficará a cargo da Secretaria Municipal de Educação, a qual incentivará a leitura de livros pelos alunos, promoverá debates, teatros, palestras e demais atividades durante as comemorações.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. O Executivo Municipal regulamentará a presente Lei.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. Esta lei entra em vigor na data de sua publicação, revogando-se as disposições em contrário.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 10 de junho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.000, de 10 de junho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-06993",
+   "short": "Lei 6993/2024",
+   "title": "Lei nº 6.993, de 10 de junho de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7768",
+   "first_law": "lei-2024-06993",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-11",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7768/lei_no_6.993_de_2024_-_da_denominacao_de_estrada_antonio_soares_da_fonseca_o_logradouro_publico_que_inicia_no_distrito_de_barreiro_e_termina_no_distrito_de_sao_fernando.pdf",
+     "sha256": "401cc0af34a89fecb8afe17928245d671ea9a3542cb67027b2af0e3af462b994",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.993 /2024 \"Dá denominação de Estrada Antônio Soares da Fonseca\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica oficializado e denominado, por força desta lei, de \"Estrada Antônio Soares da Fonseca\", o logradouro público que inicia no Distrito de Barreiro e termina no Distrito de São Fernando, nesta cidade de Muriaé.\nParágrafo Único - A denominação constante na Lei nº 6.794/2023, deverá ser preservada, com o nome de Edison Rodrigues Bittencourt.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O Poder Executivo deverá comunicar aos órgãos e concessionárias de serviços públicos, bem como confeccionar e afixar placa indicativa no referido local.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data da sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 10 de junho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.993, de 10 de junho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-06991",
+   "short": "Lei 6991/2024",
+   "title": "Lei nº 6.991, de 10 de junho de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7767",
+   "first_law": "lei-2024-06991",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-11",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7767/lei_no_6.991_de_2024_-_atendimento_preferencial_a_pessoas_com_fibromialgia.pdf",
+     "sha256": "987d4cfef118add6da1c390ea4de22612792b1ef4c2185bf91376a04ed575e96",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.991 /2024 \"Dispõe sobre atendimento preferencial a pessoas com fibromialgia e dá outras providências\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° - Fica instituído no âmbito do Município de Muriaé, o atendimento preferencial a pessoas com fibromialgia.\nParágrafo único: Para os fins de cumprimento do disposto no caput do artigo, o atendimento preferencial será disponibilizado pelos órgãos públicos, empresas públicas, privadas e concessionárias de serviços públicos localizadas no município durante todo o horário de expediente.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° - As pessoas portadoras de fibromialgia deverão ser incluídas em filas de atendimento preferencial pelas empresas comerciais citadas no artigo supracitado.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° - Esta lei entra em vigor na data da sua publicação revogando disposições em contrário.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 10 de junho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.991, de 10 de junho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-06996",
+   "short": "Lei 6996/2024",
+   "title": "Lei nº 6.996, de 5 de junho de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7758",
+   "first_law": "lei-2024-06996",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-05",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7758/lei_no_6.996_de_2024-_ppa_-__r_98.86900.pdf",
+     "sha256": "6c7cc1033cc023ba8458400234fec1f5c04a3bdb9b4bbff53d25526f70c7d58b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.996/2024 \"Acrescenta ação às Metas Físicas da Lei nº 6.290 de 09 de dezembro de 2021, Plano Plurianual do Município de Muriaé\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal, autorizado a acrescentar às Metas Físicas da Lei 6.290 os seguintes projetos:\nPROGRAMA: 0049 - PROTEÇÃO SOCIAL BÁSICA\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 05 de junho de 2024\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.996, de 5 de junho de 2024; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-06995",
+   "short": "Lei 6995/2024",
+   "title": "Lei nº 6.995, de 5 de junho de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7757",
+   "first_law": "lei-2024-06995",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-06",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7757/lei_no_6.995_de_2024_-_ldo_-_r_98.86900.pdf",
+     "sha256": "1942ce75c775f3a00f391e4ad10242400152b6e362caf4370b43b9e5ce700005",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.995/2024 \"Acrescenta dispositivo à Lei Municipal nº 6.691 de 27 de junho de 2023\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - O Anexo III da Lei nº 6.691/2023, fica acrescido da seguinte alteração SAÚDE Projeto Atividade: 2.546 - PROGRAMA MIGUILIM - SERVIÇOS DE SAÚDE AUDITIVA INFANTIL - RES. 9064/23\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 05 de junho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.995, de 5 de junho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-06994",
+   "short": "Lei 6994/2024",
+   "title": "Lei nº 6.994, de 5 de junho de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7764",
+   "first_law": "lei-2024-06994",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-06",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7764/lei_no_6.994_de_2024_-_abertura_de_credito_especial_-superavit-_r_98.86900.pdf",
+     "sha256": "4f02dc97ad7f95a2a3d1670f8ad46c57cb387eaaa965ef2c9d4290409b8f71a8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.994 /2024 \"Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Especial na Lei Orçamentária nº 6.869, de 19 de dezembro de 2023\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal autorizado a proceder, por ato próprio, a abertura de Crédito Adicional Especial, conforme art. 41, inciso II, da Lei nº 4.320/64, na importância de R$ 98.869,00 (noventa e oito mil, oitocentos e sessenta e nove reais), conforme especificação abaixo.\n02 - EXECUTIVO 06 - SECRETARIA MUNICIPAL DE SAÚDE 01 - FMS - FUNDO MUNICIPAL DE SAÚDE - VINCULADOS 10.242.0049.2.546 PROGRAMA MIGUILIM - SERVIÇOS DE SAÚDE AUDITIVA INFANTIL - RES. 9064/23 4490.52.00 EQUIPAMENTOS E MATERIAL PERMANENTE 2.621.99 Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Estadual R$ 96.869,00 __________________________________________________________________ TOTAL R$ 96.869,00 02.06.01. 10.301.0037.2.531 IMPLEMENTAÇÃO DE AÇÕES DE ATIVIDADE FÍSICA (IAF) - PORT. 1105/22 4490.52.00 EQUIPAMENTOS E MATERIAL PERMANENTE 1.600.99 Transf Fundo a Fundo de Rec SUS provenientes do Governo Federal - Bloco de Manut. das Ações e Serviços Públicos de Saúde R$ 1.000,00 3390.39.00 OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURÍDICA 1.600.99 Transf Fundo a Fundo de Rec SUS provenientes do Governo Federal - Bloco de Manut. das Ações e Serviços Públicos de Saúde R$ 1.000,00 __________________________________________________________________ TOTAL R$ 2.000,00 __________________________________________________________________ TOTAL GERAL R$ 98.869,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Para o atendimento do crédito transcrito no artigo anterior deste ato, utilizar-se-á como recurso o proveniente de Superávit Financeiro, no valor de R$ 96.869,00 (noventa e seis mil, oitocentos e sessenta e nove reais), na conta do Banco do Brasil 0286-0.78289-0, conforme art. 43, § 1º, inciso II da Lei 4.320/64.\nParágrafo Único - Fica igualmente a Chefia do Poder Executivo Municipal, conforme art. 43, § 1º, inciso III, da Lei 4.320/64, autorizada a utilizar como recursos aqueles provenientes de anulação, parcial ou total, das seguintes dotações orçamentárias:\n02 - EXECUTIVO 06 - SECRETARIA MUNICIPAL DE SAÚDE 01 - FMS - FUNDO MUNICIPAL DE SAÚDE - VINCULADOS 10.305.0041.2.509 PROGRAMA CONTROLE E VIGILÂNCIA EPIDEMIOLÓGICA EQUIPE DE APOIO 3190.94.00 829 INDENIZAÇÕES E RESTITUIÇÕES TRABALHISTAS 1.600.99 Transf Fundo a Fundo de Rec SUS provenientes do Governo Federal - Bloco de Manut. das Ações e Serviços Públicos de Saúde R$ 2.000,00 __________________________________________________________________ TOTAL R$ 2.000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Os créditos das dotações constantes desta lei poderão ser anulados ou suplementados, caso necessário, no decorrer do exercício financeiro de 2024.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 05 de junho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.994, de 5 de junho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07004",
+   "short": "Lei 7004/2024",
+   "title": "Lei nº 7.004, de 4 de junho de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7762",
+   "first_law": "lei-2024-07004",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-05",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7762/lei_no_7.004_de_2024_-_emenda_parlamentar_-_muriae_x_pro_moradia.pdf",
+     "sha256": "94d394c653832f10037e7dc6678e29091c1d7edef21a2db1d09b8b4f540d099b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.004 /2024 Autoriza o Município de Muriaé a transferir ao Obras Sociais Pró-Moradia o valor de R$100.000,00 (cem mil reais), referentes aos recursos oriundos de Emenda Parlamentar.\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica o Chefe do Poder Executivo Municipal autorizado a transferir ao OBRAS SOCIAIS PRÓ-MORADIA, associação privada, inscrita no CNPJ sob o n. 26.117.713/0001-23, com sede à Rua Jericó, n.º 100, Marambaia, Muriaé/MG, CEP: 36.889-240, para transferência de recursos financeiros no valor de R$100.000,00 (cem mil reais) para continuidade do programa social de moradias para famílias em vulnerabilidade social, referente aos recursos oriundos de Emenda Parlamentar do Deputado Estadual Grego da Fundação.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 04 de junho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.004, de 4 de junho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07002",
+   "short": "Lei 7002/2024",
+   "title": "Lei nº 7.002, de 4 de junho de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7761",
+   "first_law": "lei-2024-07002",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-05",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7761/lei_no_7.002_de_2024_-_da_denominacao_ao_centro_de_atendimento_educacional_especializado__-sec._educacao.pdf",
+     "sha256": "378378793e1c13bf142599ea128f6acc1082ca61ed5d9c3422eed132d8ffef45",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.002 /2024 \"Dá denominação de Centro de Atendimento Educacional Especializado Maria Vitória Soares Souza o Centro de Atendimento Educacional Especializado do Município de Muriaé e dá outras providências.\"\nO Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica oficializado e denominado, por força desta Lei de \"Centro de Atendimento Educacional Especializado Maria Vitória Soares Souza\", ao Centro de Atendimento Educacional Especializado do Município de Muriaé.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. O Poder Executivo deverá comunicar aos órgãos e concessionárias de serviços públicos, bem como determinar a confecção de placa indicativa, afixando-a no referido local.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé/MG, 04 de junho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.002, de 4 de junho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-06999",
+   "short": "Lei 6999/2024",
+   "title": "Lei nº 6.999, de 4 de junho de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7760",
+   "first_law": "lei-2024-06999",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-05",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7760/lei_no_6.999_de_2024-_adequacao_orcamentaria_lei_aldir_blanc_-_ldo_-_r_752.86979.pdf",
+     "sha256": "2110d0b6501790d14b6230d40da53e20c80bd205bb553de14285d53e19d5e849",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.999 /2024 \"Acrescenta dispositivo à Lei Municipal nº 6.691 de 27 de junho de 2023\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - O Anexo III da Lei nº 6.691/2023, fica acrescido da seguinte alteração FUNDARTE Projeto Atividade: 2.547 - Política Nacional Aldir Blanc de Fomento à Cultura - PNAB - Ações Gerais Projeto Atividade: 2.548 - Política Nacional Aldir Blanc de Fomento à Cultura - PNAB - Cultura Viva\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todas as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam tão inteiramente como nela se contém.\nMuriaé, 04 de junho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.999, de 4 de junho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-06998",
+   "short": "Lei 6998/2024",
+   "title": "Lei nº 6.998, de 4 de junho de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7759",
+   "first_law": "lei-2024-06998",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-05",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7759/lei_no_6.998_de_2024_-_adequacao_orcamentaria_lei_aldir_blanc_-_ppa_-_r_752.86979.pdf",
+     "sha256": "26922188a5fe0c42cf94b9537660a339af2985bdd7698d97affe4709077ef088",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.998 /2024 \"Acrescenta ação às Metas Físicas da Lei nº 6.290 de 09 de dezembro de 2021, Plano Plurianual do Município de Muriaé\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo Municipal, autorizado a acrescentar às Metas Físicas da Lei 6.290 os seguintes projetos:\nPROGRAMA: 0013 - EXPANSÃO DA CULTURA\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todas as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam tão inteiramente como nela se contém.\nMuriaé, 04 de junho de 2024\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.998, de 4 de junho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-06990",
+   "short": "Lei 6990/2024",
+   "title": "Lei nº 6.990, de 4 de junho de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7763",
+   "first_law": "lei-2024-06990",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-05",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7763/lei_no_6.990_de_2024_-_institui_no_calendario_oficial_do_municipio_o_dia_do_muriaeense_ausente..pdf",
+     "sha256": "eeda017767b1c32437cabc3b66278759cc0a9c6a46efc3b76a42513c61d46ccd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.990 /2024 \"Institui no Calendário Oficial do Município o 'Dia do Muriaeense Ausente' e dá outras providências\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1°. Fica instituído no calendário oficial do município o \"Dia do Muriaeense Ausente\", a ser comemorado anualmente no feriado do dia 6 de setembro, em conjunto com o \"Dia do Muriaeense\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2°. Esta lei entra em vigor na data da sua publicação, revogando todas as disposições contrárias.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 04 de junho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.990, de 4 de junho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-06989",
+   "short": "Lei 6989/2024",
+   "title": "Lei nº 6.989, de 4 de junho de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7756",
+   "first_law": "lei-2024-06989",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-05",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7756/lei_no_6.989_de_2024_-_declara_de_utilidade_publica_o_instituto_nacional_de_pesquisa_e_gestao_em_saude_-_insaude.pdf",
+     "sha256": "951383a18c5e8a1a0982eb1b5ad7eaf8b9566f17f1ce32e7fc43b27fccd80527",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.989 /2024 \"Declara de Utilidade Pública o Instituto Nacional de Pesquisa e Gestão em Saúde - INSAUDE\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica declarada de Utilidade Pública o Instituto Nacional de Pesquisa e Gestão em Saúde - INSAUDE, pessoa jurídica de direito privado, sem fins lucrativos, inscrita no Cadastro Nacional de Pessoas Jurídicas sob o nº 44.563.716/0021-16.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 04 de junho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.989, de 4 de junho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-06986",
+   "short": "Lei 6986/2024",
+   "title": "Lei nº 6.986, de 4 de junho de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7755",
+   "first_law": "lei-2024-06986",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-05",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7755/lei_no_6.986_de_2024_-_institui_o_dia_municipal_do_patrimonio_cultural.pdf",
+     "sha256": "acf8ab262de5b8ebf937fb837abe6ab9298e0b4ebba7387ba6e8f5c2ed3ae55b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.986 /2024 \"Institui o Dia Municipal do Patrimônio Cultural\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1°. Fica instituído o Dia Municipal do Patrimônio Cultural, a ser comemorado em 17 de agosto, em referência ao Dia Nacional do Patrimônio Histórico.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2°. Nas comemorações da data supracitada serão desenvolvidas atividades de educação e promoção da preservação patrimonial do município, estimulando ações junto à comunidade.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3°. Esta lei entra em vigor na data da sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 04 de junho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.986, de 4 de junho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-06985",
+   "short": "Lei 6985/2024",
+   "title": "Lei nº 6.985, de 4 de junho de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7754",
+   "first_law": "lei-2024-06985",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-05",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7754/lei_no_6.985_de_2024_-_declara_de_utilidade_publica_o_instituto_nascer_de_novo_muriae.pdf",
+     "sha256": "ab1a826e65031b680cb2c8f184afdb0924ee6d6d0b819129ba96675bb9314570",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.985 /2024 \"Declara de Utilidade Pública o Instituto Nascer de Novo Muriaé\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou, e eu, em seu nome sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica declarada de Utilidade Pública Municipal o Instituto Nascer de Novo Muriaé, pessoa jurídica de direito privado, sem fins lucrativos, inscrita no Cadastro Nacional de Pessoas Jurídicas sob o nº 42.874.507/0001-14.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 04 de junho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.985, de 4 de junho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-06983",
+   "short": "Lei 6983/2024",
+   "title": "Lei nº 6.983, de 3 de junho de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7753",
+   "first_law": "lei-2024-06983",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-05",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7753/lei_no_6.983_de_2024_-_da_denominacao_de_posto_de_saude_geralda_gomes_da_silveira.pdf",
+     "sha256": "1e606768adb91400fb5af0aac75a3e286a4d467e9ba4f77dc16f6b0a119f5d2e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.983 / 2024 \"Dá denominação de Posto de Saúde Geralda Gomes da Silveira\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica denominado e oficializado de Posto de Saúde Geralda Gomes da Silveira, o Posto de Saúde localizado na Praça Principal de Bom Jardim, zona rural desta cidade de Muriaé.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o - O Poder Executivo fará a devida comunicação aos órgãos e concessionárias de serviços públicos, bem como mandará confeccionar e afixar as placas indicativas no referido local.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data da sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 03 de junho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.983, de 3 de junho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-06992",
+   "short": "Lei 6992/2024",
+   "title": "Lei nº 6.992, de 28 de maio de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7752",
+   "first_law": "lei-2024-06992",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-05-29",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7752/lei_no_6.992_de_2024-_adequacao_orcamentaria_lei_aldir_blanc_-_-_abertura_de_credito_especial_r_752.86979.pdf",
+     "sha256": "ded300169a9af2e9cb77ab65eb98587fb1cb0f5df085e61db042868e558bbb1e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# Lei nº 6.992 /2024 \"Autoriza o Chefe do Poder Executivo Municipal a efetivar abertura de Crédito Adicional Especial na Lei Orçamentária nº 6.869, de 19 de dezembro de 2023\" O Prefeito de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o chefe do poder Executivo Municipal autorizado a proceder, por ato próprio, a abertura de Crédito Adicional Especial, conforme art. 41, inciso II, da Lei nº 4.320/64, na importância de R$ 752.869,79 (setecentos e cinquenta e dois mil, oitocentos e sessenta e nove reais e setenta e nove centavos), conforme especificação abaixo.\n04 - Fundarte 01 - Fundarte 02 - FMPC - FUNDO MUNICIPAL DE CULTURA 13.392.0013.2.547 - Política Nacional Aldir Blanc de Fomento à Cultura - PNAB - Ações Gerais 3350.41.00 - Contribuições 1.719.00 - Transferências da Política Nacional Aldir Blanc de Fomento à Cultura - Lei nº 14.399/2022 R$ 72.000,00 3390.31.00 - Premiações Culturais, Artísticas, Científicas, Desportivas e Outras 1.719.00 - Transferências da Política Nacional Aldir Blanc de Fomento à Cultura - Lei nº 14.399/2022 R$ 80.000,00 3390.36.00 - Outros Serv. de Terceiros - Pessoa Física 1.719.00 - Transferências da Política Nacional Aldir Blanc de Fomento à Cultura - Lei nº 14.399/2022 R$ 7.000,00 3390.39.00 - Outros Serv. de Terceiros - Pessoa Jurídica 1.719.00 - Transferências da Política Nacional Aldir Blanc de Fomento à Cultura - Lei nº 14.399/2022 R$ 20.568,28 3390.41.00 - Contribuições 1.719.00 - Transferências da Política Nacional Aldir Blanc de Fomento à Cultura - Lei nº 14.399/2022 R$ 220.000,00 3390.47.00 - Obrigações Contributivas 1.719.00 - Transferências da Política Nacional Aldir Blanc de Fomento à Cultura - Lei nº 14.399/2022 R$ 2.000,00 3390.48.00 - Outros Auxílios Financeiros a Pessoas Físicas 1.719.00 - Transferências da Política Nacional Aldir Blanc de Fomento à Cultura - Lei nº 14.399/2022 R$ 36.000,00 4490.52.00 - Equipamentos e Material Permanente 1.719.00 - Transferências da Política Nacional Aldir Blanc de Fomento à Cultura - Lei nº 14.399/2022 R$ 125.956,05 _________________________________________________________________________ TOTAL R$ 563.524,33 04.01.02.13.392.0013.2.548 - Política Nacional Aldir Blanc de Fomento à Cultura - PNAB - Cultura Viva 3390.31.00 - Premiações Culturais, Artísticas, Científicas, Desportivas e Outras 1.719.00 - Transferências da Política Nacional Aldir Blanc de Fomento à Cultura - Lei nº 14.399/2022 R$ 189.345,46 _________________________________________________________________________ TOTAL R$ 189.345,46 _________________________________________________________________________ TOTAL GERAL R$ 752.869,79\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Para o atendimento do crédito transcrito no artigo anterior deste ato, utilizar-se-á como recurso o proveniente de superávit financeiro, no valor de R$ 752.869,79 (setecentos e cinquenta e dois mil, oitocentos e sessenta e nove reais e setenta e nove centavos) no Banco do Brasil 0286-0, CC: 78459-1, conforme art. 43, § 1º, inciso II da Lei 4.320/64.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Os créditos das dotações constantes desta lei poderão ser anulados ou suplementados caso necessário no decorrer do exercício financeiro de 2024.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 28 de maio de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.992, de 28 de maio de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-06987",
+   "short": "Lei 6987/2024",
+   "title": "Lei nº 6.987, de 28 de maio de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7751",
+   "first_law": "lei-2024-06987",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-05-29",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7751/lei_no_6.987_de_2024_-_autoriza_convenio_municipios_limitrofres_-_manutencao_de_estradas.pdf",
+     "sha256": "d2ad86b8baaf134560b5c9c39600946dc62bc45f3fbee64d550904febaa5a463",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.987 /2024 Autoriza o Município de Muriaé a firmar Termo de Cooperação Técnica com Municípios limítrofes para a manutenção de estradas municipais e dá outras providências.\nO Prefeito de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica o Município de Muriaé autorizado a firmar Termo de Cooperação Técnica com os municípios limítrofes de Barão do Monte Alto, Ervália, Eugenópolis, Laranjal, Miradouro, Miraí, Palma, Patrocínio do Muriaé, Rosário da Limeira, Santana de Cataguases, São Sebastião da Vargem Alegre e Vieiras, com o objetivo de estabelecer parceria para a recuperação e manutenção de estradas municipais que ligam seus territórios.\nParágrafo único. Poderá ser objeto do Termo de Cooperação Técnica os serviços de limpeza, patrolamento, alargamento, encascalhamento, construção e manutenção de bueiros e pontes.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. Para a execução dos serviços, os municípios envolvidos disponibilizarão máquinas, equipamentos, materiais e mão de obra necessários.\nParágrafo único. Os custos para a execução dos serviços serão rateados entre os municípios de acordo com o Termo de Cooperação Técnica.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. As despesas com a execução da presente Lei correrão à conta das dotações orçamentárias próprias consignadas no orçamento.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. Esta lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 28 de maio de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.987, de 28 de maio de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-06968",
+   "short": "Lei 6968/2024",
+   "title": "Lei nº 6.968, de 27 de maio de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7750",
+   "first_law": "lei-2024-06968",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-05-28",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7750/lei_no_6.968_de_2024_-_da_denominacao_a_ponte_geraldo_jose_de_oliveira_localizada_na_fazenda_monteiro_em_belisario..pdf",
+     "sha256": "22bd17b7a36b227191f2fda0fba0546273fa8b854e3d6290df65a3df78e095d0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.968 / 2024 \"Dá denominação a ponte localizada na Fazenda Monteiro, em Belisário de 'Geraldo José de Oliveira\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1°- Fica oficializado e denominado, por força desta lei, de Ponte Geraldo José de Oliveira, a ponte localizada na Fazenda Monteiro, Distrito de Belisário.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - A presente denominação é feita em homenagem e reconhecimento ao Sr. Geraldo José Oliveira, o qual foi morador da região.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - A ponte será identificada denominada através da indicação de placa a ser colocada no local.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 27 de maio de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.968, de 27 de maio de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-06967",
+   "short": "Lei 6967/2024",
+   "title": "Lei nº 6.967, de 27 de maio de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7749",
+   "first_law": "lei-2024-06967",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-05-28",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7749/lei_no_6.967_de_2024_-_da_denominacao_a_ponte_jose_de_paula_maximiano_localizada_na_fazenda_bom_sucesso..pdf",
+     "sha256": "9cf16880eee1d86763b0fb8d5a93f9252d6105d5ef776c9acef5f7ddc096bb9e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.967 / 2024 \"Dá denominação de Ponte 'José de Paula Maximiano', a ponte localizada na Fazenda Bom Sucesso, em Belisário\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1°- Fica oficializado e denominado, por força desta lei, de Ponte \"José de Paula Maximiano\", a ponte localizada na Fazenda Bom Sucesso, Distrito de Belisário.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - A presente denominação é feita em homenagem e reconhecimento ao Sr. José de Paula, o qual foi morador da região.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - A ponte será identificada denominada através da indicação de placa a ser colocada no local.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 27 de maio de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.967, de 27 de maio de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-06966",
+   "short": "Lei 6966/2024",
+   "title": "Lei nº 6.966, de 27 de maio de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7748",
+   "first_law": "lei-2024-06966",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-05-28",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7748/lei_no_6.966_de_2024_-_da_denominacao_a_ponte_localizada_na_fazenda_do_onca_em_belizario..pdf",
+     "sha256": "1368644ffae591f4dec3f7d23aad2ef116db22a1147edba0b07c3e304d73e51b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.966 / 2024 \"Dá denominação a ponte localizada na Fazenda da Onça, em Belisário de \"Ponte Antônio Paulino Cerqueira\" O Prefeito Municipal de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1°- Fica oficializado e denominado, por força desta lei, de Ponte Antônio Paulino Cerqueira, a ponte localizada na Fazenda da Onça, Distrito de Belisário.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - A presente denominação é feita em homenagem e reconhecimento ao Sr. Antônio Paulino Cerqueira, o qual foi morador da região.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - A ponte será identificada denominada através da indicação de placa a ser colocada no local.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 27 de maio de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.966, de 27 de maio de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-06982",
+   "short": "Lei 6982/2024",
+   "title": "Lei nº 6.982, de 22 de maio de 2024",
+   "url": "https://sapl.muriae.mg.leg.br/norma/7746",
+   "first_law": "lei-2024-06982",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-05-23",
+     "source_url": "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/2024/7746/lei_no_6.982_de_2024-_da_denominacao_a_quadra_de_praca_do_rosario_-_pedro_afonso_felix_figueiredo.pdf",
+     "sha256": "f66ef9c70446d129d919f9ed39d058268434e4262efdc61a062dec7c677b9fd9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 6.982 /2024 Dá denominação de Pedro Afonso Felix Figueiredo à quadra poliesportiva existente na Praça do Rosário, nesta cidade e dá outras providências.\nO Prefeito de Muriaé:\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º - Dá denominação de Pedro Afonso Felix Figueiredo à quadra poliesportiva existente na Praça do Rosário, nesta cidade e dá outras providências.\n"
+      },
+      "art-0002": {
+       "label": "Art.2º",
+       "kind": "article",
+       "text": "Art.2º- O Poder Executivo deverá determinar a confecção de placa indicativa, afixando-a no referido local.\n"
+      },
+      "art-0003": {
+       "label": "Art.3º",
+       "kind": "article",
+       "text": "Art.3º- Esta Lei entra em vigor na data de sua publicação.\nMANDO, PORTANTO, a todos as autoridades a quem o conhecimento de execução desta Lei pertencer, que a cumpram e a façam cumprir tão inteiramente como nela se contém.\nMuriaé, 22 de maio de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.982, de 22 de maio de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
